@@ -76,3 +76,25 @@ main button:last-child {
 main button:hover {
     opacity: 0.85;
 }
+
+@media (max-width: 600px) {
+
+    main {
+        margin: 40px auto;
+        padding: 25px 15px;
+    }
+
+    main h2 {
+        font-size: 25px;
+    }
+
+    main p {
+        font-size: 14px;
+    }
+
+    main button {
+        width: 100%;
+        margin: 8px 0;
+    }
+
+}
