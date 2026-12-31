@@ -1,1 +1,70 @@
 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dashboard | SAPIENTIA</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>SAPIENTIA</h1>
+        <p>LEARN • PRACTISE • EXCEL</p>
+    </header>
+
+    <main>
+
+        <h2>Student Dashboard</h2>
+
+        <p>Welcome to your learning centre.</p>
+
+        <section>
+            <h3>My Courses</h3>
+            <p>Access your registered courses.</p>
+            <a href="courses.html">Explore Courses</a>
+        </section>
+
+        <section>
+            <h3>Study Centre</h3>
+            <p>Read notes and study materials.</p>
+            <a href="study.html">Open Study Centre</a>
+        </section>
+
+        <section>
+            <h3>CBT Practice</h3>
+            <p>Test your knowledge with practice examinations.</p>
+            <a href="cbt.html">Start Practice</a>
+        </section>
+
+        <section>
+            <h3>My Results</h3>
+            <p>Review your examination performance.</p>
+            <a href="results.html">View Results</a>
+        </section>
+
+        <section>
+            <h3>Leaderboard</h3>
+            <p>See how students are performing.</p>
+            <a href="leaderboard.html">View Leaderboard</a>
+        </section>
+
+        <section>
+            <h3>My Profile</h3>
+            <p>Manage your student profile.</p>
+            <a href="profile.html">View Profile</a>
+        </section>
+
+        <p>
+            <a href="index.html">Log Out</a>
+        </p>
+
+    </main>
+
+</body>
+</html>
