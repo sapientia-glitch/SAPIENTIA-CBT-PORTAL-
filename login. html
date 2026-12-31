@@ -57,3 +57,36 @@
 
 </body>
 </html>
+        <form>
+
+            <input
+                type="email"
+                name="email"
+                placeholder="Enter your email address"
+                required
+            >
+
+            <input
+                type="password"
+                name="password"
+                placeholder="Enter your password"
+                required
+            >
+
+            <button type="submit">LOG IN</button>
+
+        </form>
+
+        <p>
+            Don't have an account?
+            <a href="signup.html">Create an account</a>
+        </p>
+
+        <p>
+            <a href="index.html">Back to Homepage</a>
+        </p>
+
+    </main>
+
+</body>
+</html>
