@@ -110,3 +110,38 @@ main img {
     }
 
 }
+
+form {
+    max-width: 400px;
+    margin: 30px auto;
+}
+
+form input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 12px;
+    background-color: #162238;
+    border: 1px solid #C6A45B;
+    border-radius: 6px;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+form input::placeholder {
+    color: #B8C3D3;
+}
+
+form button {
+    width: 100%;
+}
+
+main a {
+    color: #C6A45B;
+    text-decoration: none;
+}
+
+main a:hover {
+    text-decoration: underline;
+}
+
