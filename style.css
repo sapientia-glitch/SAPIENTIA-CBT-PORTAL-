@@ -83,6 +83,18 @@ main button:hover {
         margin: 40px auto;
         padding: 25px 15px;
     }
+    
+main img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 30px auto;
+    border-radius: 12px;
+    border: 2px solid #C6A45B;
+    object-fit: cover;
+}
+    
 
     main h2 {
         font-size: 25px;
