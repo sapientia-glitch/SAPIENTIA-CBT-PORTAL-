@@ -14,3 +14,22 @@ body {
     font-family: Arial, sans-serif;
     min-height: 100vh;
 }
+
+header {
+    text-align: center;
+    padding: 30px 15px;
+    border-bottom: 1px solid #C6A45B;
+}
+
+header h1 {
+    color: #C6A45B;
+    font-size: 32px;
+    letter-spacing: 4px;
+}
+
+header p {
+    color: #B8C3D3;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 8px;
+}
