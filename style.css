@@ -54,3 +54,25 @@ main p {
     line-height: 1.7;
     margin-bottom: 30px;
 }
+
+main button {
+    padding: 14px 24px;
+    margin: 8px;
+    border: 1px solid #C6A45B;
+    border-radius: 6px;
+    background-color: #C6A45B;
+    color: #0B1425;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+main button:last-child {
+    background-color: transparent;
+    color: #C6A45B;
+}
+
+main button:hover {
+    opacity: 0.85;
+}
