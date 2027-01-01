@@ -501,3 +501,28 @@ main:has(.homepage-buttons) {
     box-sizing: border-box !important;
     z-index: 99999 !important;
 }
+/* SAPIENTIA EXAMINATION REVIEW */
+
+.review-question {
+    background: #0B1425;
+    color: #B8C3D3;
+    border: 1px solid #C6A45B;
+    border-radius: 12px;
+    padding: 18px;
+    margin: 20px 0;
+    text-align: left;
+}
+
+.review-question h3 {
+    color: #C6A45B;
+}
+
+.review-question p {
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.review-question p:last-child {
+    border-top: 1px solid #C6A45B;
+    padding-top: 12px;
+}
