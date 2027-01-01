@@ -89,7 +89,58 @@ else {
 
     }
 
+    
                                 }
+    let currentQuestionIndex = 0;
+let studentAnswers = {};
+
+function displayQuestion() {
+
+    const question = selectedQuestions[currentQuestionIndex];
+
+    document.getElementById("exam-course").textContent =
+        examSettings.course + " Examination";
+
+    document.getElementById("question-progress").textContent =
+        "Question " + (currentQuestionIndex + 1) +
+        " of " + selectedQuestions.length;
+
+    document.getElementById("question-text").textContent =
+        question.question;
+
+    const optionsContainer =
+        document.getElementById("options-container");
+
+    optionsContainer.innerHTML = "";
+
+    Object.entries(question.options).forEach(function([key, value]) {
+
+        const label = document.createElement("label");
+
+        const radio = document.createElement("input");
+
+        radio.type = "radio";
+        radio.name = "answer";
+        radio.value = key;
+
+        if (studentAnswers[question.id] === key) {
+            radio.checked = true;
+        }
+
+        radio.addEventListener("change", function() {
+            studentAnswers[question.id] = key;
+        });
+
+        label.appendChild(radio);
+        label.append(" " + key + ". " + value);
+
+        optionsContainer.appendChild(label);
+
+    });
+
+}
+
+displayQuestion();
 </script>
 </body>
 </html>
