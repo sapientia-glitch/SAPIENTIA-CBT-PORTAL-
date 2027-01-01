@@ -190,15 +190,26 @@ document.addEventListener("DOMContentLoaded", function () {
             }
         });
 
-        const result = {
-            course: examSettings.course,
-            totalQuestions: selectedQuestions.length,
-            answered: Object.keys(studentAnswers).length,
-            score: score,
-            percentage: Math.round(
-                (score / selectedQuestions.length) * 100
-            )
+const result = {
+    course: examSettings.course,
+    totalQuestions: selectedQuestions.length,
+    answered: Object.keys(studentAnswers).length,
+    score: score,
+
+    percentage: Math.round(
+        (score / selectedQuestions.length) * 100
+    ),
+
+    review: selectedQuestions.map(function(question) {
+        return {
+            question: question.question,
+            options: question.options,
+            selectedAnswer: studentAnswers[question.id] || null,
+            correctAnswer: question.answer,
+            explanation: question.explanation || "No explanation available."
         };
+    })
+};
 
         sessionStorage.setItem(
             "sapientiaLastResult",
