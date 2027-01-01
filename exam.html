@@ -48,7 +48,6 @@
     </main>
 <script src="questions.js"></script>
 
-    
 <script>
 document.addEventListener("DOMContentLoaded", function () {
 
@@ -88,6 +87,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
     let currentQuestionIndex = 0;
     let studentAnswers = {};
+    let timerInterval = null;
+    let examFinished = false;
+
+    const timerDisplay = document.getElementById("timer");
+    const nextButton = document.getElementById("next-btn");
+    const previousButton = document.getElementById("previous-btn");
+    const submitButton = document.getElementById("submit-btn");
 
     function displayQuestion() {
 
@@ -142,31 +148,125 @@ document.addEventListener("DOMContentLoaded", function () {
 
         });
 
-        document.getElementById("previous-btn").disabled =
-            currentQuestionIndex === 0;
+        previousButton.disabled = currentQuestionIndex === 0;
 
-        document.getElementById("next-btn").disabled =
+        nextButton.disabled =
             currentQuestionIndex === selectedQuestions.length - 1;
     }
 
-    document.getElementById("next-btn").addEventListener("click", function() {
-        if (currentQuestionIndex < selectedQuestions.length - 1) {
+    function finishExam() {
+
+        if (examFinished) return;
+
+        examFinished = true;
+
+        if (timerInterval) {
+            clearInterval(timerInterval);
+        }
+
+        let score = 0;
+
+        selectedQuestions.forEach(function(question) {
+            if (studentAnswers[question.id] === question.answer) {
+                score++;
+            }
+        });
+
+        const result = {
+            course: examSettings.course,
+            totalQuestions: selectedQuestions.length,
+            answered: Object.keys(studentAnswers).length,
+            score: score,
+            percentage: Math.round(
+                (score / selectedQuestions.length) * 100
+            )
+        };
+
+        sessionStorage.setItem(
+            "sapientiaLastResult",
+            JSON.stringify(result)
+        );
+
+        nextButton.disabled = true;
+        previousButton.disabled = true;
+        submitButton.disabled = true;
+
+        alert(
+            "Examination submitted!\n\n" +
+            "Score: " + score + " / " +
+            selectedQuestions.length + "\n" +
+            "Percentage: " + result.percentage + "%"
+        );
+    }
+
+    function startTimer() {
+
+        if (examSettings.duration === "No Timer") {
+            timerDisplay.textContent = "Time: No Timer";
+            return;
+        }
+
+        let remainingSeconds =
+            parseInt(examSettings.duration, 10) * 60;
+
+        if (!Number.isFinite(remainingSeconds) || remainingSeconds <= 0) {
+            timerDisplay.textContent = "Timer unavailable";
+            return;
+        }
+
+        function updateTimer() {
+
+            const minutes = Math.floor(remainingSeconds / 60);
+            const seconds = remainingSeconds % 60;
+
+            timerDisplay.textContent =
+                "Time: " +
+                String(minutes).padStart(2, "0") + ":" +
+                String(seconds).padStart(2, "0");
+
+            if (remainingSeconds <= 0) {
+                clearInterval(timerInterval);
+                finishExam();
+                return;
+            }
+
+            remainingSeconds--;
+        }
+
+        updateTimer();
+
+        timerInterval = setInterval(updateTimer, 1000);
+    }
+
+    nextButton.addEventListener("click", function() {
+        if (!examFinished &&
+            currentQuestionIndex < selectedQuestions.length - 1) {
             currentQuestionIndex++;
             displayQuestion();
         }
     });
 
-    document.getElementById("previous-btn").addEventListener("click", function() {
-        if (currentQuestionIndex > 0) {
+    previousButton.addEventListener("click", function() {
+        if (!examFinished && currentQuestionIndex > 0) {
             currentQuestionIndex--;
             displayQuestion();
         }
     });
 
+    submitButton.addEventListener("click", function() {
+        if (confirm("Are you sure you want to submit your examination?")) {
+            finishExam();
+        }
+    });
+
     displayQuestion();
+    startTimer();
 
 });
 </script>
+
+    
+
 
 </body>
 </html>
