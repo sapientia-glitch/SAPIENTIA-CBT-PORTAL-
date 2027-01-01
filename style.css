@@ -325,3 +325,38 @@ main section a:hover {
         padding: 9px;
     }
 }
+/* LOGIN AND SIGNUP FORM IMPROVEMENTS */
+
+input,
+select,
+textarea {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    margin: 10px 0;
+    font-size: 16px;
+    border-radius: 7px;
+}
+
+form button {
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+form {
+    width: 100%;
+    max-width: 480px;
+    margin: 25px auto;
+    box-sizing: border-box;
+}
+
+form label {
+    display: block;
+    text-align: left;
+    margin-top: 12px;
+}
