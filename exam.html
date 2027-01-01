@@ -47,7 +47,24 @@
 
     </main>
 <script src="questions.js"></script>
+<div id="submit-modal" class="submit-modal">
+    <div class="submit-modal-content">
+        <h2>SUBMIT EXAMINATION?</h2>
 
+        <p>Are you sure you want to submit your examination?</p>
+        <p>You won't be able to change your answers after submission.</p>
+
+        <div class="modal-buttons">
+            <button type="button" id="cancel-submit">
+                CANCEL
+            </button>
+
+            <button type="button" id="confirm-submit">
+                YES, SUBMIT
+            </button>
+        </div>
+    </div>
+</div>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
 
