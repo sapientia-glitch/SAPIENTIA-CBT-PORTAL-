@@ -63,18 +63,13 @@ document.addEventListener("DOMContentLoaded", function() {
         return;
     }
 
-    document.getElementById("course").textContent =
-        result.course;
-
+    document.getElementById("course").textContent = result.course;
     document.getElementById("score").textContent =
         result.score + " / " + result.totalQuestions;
-
     document.getElementById("percentage").textContent =
         result.percentage + "%";
-
     document.getElementById("correct").textContent =
         "Correct Answers: " + result.score;
-
     document.getElementById("answered").textContent =
         "Questions Answered: " + result.answered;
 
@@ -89,87 +84,92 @@ document.addEventListener("DOMContentLoaded", function() {
     }
 
     document.getElementById("remark").textContent = remark;
-    const reviewContainer = document.getElementById("review-container");
 
-result.review.forEach(function(item, index) {
+    const reviewContainer =
+        document.getElementById("review-container");
 
-    const questionBox = document.createElement("div");
-    questionBox.className = "review-question";
+    if (!Array.isArray(result.review)) {
+        reviewContainer.textContent =
+            "No examination review available. Please take a new examination.";
+        return;
+    }
 
-    const isCorrect = item.selectedAnswer === item.correctAnswer;
+    result.review.forEach(function(item, index) {
 
-    const heading = document.createElement("h3");
-    heading.textContent = "Question " + (index + 1);
+        const questionBox = document.createElement("div");
+        questionBox.className = "review-question";
 
-    const questionText = document.createElement("p");
-    questionText.textContent = item.question;
+        const isCorrect =
+            item.selectedAnswer === item.correctAnswer;
 
-    questionBox.appendChild(heading);
-    questionBox.appendChild(questionText);
+        const heading = document.createElement("h3");
+        heading.textContent = "Question " + (index + 1);
+        questionBox.appendChild(heading);
 
-    Object.keys(item.options).forEach(function(key) {
+        const questionText = document.createElement("p");
+        questionText.textContent = item.question;
+        questionBox.appendChild(questionText);
 
-        const option = document.createElement("p");
+        Object.keys(item.options).forEach(function(key) {
 
-        option.textContent = key + ". " + item.options[key];
+            const option = document.createElement("p");
 
-        if (key === item.correctAnswer) {
-            option.textContent += " ✓ CORRECT ANSWER";
-        }
+            option.textContent =
+                key + ". " + item.options[key];
 
-        if (key === item.selectedAnswer) {
-            option.textContent += " ← YOUR SELECTION";
-        }
+            if (key === item.correctAnswer) {
+                option.textContent += " ✓ CORRECT ANSWER";
+            }
 
-        questionBox.appendChild(option);
+            if (key === item.selectedAnswer) {
+                option.textContent += " ← YOUR SELECTION";
+            }
+
+            questionBox.appendChild(option);
+        });
+
+        const selected = document.createElement("p");
+
+        selected.textContent = item.selectedAnswer
+            ? "Your answer: " + item.selectedAnswer + ". " +
+              item.options[item.selectedAnswer]
+            : "Your answer: Not answered";
+
+        questionBox.appendChild(selected);
+
+        const correct = document.createElement("p");
+
+        correct.textContent =
+            "Correct answer: " + item.correctAnswer + ". " +
+            item.options[item.correctAnswer];
+
+        questionBox.appendChild(correct);
+
+        const status = document.createElement("h3");
+
+        status.textContent = isCorrect
+            ? "CORRECT ✓"
+            : "INCORRECT ✗";
+
+        status.style.color = isCorrect ? "#4CAF50" : "#E57373";
+
+        questionBox.appendChild(status);
+
+        const explanation = document.createElement("p");
+
+        explanation.textContent =
+            "Explanation: " + item.explanation;
+
+        questionBox.appendChild(explanation);
+
+        reviewContainer.appendChild(questionBox);
+
     });
-
-    const selected = document.createElement("p");
-
-    selected.textContent = item.selectedAnswer
-        ? "Your answer: " + item.selectedAnswer + ". " +
-          item.options[item.selectedAnswer]
-        : "Your answer: Not answered";
-
-    questionBox.appendChild(selected);
-
-    const correct = document.createElement("p");
-
-    correct.textContent = "Correct answer: " +
-        item.correctAnswer + ". " +
-        item.options[item.correctAnswer];
-
-    questionBox.appendChild(correct);
-
-    const status = document.createElement("h3");
-
-    status.textContent = isCorrect ? "CORRECT ✓" : "INCORRECT ✗";
-
-    status.style.color = isCorrect ? "#4CAF50" : "#E57373";
-
-    questionBox.appendChild(status);
-
-    const explanation = document.createElement("p");
-
-    explanation.textContent =
-        "Explanation: " + item.explanation;
-
-    questionBox.appendChild(explanation);
-
-    reviewContainer.appendChild(questionBox);
-
-});
-
-    const explanation = document.createElement("p");
-    explanation.textContent = "Explanation: " + item.explanation;
-
-    questionBox.appendChild(explanation);
-    reviewContainer.appendChild(questionBox);
-
-});
 
 });
 </script>
+
+
 
 </body>
 </html>
