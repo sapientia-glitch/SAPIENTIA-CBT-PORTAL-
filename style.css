@@ -526,3 +526,60 @@ main:has(.homepage-buttons) {
     border-top: 1px solid #C6A45B;
     padding-top: 12px;
 }
+/* SAPIENTIA PREMIUM CONFIRMATION DESIGN */
+
+.submit-modal-content {
+    background: #0B1425;
+    color: #B8C3D3;
+    border: 1px solid #C6A45B;
+    border-radius: 16px;
+    padding: 35px 25px;
+    width: 100%;
+    max-width: 440px;
+    text-align: center;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.5);
+    font-family: inherit;
+}
+
+.submit-modal-content h2 {
+    color: #C6A45B;
+    font-size: 21px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.submit-modal-content p {
+    color: #B8C3D3;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.modal-buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.modal-buttons button {
+    min-height: 52px;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    transition: 0.2s ease;
+}
+
+#cancel-submit {
+    background: transparent;
+    color: #C6A45B;
+    border: 1px solid #C6A45B;
+}
+
+#confirm-submit {
+    background: #C6A45B;
+    color: #0B1425;
+    border: 1px solid #C6A45B;
+}
+
+#cancel-submit:hover,
+#confirm-submit:hover {
+    opacity: 0.85;
+}
