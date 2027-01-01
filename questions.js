@@ -6126,7 +6126,7 @@ const questionBank = [
         D: "7.0 g/cm³"
     },
     answer: "D",
-    explanation: "Density = mass/volume = 84/12 = 7.0 g/cm³. Therefore, the correct option is B."
+   explanation: "Density = mass/volume = 84/12 = 7.0 g/cm³. Therefore, the correct answer is option D." 
 },
 {
     id: 402,
