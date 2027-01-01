@@ -247,12 +247,18 @@ document.addEventListener("DOMContentLoaded", function () {
             displayQuestion();
         }
     });
+submitButton.addEventListener("click", function() {
+    document.getElementById("submit-modal").style.display = "flex";
+});
 
-    submitButton.addEventListener("click", function() {
-        if (confirm("Are you sure you want to submit your examination?")) {
-            finishExam();
-        }
-    });
+document.getElementById("cancel-submit").addEventListener("click", function() {
+    document.getElementById("submit-modal").style.display = "none";
+});
+
+document.getElementById("confirm-submit").addEventListener("click", function() {
+    document.getElementById("submit-modal").style.display = "none";
+    finishExam();
+});
 
     displayQuestion();
     startTimer();
