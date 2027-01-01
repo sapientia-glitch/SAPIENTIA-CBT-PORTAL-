@@ -46,7 +46,7 @@ const questionBank = [
         },
         answer: "C",
         explanation: "Horizontal rows in the periodic table are called periods."
-    }
+    },
     {
         id: 4,
         course: "CHM111",
@@ -235,7 +235,7 @@ const questionBank = [
         },
         answer: "C",
         explanation: "The Pauli exclusion principle states that no two electrons in an atom can possess identical sets of four quantum numbers."
-    }
+    },
     
     {
         id: 16,
@@ -555,7 +555,7 @@ const questionBank = [
         },
         answer: "C",
         explanation: "Hund's rule states that electrons occupy orbitals of equal energy singly before pairing."
-    }
+    },
 
     {
         id: 36,
@@ -1355,7 +1355,7 @@ const questionBank = [
         },
         answer: "C",
         explanation: "Carboxylic acids contain the carboxyl functional group, -COOH."
-    }
+    },
 
 
 {
@@ -2109,7 +2109,7 @@ const questionBank = [
     },
     answer: "C",
     explanation: "Bond order = (number of bonding electrons − number of antibonding electrons)/2. For O₂, this gives (10 − 6)/2 = 2."
-}
+},
 
 {
     id: 136,
@@ -2487,18 +2487,7 @@ const questionBank = [
     answer: "A",
     explanation: "Number of atoms = moles × Avogadro's constant = 0.25 × 6.02 × 10²³ = 1.505 × 10²³ atoms."
 },
-{
-    id: 161,
-    course: "CHM111",
-    topic: "Chemical Equations",
-    difficulty: "Difficult",
-    question: "What is the coefficient of H₂O when the equation Al + H₂SO₄ → Al₂(SO₄)₃ + H₂ is balanced?",
-    options: {
-        A: "1",
-        B: "2",
-        C: "3",
-        D: "6"
-    },
+
     {
     id: 161,
     course: "CHM111",
@@ -2874,7 +2863,7 @@ const questionBank = [
     },
     answer: "C",
     explanation: "Percentage purity = (mass of pure substance / mass of impure sample) × 100 = (0.15/0.20) × 100 = 75%."
-}
+},
 
 {
     id: 186,
