@@ -47,5 +47,17 @@
 
     </main>
 <script src="questions.js"></script>
+<script>
+
+const examSettings = JSON.parse(
+    sessionStorage.getItem("sapientiaExamSettings")
+);
+
+if (!examSettings) {
+    alert("Please set up your examination first.");
+    window.location.href = "cbt.html";
+}
+
+</script>
 </body>
 </html>
