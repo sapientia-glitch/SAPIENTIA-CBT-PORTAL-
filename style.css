@@ -145,3 +145,57 @@ main a:hover {
     text-decoration: underline;
 }
 
+/* SAPIENTIA DASHBOARD */
+
+main section {
+    background-color: #162238;
+    border: 1px solid #C6A45B;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 18px 0;
+    text-align: left;
+}
+
+main section h3 {
+    color: #C6A45B;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+main section p {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+main section a {
+    display: inline-block;
+    padding: 10px 16px;
+    border: 1px solid #C6A45B;
+    border-radius: 5px;
+    color: #C6A45B;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+main section a:hover {
+    background-color: #C6A45B;
+    color: #0B1425;
+}
+
+@media (min-width: 700px) {
+    main {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    main h2,
+    main > p:first-of-type,
+    main > p:last-of-type {
+        grid-column: 1 / -1;
+    }
+
+    main section {
+        margin: 0;
+    }
+}
