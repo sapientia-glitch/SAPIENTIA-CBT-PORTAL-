@@ -6637,7 +6637,984 @@ const questionBank = [
     },
     answer: "D",
     explanation: "The Beer-Lambert law is A = εlc. With ε and l constant, absorbance is directly proportional to concentration. Doubling concentration therefore doubles absorbance."
-}
+},
 
+{
+    id: 436,
+    course: "CHM111",
+    topic: "Gaseous State",
+    difficulty: "Easy",
+    question: "What volume is occupied by one mole of an ideal gas at STP, using the conventional molar gas volume?",
+    options: {
+        A: "11.2 dm³",
+        B: "22.4 dm³",
+        C: "44.8 dm³",
+        D: "24.0 dm³"
+    },
+    answer: "B",
+    explanation: "At conventional STP (273 K and 1 atm), one mole of an ideal gas occupies approximately 22.4 dm³."
+},
+{
+    id: 437,
+    course: "CHM111",
+    topic: "Atomic Structure",
+    difficulty: "Easy",
+    question: "Atoms of different elements that contain the same number of neutrons are called:",
+    options: {
+        A: "Isotopes",
+        B: "Isobars",
+        C: "Isotones",
+        D: "Cations"
+    },
+    answer: "C",
+    explanation: "Isotones are atoms of different elements that have the same number of neutrons but different atomic numbers."
+},
+{
+    id: 438,
+    course: "CHM111",
+    topic: "Atomic Structure",
+    difficulty: "Easy",
+    question: "The mass number of an atom is the total number of:",
+    options: {
+        A: "Protons and neutrons",
+        B: "Protons and electrons",
+        C: "Neutrons and electrons",
+        D: "Electrons only"
+    },
+    answer: "A",
+    explanation: "Mass number is the sum of the protons and neutrons in an atom's nucleus."
+},
+{
+    id: 439,
+    course: "CHM111",
+    topic: "Quantum Numbers",
+    difficulty: "Easy",
+    question: "What is the general shape of an s orbital?",
+    options: {
+        A: "Dumbbell",
+        B: "Cloverleaf",
+        C: "Linear",
+        D: "Spherical"
+    },
+    answer: "D",
+    explanation: "An s orbital has a spherical electron probability distribution around the nucleus."
+},
+{
+    id: 440,
+    course: "CHM111",
+    topic: "Periodic Table",
+    difficulty: "Easy",
+    question: "The period number of a main-group element generally indicates the number of:",
+    options: {
+        A: "Valence electrons",
+        B: "Occupied electron shells",
+        C: "Neutrons",
+        D: "Unpaired electrons"
+    },
+    answer: "B",
+    explanation: "For main-group elements, the period number corresponds to the highest occupied principal energy level and the number of occupied shells."
+},
+{
+    id: 441,
+    course: "CHM111",
+    topic: "Periodic Properties",
+    difficulty: "Easy",
+    question: "Why is a positive ion generally smaller than its corresponding neutral atom?",
+    options: {
+        A: "It gains electrons",
+        B: "Its nucleus loses protons",
+        C: "It loses electrons and experiences reduced electron-electron repulsion",
+        D: "Its mass number becomes zero"
+    },
+    answer: "C",
+    explanation: "A positive ion forms by losing electrons. The reduced electron-electron repulsion and sometimes loss of an outer shell generally make the ion smaller."
+},
+{
+    id: 442,
+    course: "CHM111",
+    topic: "Molecular Structure",
+    difficulty: "Easy",
+    question: "Which of the following molecules is non-polar?",
+    options: {
+        A: "H₂O",
+        B: "NH₃",
+        C: "HCl",
+        D: "N₂"
+    },
+    answer: "D",
+    explanation: "N₂ consists of two identical nitrogen atoms sharing electrons equally. It has no permanent dipole moment."
+},
+{
+    id: 443,
+    course: "CHM111",
+    topic: "Chemical Formulae",
+    difficulty: "Easy",
+    question: "What is the chemical formula of ammonium sulfate?",
+    options: {
+        A: "(NH₄)₂SO₄",
+        B: "NH₄SO₄",
+        C: "NH₄(SO₄)₂",
+        D: "(NH₄)₂SO₃"
+    },
+    answer: "A",
+    explanation: "Ammonium is NH₄⁺ and sulfate is SO₄²⁻. Two ammonium ions balance one sulfate ion, giving (NH₄)₂SO₄."
+},
+{
+    id: 444,
+    course: "CHM111",
+    topic: "Mole Concept",
+    difficulty: "Easy",
+    question: "What is the approximate molar mass of calcium carbonate, CaCO₃? (Ca = 40, C = 12, O = 16)",
+    options: {
+        A: "84 g/mol",
+        B: "96 g/mol",
+        C: "100 g/mol",
+        D: "112 g/mol"
+    },
+    answer: "C",
+    explanation: "Molar mass = 40 + 12 + (3 × 16) = 40 + 12 + 48 = 100 g/mol."
+},
+{
+    id: 445,
+    course: "CHM111",
+    topic: "Chemical Equations",
+    difficulty: "Easy",
+    question: "What coefficient is required before O₂ when the equation Fe + O₂ → Fe₂O₃ is balanced using the smallest whole numbers?",
+    options: {
+        A: "1",
+        B: "3",
+        C: "2",
+        D: "4"
+    },
+    answer: "B",
+    explanation: "The balanced equation is 4Fe + 3O₂ → 2Fe₂O₃. Therefore, the coefficient of O₂ is 3."
+},
+{
+    id: 446,
+    course: "CHM111",
+    topic: "Thermochemistry",
+    difficulty: "Easy",
+    question: "A reaction that absorbs heat from its surroundings is described as:",
+    options: {
+        A: "Exothermic",
+        B: "Adiabatic",
+        C: "Isothermal",
+        D: "Endothermic"
+    },
+    answer: "D",
+    explanation: "An endothermic reaction absorbs heat from its surroundings and has a positive enthalpy change."
+},
+{
+    id: 447,
+    course: "CHM111",
+    topic: "Chemical Kinetics",
+    difficulty: "Easy",
+    question: "Which statement correctly describes a catalyst in a chemical reaction?",
+    options: {
+        A: "It increases activation energy",
+        B: "It is permanently consumed",
+        C: "It provides an alternative pathway with lower activation energy",
+        D: "It changes the equilibrium constant"
+    },
+    answer: "C",
+    explanation: "A catalyst provides an alternative reaction pathway with lower activation energy. It is regenerated and does not change the equilibrium constant."
+},
+{
+    id: 448,
+    course: "CHM111",
+    topic: "Acids and Bases",
+    difficulty: "Easy",
+    question: "The reaction between an acid and a base generally produces:",
+    options: {
+        A: "Salt and water",
+        B: "Oxygen and hydrogen",
+        C: "Carbon and water",
+        D: "Only hydrogen gas"
+    },
+    answer: "A",
+    explanation: "An acid-base neutralisation reaction generally produces a salt and water."
+},
+{
+    id: 449,
+    course: "CHM111",
+    topic: "Organic Chemistry",
+    difficulty: "Easy",
+    question: "Which statement best describes a saturated hydrocarbon?",
+    options: {
+        A: "It contains a carbon-carbon triple bond",
+        B: "It contains only carbon-carbon single bonds",
+        C: "It must contain oxygen",
+        D: "It contains at least one carbon-carbon double bond"
+    },
+    answer: "B",
+    explanation: "Saturated hydrocarbons, such as alkanes, contain only carbon-carbon single bonds."
+},
+{
+    id: 450,
+    course: "CHM111",
+    topic: "Laboratory Chemistry",
+    difficulty: "Easy",
+    question: "Which apparatus is commonly used to deliver accurately measured variable volumes of liquid during a titration?",
+    options: {
+        A: "Beaker",
+        B: "Conical flask",
+        C: "Measuring cylinder",
+        D: "Burette"
+    },
+    answer: "D",
+    explanation: "A burette delivers accurately measured variable volumes of solution, making it useful in titrations."
+},
+{
+    id: 451,
+    course: "CHM111",
+    topic: "Stoichiometry",
+    difficulty: "Difficult",
+    question: "For the reaction 2H₂ + O₂ → 2H₂O, 3 moles of H₂ react with 2 moles of O₂. Which reactant is limiting, and how many moles of water are formed?",
+    options: {
+        A: "O₂ is limiting; 4 mol H₂O",
+        B: "H₂ is limiting; 3 mol H₂O",
+        C: "O₂ is limiting; 3 mol H₂O",
+        D: "H₂ is limiting; 2 mol H₂O"
+    },
+    answer: "B",
+    explanation: "The equation requires 2 mol H₂ for 1 mol O₂. Three moles of H₂ require only 1.5 mol O₂, so H₂ is limiting. The H₂:H₂O ratio is 1:1, giving 3 mol H₂O."
+},
+{
+    id: 452,
+    course: "CHM111",
+    topic: "Chemical Formulae",
+    difficulty: "Difficult",
+    question: "A compound contains 24 g of carbon and 4 g of hydrogen. What is its empirical formula? (C = 12, H = 1)",
+    options: {
+        A: "CH",
+        B: "CH₂",
+        C: "CH₄",
+        D: "C₂H₄"
+    },
+    answer: "C",
+    explanation: "Moles of C = 24/12 = 2. Moles of H = 4/1 = 4. Divide by the smallest value, 2, to obtain C:H = 1:2. The empirical formula is CH₂, so the correct answer is B."
+},
+{
+    id: 453,
+    course: "CHM111",
+    topic: "Gaseous State",
+    difficulty: "Difficult",
+    question: "A gas occupies 10 dm³ at 100 kPa and 300 K. What volume will it occupy at 150 kPa and 450 K?",
+    options: {
+        A: "8.0 dm³",
+        B: "12.0 dm³",
+        C: "15.0 dm³",
+        D: "10.0 dm³"
+    },
+    answer: "D",
+    explanation: "Using P₁V₁/T₁ = P₂V₂/T₂, V₂ = (100 × 10 × 450)/(300 × 150) = 10 dm³."
+},
+{
+    id: 454,
+    course: "CHM111",
+    topic: "Solutions",
+    difficulty: "Difficult",
+    question: "What mass of NaOH is required to prepare 250 cm³ of a 0.40 M solution? (Molar mass of NaOH = 40 g/mol)",
+    options: {
+        A: "2.0 g",
+        B: "4.0 g",
+        C: "5.0 g",
+        D: "10.0 g"
+    },
+    answer: "C",
+    explanation: "Volume = 250/1000 = 0.25 dm³. Moles = MV = 0.40 × 0.25 = 0.10 mol. Mass = 0.10 × 40 = 4.0 g. Therefore, the correct option is B."
+},
+{
+    id: 455,
+    course: "CHM111",
+    topic: "Thermochemistry",
+    difficulty: "Difficult",
+    question: "A 50 g sample of water absorbs 2,100 J of heat. If its specific heat capacity is 4.2 J g⁻¹ °C⁻¹, calculate its temperature increase.",
+    options: {
+        A: "5°C",
+        B: "10°C",
+        C: "15°C",
+        D: "20°C"
+    },
+    answer: "B",
+    explanation: "Using q = mcΔT, ΔT = q/(mc) = 2100/(50 × 4.2) = 10°C."
+},
+{
+    id: 456,
+    course: "CHM111",
+    topic: "Chemical Equilibrium",
+    difficulty: "Difficult",
+    question: "For H₂(g) + I₂(g) ⇌ 2HI(g), the equilibrium concentrations are [H₂] = 0.2 M, [I₂] = 0.2 M and [HI] = 0.8 M. Calculate Kc.",
+    options: {
+        A: "4",
+        B: "8",
+        C: "12",
+        D: "16"
+    },
+    answer: "D",
+    explanation: "Kc = [HI]²/([H₂][I₂]) = 0.8²/(0.2 × 0.2) = 0.64/0.04 = 16."
+},
+{
+    id: 457,
+    course: "CHM111",
+    topic: "Acids and Bases",
+    difficulty: "Difficult",
+    question: "A solution has a pH of 5. What is its hydrogen ion concentration?",
+    options: {
+        A: "1 × 10⁻⁵ mol dm⁻³",
+        B: "5 × 10⁻¹ mol dm⁻³",
+        C: "1 × 10⁻⁹ mol dm⁻³",
+        D: "1 × 10⁵ mol dm⁻³"
+    },
+    answer: "A",
+    explanation: "[H⁺] = 10⁻ᵖᴴ = 10⁻⁵ mol dm⁻³."
+},
+{
+    id: 458,
+    course: "CHM111",
+    topic: "Electrochemistry",
+    difficulty: "Difficult",
+    question: "A current of 2 A passes through an electrolytic cell for 30 minutes. Calculate the total charge transferred.",
+    options: {
+        A: "1,800 C",
+        B: "2,400 C",
+        C: "3,600 C",
+        D: "7,200 C"
+    },
+    answer: "C",
+    explanation: "Charge Q = It. Time = 30 × 60 = 1800 s. Q = 2 × 1800 = 3600 C."
+},
+{
+    id: 459,
+    course: "CHM111",
+    topic: "Chemical Equilibrium",
+    difficulty: "Difficult",
+    question: "For A(g) ⇌ B(g), the equilibrium concentrations are [A] = 0.4 M and [B] = 0.8 M. Calculate Kc.",
+    options: {
+        A: "0.5",
+        B: "1.0",
+        C: "2.0",
+        D: "4.0"
+    },
+    answer: "C",
+    explanation: "Kc = [B]/[A] = 0.8/0.4 = 2.0."
+},
+{
+    id: 460,
+    course: "CHM111",
+    topic: "Chemical Kinetics",
+    difficulty: "Difficult",
+    question: "For a reaction with rate law rate = k[A][B]², what happens to the rate if [A] is doubled and [B] is tripled?",
+    options: {
+        A: "It increases 6 times",
+        B: "It increases 12 times",
+        C: "It increases 18 times",
+        D: "It increases 9 times"
+    },
+    answer: "C",
+    explanation: "The new rate factor is 2 × 3² = 2 × 9 = 18. The rate increases 18 times."
+},
+{
+    id: 461,
+    course: "CHM111",
+    topic: "Solutions",
+    difficulty: "Difficult",
+    question: "A solution contains 0.5 mol of a non-volatile solute in 1 kg of water. If the ebullioscopic constant of water is 0.52°C kg mol⁻¹, calculate the boiling-point elevation.",
+    options: {
+        A: "0.26°C",
+        B: "0.52°C",
+        C: "1.04°C",
+        D: "2.00°C"
+    },
+    answer: "A",
+    explanation: "Molality = 0.5 mol/kg. ΔTb = Kb × m = 0.52 × 0.5 = 0.26°C."
+},
+{
+    id: 462,
+    course: "CHM111",
+    topic: "Acids and Bases",
+    difficulty: "Difficult",
+    question: "A buffer contains equal concentrations of a weak acid and its conjugate base. If the pKa is 4.8, what is the pH?",
+    options: {
+        A: "2.4",
+        B: "4.8",
+        C: "7.0",
+        D: "9.6"
+    },
+    answer: "B",
+    explanation: "Using pH = pKa + log([A⁻]/[HA]), equal concentrations give a ratio of 1. Since log 1 = 0, pH = pKa = 4.8."
+},
+{
+    id: 463,
+    course: "CHM111",
+    topic: "Electrochemistry",
+    difficulty: "Difficult",
+    question: "A galvanic cell has a cathode reduction potential of +0.80 V and an anode reduction potential of −0.76 V. Calculate the standard cell potential.",
+    options: {
+        A: "0.04 V",
+        B: "0.76 V",
+        C: "1.56 V",
+        D: "−1.56 V"
+    },
+    answer: "C",
+    explanation: "E°cell = E°cathode − E°anode = 0.80 − (−0.76) = 1.56 V."
+},
+{
+    id: 464,
+    course: "CHM111",
+    topic: "Gaseous State",
+    difficulty: "Difficult",
+    question: "A gas mixture has a total pressure of 500 kPa. If oxygen contributes 20% of the total moles, what is its partial pressure?",
+    options: {
+        A: "100 kPa",
+        B: "200 kPa",
+        C: "250 kPa",
+        D: "400 kPa"
+    },
+    answer: "A",
+    explanation: "Dalton's law gives partial pressure = mole fraction × total pressure. P(O₂) = 0.20 × 500 = 100 kPa."
+},
+{
+    id: 465,
+    course: "CHM111",
+    topic: "Analytical Chemistry",
+    difficulty: "Difficult",
+    question: "What volume of 0.20 M NaOH is required to neutralise 25 cm³ of 0.10 M HCl?",
+    options: {
+        A: "6.25 cm³",
+        B: "10.0 cm³",
+        C: "25.0 cm³",
+        D: "12.5 cm³"
+    },
+    answer: "D",
+    explanation: "HCl and NaOH react in a 1:1 ratio. M₁V₁ = M₂V₂. V₂ = (0.10 × 25)/0.20 = 12.5 cm³."
+},
+{
+    id: 466,
+    course: "CHM111",
+    topic: "Organic Chemistry",
+    difficulty: "Difficult",
+    question: "Which reagent can be used to distinguish an alkene from an alkane under ordinary test conditions?",
+    options: {
+        A: "Sodium chloride solution",
+        B: "Bromine water",
+        C: "Distilled water",
+        D: "Dilute sodium hydroxide"
+    },
+    answer: "B",
+    explanation: "An alkene generally decolourises bromine water through an addition reaction, while an alkane does not decolourise it under ordinary conditions."
+},
+{
+    id: 467,
+    course: "CHM111",
+    topic: "Nuclear Chemistry",
+    difficulty: "Difficult",
+    question: "A radioactive sample decreases from 80 g to 10 g in 18 days. What is its half-life?",
+    options: {
+        A: "3 days",
+        B: "4 days",
+        C: "6 days",
+        D: "9 days"
+    },
+    answer: "C",
+    explanation: "80 g → 40 g → 20 g → 10 g represents three half-lives. Half-life = 18/3 = 6 days."
+},
+{
+    id: 468,
+    course: "CHM111",
+    topic: "Chemical Thermodynamics",
+    difficulty: "Difficult",
+    question: "A reaction has ΔH = +50 kJ mol⁻¹ and ΔS = +100 J mol⁻¹ K⁻¹. Calculate ΔG at 400 K.",
+    options: {
+        A: "−10 kJ mol⁻¹",
+        B: "+10 kJ mol⁻¹",
+        C: "+90 kJ mol⁻¹",
+        D: "+50 kJ mol⁻¹"
+    },
+    answer: "B",
+    explanation: "Convert ΔS to 0.100 kJ mol⁻¹ K⁻¹. ΔG = ΔH − TΔS = 50 − (400 × 0.100) = 10 kJ mol⁻¹."
+},
+{
+    id: 469,
+    course: "CHM111",
+    topic: "Molecular Structure",
+    difficulty: "Difficult",
+    question: "What is the electron-domain geometry around the central atom in SF₄?",
+    options: {
+        A: "Tetrahedral",
+        B: "Octahedral",
+        C: "Trigonal planar",
+        D: "Trigonal bipyramidal"
+    },
+    answer: "D",
+    explanation: "Sulfur has four bonding pairs and one lone pair, giving five electron domains. Five electron domains have a trigonal-bipyramidal electron-domain geometry."
+},
+{
+    id: 470,
+    course: "CHM111",
+    topic: "Chemical Bonding",
+    difficulty: "Difficult",
+    question: "Which of the following species has the highest bond order?",
+    options: {
+        A: "O₂",
+        B: "O₂⁻",
+        C: "O₂⁺",
+        D: "O₂²⁻"
+    },
+    answer: "C",
+    explanation: "O₂ has bond order 2. Removing one electron from an antibonding orbital gives O₂⁺ a bond order of 2.5. Adding electrons gives O₂⁻ and O₂²⁻ lower bond orders."
+},
+{
+    id: 471,
+    course: "CHM111",
+    topic: "Quantum Numbers",
+    difficulty: "Advanced",
+    question: "How many orbitals are present in the fourth principal energy level?",
+    options: {
+        A: "8",
+        B: "16",
+        C: "32",
+        D: "4"
+    },
+    answer: "B",
+    explanation: "The total number of orbitals in a shell is n². For n = 4, the number is 4² = 16 orbitals."
+},
+{
+    id: 472,
+    course: "CHM111",
+    topic: "Quantum Theory",
+    difficulty: "Advanced",
+    question: "An electron has an uncertainty in position of 1.0 × 10⁻¹⁰ m. Using ΔxΔp ≥ h/(4π), calculate the minimum uncertainty in its momentum. Take h = 6.626 × 10⁻³⁴ Js.",
+    options: {
+        A: "5.27 × 10⁻²⁵ kg m/s",
+        B: "1.05 × 10⁻²⁴ kg m/s",
+        C: "6.63 × 10⁻²⁴ kg m/s",
+        D: "2.11 × 10⁻²⁵ kg m/s"
+    },
+    answer: "A",
+    explanation: "Δp ≥ h/(4πΔx) = 6.626 × 10⁻³⁴/(4π × 1.0 × 10⁻¹⁰) ≈ 5.27 × 10⁻²⁵ kg m/s."
+},
+{
+    id: 473,
+    course: "CHM111",
+    topic: "Quantum Theory",
+    difficulty: "Advanced",
+    question: "In the hydrogen atom, an electron moves from n = 3 to n = 2. Which region of the electromagnetic spectrum contains the emitted radiation?",
+    options: {
+        A: "Ultraviolet",
+        B: "Infrared",
+        C: "Visible",
+        D: "Microwave"
+    },
+    answer: "C",
+    explanation: "The n = 3 to n = 2 transition belongs to the Balmer series. Its wavelength is approximately 656 nm, which lies in the visible region."
+},
+{
+    id: 474,
+    course: "CHM111",
+    topic: "Periodic Properties",
+    difficulty: "Advanced",
+    question: "Which statement best explains why the first ionisation energy of oxygen is lower than that of nitrogen?",
+    options: {
+        A: "Oxygen has fewer protons",
+        B: "Nitrogen has a stable half-filled 2p subshell",
+        C: "Oxygen has a larger atomic mass",
+        D: "Nitrogen has more occupied shells"
+    },
+    answer: "B",
+    explanation: "Nitrogen has a relatively stable half-filled 2p³ configuration. Oxygen has one paired set of 2p electrons, where electron-electron repulsion makes removal slightly easier."
+},
+{
+    id: 475,
+    course: "CHM111",
+    topic: "Chemical Thermodynamics",
+    difficulty: "Advanced",
+    question: "At what temperature does a reaction with ΔH = 60 kJ mol⁻¹ and ΔS = 150 J mol⁻¹ K⁻¹ have ΔG = 0?",
+    options: {
+        A: "200 K",
+        B: "300 K",
+        C: "350 K",
+        D: "400 K"
+    },
+    answer: "D",
+    explanation: "At ΔG = 0, T = ΔH/ΔS. Convert ΔH to 60,000 J mol⁻¹. T = 60,000/150 = 400 K."
+},
+{
+    id: 476,
+    course: "CHM111",
+    topic: "Chemical Equilibrium",
+    difficulty: "Advanced",
+    question: "For A(g) + B(g) ⇌ C(g), the equilibrium concentrations are [A] = 0.2 M, [B] = 0.5 M and [C] = 1.0 M. Calculate Kc.",
+    options: {
+        A: "2",
+        B: "5",
+        C: "10",
+        D: "20"
+    },
+    answer: "C",
+    explanation: "Kc = [C]/([A][B]) = 1.0/(0.2 × 0.5) = 1.0/0.1 = 10."
+},
+{
+    id: 477,
+    course: "CHM111",
+    topic: "Chemical Kinetics",
+    difficulty: "Advanced",
+    question: "A second-order reaction has a rate constant of 0.25 dm³ mol⁻¹ s⁻¹ and an initial concentration of 0.20 mol dm⁻³. Calculate its half-life.",
+    options: {
+        A: "10 s",
+        B: "20 s",
+        C: "25 s",
+        D: "40 s"
+    },
+    answer: "B",
+    explanation: "For a second-order reaction, t½ = 1/(k[A]₀). Thus t½ = 1/(0.25 × 0.20) = 20 s."
+},
+{
+    id: 478,
+    course: "CHM111",
+    topic: "Electrochemistry",
+    difficulty: "Advanced",
+    question: "How much copper is deposited when a current of 1.93 A passes through CuSO₄ solution for 1000 seconds? (Cu = 63.5 g/mol; F = 96,500 C/mol)",
+    options: {
+        A: "0.635 g",
+        B: "1.27 g",
+        C: "3.175 g",
+        D: "6.35 g"
+    },
+    answer: "A",
+    explanation: "Q = It = 1.93 × 1000 = 1930 C. Moles of electrons = 1930/96500 = 0.02 mol. Cu²⁺ + 2e⁻ → Cu, so moles Cu = 0.01 mol. Mass = 0.01 × 63.5 = 0.635 g."
+},
+{
+    id: 479,
+    course: "CHM111",
+    topic: "Solutions",
+    difficulty: "Advanced",
+    question: "A solution contains 0.2 mol of a non-electrolyte in 500 g of solvent. Calculate its molality.",
+    options: {
+        A: "0.10 mol kg⁻¹",
+        B: "0.20 mol kg⁻¹",
+        C: "0.40 mol kg⁻¹",
+        D: "2.50 mol kg⁻¹"
+    },
+    answer: "C",
+    explanation: "Molality = moles of solute/mass of solvent in kg = 0.2/0.5 = 0.40 mol kg⁻¹."
+},
+{
+    id: 480,
+    course: "CHM111",
+    topic: "Nuclear Chemistry",
+    difficulty: "Advanced",
+    question: "A radioactive isotope has a decay constant of 0.0693 day⁻¹. Calculate its half-life.",
+    options: {
+        A: "5 days",
+        B: "10 days",
+        C: "15 days",
+        D: "20 days"
+    },
+    answer: "B",
+    explanation: "Half-life t½ = 0.693/λ = 0.693/0.0693 = 10 days."
+},
+{
+    id: 481,
+    course: "CHM111",
+    topic: "Acids and Bases",
+    difficulty: "Advanced",
+    question: "A buffer contains a weak acid with pKa = 5.0. If the conjugate-base concentration is ten times the acid concentration, calculate its pH.",
+    options: {
+        A: "4.0",
+        B: "5.0",
+        C: "5.5",
+        D: "6.0"
+    },
+    answer: "D",
+    explanation: "Using pH = pKa + log([A⁻]/[HA]), pH = 5.0 + log(10) = 5.0 + 1 = 6.0."
+},
+{
+    id: 482,
+    course: "CHM111",
+    topic: "Chemical Equilibrium",
+    difficulty: "Advanced",
+    question: "The solubility product of AgCl is 1.0 × 10⁻¹⁰ at a given temperature. What is its molar solubility in pure water?",
+    options: {
+        A: "1.0 × 10⁻⁵ mol dm⁻³",
+        B: "1.0 × 10⁻¹⁰ mol dm⁻³",
+        C: "1.0 × 10⁻² mol dm⁻³",
+        D: "1.0 × 10⁻⁵ mol² dm⁻⁶"
+    },
+    answer: "A",
+    explanation: "AgCl(s) ⇌ Ag⁺ + Cl⁻. If solubility is s, Ksp = s². Therefore, s = √(1.0 × 10⁻¹⁰) = 1.0 × 10⁻⁵ mol dm⁻³."
+},
+{
+    id: 483,
+    course: "CHM111",
+    topic: "Organic Chemistry",
+    difficulty: "Advanced",
+    question: "What is the major organic product formed when ethene reacts with steam in the presence of a suitable acid catalyst?",
+    options: {
+        A: "Ethanoic acid",
+        B: "Ethanol",
+        C: "Ethanal",
+        D: "Ethane"
+    },
+    answer: "B",
+    explanation: "Hydration of ethene adds water across the carbon-carbon double bond, producing ethanol."
+},
+{
+    id: 484,
+    course: "CHM111",
+    topic: "Nuclear Chemistry",
+    difficulty: "Advanced",
+    question: "Which equation correctly relates mass defect to the energy released in a nuclear reaction?",
+    options: {
+        A: "E = mc",
+        B: "E = m/c²",
+        C: "E = Δmc²",
+        D: "E = Δm/c"
+    },
+    answer: "C",
+    explanation: "Einstein's mass-energy relationship states that the energy equivalent of a mass defect Δm is E = Δmc², where c is the speed of light."
+},
+{
+    id: 485,
+    course: "CHM111",
+    topic: "Analytical Chemistry",
+    difficulty: "Advanced",
+    question: "In paper chromatography, a substance travels 4.0 cm while the solvent front travels 8.0 cm. Calculate its Rf value.",
+    options: {
+        A: "0.25",
+        B: "0.75",
+        C: "2.00",
+        D: "0.50"
+    },
+    answer: "D",
+    explanation: "Rf = distance travelled by substance/distance travelled by solvent front = 4.0/8.0 = 0.50."
+},
+    
+
+{
+    id: 486,
+    course: "CHM111",
+    topic: "Matter and Measurement",
+    difficulty: "Easy",
+    question: "Which of the following is an intensive property of matter?",
+    options: {
+        A: "Mass",
+        B: "Volume",
+        C: "Density",
+        D: "Amount of substance"
+    },
+    answer: "C",
+    explanation: "Density does not depend on the quantity of matter present, so it is an intensive property. Mass, volume and amount of substance are extensive properties."
+},
+{
+    id: 487,
+    course: "CHM111",
+    topic: "Periodic Table",
+    difficulty: "Easy",
+    question: "Which element belongs to Group 2 of the periodic table?",
+    options: {
+        A: "Calcium",
+        B: "Sodium",
+        C: "Chlorine",
+        D: "Neon"
+    },
+    answer: "A",
+    explanation: "Calcium is an alkaline earth metal in Group 2 of the periodic table."
+},
+{
+    id: 488,
+    course: "CHM111",
+    topic: "Chemical Bonding",
+    difficulty: "Easy",
+    question: "Which type of bonding involves a sea of delocalised electrons surrounding positive metal ions?",
+    options: {
+        A: "Ionic bonding",
+        B: "Hydrogen bonding",
+        C: "Covalent bonding",
+        D: "Metallic bonding"
+    },
+    answer: "D",
+    explanation: "Metallic bonding involves electrostatic attraction between positive metal ions and delocalised electrons."
+},
+{
+    id: 489,
+    course: "CHM111",
+    topic: "Acids and Bases",
+    difficulty: "Easy",
+    question: "Which of the following substances is a strong base?",
+    options: {
+        A: "NH₃",
+        B: "NaOH",
+        C: "CH₃COOH",
+        D: "H₂CO₃"
+    },
+    answer: "B",
+    explanation: "Sodium hydroxide is a strong base because it dissociates almost completely in water to produce OH⁻ ions."
+},
+{
+    id: 490,
+    course: "CHM111",
+    topic: "Organic Chemistry",
+    difficulty: "Easy",
+    question: "What is the functional group of an aldehyde?",
+    options: {
+        A: "–COOH",
+        B: "–OH",
+        C: "–CHO",
+        D: "–CO–"
+    },
+    answer: "C",
+    explanation: "Aldehydes contain the terminal carbonyl functional group –CHO."
+},
+{
+    id: 491,
+    course: "CHM111",
+    topic: "Mole Concept",
+    difficulty: "Difficult",
+    question: "Calculate the number of moles in 9.8 g of H₂SO₄. (H = 1, S = 32, O = 16)",
+    options: {
+        A: "0.05 mol",
+        B: "0.10 mol",
+        C: "0.20 mol",
+        D: "0.50 mol"
+    },
+    answer: "B",
+    explanation: "Molar mass of H₂SO₄ = (2 × 1) + 32 + (4 × 16) = 98 g/mol. Moles = mass/molar mass = 9.8/98 = 0.10 mol."
+},
+{
+    id: 492,
+    course: "CHM111",
+    topic: "Stoichiometry",
+    difficulty: "Difficult",
+    question: "For the reaction N₂ + 3H₂ → 2NH₃, how many moles of NH₃ are produced from 6 moles of H₂ when nitrogen is in excess?",
+    options: {
+        A: "2 mol",
+        B: "3 mol",
+        C: "6 mol",
+        D: "4 mol"
+    },
+    answer: "D",
+    explanation: "The mole ratio H₂:NH₃ is 3:2. Therefore, 6 mol H₂ produces 6 × 2/3 = 4 mol NH₃."
+},
+{
+    id: 493,
+    course: "CHM111",
+    topic: "Gaseous State",
+    difficulty: "Difficult",
+    question: "A gas occupies 600 cm³ at 200 kPa. What volume will it occupy at 300 kPa if temperature remains constant?",
+    options: {
+        A: "400 cm³",
+        B: "500 cm³",
+        C: "900 cm³",
+        D: "1,200 cm³"
+    },
+    answer: "A",
+    explanation: "Using Boyle's law, P₁V₁ = P₂V₂. V₂ = (200 × 600)/300 = 400 cm³."
+},
+{
+    id: 494,
+    course: "CHM111",
+    topic: "Solutions",
+    difficulty: "Difficult",
+    question: "What is the molarity of a solution containing 0.75 mol of solute in 1.5 dm³ of solution?",
+    options: {
+        A: "0.25 M",
+        B: "0.75 M",
+        C: "0.50 M",
+        D: "1.50 M"
+    },
+    answer: "C",
+    explanation: "Molarity = moles/volume = 0.75/1.5 = 0.50 mol dm⁻³."
+},
+{
+    id: 495,
+    course: "CHM111",
+    topic: "Chemical Kinetics",
+    difficulty: "Difficult",
+    question: "A reaction is second order with respect to A. If the concentration of A is doubled while all other conditions remain constant, by what factor does the rate increase?",
+    options: {
+        A: "2",
+        B: "4",
+        C: "6",
+        D: "8"
+    },
+    answer: "B",
+    explanation: "For a second-order reaction, rate = k[A]². Doubling concentration gives a rate factor of 2² = 4."
+},
+{
+    id: 496,
+    course: "CHM111",
+    topic: "Redox Chemistry",
+    difficulty: "Difficult",
+    question: "What is the oxidation number of manganese in KMnO₄?",
+    options: {
+        A: "+2",
+        B: "+4",
+        C: "+6",
+        D: "+7"
+    },
+    answer: "D",
+    explanation: "Let manganese's oxidation number be x. Potassium is +1 and four oxygen atoms contribute −8. Thus +1 + x − 8 = 0, so x = +7."
+},
+{
+    id: 497,
+    course: "CHM111",
+    topic: "Quantum Theory",
+    difficulty: "Advanced",
+    question: "Calculate the energy of a photon with frequency 8.0 × 10¹⁴ Hz. Use h = 6.626 × 10⁻³⁴ Js.",
+    options: {
+        A: "5.30 × 10⁻¹⁹ J",
+        B: "3.31 × 10⁻¹⁹ J",
+        C: "6.63 × 10⁻¹⁹ J",
+        D: "8.00 × 10⁻¹⁹ J"
+    },
+    answer: "A",
+    explanation: "Using E = hf, E = 6.626 × 10⁻³⁴ × 8.0 × 10¹⁴ = 5.3008 × 10⁻¹⁹ J, approximately 5.30 × 10⁻¹⁹ J."
+},
+{
+    id: 498,
+    course: "CHM111",
+    topic: "Chemical Thermodynamics",
+    difficulty: "Advanced",
+    question: "A reaction has ΔH = −80 kJ mol⁻¹ and ΔS = −100 J mol⁻¹ K⁻¹. Calculate ΔG at 500 K.",
+    options: {
+        A: "−130 kJ mol⁻¹",
+        B: "−80 kJ mol⁻¹",
+        C: "−30 kJ mol⁻¹",
+        D: "+30 kJ mol⁻¹"
+    },
+    answer: "C",
+    explanation: "Convert ΔS to −0.100 kJ mol⁻¹ K⁻¹. ΔG = ΔH − TΔS = −80 − [500 × (−0.100)] = −80 + 50 = −30 kJ mol⁻¹."
+},
+{
+    id: 499,
+    course: "CHM111",
+    topic: "Electrochemistry",
+    difficulty: "Advanced",
+    question: "Calculate the standard cell potential for a cell with E°cathode = +0.34 V and E°anode = −0.44 V, using reduction potentials.",
+    options: {
+        A: "−0.10 V",
+        B: "+0.78 V",
+        C: "+0.10 V",
+        D: "−0.78 V"
+    },
+    answer: "B",
+    explanation: "E°cell = E°cathode − E°anode = 0.34 − (−0.44) = +0.78 V."
+},
+{
+    id: 500,
+    course: "CHM111",
+    topic: "Analytical Chemistry",
+    difficulty: "Advanced",
+    question: "A solution has an absorbance of 0.60 in a 1 cm cell. If its concentration is doubled while the molar absorptivity and path length remain constant, what is the new absorbance?",
+    options: {
+        A: "0.30",
+        B: "0.60",
+        C: "0.90",
+        D: "1.20"
+    },
+    answer: "D",
+    explanation: "By the Beer-Lambert law, A = εlc. Absorbance is directly proportional to concentration when ε and l are constant. Doubling the concentration doubles absorbance: 0.60 × 2 = 1.20."
+},
 
 ];
