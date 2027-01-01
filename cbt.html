@@ -232,7 +232,110 @@ courseSelect.addEventListener("change", function () {
     });
 
 });
-        </script>
+    
+
+<script>
+const examSetupForm = document.getElementById("exam-setup-form");
+
+examSetupForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const course = document.getElementById("course").value;
+    const questionCount = document.getElementById("question-count").value;
+    const difficulty = document.getElementById("difficulty").value;
+    const duration = document.getElementById("exam-duration").value;
+
+    const selectedTopics = Array.from(
+        document.querySelectorAll(
+            '#topic-container input[name="topic"]:checked'
+        )
+    ).map(function (checkbox) {
+        return checkbox.value;
+    });
+
+    if (!course || !questionCount || !difficulty || !duration) {
+        alert("Please complete all examination settings.");
+        return;
+    }
+
+    if (selectedTopics.length === 0) {
+        alert("Please select at least one topic.");
+        return;
+    }
+
+    const examSettings = {
+        course: course,
+        topics: selectedTopics,
+        questionCount: Number(questionCount),
+        difficulty: difficulty,
+        duration: duration
+    };
+
+    sessionStorage.setItem(
+        "sapientiaExamSettings",
+        JSON.stringify(examSettings)
+    );
+
+    alert(
+        "Your examination settings have been saved! " +
+        "The examination engine will be connected next."
+    );
+
+    console.log("SAPIENTIA examination settings:", examSettings);
+});
+</script>
+
+<script>
+const examSetupForm = document.getElementById("exam-setup-form");
+
+examSetupForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const course = document.getElementById("course").value;
+    const questionCount = document.getElementById("question-count").value;
+    const difficulty = document.getElementById("difficulty").value;
+    const duration = document.getElementById("exam-duration").value;
+
+    const selectedTopics = Array.from(
+        document.querySelectorAll(
+            '#topic-container input[name="topic"]:checked'
+        )
+    ).map(function (checkbox) {
+        return checkbox.value;
+    });
+
+    if (!course || !questionCount || !difficulty || !duration) {
+        alert("Please complete all examination settings.");
+        return;
+    }
+
+    if (selectedTopics.length === 0) {
+        alert("Please select at least one topic.");
+        return;
+    }
+
+    const examSettings = {
+        course: course,
+        topics: selectedTopics,
+        questionCount: Number(questionCount),
+        difficulty: difficulty,
+        duration: duration
+    };
+
+    sessionStorage.setItem(
+        "sapientiaExamSettings",
+        JSON.stringify(examSettings)
+    );
+
+    alert(
+        "Your examination settings have been saved! " +
+        "The examination engine will be connected next."
+    );
+
+    console.log("SAPIENTIA examination settings:", examSettings);
+});
+</script>
+
     
 </body>
 </html>
