@@ -236,4 +236,324 @@ const questionBank = [
         answer: "C",
         explanation: "The Pauli exclusion principle states that no two electrons in an atom can possess identical sets of four quantum numbers."
     }
-        ];
+    
+    {
+        id: 16,
+        course: "CHM111",
+        topic: "Atomic Structure",
+        difficulty: "Easy",
+        question: "Which scientist discovered the electron?",
+        options: {
+            A: "Ernest Rutherford",
+            B: "J.J. Thomson",
+            C: "James Chadwick",
+            D: "Niels Bohr"
+        },
+        answer: "B",
+        explanation: "J.J. Thomson discovered the electron through cathode-ray experiments."
+    },
+
+    {
+        id: 17,
+        course: "CHM111",
+        topic: "Atomic Structure",
+        difficulty: "Difficult",
+        question: "Which quantum number describes the orientation of an orbital in space?",
+        options: {
+            A: "Principal quantum number",
+            B: "Azimuthal quantum number",
+            C: "Magnetic quantum number",
+            D: "Spin quantum number"
+        },
+        answer: "C",
+        explanation: "The magnetic quantum number (mₗ) describes the spatial orientation of an orbital."
+    },
+
+    {
+        id: 18,
+        course: "CHM111",
+        topic: "Atomic Structure",
+        difficulty: "Advanced",
+        question: "What is the maximum number of electrons that can occupy the third principal energy level?",
+        options: {
+            A: "8",
+            B: "18",
+            C: "32",
+            D: "9"
+        },
+        answer: "B",
+        explanation: "Maximum electrons = 2n². For n = 3, 2(3²) = 18."
+    },
+
+    {
+        id: 19,
+        course: "CHM111",
+        topic: "Mole Concept",
+        difficulty: "Easy",
+        question: "What is the molar mass of carbon dioxide (CO₂)? (C = 12, O = 16)",
+        options: {
+            A: "28 g/mol",
+            B: "32 g/mol",
+            C: "44 g/mol",
+            D: "48 g/mol"
+        },
+        answer: "C",
+        explanation: "Molar mass = 12 + 2(16) = 44 g/mol."
+    },
+
+    {
+        id: 20,
+        course: "CHM111",
+        topic: "Mole Concept",
+        difficulty: "Difficult",
+        question: "Calculate the number of moles in 22 g of CO₂. (Molar mass = 44 g/mol)",
+        options: {
+            A: "0.25 mol",
+            B: "0.5 mol",
+            C: "1 mol",
+            D: "2 mol"
+        },
+        answer: "B",
+        explanation: "Moles = mass/molar mass = 22/44 = 0.5 mol."
+    },
+
+    {
+        id: 21,
+        course: "CHM111",
+        topic: "Mole Concept",
+        difficulty: "Advanced",
+        question: "How many atoms are present in 2 moles of helium?",
+        options: {
+            A: "6.02 × 10²³",
+            B: "1.204 × 10²⁴",
+            C: "3.01 × 10²³",
+            D: "2.00 × 10²³"
+        },
+        answer: "B",
+        explanation: "Number of atoms = 2 × 6.02 × 10²³ = 1.204 × 10²⁴ atoms."
+    },
+
+    {
+        id: 22,
+        course: "CHM111",
+        topic: "Periodic Table",
+        difficulty: "Easy",
+        question: "Which group contains the noble gases?",
+        options: {
+            A: "Group 1",
+            B: "Group 2",
+            C: "Group 17",
+            D: "Group 18"
+        },
+        answer: "D",
+        explanation: "Noble gases occupy Group 18 of the modern periodic table."
+    },
+
+    {
+        id: 23,
+        course: "CHM111",
+        topic: "Periodic Table",
+        difficulty: "Difficult",
+        question: "Which element has the highest electronegativity?",
+        options: {
+            A: "Oxygen",
+            B: "Chlorine",
+            C: "Fluorine",
+            D: "Nitrogen"
+        },
+        answer: "C",
+        explanation: "Fluorine is the most electronegative element."
+    },
+
+    {
+        id: 24,
+        course: "CHM111",
+        topic: "Periodic Table",
+        difficulty: "Advanced",
+        question: "Which element has the electronic configuration 1s² 2s² 2p⁶ 3s¹?",
+        options: {
+            A: "Neon",
+            B: "Magnesium",
+            C: "Sodium",
+            D: "Aluminium"
+        },
+        answer: "C",
+        explanation: "The configuration contains 11 electrons, corresponding to sodium."
+    },
+
+    {
+        id: 25,
+        course: "CHM111",
+        topic: "Atomic Structure",
+        difficulty: "Easy",
+        question: "Where are protons and neutrons located in an atom?",
+        options: {
+            A: "Electron cloud",
+            B: "Nucleus",
+            C: "Outer shell",
+            D: "Orbitals only"
+        },
+        answer: "B",
+        explanation: "Protons and neutrons are found in the atomic nucleus."
+    },
+
+    {
+        id: 26,
+        course: "CHM111",
+        topic: "Atomic Structure",
+        difficulty: "Difficult",
+        question: "Which subatomic particle has approximately the same mass as a proton?",
+        options: {
+            A: "Electron",
+            B: "Neutron",
+            C: "Photon",
+            D: "Positron"
+        },
+        answer: "B",
+        explanation: "A neutron has approximately the same mass as a proton."
+    },
+
+    {
+        id: 27,
+        course: "CHM111",
+        topic: "Atomic Structure",
+        difficulty: "Advanced",
+        question: "How many orbitals are present in a p subshell?",
+        options: {
+            A: "1",
+            B: "3",
+            C: "5",
+            D: "7"
+        },
+        answer: "B",
+        explanation: "A p subshell contains three orbitals: px, py and pz."
+    },
+
+    {
+        id: 28,
+        course: "CHM111",
+        topic: "Mole Concept",
+        difficulty: "Easy",
+        question: "Which formula is used to calculate the number of moles from mass?",
+        options: {
+            A: "Moles = mass × molar mass",
+            B: "Moles = mass / molar mass",
+            C: "Moles = molar mass / mass",
+            D: "Moles = volume × pressure"
+        },
+        answer: "B",
+        explanation: "The number of moles is calculated by dividing mass by molar mass."
+    },
+
+    {
+        id: 29,
+        course: "CHM111",
+        topic: "Mole Concept",
+        difficulty: "Difficult",
+        question: "What mass of NaOH is present in 2 moles? (Na = 23, O = 16, H = 1)",
+        options: {
+            A: "40 g",
+            B: "60 g",
+            C: "80 g",
+            D: "100 g"
+        },
+        answer: "C",
+        explanation: "Molar mass of NaOH = 23 + 16 + 1 = 40 g/mol. Mass = 2 × 40 = 80 g."
+    },
+
+    {
+        id: 30,
+        course: "CHM111",
+        topic: "Mole Concept",
+        difficulty: "Advanced",
+        question: "How many moles are contained in 11.2 L of an ideal gas at STP, assuming a molar gas volume of 22.4 L/mol?",
+        options: {
+            A: "0.25 mol",
+            B: "0.5 mol",
+            C: "1 mol",
+            D: "2 mol"
+        },
+        answer: "B",
+        explanation: "Moles = volume/molar volume = 11.2/22.4 = 0.5 mol."
+    },
+
+    {
+        id: 31,
+        course: "CHM111",
+        topic: "Periodic Table",
+        difficulty: "Easy",
+        question: "Which of these is an alkali metal?",
+        options: {
+            A: "Calcium",
+            B: "Potassium",
+            C: "Aluminium",
+            D: "Chlorine"
+        },
+        answer: "B",
+        explanation: "Potassium belongs to Group 1, the alkali metals."
+    },
+
+    {
+        id: 32,
+        course: "CHM111",
+        topic: "Periodic Table",
+        difficulty: "Difficult",
+        question: "Which property generally increases down Group 1?",
+        options: {
+            A: "First ionization energy",
+            B: "Atomic radius",
+            C: "Electronegativity",
+            D: "Nuclear charge decreases"
+        },
+        answer: "B",
+        explanation: "Atomic radius generally increases down Group 1 because additional electron shells are added."
+    },
+
+    {
+        id: 33,
+        course: "CHM111",
+        topic: "Periodic Table",
+        difficulty: "Advanced",
+        question: "Which oxide is generally amphoteric?",
+        options: {
+            A: "Na₂O",
+            B: "MgO",
+            C: "Al₂O₃",
+            D: "CO₂"
+        },
+        answer: "C",
+        explanation: "Aluminium oxide reacts with both acids and bases, making it amphoteric."
+    },
+
+    {
+        id: 34,
+        course: "CHM111",
+        topic: "Atomic Structure",
+        difficulty: "Difficult",
+        question: "What is the maximum number of electrons that can occupy one orbital?",
+        options: {
+            A: "1",
+            B: "2",
+            C: "6",
+            D: "8"
+        },
+        answer: "B",
+        explanation: "Each orbital can hold a maximum of two electrons with opposite spins."
+    },
+
+    {
+        id: 35,
+        course: "CHM111",
+        topic: "Atomic Structure",
+        difficulty: "Advanced",
+        question: "Which rule states that electrons occupy degenerate orbitals singly before pairing?",
+        options: {
+            A: "Pauli exclusion principle",
+            B: "Aufbau principle",
+            C: "Hund's rule",
+            D: "Octet rule"
+        },
+        answer: "C",
+        explanation: "Hund's rule states that electrons occupy orbitals of equal energy singly before pairing."
+    }
+];
