@@ -2499,8 +2499,20 @@ const questionBank = [
         C: "3",
         D: "6"
     },
-    answer: "B",
-    explanation: "The balanced equation is 2Al + 3H₂SO₄ → Al₂(SO₄)₃ + 3H₂. There is no H₂O in this reaction, so the question is testing whether the student notices that the requested species is absent."
+    {
+    id: 161,
+    course: "CHM111",
+    topic: "Chemical Equations",
+    difficulty: "Difficult",
+    question: "What is the coefficient of H₂SO₄ when the equation Al + H₂SO₄ → Al₂(SO₄)₃ + H₂ is balanced?",
+    options: {
+        A: "1",
+        B: "2",
+        C: "3",
+        D: "4"
+    },
+    answer: "C",
+    explanation: "The balanced equation is 2Al + 3H₂SO₄ → Al₂(SO₄)₃ + 3H₂. Therefore, the coefficient of H₂SO₄ is 3."
 },
 {
     id: 162,
@@ -2740,7 +2752,7 @@ const questionBank = [
         C: "11.2 dm³",
         D: "16.8 dm³"
     },
-    answer: "B",
+    answer: "D",
     explanation: "The mole ratio KClO₃:O₂ is 2:3. Therefore, 0.50 mol KClO₃ produces 0.75 mol O₂. Volume = 0.75 × 22.4 = 16.8 dm³. The correct answer should be D."
 },
 {
@@ -2770,7 +2782,7 @@ const questionBank = [
         C: "2.46 atm",
         D: "24.6 atm"
     },
-    answer: "A",
+    answer: "C",
     explanation: "For a non-electrolyte, π = MRT. π = 0.10 × 0.0821 × 300 = 2.463 atm. Therefore, the correct answer should be C."
 },
 {
@@ -2815,7 +2827,7 @@ const questionBank = [
         C: "2.0",
         D: "4.0"
     },
-    answer: "D",
+    answer: "C",
     explanation: "Kc = [B]²/[A] = (1.00)²/0.50 = 2.0. Therefore, the correct answer should be C."
 },
 {
