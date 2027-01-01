@@ -428,3 +428,15 @@ main a button {
     text-decoration: none;
     border-radius: 8px;
 }
+/* PREVENT HOMEPAGE BUTTON SHRINKING */
+
+main:has(.homepage-buttons) {
+    display: block !important;
+}
+
+.homepage-buttons {
+    width: 100%;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
