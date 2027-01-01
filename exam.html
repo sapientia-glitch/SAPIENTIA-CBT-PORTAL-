@@ -49,5 +49,124 @@
 <script src="questions.js"></script>
 
     
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const examSettings = JSON.parse(
+        sessionStorage.getItem("sapientiaExamSettings")
+    );
+
+    if (!examSettings) {
+        alert("Please set up your examination first.");
+        window.location.href = "cbt.html";
+        return;
+    }
+
+    if (typeof questionBank === "undefined") {
+        alert("Question bank could not be loaded.");
+        return;
+    }
+
+    const availableQuestions = questionBank.filter(function(question) {
+        return question.course === examSettings.course &&
+            examSettings.topics.includes(question.topic) &&
+            question.difficulty === examSettings.difficulty;
+    });
+
+    if (availableQuestions.length === 0) {
+        alert("No questions match your selected settings yet.");
+        window.location.href = "cbt.html";
+        return;
+    }
+
+    availableQuestions.sort(() => Math.random() - 0.5);
+
+    const selectedQuestions = availableQuestions.slice(
+        0,
+        examSettings.questionCount
+    );
+
+    let currentQuestionIndex = 0;
+    let studentAnswers = {};
+
+    function displayQuestion() {
+
+        const question = selectedQuestions[currentQuestionIndex];
+
+        document.getElementById("exam-course").textContent =
+            examSettings.course + " Examination";
+
+        document.getElementById("question-progress").textContent =
+            "Question " + (currentQuestionIndex + 1) +
+            " of " + selectedQuestions.length;
+
+        document.getElementById("question-text").textContent =
+            question.question;
+
+        const optionsContainer =
+            document.getElementById("options-container");
+
+        optionsContainer.innerHTML = "";
+
+        const shuffledOptions =
+            Object.entries(question.options).sort(
+                () => Math.random() - 0.5
+            );
+
+        const letters = ["A", "B", "C", "D"];
+
+        shuffledOptions.forEach(function(option, index) {
+
+            const originalKey = option[0];
+            const value = option[1];
+
+            const label = document.createElement("label");
+            const radio = document.createElement("input");
+
+            radio.type = "radio";
+            radio.name = "answer";
+            radio.value = originalKey;
+
+            if (studentAnswers[question.id] === originalKey) {
+                radio.checked = true;
+            }
+
+            radio.addEventListener("change", function() {
+                studentAnswers[question.id] = originalKey;
+            });
+
+            label.appendChild(radio);
+            label.append(" " + letters[index] + ". " + value);
+
+            optionsContainer.appendChild(label);
+
+        });
+
+        document.getElementById("previous-btn").disabled =
+            currentQuestionIndex === 0;
+
+        document.getElementById("next-btn").disabled =
+            currentQuestionIndex === selectedQuestions.length - 1;
+    }
+
+    document.getElementById("next-btn").addEventListener("click", function() {
+        if (currentQuestionIndex < selectedQuestions.length - 1) {
+            currentQuestionIndex++;
+            displayQuestion();
+        }
+    });
+
+    document.getElementById("previous-btn").addEventListener("click", function() {
+        if (currentQuestionIndex > 0) {
+            currentQuestionIndex--;
+            displayQuestion();
+        }
+    });
+
+    displayQuestion();
+
+});
+</script>
+
 </body>
 </html>
