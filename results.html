@@ -89,6 +89,46 @@ document.addEventListener("DOMContentLoaded", function() {
     }
 
     document.getElementById("remark").textContent = remark;
+    const reviewContainer = document.getElementById("review-container");
+
+result.review.forEach(function(item, index) {
+
+    const questionBox = document.createElement("div");
+    questionBox.className = "review-question";
+
+    const heading = document.createElement("h3");
+    heading.textContent = "Question " + (index + 1);
+
+    const questionText = document.createElement("p");
+    questionText.textContent = item.question;
+
+    questionBox.appendChild(heading);
+    questionBox.appendChild(questionText);
+
+    Object.keys(item.options).forEach(function(key) {
+
+        const option = document.createElement("p");
+
+        option.textContent = key + ". " + item.options[key];
+
+        if (key === item.correctAnswer) {
+            option.textContent += " ✓ CORRECT ANSWER";
+        }
+
+        if (key === item.selectedAnswer) {
+            option.textContent += " — YOUR ANSWER";
+        }
+
+        questionBox.appendChild(option);
+    });
+
+    const explanation = document.createElement("p");
+    explanation.textContent = "Explanation: " + item.explanation;
+
+    questionBox.appendChild(explanation);
+    reviewContainer.appendChild(questionBox);
+
+});
 
 });
 </script>
