@@ -199,3 +199,35 @@ main section a:hover {
         margin: 0;
     }
 }
+/* DASHBOARD WELCOME BANNER */
+
+.welcome-banner {
+    grid-column: 1 / -1;
+    background: linear-gradient(135deg, #162238, #263957);
+    border-left: 4px solid #C6A45B;
+    border-radius: 12px;
+    padding: 30px 24px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.welcome-banner h2 {
+    color: #C6A45B;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.welcome-banner p {
+    color: #B8C3D3;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.welcome-banner .welcome-tagline {
+    color: #C6A45B;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-top: 18px;
+    margin-bottom: 0;
+}
