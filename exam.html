@@ -57,7 +57,39 @@ if (!examSettings) {
     alert("Please set up your examination first.");
     window.location.href = "cbt.html";
 }
+else {
 
+    const availableQuestions = questionBank.filter(function(question) {
+
+        return question.course === examSettings.course &&
+            examSettings.topics.includes(question.topic) &&
+            question.difficulty === examSettings.difficulty;
+
+    });
+
+    if (availableQuestions.length === 0) {
+
+        alert("No questions are available for these settings yet.");
+
+        window.location.href = "cbt.html";
+
+    } else {
+
+        availableQuestions.sort(() => Math.random() - 0.5);
+
+        const selectedQuestions = availableQuestions.slice(
+            0,
+            examSettings.questionCount
+        );
+
+        sessionStorage.setItem(
+            "sapientiaSelectedQuestions",
+            JSON.stringify(selectedQuestions)
+        );
+
+    }
+
+                                }
 </script>
 </body>
 </html>
