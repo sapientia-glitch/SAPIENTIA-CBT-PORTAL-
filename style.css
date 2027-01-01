@@ -406,3 +406,25 @@ main a button {
     font-weight: bold;
     border-radius: 8px;
 }
+/* HOMEPAGE BUTTON ALIGNMENT */
+
+.homepage-buttons {
+    width: 100%;
+    max-width: 350px;
+    margin: 25px auto;
+}
+
+.home-button {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    margin: 15px 0;
+    box-sizing: border-box;
+    text-align: center;
+    background: #C6A45B;
+    color: #0B1425;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+}
