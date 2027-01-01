@@ -1,1 +1,51 @@
+const questionBank = [
 
+    {
+        id: 1,
+        course: "CHM111",
+        topic: "Atomic Structure",
+        difficulty: "Easy",
+        question: "Which particle carries a negative electrical charge?",
+        options: {
+            A: "Proton",
+            B: "Neutron",
+            C: "Electron",
+            D: "Nucleus"
+        },
+        answer: "C",
+        explanation: "An electron carries a negative electrical charge."
+    },
+
+    {
+        id: 2,
+        course: "CHM111",
+        topic: "Mole Concept",
+        difficulty: "Easy",
+        question: "What is the SI unit of amount of substance?",
+        options: {
+            A: "Gram",
+            B: "Mole",
+            C: "Kilogram",
+            D: "Litre"
+        },
+        answer: "B",
+        explanation: "The mole is the SI unit of amount of substance."
+    },
+
+    {
+        id: 3,
+        course: "CHM111",
+        topic: "Periodic Table",
+        difficulty: "Easy",
+        question: "What is the horizontal arrangement of elements in the periodic table called?",
+        options: {
+            A: "Group",
+            B: "Family",
+            C: "Period",
+            D: "Block"
+        },
+        answer: "C",
+        explanation: "Horizontal rows in the periodic table are called periods."
+    }
+
+];
