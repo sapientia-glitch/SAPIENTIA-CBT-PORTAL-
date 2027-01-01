@@ -223,6 +223,14 @@ main section a:hover {
     margin-bottom: 12px;
 }
 
+.welcome-banner .welcome-tagline {
+    color: #C6A45B;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-top: 18px;
+    margin-bottom: 0;
+}
 /* STUDENT ACTIVITY SUMMARY */
 
 .activity-summary {
@@ -276,13 +284,4 @@ main section a:hover {
     .summary-card .summary-number {
         font-size: 21px;
     }
-}
-
-.welcome-banner .welcome-tagline {
-    color: #C6A45B;
-    font-size: 11px;
-    font-weight: bold;
-    letter-spacing: 2px;
-    margin-top: 18px;
-    margin-bottom: 0;
 }
