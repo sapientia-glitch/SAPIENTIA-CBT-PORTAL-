@@ -223,6 +223,61 @@ main section a:hover {
     margin-bottom: 12px;
 }
 
+/* STUDENT ACTIVITY SUMMARY */
+
+.activity-summary {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 10px 0 20px;
+}
+
+.summary-card {
+    background-color: #162238;
+    border: 1px solid #C6A45B;
+    border-radius: 10px;
+    padding: 18px 10px;
+    text-align: center;
+}
+
+.summary-card h3 {
+    color: #B8C3D3;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.summary-card .summary-number {
+    color: #C6A45B;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.summary-card p:last-child {
+    color: #B8C3D3;
+    font-size: 11px;
+    margin-bottom: 0;
+}
+
+@media (max-width: 450px) {
+    .activity-summary {
+        gap: 7px;
+    }
+
+    .summary-card {
+        padding: 15px 5px;
+    }
+
+    .summary-card h3 {
+        font-size: 10px;
+    }
+
+    .summary-card .summary-number {
+        font-size: 21px;
+    }
+}
+
 .welcome-banner .welcome-tagline {
     color: #C6A45B;
     font-size: 11px;
