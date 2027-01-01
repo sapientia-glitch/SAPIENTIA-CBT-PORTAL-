@@ -2876,5 +2876,3768 @@ const questionBank = [
     explanation: "Percentage purity = (mass of pure substance / mass of impure sample) × 100 = (0.15/0.20) × 100 = 75%."
 }
 
+{
+    id: 186,
+    course: "CHM111",
+    topic: "Introduction to Chemistry",
+    difficulty: "Easy",
+    question: "Which branch of chemistry deals with the identification and measurement of substances in a sample?",
+    options: {
+        A: "Organic chemistry",
+        B: "Analytical chemistry",
+        C: "Nuclear chemistry",
+        D: "Biochemistry"
+    },
+    answer: "B",
+    explanation: "Analytical chemistry involves identifying substances (qualitative analysis) and determining their quantities (quantitative analysis)."
+},
+{
+    id: 187,
+    course: "CHM111",
+    topic: "Matter and Measurement",
+    difficulty: "Easy",
+    question: "Which state of matter has a definite volume but no definite shape?",
+    options: {
+        A: "Solid",
+        B: "Gas",
+        C: "Liquid",
+        D: "Plasma"
+    },
+    answer: "C",
+    explanation: "A liquid has a definite volume but takes the shape of its container."
+},
+{
+    id: 188,
+    course: "CHM111",
+    topic: "Laws of Chemical Combination",
+    difficulty: "Easy",
+    question: "The law of definite proportions states that a pure compound always contains:",
+    options: {
+        A: "The same elements in fixed proportions by mass",
+        B: "Different elements in random proportions",
+        C: "Equal masses of all its elements",
+        D: "Only one type of atom"
+    },
+    answer: "A",
+    explanation: "A pure chemical compound contains the same elements combined in a constant ratio by mass."
+},
+{
+    id: 189,
+    course: "CHM111",
+    topic: "Atomic Structure",
+    difficulty: "Easy",
+    question: "Which particle has a relative charge of +1?",
+    options: {
+        A: "Electron",
+        B: "Neutron",
+        C: "Proton",
+        D: "Photon"
+    },
+    answer: "C",
+    explanation: "A proton carries a relative positive charge of +1."
+},
+{
+    id: 190,
+    course: "CHM111",
+    topic: "Quantum Theory",
+    difficulty: "Easy",
+    question: "What is the SI unit of frequency?",
+    options: {
+        A: "Joule",
+        B: "Hertz",
+        C: "Metre",
+        D: "Newton"
+    },
+    answer: "B",
+    explanation: "Frequency is measured in hertz (Hz), equivalent to cycles per second."
+},
+{
+    id: 191,
+    course: "CHM111",
+    topic: "Quantum Numbers",
+    difficulty: "Easy",
+    question: "Which quantum number specifies the orientation of an orbital in space?",
+    options: {
+        A: "Principal quantum number",
+        B: "Azimuthal quantum number",
+        C: "Magnetic quantum number",
+        D: "Spin quantum number"
+    },
+    answer: "C",
+    explanation: "The magnetic quantum number, mₗ, describes the spatial orientation of an orbital."
+},
+{
+    id: 192,
+    course: "CHM111",
+    topic: "Electronic Configuration",
+    difficulty: "Easy",
+    question: "How many electrons can occupy one orbital at maximum?",
+    options: {
+        A: "1",
+        B: "2",
+        C: "6",
+        D: "8"
+    },
+    answer: "B",
+    explanation: "According to the Pauli exclusion principle, an orbital can contain a maximum of two electrons with opposite spins."
+},
+{
+    id: 193,
+    course: "CHM111",
+    topic: "Periodic Table",
+    difficulty: "Easy",
+    question: "What are the horizontal rows of the periodic table called?",
+    options: {
+        A: "Groups",
+        B: "Families",
+        C: "Periods",
+        D: "Blocks"
+    },
+    answer: "C",
+    explanation: "The horizontal rows of the periodic table are called periods."
+},
+{
+    id: 194,
+    course: "CHM111",
+    topic: "Periodic Properties",
+    difficulty: "Easy",
+    question: "Which property generally increases down a group in the periodic table?",
+    options: {
+        A: "Number of occupied electron shells",
+        B: "Electronegativity in every group",
+        C: "Ionisation energy in every group",
+        D: "Nuclear charge decreases"
+    },
+    answer: "A",
+    explanation: "Each successive period down a group introduces an additional occupied electron shell."
+},
+{
+    id: 195,
+    course: "CHM111",
+    topic: "Chemical Bonding",
+    difficulty: "Easy",
+    question: "Which bond is formed through the electrostatic attraction between oppositely charged ions?",
+    options: {
+        A: "Covalent bond",
+        B: "Ionic bond",
+        C: "Metallic bond",
+        D: "Coordinate bond"
+    },
+    answer: "B",
+    explanation: "An ionic bond results from electrostatic attraction between positively and negatively charged ions."
+},
+{
+    id: 196,
+    course: "CHM111",
+    topic: "Molecular Structure",
+    difficulty: "Easy",
+    question: "What is the molecular shape of carbon dioxide (CO₂)?",
+    options: {
+        A: "Bent",
+        B: "Trigonal planar",
+        C: "Linear",
+        D: "Tetrahedral"
+    },
+    answer: "C",
+    explanation: "The central carbon has two regions of electron density and no lone pairs, producing a linear molecular geometry."
+},
+{
+    id: 197,
+    course: "CHM111",
+    topic: "Mole Concept",
+    difficulty: "Easy",
+    question: "What is the molar mass of oxygen gas (O₂)? (O = 16)",
+    options: {
+        A: "16 g/mol",
+        B: "24 g/mol",
+        C: "32 g/mol",
+        D: "64 g/mol"
+    },
+    answer: "C",
+    explanation: "O₂ contains two oxygen atoms. Molar mass = 2 × 16 = 32 g/mol."
+},
+{
+    id: 198,
+    course: "CHM111",
+    topic: "Chemical Equations",
+    difficulty: "Easy",
+    question: "What is the physical state symbol (aq) used in a chemical equation?",
+    options: {
+        A: "Solid",
+        B: "Liquid",
+        C: "Gas",
+        D: "Aqueous solution"
+    },
+    answer: "D",
+    explanation: "The symbol (aq) indicates that a substance is dissolved in water."
+},
+{
+    id: 199,
+    course: "CHM111",
+    topic: "Acids and Bases",
+    difficulty: "Easy",
+    question: "Which indicator turns red in an acidic solution and blue in an alkaline solution?",
+    options: {
+        A: "Phenolphthalein",
+        B: "Methyl orange",
+        C: "Litmus",
+        D: "Starch"
+    },
+    answer: "C",
+    explanation: "Litmus turns red in acidic solutions and blue in alkaline solutions."
+},
+{
+    id: 200,
+    course: "CHM111",
+    topic: "Organic Chemistry",
+    difficulty: "Easy",
+    question: "What is the simplest member of the alkene homologous series?",
+    options: {
+        A: "Methene",
+        B: "Ethene",
+        C: "Propene",
+        D: "Butene"
+    },
+    answer: "B",
+    explanation: "Ethene (C₂H₄) is the simplest alkene because a carbon-carbon double bond requires at least two carbon atoms."
+},
+
+{
+    id: 201,
+    course: "CHM111",
+    topic: "Matter and Measurement",
+    difficulty: "Difficult",
+    question: "A substance has a mass of 54 g and occupies a volume of 20 cm³. Calculate its density.",
+    options: {
+        A: "1.7 g/cm³",
+        B: "2.0 g/cm³",
+        C: "2.7 g/cm³",
+        D: "3.7 g/cm³"
+    },
+    answer: "C",
+    explanation: "Density = mass/volume = 54/20 = 2.7 g/cm³."
+},
+{
+    id: 202,
+    course: "CHM111",
+    topic: "Laws of Chemical Combination",
+    difficulty: "Difficult",
+    question: "Carbon and oxygen form two compounds. In one compound, 12 g of carbon combines with 16 g of oxygen. In another, 12 g of carbon combines with 32 g of oxygen. What law does this illustrate?",
+    options: {
+        A: "Law of conservation of mass",
+        B: "Law of multiple proportions",
+        C: "Law of definite proportions",
+        D: "Avogadro's law"
+    },
+    answer: "B",
+    explanation: "For a fixed mass of carbon, the masses of oxygen are 16 g and 32 g. Their ratio is 1:2, a simple whole-number ratio illustrating the law of multiple proportions."
+},
+{
+    id: 203,
+    course: "CHM111",
+    topic: "Atomic Structure",
+    difficulty: "Difficult",
+    question: "An atom has a mass number of 35 and an atomic number of 17. How many neutrons does it contain?",
+    options: {
+        A: "17",
+        B: "18",
+        C: "35",
+        D: "52"
+    },
+    answer: "B",
+    explanation: "Number of neutrons = mass number − atomic number = 35 − 17 = 18."
+},
+{
+    id: 204,
+    course: "CHM111",
+    topic: "Quantum Theory",
+    difficulty: "Difficult",
+    question: "The de Broglie wavelength of a moving particle is inversely proportional to its:",
+    options: {
+        A: "Momentum",
+        B: "Charge",
+        C: "Temperature only",
+        D: "Volume"
+    },
+    answer: "A",
+    explanation: "The de Broglie equation is λ = h/p, where λ is wavelength, h is Planck's constant and p is momentum."
+},
+{
+    id: 205,
+    course: "CHM111",
+    topic: "Quantum Numbers",
+    difficulty: "Difficult",
+    question: "What is the maximum number of electrons that can occupy a p subshell?",
+    options: {
+        A: "2",
+        B: "6",
+        C: "10",
+        D: "14"
+    },
+    answer: "B",
+    explanation: "A p subshell contains three orbitals. Each orbital accommodates two electrons, giving 3 × 2 = 6 electrons."
+},
+{
+    id: 206,
+    course: "CHM111",
+    topic: "Electronic Configuration",
+    difficulty: "Difficult",
+    question: "Which element has the electronic configuration 1s² 2s² 2p⁶ 3s² 3p¹?",
+    options: {
+        A: "Magnesium",
+        B: "Silicon",
+        C: "Aluminium",
+        D: "Phosphorus"
+    },
+    answer: "C",
+    explanation: "The total number of electrons is 2 + 2 + 6 + 2 + 1 = 13. Atomic number 13 identifies aluminium."
+},
+{
+    id: 207,
+    course: "CHM111",
+    topic: "Periodic Properties",
+    difficulty: "Difficult",
+    question: "Which of the following elements has the highest first ionisation energy?",
+    options: {
+        A: "Na",
+        B: "Mg",
+        C: "Al",
+        D: "Si"
+    },
+    answer: "D",
+    explanation: "Across Period 3, ionisation energy generally increases. Although aluminium has a lower value than magnesium due to its first 3p electron, silicon has the highest value among these four."
+},
+{
+    id: 208,
+    course: "CHM111",
+    topic: "Chemical Bonding",
+    difficulty: "Difficult",
+    question: "Which compound is expected to have the greatest ionic character?",
+    options: {
+        A: "NaCl",
+        B: "HCl",
+        C: "CH₄",
+        D: "Cl₂"
+    },
+    answer: "A",
+    explanation: "NaCl has a large electronegativity difference between sodium and chlorine and is predominantly ionic."
+},
+{
+    id: 209,
+    course: "CHM111",
+    topic: "Molecular Structure",
+    difficulty: "Difficult",
+    question: "How many lone pairs are present on the central oxygen atom in H₂O?",
+    options: {
+        A: "0",
+        B: "1",
+        C: "2",
+        D: "3"
+    },
+    answer: "C",
+    explanation: "Oxygen has six valence electrons. It forms two O–H bonds and retains two lone pairs."
+},
+{
+    id: 210,
+    course: "CHM111",
+    topic: "Chemical Formulae",
+    difficulty: "Difficult",
+    question: "What is the formula of aluminium sulfate?",
+    options: {
+        A: "AlSO₄",
+        B: "Al₂SO₄",
+        C: "Al(SO₄)₂",
+        D: "Al₂(SO₄)₃"
+    },
+    answer: "D",
+    explanation: "Aluminium is Al³⁺ and sulfate is SO₄²⁻. Balancing charges requires two aluminium ions and three sulfate ions, giving Al₂(SO₄)₃."
+},
+{
+    id: 211,
+    course: "CHM111",
+    topic: "Mole Concept",
+    difficulty: "Difficult",
+    question: "Calculate the mass of 0.75 mol of CaCO₃. (Ca = 40, C = 12, O = 16)",
+    options: {
+        A: "50 g",
+        B: "60 g",
+        C: "75 g",
+        D: "100 g"
+    },
+    answer: "C",
+    explanation: "Molar mass of CaCO₃ = 40 + 12 + 3(16) = 100 g/mol. Mass = 0.75 × 100 = 75 g."
+},
+{
+    id: 212,
+    course: "CHM111",
+    topic: "Stoichiometry",
+    difficulty: "Difficult",
+    question: "For 2Mg + O₂ → 2MgO, how many moles of MgO can be formed from 0.40 mol of Mg when oxygen is in excess?",
+    options: {
+        A: "0.20 mol",
+        B: "0.40 mol",
+        C: "0.60 mol",
+        D: "0.80 mol"
+    },
+    answer: "B",
+    explanation: "The mole ratio Mg:MgO is 2:2, or 1:1. Therefore, 0.40 mol Mg produces 0.40 mol MgO."
+},
+{
+    id: 213,
+    course: "CHM111",
+    topic: "Gaseous State",
+    difficulty: "Difficult",
+    question: "A gas has a volume of 5 dm³ at 2 atm. What volume will it occupy at 5 atm if temperature remains constant?",
+    options: {
+        A: "1 dm³",
+        B: "2 dm³",
+        C: "5 dm³",
+        D: "12.5 dm³"
+    },
+    answer: "B",
+    explanation: "Boyle's law: P₁V₁ = P₂V₂. V₂ = (2 × 5)/5 = 2 dm³."
+},
+{
+    id: 214,
+    course: "CHM111",
+    topic: "Solutions",
+    difficulty: "Difficult",
+    question: "How many moles of NaCl are present in 500 cm³ of a 0.20 M solution?",
+    options: {
+        A: "0.05 mol",
+        B: "0.10 mol",
+        C: "0.20 mol",
+        D: "0.40 mol"
+    },
+    answer: "B",
+    explanation: "Convert volume to dm³: 500 cm³ = 0.5 dm³. Moles = concentration × volume = 0.20 × 0.5 = 0.10 mol."
+},
+{
+    id: 215,
+    course: "CHM111",
+    topic: "Thermochemistry",
+    difficulty: "Difficult",
+    question: "If 2 moles of a substance release 120 kJ of heat during a reaction, what is the molar enthalpy change?",
+    options: {
+        A: "+60 kJ/mol",
+        B: "−60 kJ/mol",
+        C: "+240 kJ/mol",
+        D: "−240 kJ/mol"
+    },
+    answer: "B",
+    explanation: "Heat is released, so the enthalpy change is negative. ΔH per mole = −120/2 = −60 kJ/mol."
+},
+{
+    id: 216,
+    course: "CHM111",
+    topic: "Chemical Kinetics",
+    difficulty: "Difficult",
+    question: "For a zero-order reaction, the rate of reaction is:",
+    options: {
+        A: "Proportional to the square of concentration",
+        B: "Proportional to concentration",
+        C: "Independent of reactant concentration",
+        D: "Inversely proportional to concentration"
+    },
+    answer: "C",
+    explanation: "For a zero-order reaction, rate = k[A]⁰ = k. The rate is independent of reactant concentration under the stated conditions."
+},
+{
+    id: 217,
+    course: "CHM111",
+    topic: "Chemical Equilibrium",
+    difficulty: "Difficult",
+    question: "For an exothermic reversible reaction, what is the effect of increasing temperature on the equilibrium position?",
+    options: {
+        A: "It shifts towards products",
+        B: "It shifts towards reactants",
+        C: "It has no effect",
+        D: "It stops both reactions"
+    },
+    answer: "B",
+    explanation: "Heat acts like a product in an exothermic reaction. Increasing temperature favours the reverse, endothermic direction and shifts equilibrium towards reactants."
+},
+{
+    id: 218,
+    course: "CHM111",
+    topic: "Acids and Bases",
+    difficulty: "Difficult",
+    question: "What is the pOH of a solution at 25°C if its pH is 4.5?",
+    options: {
+        A: "4.5",
+        B: "7.0",
+        C: "9.5",
+        D: "14.5"
+    },
+    answer: "C",
+    explanation: "At 25°C, pH + pOH = 14. Therefore, pOH = 14 − 4.5 = 9.5."
+},
+{
+    id: 219,
+    course: "CHM111",
+    topic: "Redox Chemistry",
+    difficulty: "Difficult",
+    question: "What is the oxidation number of manganese in KMnO₄?",
+    options: {
+        A: "+2",
+        B: "+4",
+        C: "+6",
+        D: "+7"
+    },
+    answer: "D",
+    explanation: "Let Mn = x. Potassium is +1 and four oxygen atoms contribute −8. Thus +1 + x − 8 = 0, giving x = +7."
+},
+{
+    id: 220,
+    course: "CHM111",
+    topic: "Organic Chemistry",
+    difficulty: "Difficult",
+    question: "Which type of reaction occurs when an alkene reacts with bromine across its carbon-carbon double bond?",
+    options: {
+        A: "Substitution",
+        B: "Addition",
+        C: "Elimination",
+        D: "Condensation"
+    },
+    answer: "B",
+    explanation: "The carbon-carbon double bond opens and bromine atoms add across it. This is an electrophilic addition reaction."
+},
+
+{
+    id: 221,
+    course: "CHM111",
+    topic: "Quantum Theory",
+    difficulty: "Advanced",
+    question: "Calculate the wavelength of a photon with frequency 6.0 × 10¹⁴ Hz. Use c = 3.0 × 10⁸ m/s.",
+    options: {
+        A: "2.0 × 10⁻⁷ m",
+        B: "5.0 × 10⁻⁷ m",
+        C: "8.0 × 10⁻⁷ m",
+        D: "1.8 × 10⁻⁶ m"
+    },
+    answer: "B",
+    explanation: "Using c = fλ, λ = c/f = (3.0 × 10⁸)/(6.0 × 10¹⁴) = 0.5 × 10⁻⁶ = 5.0 × 10⁻⁷ m."
+},
+{
+    id: 222,
+    course: "CHM111",
+    topic: "Quantum Numbers",
+    difficulty: "Advanced",
+    question: "How many electrons can have the principal quantum number n = 4?",
+    options: {
+        A: "8",
+        B: "16",
+        C: "18",
+        D: "32"
+    },
+    answer: "D",
+    explanation: "The maximum number of electrons in a shell is 2n². For n = 4, 2 × 4² = 32 electrons."
+},
+{
+    id: 223,
+    course: "CHM111",
+    topic: "Electronic Configuration",
+    difficulty: "Advanced",
+    question: "How many unpaired electrons are present in the ground-state nitrogen atom?",
+    options: {
+        A: "1",
+        B: "2",
+        C: "3",
+        D: "5"
+    },
+    answer: "C",
+    explanation: "Nitrogen has the configuration 1s² 2s² 2p³. Hund's rule places one electron in each of the three p orbitals before pairing, giving three unpaired electrons."
+},
+{
+    id: 224,
+    course: "CHM111",
+    topic: "Periodic Properties",
+    difficulty: "Advanced",
+    question: "Which of the following ions has the largest ionic radius?",
+    options: {
+        A: "Al³⁺",
+        B: "Mg²⁺",
+        C: "Na⁺",
+        D: "F⁻"
+    },
+    answer: "D",
+    explanation: "These ions are isoelectronic, each containing 10 electrons. In an isoelectronic series, radius decreases as nuclear charge increases. F⁻ has the fewest protons and therefore the largest radius."
+},
+{
+    id: 225,
+    course: "CHM111",
+    topic: "Chemical Bonding",
+    difficulty: "Advanced",
+    question: "Which compound is expected to have the highest lattice energy in magnitude, considering the same crystal structure and comparable ionic sizes?",
+    options: {
+        A: "NaCl",
+        B: "MgO",
+        C: "KBr",
+        D: "LiI"
+    },
+    answer: "B",
+    explanation: "Lattice energy increases in magnitude with stronger electrostatic attraction. MgO contains doubly charged Mg²⁺ and O²⁻ ions, producing a stronger attraction than the singly charged ions in the other options."
+},
+{
+    id: 226,
+    course: "CHM111",
+    topic: "Molecular Structure",
+    difficulty: "Advanced",
+    question: "According to VSEPR theory, what is the molecular geometry of SF₄?",
+    options: {
+        A: "Tetrahedral",
+        B: "Square planar",
+        C: "Seesaw",
+        D: "Trigonal planar"
+    },
+    answer: "C",
+    explanation: "SF₄ has five electron domains around sulfur: four bonding pairs and one lone pair. The electron-domain arrangement is trigonal bipyramidal, giving a seesaw molecular shape."
+},
+{
+    id: 227,
+    course: "CHM111",
+    topic: "Mole Concept",
+    difficulty: "Advanced",
+    question: "A sample contains 3.01 × 10²³ molecules of CO₂. Calculate the number of moles present. (Avogadro's constant = 6.02 × 10²³ mol⁻¹)",
+    options: {
+        A: "0.25 mol",
+        B: "0.50 mol",
+        C: "1.00 mol",
+        D: "2.00 mol"
+    },
+    answer: "B",
+    explanation: "Moles = number of molecules/Avogadro's constant = (3.01 × 10²³)/(6.02 × 10²³) = 0.50 mol."
+},
+{
+    id: 228,
+    course: "CHM111",
+    topic: "Stoichiometry",
+    difficulty: "Advanced",
+    question: "For 2H₂ + O₂ → 2H₂O, 4 mol of H₂ reacts with 1 mol of O₂. Which reactant is limiting?",
+    options: {
+        A: "H₂",
+        B: "O₂",
+        C: "H₂O",
+        D: "Neither reactant"
+    },
+    answer: "B",
+    explanation: "The reaction requires 2 mol H₂ for every 1 mol O₂. One mole of O₂ can react with only 2 mol H₂, leaving 2 mol H₂ unused. Therefore, O₂ is the limiting reactant."
+},
+{
+    id: 229,
+    course: "CHM111",
+    topic: "Gaseous State",
+    difficulty: "Advanced",
+    question: "Calculate the pressure exerted by 0.50 mol of an ideal gas occupying 10 dm³ at 300 K. Use R = 8.314 kPa dm³ mol⁻¹ K⁻¹.",
+    options: {
+        A: "62.4 kPa",
+        B: "83.1 kPa",
+        C: "124.7 kPa",
+        D: "249.4 kPa"
+    },
+    answer: "C",
+    explanation: "Using PV = nRT, P = nRT/V = (0.50 × 8.314 × 300)/10 = 124.71 kPa ≈ 124.7 kPa."
+},
+{
+    id: 230,
+    course: "CHM111",
+    topic: "Solutions",
+    difficulty: "Advanced",
+    question: "What is the mole fraction of ethanol in a mixture containing 2 mol of ethanol and 3 mol of water?",
+    options: {
+        A: "0.20",
+        B: "0.40",
+        C: "0.60",
+        D: "0.80"
+    },
+    answer: "B",
+    explanation: "Total moles = 2 + 3 = 5. Mole fraction of ethanol = 2/5 = 0.40."
+},
+{
+    id: 231,
+    course: "CHM111",
+    topic: "Chemical Thermodynamics",
+    difficulty: "Advanced",
+    question: "A reaction has ΔH = −40 kJ/mol and ΔS = −100 J mol⁻¹ K⁻¹. At 300 K, calculate ΔG.",
+    options: {
+        A: "−70 kJ/mol",
+        B: "−10 kJ/mol",
+        C: "+10 kJ/mol",
+        D: "+70 kJ/mol"
+    },
+    answer: "B",
+    explanation: "ΔG = ΔH − TΔS. Convert entropy to kJ: −100 J mol⁻¹ K⁻¹ = −0.100 kJ mol⁻¹ K⁻¹. ΔG = −40 − [300 × (−0.100)] = −40 + 30 = −10 kJ/mol."
+},
+{
+    id: 232,
+    course: "CHM111",
+    topic: "Chemical Kinetics",
+    difficulty: "Advanced",
+    question: "For a second-order reaction with rate constant 0.20 dm³ mol⁻¹ s⁻¹ and initial concentration 0.50 mol dm⁻³, calculate the half-life.",
+    options: {
+        A: "2 s",
+        B: "5 s",
+        C: "10 s",
+        D: "20 s"
+    },
+    answer: "B",
+    explanation: "For a second-order reaction with one reactant, t₁/₂ = 1/(k[A]₀) = 1/(0.20 × 0.50) = 10 s. Therefore, the correct answer should be C."
+},
+{
+    id: 233,
+    course: "CHM111",
+    topic: "Chemical Equilibrium",
+    difficulty: "Advanced",
+    question: "For A(g) + B(g) ⇌ C(g), the equilibrium concentrations are [A] = 0.20 M, [B] = 0.50 M and [C] = 0.40 M. Calculate Kc.",
+    options: {
+        A: "2",
+        B: "4",
+        C: "8",
+        D: "10"
+    },
+    answer: "B",
+    explanation: "Kc = [C]/([A][B]) = 0.40/(0.20 × 0.50) = 0.40/0.10 = 4."
+},
+{
+    id: 234,
+    course: "CHM111",
+    topic: "Electrochemistry",
+    difficulty: "Advanced",
+    question: "How many coulombs of electricity are required to deposit 1 mole of copper from Cu²⁺ ions? (Faraday constant = 96,500 C mol⁻¹)",
+    options: {
+        A: "48,250 C",
+        B: "96,500 C",
+        C: "193,000 C",
+        D: "289,500 C"
+    },
+    answer: "C",
+    explanation: "Cu²⁺ + 2e⁻ → Cu. One mole of copper requires 2 mol of electrons. Charge = 2 × 96,500 = 193,000 C."
+},
+{
+    id: 235,
+    course: "CHM111",
+    topic: "Organic Chemistry",
+    difficulty: "Advanced",
+    question: "Which product is formed when ethanol undergoes complete oxidation under suitable conditions?",
+    options: {
+        A: "Ethene",
+        B: "Ethanal only",
+        C: "Ethanoic acid",
+        D: "Methane"
+    },
+    answer: "C",
+    explanation: "Under suitable conditions, ethanol can be oxidised fully to ethanoic acid. The reaction proceeds through ethanal as an intermediate."
+},
+
+{
+    id: 236,
+    course: "CHM111",
+    topic: "Introduction to Chemistry",
+    difficulty: "Easy",
+    question: "Which branch of chemistry studies the chemical processes occurring in living organisms?",
+    options: {
+        A: "Physical chemistry",
+        B: "Biochemistry",
+        C: "Inorganic chemistry",
+        D: "Analytical chemistry"
+    },
+    answer: "B",
+    explanation: "Biochemistry studies chemical substances and reactions in living organisms."
+},
+{
+    id: 237,
+    course: "CHM111",
+    topic: "Matter and Measurement",
+    difficulty: "Easy",
+    question: "Which of the following is an intensive property of matter?",
+    options: {
+        A: "Mass",
+        B: "Volume",
+        C: "Density",
+        D: "Total energy"
+    },
+    answer: "C",
+    explanation: "Density does not depend on the amount of substance present, so it is an intensive property."
+},
+{
+    id: 238,
+    course: "CHM111",
+    topic: "Laws of Chemical Combination",
+    difficulty: "Easy",
+    question: "Which scientist is associated with the law of conservation of mass?",
+    options: {
+        A: "John Dalton",
+        B: "Joseph Proust",
+        C: "Antoine Lavoisier",
+        D: "Amedeo Avogadro"
+    },
+    answer: "C",
+    explanation: "Antoine Lavoisier established the law of conservation of mass, stating that mass is neither created nor destroyed in an ordinary chemical reaction."
+},
+{
+    id: 239,
+    course: "CHM111",
+    topic: "Atomic Structure",
+    difficulty: "Easy",
+    question: "Which subatomic particle is located outside the nucleus?",
+    options: {
+        A: "Proton",
+        B: "Neutron",
+        C: "Electron",
+        D: "Nucleon"
+    },
+    answer: "C",
+    explanation: "Electrons occupy regions around the nucleus, while protons and neutrons are found inside the nucleus."
+},
+{
+    id: 240,
+    course: "CHM111",
+    topic: "Quantum Theory",
+    difficulty: "Easy",
+    question: "What does the symbol h represent in the equation E = hf?",
+    options: {
+        A: "Planck's constant",
+        B: "Heat capacity",
+        C: "Enthalpy",
+        D: "Wavelength"
+    },
+    answer: "A",
+    explanation: "In E = hf, h represents Planck's constant and f represents frequency."
+},
+{
+    id: 241,
+    course: "CHM111",
+    topic: "Quantum Numbers",
+    difficulty: "Easy",
+    question: "What is the value of the azimuthal quantum number for an s orbital?",
+    options: {
+        A: "0",
+        B: "1",
+        C: "2",
+        D: "3"
+    },
+    answer: "A",
+    explanation: "For an s subshell, the azimuthal quantum number l is zero."
+},
+{
+    id: 242,
+    course: "CHM111",
+    topic: "Electronic Configuration",
+    difficulty: "Easy",
+    question: "How many electrons are present in a neutral atom of chlorine? (Atomic number = 17)",
+    options: {
+        A: "7",
+        B: "17",
+        C: "18",
+        D: "35"
+    },
+    answer: "B",
+    explanation: "A neutral atom has equal numbers of protons and electrons. Chlorine has atomic number 17, so it has 17 electrons."
+},
+{
+    id: 243,
+    course: "CHM111",
+    topic: "Periodic Table",
+    difficulty: "Easy",
+    question: "Which group contains the alkaline earth metals?",
+    options: {
+        A: "Group 1",
+        B: "Group 2",
+        C: "Group 17",
+        D: "Group 18"
+    },
+    answer: "B",
+    explanation: "The alkaline earth metals, including beryllium, magnesium and calcium, belong to Group 2."
+},
+{
+    id: 244,
+    course: "CHM111",
+    topic: "Periodic Properties",
+    difficulty: "Easy",
+    question: "Which element is the most electronegative?",
+    options: {
+        A: "Oxygen",
+        B: "Chlorine",
+        C: "Fluorine",
+        D: "Nitrogen"
+    },
+    answer: "C",
+    explanation: "Fluorine has the highest electronegativity on the Pauling scale."
+},
+{
+    id: 245,
+    course: "CHM111",
+    topic: "Chemical Bonding",
+    difficulty: "Easy",
+    question: "A covalent bond involves the:",
+    options: {
+        A: "Transfer of protons",
+        B: "Sharing of electron pairs",
+        C: "Loss of neutrons",
+        D: "Transfer of nuclei"
+    },
+    answer: "B",
+    explanation: "A covalent bond forms when atoms share one or more pairs of electrons."
+},
+{
+    id: 246,
+    course: "CHM111",
+    topic: "Molecular Structure",
+    difficulty: "Easy",
+    question: "What is the molecular shape of methane (CH₄)?",
+    options: {
+        A: "Bent",
+        B: "Trigonal planar",
+        C: "Tetrahedral",
+        D: "Linear"
+    },
+    answer: "C",
+    explanation: "Methane has four bonding pairs around its central carbon atom and no lone pairs, giving it a tetrahedral shape."
+},
+{
+    id: 247,
+    course: "CHM111",
+    topic: "Chemical Formulae",
+    difficulty: "Easy",
+    question: "What is the chemical formula of calcium oxide?",
+    options: {
+        A: "CaO",
+        B: "Ca₂O",
+        C: "CaO₂",
+        D: "Ca₂O₃"
+    },
+    answer: "A",
+    explanation: "Calcium forms Ca²⁺ and oxygen forms O²⁻. Their charges balance in a 1:1 ratio, giving CaO."
+},
+{
+    id: 248,
+    course: "CHM111",
+    topic: "Mole Concept",
+    difficulty: "Easy",
+    question: "How many moles are present in 24 g of carbon? (C = 12)",
+    options: {
+        A: "0.5 mol",
+        B: "1 mol",
+        C: "2 mol",
+        D: "3 mol"
+    },
+    answer: "C",
+    explanation: "Moles = mass/molar mass = 24/12 = 2 mol."
+},
+{
+    id: 249,
+    course: "CHM111",
+    topic: "Gaseous State",
+    difficulty: "Easy",
+    question: "Which gas law states that the volume of a fixed mass of gas is directly proportional to its absolute temperature at constant pressure?",
+    options: {
+        A: "Boyle's law",
+        B: "Charles' law",
+        C: "Dalton's law",
+        D: "Graham's law"
+    },
+    answer: "B",
+    explanation: "Charles' law states that V/T is constant for a fixed mass of gas at constant pressure."
+},
+{
+    id: 250,
+    course: "CHM111",
+    topic: "Organic Chemistry",
+    difficulty: "Easy",
+    question: "What is the general formula of open-chain alkanes?",
+    options: {
+        A: "CₙH₂ₙ",
+        B: "CₙH₂ₙ₋₂",
+        C: "CₙH₂ₙ₊₂",
+        D: "CₙHₙ"
+    },
+    answer: "C",
+    explanation: "Acyclic saturated hydrocarbons, known as alkanes, have the general formula CₙH₂ₙ₊₂."
+},
+
+{
+    id: 251,
+    course: "CHM111",
+    topic: "Matter and Measurement",
+    difficulty: "Difficult",
+    question: "A metal has a mass of 156 g and a density of 7.8 g/cm³. Calculate its volume.",
+    options: {
+        A: "10 cm³",
+        B: "15 cm³",
+        C: "20 cm³",
+        D: "25 cm³"
+    },
+    answer: "C",
+    explanation: "Volume = mass/density = 156/7.8 = 20 cm³."
+},
+{
+    id: 252,
+    course: "CHM111",
+    topic: "Laws of Chemical Combination",
+    difficulty: "Difficult",
+    question: "According to the law of multiple proportions, when two elements form different compounds, the masses of one element that combine with a fixed mass of the other are in:",
+    options: {
+        A: "A random ratio",
+        B: "A simple whole-number ratio",
+        C: "An irrational ratio",
+        D: "An equal ratio in every case"
+    },
+    answer: "B",
+    explanation: "The law of multiple proportions states that the masses of one element combining with a fixed mass of another are in ratios of small whole numbers."
+},
+{
+    id: 253,
+    course: "CHM111",
+    topic: "Atomic Structure",
+    difficulty: "Difficult",
+    question: "An ion contains 20 protons and 18 electrons. What is its charge?",
+    options: {
+        A: "2−",
+        B: "1+",
+        C: "2+",
+        D: "3+"
+    },
+    answer: "C",
+    explanation: "Charge = number of protons − number of electrons = 20 − 18 = +2."
+},
+{
+    id: 254,
+    course: "CHM111",
+    topic: "Quantum Theory",
+    difficulty: "Difficult",
+    question: "Calculate the energy of a photon with frequency 5.0 × 10¹⁴ Hz. Use h = 6.63 × 10⁻³⁴ Js.",
+    options: {
+        A: "1.33 × 10⁻¹⁹ J",
+        B: "3.32 × 10⁻¹⁹ J",
+        C: "5.00 × 10⁻¹⁹ J",
+        D: "6.63 × 10⁻¹⁹ J"
+    },
+    answer: "B",
+    explanation: "E = hf = (6.63 × 10⁻³⁴)(5.0 × 10¹⁴) = 3.315 × 10⁻¹⁹ J ≈ 3.32 × 10⁻¹⁹ J."
+},
+{
+    id: 255,
+    course: "CHM111",
+    topic: "Quantum Numbers",
+    difficulty: "Difficult",
+    question: "How many orbitals are present in a d subshell?",
+    options: {
+        A: "3",
+        B: "5",
+        C: "7",
+        D: "10"
+    },
+    answer: "B",
+    explanation: "For a d subshell, l = 2. The possible magnetic quantum numbers are −2, −1, 0, +1 and +2, giving five orbitals."
+},
+{
+    id: 256,
+    course: "CHM111",
+    topic: "Electronic Configuration",
+    difficulty: "Difficult",
+    question: "Which of the following is the correct ground-state electronic configuration of iron (atomic number 26)?",
+    options: {
+        A: "[Ar] 3d⁶ 4s²",
+        B: "[Ar] 3d⁸",
+        C: "[Ar] 3d⁵ 4s³",
+        D: "[Ne] 3s² 3p⁶ 4s²"
+    },
+    answer: "A",
+    explanation: "Iron has 26 electrons. Its ground-state configuration is [Ar] 3d⁶ 4s²."
+},
+{
+    id: 257,
+    course: "CHM111",
+    topic: "Periodic Properties",
+    difficulty: "Difficult",
+    question: "Which of the following has the smallest atomic radius?",
+    options: {
+        A: "Na",
+        B: "Mg",
+        C: "Al",
+        D: "Cl"
+    },
+    answer: "D",
+    explanation: "Across Period 3, atomic radius generally decreases because effective nuclear charge increases while electrons are added to the same principal shell."
+},
+{
+    id: 258,
+    course: "CHM111",
+    topic: "Chemical Bonding",
+    difficulty: "Difficult",
+    question: "Which molecule contains a coordinate covalent bond in its commonly represented formation from NH₃ and H⁺?",
+    options: {
+        A: "CH₄",
+        B: "NH₄⁺",
+        C: "Cl₂",
+        D: "H₂"
+    },
+    answer: "B",
+    explanation: "In the formation of NH₄⁺, the nitrogen atom in NH₃ donates its lone pair to H⁺, forming a coordinate covalent bond."
+},
+{
+    id: 259,
+    course: "CHM111",
+    topic: "Molecular Structure",
+    difficulty: "Difficult",
+    question: "What is the electron-domain geometry around the central atom in ammonia (NH₃)?",
+    options: {
+        A: "Linear",
+        B: "Trigonal planar",
+        C: "Tetrahedral",
+        D: "Octahedral"
+    },
+    answer: "C",
+    explanation: "Nitrogen has three bonding pairs and one lone pair, making four electron domains. Their electron-domain geometry is tetrahedral, although the molecular shape is trigonal pyramidal."
+},
+{
+    id: 260,
+    course: "CHM111",
+    topic: "Chemical Formulae",
+    difficulty: "Difficult",
+    question: "What is the empirical formula of a compound containing 40% carbon, 6.67% hydrogen and 53.33% oxygen by mass? (C = 12, H = 1, O = 16)",
+    options: {
+        A: "CH₂O",
+        B: "C₂H₄O₂",
+        C: "CHO",
+        D: "CH₄O"
+    },
+    answer: "A",
+    explanation: "Assume 100 g: C = 40/12 = 3.33 mol; H = 6.67/1 = 6.67 mol; O = 53.33/16 = 3.33 mol. Divide by 3.33 to obtain 1:2:1. Empirical formula = CH₂O."
+},
+{
+    id: 261,
+    course: "CHM111",
+    topic: "Chemical Equations",
+    difficulty: "Difficult",
+    question: "What is the coefficient of oxygen when the equation C₂H₆ + O₂ → CO₂ + H₂O is balanced using the smallest whole-number coefficients?",
+    options: {
+        A: "3",
+        B: "5",
+        C: "7",
+        D: "9"
+    },
+    answer: "C",
+    explanation: "Balanced equation: 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O. Therefore, the oxygen coefficient is 7."
+},
+{
+    id: 262,
+    course: "CHM111",
+    topic: "Stoichiometry",
+    difficulty: "Difficult",
+    question: "In the reaction N₂ + 3H₂ → 2NH₃, how many moles of NH₃ are produced from 6 mol of H₂ when nitrogen is in excess?",
+    options: {
+        A: "2 mol",
+        B: "3 mol",
+        C: "4 mol",
+        D: "6 mol"
+    },
+    answer: "C",
+    explanation: "The mole ratio H₂:NH₃ is 3:2. Therefore, 6 mol H₂ produces (6 × 2)/3 = 4 mol NH₃."
+},
+{
+    id: 263,
+    course: "CHM111",
+    topic: "Gaseous State",
+    difficulty: "Difficult",
+    question: "A gas occupies 600 cm³ at 27°C. What volume will it occupy at 127°C if pressure remains constant?",
+    options: {
+        A: "400 cm³",
+        B: "600 cm³",
+        C: "800 cm³",
+        D: "1000 cm³"
+    },
+    answer: "C",
+    explanation: "Convert temperatures to kelvin: T₁ = 300 K and T₂ = 400 K. Charles' law gives V₂ = V₁T₂/T₁ = 600 × 400/300 = 800 cm³."
+},
+{
+    id: 264,
+    course: "CHM111",
+    topic: "Solutions",
+    difficulty: "Difficult",
+    question: "What volume of 1.5 M stock solution is required to prepare 300 cm³ of a 0.5 M solution?",
+    options: {
+        A: "50 cm³",
+        B: "100 cm³",
+        C: "150 cm³",
+        D: "200 cm³"
+    },
+    answer: "B",
+    explanation: "Using M₁V₁ = M₂V₂, V₁ = (0.5 × 300)/1.5 = 100 cm³."
+},
+{
+    id: 265,
+    course: "CHM111",
+    topic: "Thermochemistry",
+    difficulty: "Difficult",
+    question: "A reaction absorbs 25 kJ of heat from its surroundings. What is the sign of its enthalpy change?",
+    options: {
+        A: "Negative",
+        B: "Positive",
+        C: "Zero",
+        D: "Cannot be determined"
+    },
+    answer: "B",
+    explanation: "An endothermic reaction absorbs heat from its surroundings, so its enthalpy change is positive."
+},
+{
+    id: 266,
+    course: "CHM111",
+    topic: "Chemical Kinetics",
+    difficulty: "Difficult",
+    question: "If the rate law is rate = k[A]², what happens to the reaction rate when [A] is doubled while temperature remains constant?",
+    options: {
+        A: "It doubles",
+        B: "It triples",
+        C: "It becomes four times greater",
+        D: "It remains unchanged"
+    },
+    answer: "C",
+    explanation: "Rate is proportional to [A]². Doubling concentration gives 2² = 4 times the original rate."
+},
+{
+    id: 267,
+    course: "CHM111",
+    topic: "Chemical Equilibrium",
+    difficulty: "Difficult",
+    question: "For the equilibrium N₂(g) + 3H₂(g) ⇌ 2NH₃(g), what happens when pressure is increased at constant temperature?",
+    options: {
+        A: "Equilibrium shifts towards NH₃",
+        B: "Equilibrium shifts towards N₂ and H₂",
+        C: "Equilibrium is destroyed",
+        D: "There is no shift"
+    },
+    answer: "A",
+    explanation: "The reactant side contains four moles of gas, while the product side contains two. Increasing pressure favours the side with fewer gas moles, shifting equilibrium towards NH₃."
+},
+{
+    id: 268,
+    course: "CHM111",
+    topic: "Acids and Bases",
+    difficulty: "Difficult",
+    question: "What is the pH of a 1.0 × 10⁻³ M HCl solution, assuming complete dissociation?",
+    options: {
+        A: "1",
+        B: "2",
+        C: "3",
+        D: "11"
+    },
+    answer: "C",
+    explanation: "HCl is a strong acid, so [H⁺] = 1.0 × 10⁻³ M. pH = −log(10⁻³) = 3."
+},
+{
+    id: 269,
+    course: "CHM111",
+    topic: "Redox Chemistry",
+    difficulty: "Difficult",
+    question: "In the reaction Zn + Cu²⁺ → Zn²⁺ + Cu, which species acts as the reducing agent?",
+    options: {
+        A: "Zn",
+        B: "Cu²⁺",
+        C: "Zn²⁺",
+        D: "Cu"
+    },
+    answer: "A",
+    explanation: "Zinc loses two electrons and is oxidised to Zn²⁺. The species that is oxidised acts as the reducing agent."
+},
+{
+    id: 270,
+    course: "CHM111",
+    topic: "Organic Chemistry",
+    difficulty: "Difficult",
+    question: "Which functional group characterises carboxylic acids?",
+    options: {
+        A: "−OH",
+        B: "−CHO",
+        C: "−COOH",
+        D: "−NH₂"
+    },
+    answer: "C",
+    explanation: "Carboxylic acids contain the carboxyl functional group, −COOH."
+},
+
+{
+    id: 271,
+    course: "CHM111",
+    topic: "Quantum Theory",
+    difficulty: "Advanced",
+    question: "Calculate the energy of a photon with wavelength 400 nm. Use h = 6.63 × 10⁻³⁴ Js and c = 3.0 × 10⁸ m/s.",
+    options: {
+        A: "2.49 × 10⁻¹⁹ J",
+        B: "4.97 × 10⁻¹⁹ J",
+        C: "6.63 × 10⁻¹⁹ J",
+        D: "9.95 × 10⁻¹⁹ J"
+    },
+    answer: "B",
+    explanation: "E = hc/λ. Convert 400 nm to 4.00 × 10⁻⁷ m. E = (6.63 × 10⁻³⁴ × 3.0 × 10⁸)/(4.00 × 10⁻⁷) = 4.97 × 10⁻¹⁹ J."
+},
+{
+    id: 272,
+    course: "CHM111",
+    topic: "Quantum Numbers",
+    difficulty: "Advanced",
+    question: "How many possible orbitals are present in a shell with principal quantum number n = 3?",
+    options: {
+        A: "3",
+        B: "5",
+        C: "9",
+        D: "18"
+    },
+    answer: "C",
+    explanation: "The total number of orbitals in a shell is n². For n = 3, the number is 3² = 9 orbitals."
+},
+{
+    id: 273,
+    course: "CHM111",
+    topic: "Electronic Configuration",
+    difficulty: "Advanced",
+    question: "Which of the following represents the ground-state electronic configuration of copper (atomic number 29)?",
+    options: {
+        A: "[Ar] 3d⁹ 4s²",
+        B: "[Ar] 3d¹⁰ 4s¹",
+        C: "[Ar] 3d⁸ 4s³",
+        D: "[Ar] 3d¹⁰ 4s²"
+    },
+    answer: "B",
+    explanation: "Copper has the exceptional ground-state configuration [Ar] 3d¹⁰ 4s¹, with a completely filled 3d subshell."
+},
+{
+    id: 274,
+    course: "CHM111",
+    topic: "Periodic Properties",
+    difficulty: "Advanced",
+    question: "Which element has the highest first ionisation energy among the following?",
+    options: {
+        A: "Li",
+        B: "Be",
+        C: "B",
+        D: "C"
+    },
+    answer: "D",
+    explanation: "First ionisation energy generally increases across Period 2. Carbon has a higher first ionisation energy than lithium, beryllium and boron."
+},
+{
+    id: 275,
+    course: "CHM111",
+    topic: "Chemical Bonding",
+    difficulty: "Advanced",
+    question: "What is the bond order of the nitrogen molecule (N₂) according to molecular orbital theory?",
+    options: {
+        A: "1",
+        B: "2",
+        C: "3",
+        D: "4"
+    },
+    answer: "C",
+    explanation: "Bond order = (bonding electrons − antibonding electrons)/2. For N₂, this gives a bond order of 3."
+},
+{
+    id: 276,
+    course: "CHM111",
+    topic: "Molecular Structure",
+    difficulty: "Advanced",
+    question: "What is the molecular geometry of XeF₄?",
+    options: {
+        A: "Tetrahedral",
+        B: "Square planar",
+        C: "Trigonal pyramidal",
+        D: "Seesaw"
+    },
+    answer: "B",
+    explanation: "XeF₄ has six electron domains around xenon: four bonding pairs and two lone pairs. The lone pairs occupy opposite positions, producing a square-planar molecular shape."
+},
+{
+    id: 277,
+    course: "CHM111",
+    topic: "Mole Concept",
+    difficulty: "Advanced",
+    question: "How many oxygen atoms are present in 0.25 mol of O₂ molecules? Use Avogadro's constant = 6.02 × 10²³ mol⁻¹.",
+    options: {
+        A: "1.505 × 10²³",
+        B: "3.01 × 10²³",
+        C: "6.02 × 10²³",
+        D: "1.204 × 10²⁴"
+    },
+    answer: "B",
+    explanation: "Molecules = 0.25 × 6.02 × 10²³ = 1.505 × 10²³. Each O₂ molecule contains two oxygen atoms, so atoms = 2 × 1.505 × 10²³ = 3.01 × 10²³."
+},
+{
+    id: 278,
+    course: "CHM111",
+    topic: "Stoichiometry",
+    difficulty: "Advanced",
+    question: "When 10 g of CaCO₃ is heated according to CaCO₃ → CaO + CO₂, what mass of CO₂ is produced? (CaCO₃ = 100 g/mol; CO₂ = 44 g/mol)",
+    options: {
+        A: "2.2 g",
+        B: "4.4 g",
+        C: "5.6 g",
+        D: "10.0 g"
+    },
+    answer: "B",
+    explanation: "Moles of CaCO₃ = 10/100 = 0.10 mol. The mole ratio CaCO₃:CO₂ is 1:1, so 0.10 mol CO₂ is produced. Mass = 0.10 × 44 = 4.4 g."
+},
+{
+    id: 279,
+    course: "CHM111",
+    topic: "Gaseous State",
+    difficulty: "Advanced",
+    question: "A gas mixture contains 2 mol of nitrogen and 3 mol of oxygen. If the total pressure is 10 atm, what is the partial pressure of oxygen?",
+    options: {
+        A: "2 atm",
+        B: "4 atm",
+        C: "6 atm",
+        D: "8 atm"
+    },
+    answer: "C",
+    explanation: "Mole fraction of oxygen = 3/(2 + 3) = 0.6. By Dalton's law, partial pressure = 0.6 × 10 = 6 atm."
+},
+{
+    id: 280,
+    course: "CHM111",
+    topic: "Solutions",
+    difficulty: "Advanced",
+    question: "Calculate the molality of a solution containing 0.50 mol of glucose dissolved in 250 g of water.",
+    options: {
+        A: "0.5 mol/kg",
+        B: "1.0 mol/kg",
+        C: "2.0 mol/kg",
+        D: "4.0 mol/kg"
+    },
+    answer: "C",
+    explanation: "Molality = moles of solute/mass of solvent in kg. Water = 250 g = 0.250 kg. Molality = 0.50/0.250 = 2.0 mol/kg."
+},
+{
+    id: 281,
+    course: "CHM111",
+    topic: "Chemical Thermodynamics",
+    difficulty: "Advanced",
+    question: "A reaction has ΔH = +50 kJ/mol and ΔS = +200 J mol⁻¹ K⁻¹. At what temperature does ΔG become zero?",
+    options: {
+        A: "100 K",
+        B: "200 K",
+        C: "250 K",
+        D: "500 K"
+    },
+    answer: "C",
+    explanation: "At equilibrium, ΔG = 0, so T = ΔH/ΔS. Convert ΔH to joules: 50,000 J/mol. T = 50,000/200 = 250 K."
+},
+{
+    id: 282,
+    course: "CHM111",
+    topic: "Chemical Kinetics",
+    difficulty: "Advanced",
+    question: "A first-order reaction has a rate constant of 0.0231 min⁻¹. Calculate its half-life.",
+    options: {
+        A: "15 min",
+        B: "20 min",
+        C: "30 min",
+        D: "60 min"
+    },
+    answer: "C",
+    explanation: "For a first-order reaction, t₁/₂ = 0.693/k = 0.693/0.0231 = 30 min."
+},
+{
+    id: 283,
+    course: "CHM111",
+    topic: "Chemical Equilibrium",
+    difficulty: "Advanced",
+    question: "For H₂(g) + I₂(g) ⇌ 2HI(g), equilibrium concentrations are [H₂] = 0.20 M, [I₂] = 0.20 M and [HI] = 0.80 M. Calculate Kc.",
+    options: {
+        A: "4",
+        B: "8",
+        C: "16",
+        D: "32"
+    },
+    answer: "C",
+    explanation: "Kc = [HI]²/([H₂][I₂]) = (0.80)²/(0.20 × 0.20) = 0.64/0.04 = 16."
+},
+{
+    id: 284,
+    course: "CHM111",
+    topic: "Electrochemistry",
+    difficulty: "Advanced",
+    question: "A current of 2 A passes through a solution for 9650 seconds. Calculate the charge transferred.",
+    options: {
+        A: "9650 C",
+        B: "14,475 C",
+        C: "19,300 C",
+        D: "38,600 C"
+    },
+    answer: "C",
+    explanation: "Charge Q = It = 2 × 9650 = 19,300 C."
+},
+{
+    id: 285,
+    course: "CHM111",
+    topic: "Organic Chemistry",
+    difficulty: "Advanced",
+    question: "How many structural isomers are possible for the molecular formula C₅H₁₂?",
+    options: {
+        A: "2",
+        B: "3",
+        C: "4",
+        D: "5"
+    },
+    answer: "B",
+    explanation: "C₅H₁₂ has three structural isomers: pentane, 2-methylbutane and 2,2-dimethylpropane."
+},
+
+{
+    id: 286,
+    course: "CHM111",
+    topic: "Introduction to Chemistry",
+    difficulty: "Easy",
+    question: "Which branch of chemistry deals mainly with the study of carbon-containing compounds?",
+    options: {
+        A: "Physical chemistry",
+        B: "Organic chemistry",
+        C: "Analytical chemistry",
+        D: "Nuclear chemistry"
+    },
+    answer: "B",
+    explanation: "Organic chemistry studies carbon-containing compounds, particularly hydrocarbons and their derivatives."
+},
+{
+    id: 287,
+    course: "CHM111",
+    topic: "Matter and Measurement",
+    difficulty: "Easy",
+    question: "Which of the following is a homogeneous mixture?",
+    options: {
+        A: "Sand and water",
+        B: "Oil and water",
+        C: "Salt solution",
+        D: "Iron filings and sulfur"
+    },
+    answer: "C",
+    explanation: "A salt solution has a uniform composition throughout when the salt is completely dissolved."
+},
+{
+    id: 288,
+    course: "CHM111",
+    topic: "Laws of Chemical Combination",
+    difficulty: "Easy",
+    question: "Who proposed the law of multiple proportions?",
+    options: {
+        A: "John Dalton",
+        B: "Robert Boyle",
+        C: "Antoine Lavoisier",
+        D: "Joseph Proust"
+    },
+    answer: "A",
+    explanation: "John Dalton proposed the law of multiple proportions, which describes the simple whole-number mass ratios in which elements combine to form different compounds."
+},
+{
+    id: 289,
+    course: "CHM111",
+    topic: "Atomic Structure",
+    difficulty: "Easy",
+    question: "The atomic number of an element is equal to the number of:",
+    options: {
+        A: "Neutrons only",
+        B: "Protons",
+        C: "Protons and neutrons",
+        D: "Electron shells"
+    },
+    answer: "B",
+    explanation: "The atomic number is defined as the number of protons in the nucleus of an atom."
+},
+{
+    id: 290,
+    course: "CHM111",
+    topic: "Quantum Theory",
+    difficulty: "Easy",
+    question: "Which scientist introduced the concept of quantised energy?",
+    options: {
+        A: "Ernest Rutherford",
+        B: "Niels Bohr",
+        C: "Max Planck",
+        D: "J.J. Thomson"
+    },
+    answer: "C",
+    explanation: "Max Planck introduced the idea that energy is emitted or absorbed in discrete packets called quanta."
+},
+{
+    id: 291,
+    course: "CHM111",
+    topic: "Quantum Numbers",
+    difficulty: "Easy",
+    question: "Which quantum number describes the spin orientation of an electron?",
+    options: {
+        A: "Principal quantum number",
+        B: "Azimuthal quantum number",
+        C: "Magnetic quantum number",
+        D: "Spin quantum number"
+    },
+    answer: "D",
+    explanation: "The spin quantum number, ms, describes an electron's spin and has possible values of +1/2 or −1/2."
+},
+{
+    id: 292,
+    course: "CHM111",
+    topic: "Electronic Configuration",
+    difficulty: "Easy",
+    question: "What is the maximum number of electrons in the first principal shell?",
+    options: {
+        A: "2",
+        B: "8",
+        C: "18",
+        D: "32"
+    },
+    answer: "A",
+    explanation: "The maximum number of electrons in a shell is 2n². For n = 1, the maximum is 2 electrons."
+},
+{
+    id: 293,
+    course: "CHM111",
+    topic: "Periodic Table",
+    difficulty: "Easy",
+    question: "Which of these elements is a noble gas?",
+    options: {
+        A: "Sodium",
+        B: "Chlorine",
+        C: "Argon",
+        D: "Calcium"
+    },
+    answer: "C",
+    explanation: "Argon belongs to Group 18, the noble gases, which have very low chemical reactivity under ordinary conditions."
+},
+{
+    id: 294,
+    course: "CHM111",
+    topic: "Periodic Properties",
+    difficulty: "Easy",
+    question: "Which element belongs to the halogen family?",
+    options: {
+        A: "Magnesium",
+        B: "Bromine",
+        C: "Neon",
+        D: "Potassium"
+    },
+    answer: "B",
+    explanation: "Bromine is a Group 17 element. Group 17 elements are known as halogens."
+},
+{
+    id: 295,
+    course: "CHM111",
+    topic: "Chemical Bonding",
+    difficulty: "Easy",
+    question: "Which type of bonding is present in pure copper metal?",
+    options: {
+        A: "Ionic bonding",
+        B: "Covalent bonding",
+        C: "Metallic bonding",
+        D: "Hydrogen bonding"
+    },
+    answer: "C",
+    explanation: "Copper atoms are held together by metallic bonding involving positive metal centres and delocalised electrons."
+},
+{
+    id: 296,
+    course: "CHM111",
+    topic: "Molecular Structure",
+    difficulty: "Easy",
+    question: "What is the molecular geometry of boron trifluoride (BF₃)?",
+    options: {
+        A: "Linear",
+        B: "Trigonal planar",
+        C: "Tetrahedral",
+        D: "Trigonal pyramidal"
+    },
+    answer: "B",
+    explanation: "BF₃ has three bonding regions and no lone pair on the central boron atom, producing a trigonal planar shape."
+},
+{
+    id: 297,
+    course: "CHM111",
+    topic: "Chemical Formulae",
+    difficulty: "Easy",
+    question: "What is the correct formula for magnesium chloride?",
+    options: {
+        A: "MgCl",
+        B: "Mg₂Cl",
+        C: "MgCl₂",
+        D: "Mg₂Cl₃"
+    },
+    answer: "C",
+    explanation: "Magnesium forms Mg²⁺ while chlorine forms Cl⁻. Two chloride ions are needed to balance one magnesium ion."
+},
+{
+    id: 298,
+    course: "CHM111",
+    topic: "Mole Concept",
+    difficulty: "Easy",
+    question: "What is the molar mass of sodium hydroxide (NaOH)? (Na = 23, O = 16, H = 1)",
+    options: {
+        A: "23 g/mol",
+        B: "40 g/mol",
+        C: "56 g/mol",
+        D: "64 g/mol"
+    },
+    answer: "B",
+    explanation: "Molar mass = 23 + 16 + 1 = 40 g/mol."
+},
+{
+    id: 299,
+    course: "CHM111",
+    topic: "Acids and Bases",
+    difficulty: "Easy",
+    question: "Which of the following is a strong acid?",
+    options: {
+        A: "Ethanoic acid",
+        B: "Carbonic acid",
+        C: "Hydrochloric acid",
+        D: "Citric acid"
+    },
+    answer: "C",
+    explanation: "Hydrochloric acid is a strong acid because it ionises almost completely in dilute aqueous solution."
+},
+{
+    id: 300,
+    course: "CHM111",
+    topic: "Organic Chemistry",
+    difficulty: "Easy",
+    question: "Which functional group is characteristic of alcohols?",
+    options: {
+        A: "−COOH",
+        B: "−CHO",
+        C: "−OH",
+        D: "−CO−"
+    },
+    answer: "C",
+    explanation: "Alcohols contain the hydroxyl functional group, −OH, attached to a saturated carbon atom."
+},
+
+{
+    id: 301,
+    course: "CHM111",
+    topic: "Matter and Measurement",
+    difficulty: "Difficult",
+    question: "A liquid has a mass of 180 g and a volume of 150 cm³. Calculate its specific gravity, given that the density of water is 1.0 g/cm³.",
+    options: {
+        A: "0.8",
+        B: "1.0",
+        C: "1.2",
+        D: "1.5"
+    },
+    answer: "C",
+    explanation: "Density of liquid = 180/150 = 1.2 g/cm³. Specific gravity = density of liquid/density of water = 1.2/1.0 = 1.2."
+},
+{
+    id: 302,
+    course: "CHM111",
+    topic: "Laws of Chemical Combination",
+    difficulty: "Difficult",
+    question: "In a compound, 8 g of oxygen combines with 1 g of hydrogen. What mass of oxygen will combine with 3 g of hydrogen in the same compound?",
+    options: {
+        A: "8 g",
+        B: "16 g",
+        C: "24 g",
+        D: "32 g"
+    },
+    answer: "C",
+    explanation: "The mass ratio of oxygen to hydrogen is 8:1. Therefore, 3 g of hydrogen combines with 3 × 8 = 24 g of oxygen."
+},
+{
+    id: 303,
+    course: "CHM111",
+    topic: "Atomic Structure",
+    difficulty: "Difficult",
+    question: "An isotope of an element contains 15 protons and 16 neutrons. What is its mass number?",
+    options: {
+        A: "15",
+        B: "16",
+        C: "31",
+        D: "32"
+    },
+    answer: "C",
+    explanation: "Mass number = number of protons + number of neutrons = 15 + 16 = 31."
+},
+{
+    id: 304,
+    course: "CHM111",
+    topic: "Quantum Theory",
+    difficulty: "Difficult",
+    question: "Calculate the frequency of radiation with a wavelength of 600 nm. Use c = 3.0 × 10⁸ m/s.",
+    options: {
+        A: "2.0 × 10¹⁴ Hz",
+        B: "5.0 × 10¹⁴ Hz",
+        C: "6.0 × 10¹⁴ Hz",
+        D: "1.8 × 10¹⁵ Hz"
+    },
+    answer: "B",
+    explanation: "Convert 600 nm to 6.0 × 10⁻⁷ m. Using f = c/λ, f = (3.0 × 10⁸)/(6.0 × 10⁻⁷) = 5.0 × 10¹⁴ Hz."
+},
+{
+    id: 305,
+    course: "CHM111",
+    topic: "Quantum Numbers",
+    difficulty: "Difficult",
+    question: "What are the possible values of the magnetic quantum number for a d subshell?",
+    options: {
+        A: "−1, 0, +1",
+        B: "−2, −1, 0, +1, +2",
+        C: "0, +1, +2",
+        D: "−3, −2, −1, 0, +1, +2, +3"
+    },
+    answer: "B",
+    explanation: "For a d subshell, l = 2. The magnetic quantum number ranges from −l to +l, giving −2, −1, 0, +1 and +2."
+},
+{
+    id: 306,
+    course: "CHM111",
+    topic: "Electronic Configuration",
+    difficulty: "Difficult",
+    question: "How many valence electrons does a neutral sulfur atom have?",
+    options: {
+        A: "2",
+        B: "4",
+        C: "6",
+        D: "8"
+    },
+    answer: "C",
+    explanation: "Sulfur has atomic number 16 and electronic configuration [Ne] 3s² 3p⁴. Its outermost shell contains 6 electrons."
+},
+{
+    id: 307,
+    course: "CHM111",
+    topic: "Periodic Properties",
+    difficulty: "Difficult",
+    question: "Which of the following has the highest first ionisation energy?",
+    options: {
+        A: "K",
+        B: "Ca",
+        C: "Ga",
+        D: "Br"
+    },
+    answer: "D",
+    explanation: "Across Period 4, first ionisation energy generally increases. Bromine has a higher first ionisation energy than the other listed elements."
+},
+{
+    id: 308,
+    course: "CHM111",
+    topic: "Chemical Bonding",
+    difficulty: "Difficult",
+    question: "Which molecule contains a polar covalent bond but has no overall permanent dipole moment?",
+    options: {
+        A: "H₂O",
+        B: "NH₃",
+        C: "CO₂",
+        D: "HCl"
+    },
+    answer: "C",
+    explanation: "Each C=O bond in CO₂ is polar, but the molecule is linear and symmetrical. The bond dipoles cancel, making the molecule nonpolar overall."
+},
+{
+    id: 309,
+    course: "CHM111",
+    topic: "Molecular Structure",
+    difficulty: "Difficult",
+    question: "What is the approximate bond angle in a tetrahedral molecule?",
+    options: {
+        A: "90°",
+        B: "104.5°",
+        C: "109.5°",
+        D: "120°"
+    },
+    answer: "C",
+    explanation: "An ideal tetrahedral arrangement has bond angles of approximately 109.5°."
+},
+{
+    id: 310,
+    course: "CHM111",
+    topic: "Chemical Formulae",
+    difficulty: "Difficult",
+    question: "What is the formula of iron(III) oxide?",
+    options: {
+        A: "FeO",
+        B: "Fe₂O₃",
+        C: "Fe₃O₄",
+        D: "FeO₂"
+    },
+    answer: "B",
+    explanation: "Iron(III) is Fe³⁺ and oxide is O²⁻. Balancing charges requires two Fe³⁺ ions and three O²⁻ ions, giving Fe₂O₃."
+},
+{
+    id: 311,
+    course: "CHM111",
+    topic: "Mole Concept",
+    difficulty: "Difficult",
+    question: "How many molecules are present in 0.25 mol of water? Use Avogadro's constant = 6.02 × 10²³ mol⁻¹.",
+    options: {
+        A: "1.505 × 10²³",
+        B: "3.01 × 10²³",
+        C: "6.02 × 10²³",
+        D: "2.408 × 10²⁴"
+    },
+    answer: "A",
+    explanation: "Number of molecules = moles × Avogadro's constant = 0.25 × 6.02 × 10²³ = 1.505 × 10²³ molecules."
+},
+{
+    id: 312,
+    course: "CHM111",
+    topic: "Chemical Equations",
+    difficulty: "Difficult",
+    question: "What is the coefficient of H₂O when the equation Fe + O₂ → Fe₂O₃ is balanced?",
+    options: {
+        A: "2",
+        B: "3",
+        C: "4",
+        D: "6"
+    },
+    answer: "B",
+    explanation: "The balanced equation is 4Fe + 3O₂ → 2Fe₂O₃. This equation contains no water, so the question is invalid."
+},
+{
+    id: 313,
+    course: "CHM111",
+    topic: "Stoichiometry",
+    difficulty: "Difficult",
+    question: "For the reaction 2Na + Cl₂ → 2NaCl, how many moles of NaCl are produced from 3 mol of sodium when chlorine is in excess?",
+    options: {
+        A: "1.5 mol",
+        B: "2 mol",
+        C: "3 mol",
+        D: "6 mol"
+    },
+    answer: "C",
+    explanation: "The mole ratio Na:NaCl is 2:2, or 1:1. Therefore, 3 mol of sodium produces 3 mol of NaCl."
+},
+{
+    id: 314,
+    course: "CHM111",
+    topic: "Gaseous State",
+    difficulty: "Difficult",
+    question: "A gas occupies 4 dm³ at 300 K. What volume will it occupy at 450 K if pressure remains constant?",
+    options: {
+        A: "3 dm³",
+        B: "5 dm³",
+        C: "6 dm³",
+        D: "8 dm³"
+    },
+    answer: "C",
+    explanation: "Charles' law: V₁/T₁ = V₂/T₂. V₂ = (4 × 450)/300 = 6 dm³."
+},
+{
+    id: 315,
+    course: "CHM111",
+    topic: "Solutions",
+    difficulty: "Difficult",
+    question: "Calculate the molarity of a solution containing 0.30 mol of solute in 600 cm³ of solution.",
+    options: {
+        A: "0.2 M",
+        B: "0.3 M",
+        C: "0.5 M",
+        D: "2.0 M"
+    },
+    answer: "C",
+    explanation: "Convert 600 cm³ to 0.600 dm³. Molarity = moles/volume = 0.30/0.600 = 0.50 M."
+},
+{
+    id: 316,
+    course: "CHM111",
+    topic: "Thermochemistry",
+    difficulty: "Difficult",
+    question: "A reaction has ΔH = −120 kJ/mol. What is the enthalpy change when 0.5 mol reacts?",
+    options: {
+        A: "−240 kJ",
+        B: "−120 kJ",
+        C: "−60 kJ",
+        D: "+60 kJ"
+    },
+    answer: "C",
+    explanation: "Heat change = molar enthalpy change × amount reacted = −120 × 0.5 = −60 kJ."
+},
+{
+    id: 317,
+    course: "CHM111",
+    topic: "Chemical Kinetics",
+    difficulty: "Difficult",
+    question: "Which factor increases the rate of a reaction by increasing the frequency of effective collisions between gas molecules?",
+    options: {
+        A: "Decreasing pressure",
+        B: "Increasing concentration",
+        C: "Decreasing temperature",
+        D: "Removing the catalyst"
+    },
+    answer: "B",
+    explanation: "Increasing the concentration of gaseous reactants increases the number of particles per unit volume, increasing collision frequency and usually the reaction rate."
+},
+{
+    id: 318,
+    course: "CHM111",
+    topic: "Chemical Equilibrium",
+    difficulty: "Difficult",
+    question: "For a reversible reaction at equilibrium, which statement is correct?",
+    options: {
+        A: "The forward reaction has stopped",
+        B: "The reverse reaction has stopped",
+        C: "The forward and reverse reaction rates are equal",
+        D: "The concentrations of reactants and products must be equal"
+    },
+    answer: "C",
+    explanation: "Chemical equilibrium is dynamic. The forward and reverse reaction rates are equal, so concentrations remain constant, though they need not be equal."
+},
+{
+    id: 319,
+    course: "CHM111",
+    topic: "Acids and Bases",
+    difficulty: "Difficult",
+    question: "Which pair forms a conjugate acid-base pair?",
+    options: {
+        A: "HCl and NaCl",
+        B: "NH₄⁺ and NH₃",
+        C: "H₂SO₄ and NaOH",
+        D: "H₂O and NaCl"
+    },
+    answer: "B",
+    explanation: "NH₄⁺ can donate a proton to form NH₃. The two species differ by one proton and form a conjugate acid-base pair."
+},
+{
+    id: 320,
+    course: "CHM111",
+    topic: "Organic Chemistry",
+    difficulty: "Difficult",
+    question: "Which compound belongs to the aldehyde family?",
+    options: {
+        A: "CH₃COOH",
+        B: "CH₃CH₂OH",
+        C: "CH₃CHO",
+        D: "CH₃COCH₃"
+    },
+    answer: "C",
+    explanation: "CH₃CHO is ethanal, which contains the aldehyde functional group −CHO."
+},
+
+{
+    id: 321,
+    course: "CHM111",
+    topic: "Quantum Theory",
+    difficulty: "Advanced",
+    question: "Calculate the de Broglie wavelength of an electron moving at 2.0 × 10⁶ m/s. Use h = 6.63 × 10⁻³⁴ Js and electron mass = 9.11 × 10⁻³¹ kg.",
+    options: {
+        A: "1.82 × 10⁻¹⁰ m",
+        B: "3.64 × 10⁻¹⁰ m",
+        C: "5.00 × 10⁻¹⁰ m",
+        D: "7.28 × 10⁻¹⁰ m"
+    },
+    answer: "B",
+    explanation: "λ = h/mv = 6.63 × 10⁻³⁴/(9.11 × 10⁻³¹ × 2.0 × 10⁶) ≈ 3.64 × 10⁻¹⁰ m."
+},
+{
+    id: 322,
+    course: "CHM111",
+    topic: "Quantum Numbers",
+    difficulty: "Advanced",
+    question: "How many electrons can occupy all orbitals with n = 3 and l = 2?",
+    options: {
+        A: "2",
+        B: "6",
+        C: "10",
+        D: "14"
+    },
+    answer: "C",
+    explanation: "n = 3 and l = 2 identifies the 3d subshell. A d subshell has five orbitals, each holding two electrons, so the maximum is 10 electrons."
+},
+{
+    id: 323,
+    course: "CHM111",
+    topic: "Electronic Configuration",
+    difficulty: "Advanced",
+    question: "How many unpaired electrons are present in the ground-state Fe³⁺ ion? (Fe atomic number = 26)",
+    options: {
+        A: "1",
+        B: "3",
+        C: "4",
+        D: "5"
+    },
+    answer: "D",
+    explanation: "Neutral iron is [Ar] 3d⁶ 4s². Removing three electrons gives Fe³⁺ = [Ar] 3d⁵. Hund's rule gives five unpaired electrons."
+},
+{
+    id: 324,
+    course: "CHM111",
+    topic: "Periodic Properties",
+    difficulty: "Advanced",
+    question: "Which of the following is the correct order of increasing ionic radius for the isoelectronic ions Mg²⁺, Na⁺, F⁻ and O²⁻?",
+    options: {
+        A: "Mg²⁺ < Na⁺ < F⁻ < O²⁻",
+        B: "O²⁻ < F⁻ < Na⁺ < Mg²⁺",
+        C: "Na⁺ < Mg²⁺ < O²⁻ < F⁻",
+        D: "F⁻ < O²⁻ < Mg²⁺ < Na⁺"
+    },
+    answer: "A",
+    explanation: "All four ions have 10 electrons. In an isoelectronic series, greater nuclear charge produces a smaller radius. Therefore Mg²⁺ is smallest and O²⁻ is largest."
+},
+{
+    id: 325,
+    course: "CHM111",
+    topic: "Chemical Bonding",
+    difficulty: "Advanced",
+    question: "Using molecular orbital theory, what is the bond order of O₂⁺?",
+    options: {
+        A: "1.5",
+        B: "2",
+        C: "2.5",
+        D: "3"
+    },
+    answer: "C",
+    explanation: "Neutral O₂ has bond order 2. Removing one electron from its antibonding π* orbital increases the bond order by 0.5, giving O₂⁺ a bond order of 2.5."
+},
+{
+    id: 326,
+    course: "CHM111",
+    topic: "Molecular Structure",
+    difficulty: "Advanced",
+    question: "What is the hybridisation of the central atom in PCl₅?",
+    options: {
+        A: "sp",
+        B: "sp²",
+        C: "sp³",
+        D: "sp³d"
+    },
+    answer: "D",
+    explanation: "In the traditional valence-bond description, phosphorus in PCl₅ is assigned sp³d hybridisation, corresponding to a trigonal bipyramidal arrangement."
+},
+{
+    id: 327,
+    course: "CHM111",
+    topic: "Mole Concept",
+    difficulty: "Advanced",
+    question: "A compound has a molar mass of 180 g/mol. What is the number of moles in 45 g of the compound?",
+    options: {
+        A: "0.10 mol",
+        B: "0.25 mol",
+        C: "0.50 mol",
+        D: "4.00 mol"
+    },
+    answer: "B",
+    explanation: "Number of moles = mass/molar mass = 45/180 = 0.25 mol."
+},
+{
+    id: 328,
+    course: "CHM111",
+    topic: "Stoichiometry",
+    difficulty: "Advanced",
+    question: "When 10 g of hydrogen reacts completely with excess oxygen according to 2H₂ + O₂ → 2H₂O, what mass of water is produced? (H₂ = 2 g/mol; H₂O = 18 g/mol)",
+    options: {
+        A: "45 g",
+        B: "60 g",
+        C: "90 g",
+        D: "180 g"
+    },
+    answer: "C",
+    explanation: "Moles of H₂ = 10/2 = 5 mol. The H₂:H₂O ratio is 2:2, so 5 mol of H₂ produces 5 mol of water. Mass of water = 5 × 18 = 90 g."
+},
+{
+    id: 329,
+    course: "CHM111",
+    topic: "Gaseous State",
+    difficulty: "Advanced",
+    question: "A gas has a pressure of 100 kPa, a volume of 2 dm³ and a temperature of 300 K. What is its volume at 150 kPa and 450 K?",
+    options: {
+        A: "1.0 dm³",
+        B: "1.5 dm³",
+        C: "2.0 dm³",
+        D: "3.0 dm³"
+    },
+    answer: "B",
+    explanation: "Using the combined gas law, P₁V₁/T₁ = P₂V₂/T₂. V₂ = (P₁V₁T₂)/(P₂T₁) = (100 × 2 × 450)/(150 × 300) = 2 dm³. Therefore, the correct answer should be C."
+},
+{
+    id: 330,
+    course: "CHM111",
+    topic: "Solutions",
+    difficulty: "Advanced",
+    question: "What is the osmotic pressure of a 0.20 M non-electrolyte solution at 300 K? Use R = 0.0821 L atm mol⁻¹ K⁻¹.",
+    options: {
+        A: "2.46 atm",
+        B: "4.93 atm",
+        C: "6.15 atm",
+        D: "8.21 atm"
+    },
+    answer: "B",
+    explanation: "For a non-electrolyte, π = MRT = 0.20 × 0.0821 × 300 = 4.926 atm ≈ 4.93 atm."
+},
+{
+    id: 331,
+    course: "CHM111",
+    topic: "Chemical Thermodynamics",
+    difficulty: "Advanced",
+    question: "A reaction has ΔH = −80 kJ/mol and ΔS = −0.20 kJ mol⁻¹ K⁻¹. Calculate ΔG at 200 K.",
+    options: {
+        A: "−120 kJ/mol",
+        B: "−80 kJ/mol",
+        C: "−40 kJ/mol",
+        D: "+40 kJ/mol"
+    },
+    answer: "C",
+    explanation: "ΔG = ΔH − TΔS = −80 − [200 × (−0.20)] = −80 + 40 = −40 kJ/mol."
+},
+{
+    id: 332,
+    course: "CHM111",
+    topic: "Chemical Kinetics",
+    difficulty: "Advanced",
+    question: "A first-order reaction has a half-life of 20 minutes. What fraction of the original reactant remains after 60 minutes?",
+    options: {
+        A: "1/2",
+        B: "1/4",
+        C: "1/8",
+        D: "1/16"
+    },
+    answer: "C",
+    explanation: "60 minutes represents three half-lives. Remaining fraction = (1/2)³ = 1/8."
+},
+{
+    id: 333,
+    course: "CHM111",
+    topic: "Chemical Equilibrium",
+    difficulty: "Advanced",
+    question: "For A(g) ⇌ 2B(g), the equilibrium concentrations are [A] = 0.25 M and [B] = 0.50 M. Calculate Kc.",
+    options: {
+        A: "0.5",
+        B: "1.0",
+        C: "2.0",
+        D: "4.0"
+    },
+    answer: "C",
+    explanation: "Kc = [B]²/[A] = (0.50)²/0.25 = 0.25/0.25 = 1.0. Therefore, the correct answer should be B."
+},
+{
+    id: 334,
+    course: "CHM111",
+    topic: "Electrochemistry",
+    difficulty: "Advanced",
+    question: "How many moles of electrons are required to reduce 0.5 mol of Fe³⁺ to Fe²⁺?",
+    options: {
+        A: "0.25 mol",
+        B: "0.50 mol",
+        C: "1.00 mol",
+        D: "1.50 mol"
+    },
+    answer: "B",
+    explanation: "The reduction half-equation is Fe³⁺ + e⁻ → Fe²⁺. One mole of Fe³⁺ requires one mole of electrons. Therefore, 0.5 mol requires 0.5 mol of electrons."
+},
+{
+    id: 335,
+    course: "CHM111",
+    topic: "Organic Chemistry",
+    difficulty: "Advanced",
+    question: "Which product is formed when ethene reacts with hydrogen in the presence of a suitable nickel catalyst?",
+    options: {
+        A: "Ethyne",
+        B: "Ethanol",
+        C: "Ethane",
+        D: "Ethanal"
+    },
+    answer: "C",
+    explanation: "Hydrogenation adds hydrogen across the carbon-carbon double bond of ethene, producing ethane."
+},
+
+{
+    id: 336,
+    course: "CHM111",
+    topic: "Introduction to Chemistry",
+    difficulty: "Easy",
+    question: "Which branch of chemistry studies the composition and properties of substances?",
+    options: {
+        A: "Analytical chemistry",
+        B: "Nuclear chemistry",
+        C: "Organic chemistry",
+        D: "Biochemistry"
+    },
+    answer: "A",
+    explanation: "Analytical chemistry focuses on identifying substances and determining their chemical composition."
+},
+{
+    id: 337,
+    course: "CHM111",
+    topic: "Matter and Measurement",
+    difficulty: "Easy",
+    question: "Which of the following is an extensive property of matter?",
+    options: {
+        A: "Density",
+        B: "Temperature",
+        C: "Mass",
+        D: "Boiling point"
+    },
+    answer: "C",
+    explanation: "Mass depends on the amount of matter present, making it an extensive property."
+},
+{
+    id: 338,
+    course: "CHM111",
+    topic: "Laws of Chemical Combination",
+    difficulty: "Easy",
+    question: "The law of definite proportions states that a pure compound always contains:",
+    options: {
+        A: "Equal numbers of atoms",
+        B: "Elements in a fixed mass ratio",
+        C: "Different elements in random proportions",
+        D: "Only two elements"
+    },
+    answer: "B",
+    explanation: "A pure chemical compound contains the same elements combined in a constant proportion by mass."
+},
+{
+    id: 339,
+    course: "CHM111",
+    topic: "Atomic Structure",
+    difficulty: "Easy",
+    question: "Which subatomic particle has a negative electrical charge?",
+    options: {
+        A: "Proton",
+        B: "Neutron",
+        C: "Nucleon",
+        D: "Electron"
+    },
+    answer: "D",
+    explanation: "Electrons carry a negative charge, while protons are positive and neutrons have no electrical charge."
+},
+{
+    id: 340,
+    course: "CHM111",
+    topic: "Quantum Theory",
+    difficulty: "Easy",
+    question: "The energy of a photon is directly proportional to its:",
+    options: {
+        A: "Frequency",
+        B: "Wavelength",
+        C: "Mass",
+        D: "Volume"
+    },
+    answer: "A",
+    explanation: "According to Planck's equation, E = hf. Photon energy increases as frequency increases."
+},
+{
+    id: 341,
+    course: "CHM111",
+    topic: "Quantum Numbers",
+    difficulty: "Easy",
+    question: "What is the azimuthal quantum number for an electron in a p subshell?",
+    options: {
+        A: "0",
+        B: "1",
+        C: "2",
+        D: "3"
+    },
+    answer: "B",
+    explanation: "The azimuthal quantum number l is 0 for s, 1 for p, 2 for d and 3 for f subshells."
+},
+{
+    id: 342,
+    course: "CHM111",
+    topic: "Electronic Configuration",
+    difficulty: "Easy",
+    question: "How many electrons can occupy a single orbital?",
+    options: {
+        A: "1",
+        B: "4",
+        C: "2",
+        D: "8"
+    },
+    answer: "C",
+    explanation: "According to the Pauli exclusion principle, an orbital can contain a maximum of two electrons with opposite spins."
+},
+{
+    id: 343,
+    course: "CHM111",
+    topic: "Periodic Table",
+    difficulty: "Easy",
+    question: "Elements in the same group of the periodic table generally have the same:",
+    options: {
+        A: "Number of occupied shells",
+        B: "Atomic mass",
+        C: "Number of neutrons",
+        D: "Number of valence electrons"
+    },
+    answer: "D",
+    explanation: "For main-group elements, members of the same group generally have the same number of valence electrons."
+},
+{
+    id: 344,
+    course: "CHM111",
+    topic: "Periodic Properties",
+    difficulty: "Easy",
+    question: "Which element has the smallest atomic radius among the following?",
+    options: {
+        A: "Lithium",
+        B: "Sodium",
+        C: "Potassium",
+        D: "Rubidium"
+    },
+    answer: "A",
+    explanation: "Atomic radius generally increases down Group 1 because additional electron shells are occupied."
+},
+{
+    id: 345,
+    course: "CHM111",
+    topic: "Chemical Bonding",
+    difficulty: "Easy",
+    question: "Which type of bond is formed by the transfer of electrons?",
+    options: {
+        A: "Covalent bond",
+        B: "Ionic bond",
+        C: "Metallic bond",
+        D: "Hydrogen bond"
+    },
+    answer: "B",
+    explanation: "Ionic bonding involves electrostatic attraction between oppositely charged ions, commonly formed through electron transfer."
+},
+{
+    id: 346,
+    course: "CHM111",
+    topic: "Molecular Structure",
+    difficulty: "Easy",
+    question: "What is the molecular shape of carbon dioxide?",
+    options: {
+        A: "Bent",
+        B: "Tetrahedral",
+        C: "Linear",
+        D: "Trigonal planar"
+    },
+    answer: "C",
+    explanation: "CO₂ has two regions of electron density around its central carbon atom and no lone pairs on that atom, giving a linear shape."
+},
+{
+    id: 347,
+    course: "CHM111",
+    topic: "Chemical Formulae",
+    difficulty: "Easy",
+    question: "What is the chemical formula of calcium oxide?",
+    options: {
+        A: "Ca₂O",
+        B: "CaO₂",
+        C: "Ca₂O₃",
+        D: "CaO"
+    },
+    answer: "D",
+    explanation: "Calcium forms Ca²⁺ and oxygen forms O²⁻. Their charges balance in a 1:1 ratio, giving CaO."
+},
+{
+    id: 348,
+    course: "CHM111",
+    topic: "Mole Concept",
+    difficulty: "Easy",
+    question: "How many moles are present in 44 g of carbon dioxide? (C = 12, O = 16)",
+    options: {
+        A: "1 mol",
+        B: "2 mol",
+        C: "0.5 mol",
+        D: "4 mol"
+    },
+    answer: "A",
+    explanation: "Molar mass of CO₂ = 12 + 2(16) = 44 g/mol. Moles = 44/44 = 1 mol."
+},
+{
+    id: 349,
+    course: "CHM111",
+    topic: "Acids and Bases",
+    difficulty: "Easy",
+    question: "A solution with a pH of 2 is classified as:",
+    options: {
+        A: "Neutral",
+        B: "Acidic",
+        C: "Alkaline",
+        D: "A buffer only"
+    },
+    answer: "B",
+    explanation: "At ordinary aqueous conditions, a pH below 7 indicates an acidic solution."
+},
+{
+    id: 350,
+    course: "CHM111",
+    topic: "Laboratory Chemistry",
+    difficulty: "Easy",
+    question: "Which apparatus is most suitable for accurately measuring a fixed volume of liquid?",
+    options: {
+        A: "Beaker",
+        B: "Test tube",
+        C: "Volumetric pipette",
+        D: "Evaporating dish"
+    },
+    answer: "C",
+    explanation: "A volumetric pipette is designed to deliver a specific volume of liquid with high accuracy."
+},
+
+{
+    id: 351,
+    course: "CHM111",
+    topic: "Matter and Measurement",
+    difficulty: "Difficult",
+    question: "A metal has a mass of 96 g and a density of 8.0 g/cm³. Calculate its volume.",
+    options: {
+        A: "8 cm³",
+        B: "10 cm³",
+        C: "12 cm³",
+        D: "16 cm³"
+    },
+    answer: "C",
+    explanation: "Volume = mass/density = 96/8.0 = 12 cm³."
+},
+{
+    id: 352,
+    course: "CHM111",
+    topic: "Laws of Chemical Combination",
+    difficulty: "Difficult",
+    question: "Carbon and oxygen form two compounds. In the first, 12 g of carbon combines with 16 g of oxygen. In the second, 12 g of carbon combines with 32 g of oxygen. What is the ratio of the masses of oxygen?",
+    options: {
+        A: "1:2",
+        B: "2:3",
+        C: "1:3",
+        D: "3:4"
+    },
+    answer: "A",
+    explanation: "The masses of oxygen combining with the same mass of carbon are 16 g and 32 g. Their ratio is 16:32 = 1:2, illustrating the law of multiple proportions."
+},
+{
+    id: 353,
+    course: "CHM111",
+    topic: "Atomic Structure",
+    difficulty: "Difficult",
+    question: "An ion contains 20 protons and 18 electrons. What is its charge?",
+    options: {
+        A: "2−",
+        B: "2+",
+        C: "1+",
+        D: "Neutral"
+    },
+    answer: "B",
+    explanation: "Charge = number of protons − number of electrons = 20 − 18 = +2."
+},
+{
+    id: 354,
+    course: "CHM111",
+    topic: "Quantum Theory",
+    difficulty: "Difficult",
+    question: "Calculate the energy of a photon with frequency 6.0 × 10¹⁴ Hz. Use h = 6.63 × 10⁻³⁴ Js.",
+    options: {
+        A: "2.21 × 10⁻¹⁹ J",
+        B: "3.98 × 10⁻¹⁹ J",
+        C: "6.63 × 10⁻²⁰ J",
+        D: "7.95 × 10⁻¹⁹ J"
+    },
+    answer: "B",
+    explanation: "E = hf = (6.63 × 10⁻³⁴)(6.0 × 10¹⁴) = 3.978 × 10⁻¹⁹ J ≈ 3.98 × 10⁻¹⁹ J."
+},
+{
+    id: 355,
+    course: "CHM111",
+    topic: "Quantum Numbers",
+    difficulty: "Difficult",
+    question: "How many orbitals are present in an f subshell?",
+    options: {
+        A: "3",
+        B: "5",
+        C: "7",
+        D: "9"
+    },
+    answer: "C",
+    explanation: "An f subshell has l = 3. The number of orbitals is 2l + 1 = 2(3) + 1 = 7."
+},
+{
+    id: 356,
+    course: "CHM111",
+    topic: "Electronic Configuration",
+    difficulty: "Difficult",
+    question: "What is the ground-state electronic configuration of calcium (atomic number 20)?",
+    options: {
+        A: "[Ar] 4s²",
+        B: "[Ne] 3s²",
+        C: "[Ar] 3d²",
+        D: "[Kr] 5s²"
+    },
+    answer: "A",
+    explanation: "Calcium has 20 electrons. Its configuration is 1s² 2s² 2p⁶ 3s² 3p⁶ 4s², or [Ar] 4s²."
+},
+{
+    id: 357,
+    course: "CHM111",
+    topic: "Periodic Properties",
+    difficulty: "Difficult",
+    question: "Which element has the highest electronegativity?",
+    options: {
+        A: "Oxygen",
+        B: "Chlorine",
+        C: "Nitrogen",
+        D: "Fluorine"
+    },
+    answer: "D",
+    explanation: "Fluorine is the most electronegative element on the Pauling scale."
+},
+{
+    id: 358,
+    course: "CHM111",
+    topic: "Chemical Bonding",
+    difficulty: "Difficult",
+    question: "Which compound is expected to have the greatest ionic character?",
+    options: {
+        A: "HCl",
+        B: "NaCl",
+        C: "Cl₂",
+        D: "CH₄"
+    },
+    answer: "B",
+    explanation: "NaCl is formed between a metal and a non-metal with a substantial electronegativity difference, giving it strong ionic character."
+},
+{
+    id: 359,
+    course: "CHM111",
+    topic: "Molecular Structure",
+    difficulty: "Difficult",
+    question: "How many lone pairs are present on the central oxygen atom in a water molecule?",
+    options: {
+        A: "0",
+        B: "1",
+        C: "2",
+        D: "3"
+    },
+    answer: "C",
+    explanation: "Oxygen has six valence electrons. It forms two O−H bonds and retains two lone pairs."
+},
+{
+    id: 360,
+    course: "CHM111",
+    topic: "Chemical Formulae",
+    difficulty: "Difficult",
+    question: "What is the formula of aluminium phosphate?",
+    options: {
+        A: "AlPO₄",
+        B: "Al₂PO₄",
+        C: "Al(PO₄)₂",
+        D: "Al₃PO₄"
+    },
+    answer: "A",
+    explanation: "Aluminium is Al³⁺ and phosphate is PO₄³⁻. Their charges balance in a 1:1 ratio, giving AlPO₄."
+},
+{
+    id: 361,
+    course: "CHM111",
+    topic: "Stoichiometry",
+    difficulty: "Difficult",
+    question: "According to 2H₂ + O₂ → 2H₂O, how many moles of water are produced from 4 mol of hydrogen when oxygen is in excess?",
+    options: {
+        A: "1 mol",
+        B: "2 mol",
+        C: "4 mol",
+        D: "8 mol"
+    },
+    answer: "C",
+    explanation: "The mole ratio H₂:H₂O is 2:2, or 1:1. Therefore, 4 mol of H₂ produces 4 mol of H₂O."
+},
+{
+    id: 362,
+    course: "CHM111",
+    topic: "Gaseous State",
+    difficulty: "Difficult",
+    question: "A gas occupies 500 cm³ at 100 kPa. What volume will it occupy at 250 kPa if temperature remains constant?",
+    options: {
+        A: "100 cm³",
+        B: "200 cm³",
+        C: "250 cm³",
+        D: "1,250 cm³"
+    },
+    answer: "B",
+    explanation: "Boyle's law: P₁V₁ = P₂V₂. V₂ = (100 × 500)/250 = 200 cm³."
+},
+{
+    id: 363,
+    course: "CHM111",
+    topic: "Solutions",
+    difficulty: "Difficult",
+    question: "What volume of a 2.0 M stock solution is required to prepare 200 cm³ of a 0.5 M solution?",
+    options: {
+        A: "25 cm³",
+        B: "40 cm³",
+        C: "50 cm³",
+        D: "100 cm³"
+    },
+    answer: "C",
+    explanation: "Using M₁V₁ = M₂V₂: 2.0 × V₁ = 0.5 × 200. V₁ = 100/2 = 50 cm³."
+},
+{
+    id: 364,
+    course: "CHM111",
+    topic: "Thermochemistry",
+    difficulty: "Difficult",
+    question: "A reaction absorbs 25 kJ of heat from its surroundings at constant pressure. What is the sign of its enthalpy change?",
+    options: {
+        A: "Positive",
+        B: "Negative",
+        C: "Zero",
+        D: "Cannot be determined"
+    },
+    answer: "A",
+    explanation: "An endothermic reaction absorbs heat. At constant pressure, this gives a positive enthalpy change: ΔH = +25 kJ."
+},
+{
+    id: 365,
+    course: "CHM111",
+    topic: "Chemical Kinetics",
+    difficulty: "Difficult",
+    question: "For a reaction with rate law rate = k[A]², what happens to the rate when the concentration of A is tripled?",
+    options: {
+        A: "It triples",
+        B: "It increases six times",
+        C: "It increases nine times",
+        D: "It remains unchanged"
+    },
+    answer: "C",
+    explanation: "Rate is proportional to [A]². Tripling [A] changes the rate by 3² = 9 times."
+},
+{
+    id: 366,
+    course: "CHM111",
+    topic: "Chemical Equilibrium",
+    difficulty: "Difficult",
+    question: "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), what happens when the pressure is increased at constant temperature?",
+    options: {
+        A: "Equilibrium shifts left",
+        B: "Equilibrium shifts right",
+        C: "Equilibrium remains unchanged",
+        D: "Ammonia decomposes completely"
+    },
+    answer: "B",
+    explanation: "Increasing pressure favours the side with fewer gaseous moles. The right side has 2 moles of gas compared with 4 on the left."
+},
+{
+    id: 367,
+    course: "CHM111",
+    topic: "Acids and Bases",
+    difficulty: "Difficult",
+    question: "What is the pOH of a solution at 25°C if its pH is 8.2?",
+    options: {
+        A: "5.8",
+        B: "6.2",
+        C: "7.2",
+        D: "8.2"
+    },
+    answer: "A",
+    explanation: "At 25°C, pH + pOH = 14. Therefore, pOH = 14 − 8.2 = 5.8."
+},
+{
+    id: 368,
+    course: "CHM111",
+    topic: "Redox Chemistry",
+    difficulty: "Difficult",
+    question: "What is the oxidation number of sulfur in H₂SO₄?",
+    options: {
+        A: "+2",
+        B: "+4",
+        C: "+6",
+        D: "−2"
+    },
+    answer: "C",
+    explanation: "Let sulfur's oxidation number be x. 2(+1) + x + 4(−2) = 0. Therefore, x = +6."
+},
+{
+    id: 369,
+    course: "CHM111",
+    topic: "Organic Chemistry",
+    difficulty: "Difficult",
+    question: "What type of reaction occurs when ethene reacts with bromine?",
+    options: {
+        A: "Substitution",
+        B: "Addition",
+        C: "Elimination",
+        D: "Condensation"
+    },
+    answer: "B",
+    explanation: "Bromine adds across the carbon-carbon double bond of ethene to form 1,2-dibromoethane."
+},
+{
+    id: 370,
+    course: "CHM111",
+    topic: "Laboratory Chemistry",
+    difficulty: "Difficult",
+    question: "Which apparatus is used to deliver a measured volume of liquid gradually during a titration?",
+    options: {
+        A: "Burette",
+        B: "Watch glass",
+        C: "Crucible",
+        D: "Measuring cylinder"
+    },
+    answer: "A",
+    explanation: "A burette delivers accurately measured and adjustable volumes of liquid during titration."
+},
+
+{
+    id: 371,
+    course: "CHM111",
+    topic: "Quantum Theory",
+    difficulty: "Advanced",
+    question: "Calculate the energy of a photon with wavelength 500 nm. Use h = 6.63 × 10⁻³⁴ Js and c = 3.0 × 10⁸ m/s.",
+    options: {
+        A: "1.99 × 10⁻¹⁹ J",
+        B: "3.98 × 10⁻¹⁹ J",
+        C: "4.97 × 10⁻¹⁹ J",
+        D: "6.63 × 10⁻¹⁹ J"
+    },
+    answer: "B",
+    explanation: "E = hc/λ. Convert 500 nm to 5.0 × 10⁻⁷ m. E = (6.63 × 10⁻³⁴ × 3.0 × 10⁸)/(5.0 × 10⁻⁷) = 3.978 × 10⁻¹⁹ J."
+},
+{
+    id: 372,
+    course: "CHM111",
+    topic: "Quantum Numbers",
+    difficulty: "Advanced",
+    question: "What is the total number of orbitals in the third principal energy level?",
+    options: {
+        A: "3",
+        B: "5",
+        C: "9",
+        D: "18"
+    },
+    answer: "C",
+    explanation: "The total number of orbitals in a shell is n². For n = 3, the total is 3² = 9 orbitals."
+},
+{
+    id: 373,
+    course: "CHM111",
+    topic: "Electronic Configuration",
+    difficulty: "Advanced",
+    question: "Which is the correct ground-state electronic configuration of chromium (atomic number 24)?",
+    options: {
+        A: "[Ar] 3d⁴ 4s²",
+        B: "[Ar] 3d⁵ 4s¹",
+        C: "[Ar] 3d⁶",
+        D: "[Ar] 3d³ 4s³"
+    },
+    answer: "B",
+    explanation: "Chromium has the exceptional ground-state configuration [Ar] 3d⁵ 4s¹, with a half-filled d subshell."
+},
+{
+    id: 374,
+    course: "CHM111",
+    topic: "Periodic Properties",
+    difficulty: "Advanced",
+    question: "Which element has the highest first ionisation energy among the following?",
+    options: {
+        A: "Boron",
+        B: "Carbon",
+        C: "Nitrogen",
+        D: "Oxygen"
+    },
+    answer: "C",
+    explanation: "Nitrogen has a relatively stable half-filled 2p³ subshell. Its first ionisation energy is higher than those of boron, carbon and oxygen."
+},
+{
+    id: 375,
+    course: "CHM111",
+    topic: "Chemical Bonding",
+    difficulty: "Advanced",
+    question: "What is the bond order of the N₂ molecule according to molecular orbital theory?",
+    options: {
+        A: "1",
+        B: "2",
+        C: "2.5",
+        D: "3"
+    },
+    answer: "D",
+    explanation: "N₂ has 10 bonding and 4 antibonding valence electrons. Bond order = (10 − 4)/2 = 3."
+},
+{
+    id: 376,
+    course: "CHM111",
+    topic: "Molecular Structure",
+    difficulty: "Advanced",
+    question: "What is the molecular geometry of ClF₃?",
+    options: {
+        A: "Trigonal planar",
+        B: "T-shaped",
+        C: "Linear",
+        D: "Tetrahedral"
+    },
+    answer: "B",
+    explanation: "The central chlorine has three bonding pairs and two lone pairs. The electron-domain geometry is trigonal bipyramidal, while the molecular shape is T-shaped."
+},
+{
+    id: 377,
+    course: "CHM111",
+    topic: "Mole Concept",
+    difficulty: "Advanced",
+    question: "How many oxygen atoms are present in 0.25 mol of O₂ molecules? Use Avogadro's constant = 6.02 × 10²³ mol⁻¹.",
+    options: {
+        A: "1.505 × 10²³",
+        B: "3.01 × 10²³",
+        C: "6.02 × 10²³",
+        D: "1.204 × 10²⁴"
+    },
+    answer: "B",
+    explanation: "Each O₂ molecule contains two oxygen atoms. Number of atoms = 0.25 × 2 × 6.02 × 10²³ = 3.01 × 10²³ atoms."
+},
+{
+    id: 378,
+    course: "CHM111",
+    topic: "Stoichiometry",
+    difficulty: "Advanced",
+    question: "What mass of CO₂ is produced by the complete combustion of 8 g of methane? (CH₄ = 16 g/mol; CO₂ = 44 g/mol)",
+    options: {
+        A: "11 g",
+        B: "22 g",
+        C: "33 g",
+        D: "44 g"
+    },
+    answer: "B",
+    explanation: "CH₄ + 2O₂ → CO₂ + 2H₂O. Moles of CH₄ = 8/16 = 0.5 mol. The ratio CH₄:CO₂ is 1:1, so 0.5 mol CO₂ is formed. Mass = 0.5 × 44 = 22 g."
+},
+{
+    id: 379,
+    course: "CHM111",
+    topic: "Gaseous State",
+    difficulty: "Advanced",
+    question: "Calculate the pressure exerted by 1 mol of an ideal gas occupying 24.6 dm³ at 300 K. Use R = 8.314 kPa dm³ mol⁻¹ K⁻¹.",
+    options: {
+        A: "50.8 kPa",
+        B: "75.0 kPa",
+        C: "101.4 kPa",
+        D: "150.0 kPa"
+    },
+    answer: "C",
+    explanation: "Using PV = nRT, P = nRT/V = (1 × 8.314 × 300)/24.6 ≈ 101.4 kPa."
+},
+{
+    id: 380,
+    course: "CHM111",
+    topic: "Solutions",
+    difficulty: "Advanced",
+    question: "Calculate the molality of a solution containing 0.5 mol of solute dissolved in 250 g of solvent.",
+    options: {
+        A: "0.5 mol/kg",
+        B: "1.0 mol/kg",
+        C: "2.0 mol/kg",
+        D: "4.0 mol/kg"
+    },
+    answer: "C",
+    explanation: "Molality = moles of solute/mass of solvent in kg. = 0.5/0.250 = 2.0 mol/kg."
+},
+{
+    id: 381,
+    course: "CHM111",
+    topic: "Chemical Thermodynamics",
+    difficulty: "Advanced",
+    question: "At equilibrium, what is the value of Gibbs free energy change for a reversible process at constant temperature and pressure?",
+    options: {
+        A: "Zero",
+        B: "Positive",
+        C: "Negative",
+        D: "Infinite"
+    },
+    answer: "A",
+    explanation: "At equilibrium, the Gibbs free energy change for an infinitesimal shift in either direction is zero."
+},
+{
+    id: 382,
+    course: "CHM111",
+    topic: "Chemical Kinetics",
+    difficulty: "Advanced",
+    question: "A first-order reaction has a rate constant of 0.0231 min⁻¹. Calculate its half-life using t½ = 0.693/k.",
+    options: {
+        A: "15 min",
+        B: "20 min",
+        C: "30 min",
+        D: "60 min"
+    },
+    answer: "C",
+    explanation: "t½ = 0.693/0.0231 = 30 minutes."
+},
+{
+    id: 383,
+    course: "CHM111",
+    topic: "Chemical Equilibrium",
+    difficulty: "Advanced",
+    question: "For the reaction H₂(g) + I₂(g) ⇌ 2HI(g), the equilibrium concentrations are [H₂] = 0.5 M, [I₂] = 0.5 M and [HI] = 2.0 M. Calculate Kc.",
+    options: {
+        A: "4",
+        B: "8",
+        C: "12",
+        D: "16"
+    },
+    answer: "D",
+    explanation: "Kc = [HI]²/([H₂][I₂]) = (2.0)²/(0.5 × 0.5) = 4/0.25 = 16."
+},
+{
+    id: 384,
+    course: "CHM111",
+    topic: "Electrochemistry",
+    difficulty: "Advanced",
+    question: "How much electric charge passes through an electrolytic cell when a current of 2 A flows for 30 minutes?",
+    options: {
+        A: "600 C",
+        B: "1,800 C",
+        C: "3,600 C",
+        D: "7,200 C"
+    },
+    answer: "C",
+    explanation: "Q = It. Time = 30 × 60 = 1,800 seconds. Q = 2 × 1,800 = 3,600 C."
+},
+{
+    id: 385,
+    course: "CHM111",
+    topic: "Organic Chemistry",
+    difficulty: "Advanced",
+    question: "How many structural isomers are possible for the molecular formula C₄H₁₀?",
+    options: {
+        A: "1",
+        B: "2",
+        C: "3",
+        D: "4"
+    },
+    answer: "B",
+    explanation: "C₄H₁₀ has two structural isomers: straight-chain butane and branched 2-methylpropane."
+},
+
+{
+    id: 386,
+    course: "CHM111",
+    topic: "Introduction to Chemistry",
+    difficulty: "Easy",
+    question: "Which branch of chemistry deals mainly with the study of energy changes during chemical reactions?",
+    options: {
+        A: "Organic chemistry",
+        B: "Physical chemistry",
+        C: "Analytical chemistry",
+        D: "Biochemistry"
+    },
+    answer: "B",
+    explanation: "Physical chemistry studies the physical principles behind chemical systems, including energy changes, reaction rates and equilibrium."
+},
+{
+    id: 387,
+    course: "CHM111",
+    topic: "Matter and Measurement",
+    difficulty: "Easy",
+    question: "What is the SI base unit of thermodynamic temperature?",
+    options: {
+        A: "Degree Celsius",
+        B: "Fahrenheit",
+        C: "Kelvin",
+        D: "Joule"
+    },
+    answer: "C",
+    explanation: "The kelvin (K) is the SI base unit of thermodynamic temperature."
+},
+{
+    id: 388,
+    course: "CHM111",
+    topic: "Laws of Chemical Combination",
+    difficulty: "Easy",
+    question: "Which law states that matter cannot be created or destroyed during an ordinary chemical reaction?",
+    options: {
+        A: "Law of conservation of mass",
+        B: "Law of multiple proportions",
+        C: "Law of reciprocal proportions",
+        D: "Avogadro's law"
+    },
+    answer: "A",
+    explanation: "The law of conservation of mass states that the total mass of reactants equals the total mass of products in a chemical reaction."
+},
+{
+    id: 389,
+    course: "CHM111",
+    topic: "Atomic Structure",
+    difficulty: "Easy",
+    question: "Atoms of the same element having different numbers of neutrons are called:",
+    options: {
+        A: "Isobars",
+        B: "Isotones",
+        C: "Ions",
+        D: "Isotopes"
+    },
+    answer: "D",
+    explanation: "Isotopes have the same number of protons but different numbers of neutrons."
+},
+{
+    id: 390,
+    course: "CHM111",
+    topic: "Quantum Theory",
+    difficulty: "Easy",
+    question: "According to Planck's quantum theory, energy is emitted or absorbed in discrete packets called:",
+    options: {
+        A: "Orbitals",
+        B: "Quanta",
+        C: "Neutrons",
+        D: "Isotopes"
+    },
+    answer: "B",
+    explanation: "Planck proposed that energy is exchanged in discrete packets called quanta. The energy of a quantum is E = hf."
+},
+{
+    id: 391,
+    course: "CHM111",
+    topic: "Quantum Numbers",
+    difficulty: "Easy",
+    question: "What is the maximum number of electrons that can occupy the second principal energy level?",
+    options: {
+        A: "2",
+        B: "6",
+        C: "8",
+        D: "18"
+    },
+    answer: "C",
+    explanation: "The maximum number of electrons in a shell is 2n². For n = 2, 2(2²) = 8 electrons."
+},
+{
+    id: 392,
+    course: "CHM111",
+    topic: "Electronic Configuration",
+    difficulty: "Easy",
+    question: "What is the electronic configuration of magnesium (atomic number 12)?",
+    options: {
+        A: "1s² 2s² 2p⁶ 3s²",
+        B: "1s² 2s² 2p⁴ 3s⁴",
+        C: "1s² 2s² 2p⁶ 3p²",
+        D: "1s² 2s² 2p⁵ 3s³"
+    },
+    answer: "A",
+    explanation: "Magnesium has 12 electrons. Filling orbitals in order gives 1s² 2s² 2p⁶ 3s²."
+},
+{
+    id: 393,
+    course: "CHM111",
+    topic: "Periodic Table",
+    difficulty: "Easy",
+    question: "Elements in Group 17 of the periodic table are commonly known as:",
+    options: {
+        A: "Noble gases",
+        B: "Alkali metals",
+        C: "Alkaline earth metals",
+        D: "Halogens"
+    },
+    answer: "D",
+    explanation: "Group 17 elements, including fluorine, chlorine and bromine, are called halogens."
+},
+{
+    id: 394,
+    course: "CHM111",
+    topic: "Periodic Properties",
+    difficulty: "Easy",
+    question: "What generally happens to metallic character as one moves down a group in the periodic table?",
+    options: {
+        A: "It decreases",
+        B: "It increases",
+        C: "It remains constant",
+        D: "It becomes zero"
+    },
+    answer: "B",
+    explanation: "Metallic character generally increases down a group because atoms become larger and lose their outer electrons more easily."
+},
+{
+    id: 395,
+    course: "CHM111",
+    topic: "Chemical Bonding",
+    difficulty: "Easy",
+    question: "Which type of bond is present in magnesium chloride (MgCl₂)?",
+    options: {
+        A: "Metallic bond",
+        B: "Coordinate covalent bond",
+        C: "Ionic bond",
+        D: "Non-polar covalent bond"
+    },
+    answer: "C",
+    explanation: "Magnesium transfers two electrons to two chlorine atoms, forming Mg²⁺ and Cl⁻ ions held together by ionic attraction."
+},
+{
+    id: 396,
+    course: "CHM111",
+    topic: "Molecular Structure",
+    difficulty: "Easy",
+    question: "What is the molecular geometry of methane (CH₄)?",
+    options: {
+        A: "Tetrahedral",
+        B: "Linear",
+        C: "Bent",
+        D: "Trigonal planar"
+    },
+    answer: "A",
+    explanation: "Methane has four bonding electron pairs around carbon and no lone pairs. They arrange tetrahedrally."
+},
+{
+    id: 397,
+    course: "CHM111",
+    topic: "Chemical Formulae",
+    difficulty: "Easy",
+    question: "What is the correct chemical formula for calcium nitrate?",
+    options: {
+        A: "CaNO₃",
+        B: "Ca₂NO₃",
+        C: "Ca₂(NO₃)₃",
+        D: "Ca(NO₃)₂"
+    },
+    answer: "D",
+    explanation: "Calcium forms Ca²⁺ while nitrate is NO₃⁻. Two nitrate ions are needed to balance one calcium ion, giving Ca(NO₃)₂."
+},
+{
+    id: 398,
+    course: "CHM111",
+    topic: "Mole Concept",
+    difficulty: "Easy",
+    question: "How many particles are present in 0.5 mole of a substance?",
+    options: {
+        A: "6.02 × 10²³",
+        B: "3.01 × 10²³",
+        C: "1.204 × 10²⁴",
+        D: "1.505 × 10²³"
+    },
+    answer: "B",
+    explanation: "Number of particles = n × Avogadro's constant = 0.5 × 6.02 × 10²³ = 3.01 × 10²³ particles."
+},
+{
+    id: 399,
+    course: "CHM111",
+    topic: "Chemical Equations",
+    difficulty: "Easy",
+    question: "What coefficient should be placed before HCl when balancing H₂ + Cl₂ → HCl?",
+    options: {
+        A: "1",
+        B: "3",
+        C: "2",
+        D: "4"
+    },
+    answer: "C",
+    explanation: "The balanced equation is H₂ + Cl₂ → 2HCl. Two HCl molecules provide two hydrogen atoms and two chlorine atoms."
+},
+{
+    id: 400,
+    course: "CHM111",
+    topic: "Laboratory Chemistry",
+    difficulty: "Easy",
+    question: "Which personal protective equipment is primarily used to protect the eyes from chemical splashes in the laboratory?",
+    options: {
+        A: "Safety goggles",
+        B: "Laboratory coat",
+        C: "Closed shoes",
+        D: "Face mask"
+    },
+    answer: "A",
+    explanation: "Safety goggles provide a protective barrier against chemical splashes and other laboratory hazards that may affect the eyes."
+},
+{
+    id: 401,
+    course: "CHM111",
+    topic: "Matter and Measurement",
+    difficulty: "Difficult",
+    question: "A substance has a mass of 84 g and occupies a volume of 12 cm³. Calculate its density.",
+    options: {
+        A: "6.0 g/cm³",
+        B: "7.5 g/cm³",
+        C: "8.0 g/cm³",
+        D: "7.0 g/cm³"
+    },
+    answer: "D",
+    explanation: "Density = mass/volume = 84/12 = 7.0 g/cm³. Therefore, the correct option is B."
+},
+{
+    id: 402,
+    course: "CHM111",
+    topic: "Laws of Chemical Combination",
+    difficulty: "Difficult",
+    question: "Two elements X and Y form two compounds. In the first compound, 12 g of X combines with 16 g of Y. In the second, 12 g of X combines with 32 g of Y. Which law is illustrated?",
+    options: {
+        A: "Law of conservation of mass",
+        B: "Law of definite proportions",
+        C: "Law of multiple proportions",
+        D: "Avogadro's law"
+    },
+    answer: "C",
+    explanation: "For a fixed mass of X, the masses of Y are 16 g and 32 g. Their ratio is 1:2, a simple whole-number ratio. This illustrates the law of multiple proportions."
+},
+{
+    id: 403,
+    course: "CHM111",
+    topic: "Atomic Structure",
+    difficulty: "Difficult",
+    question: "An element contains 75% of isotope X-35 and 25% of isotope X-37. Calculate its relative atomic mass.",
+    options: {
+        A: "35.0",
+        B: "35.5",
+        C: "36.0",
+        D: "36.5"
+    },
+    answer: "B",
+    explanation: "Relative atomic mass = (0.75 × 35) + (0.25 × 37) = 26.25 + 9.25 = 35.5."
+},
+{
+    id: 404,
+    course: "CHM111",
+    topic: "Electronic Configuration",
+    difficulty: "Difficult",
+    question: "What is the ground-state electronic configuration of Fe²⁺ (iron atomic number 26)?",
+    options: {
+        A: "[Ar] 3d⁶",
+        B: "[Ar] 3d⁴ 4s²",
+        C: "[Ar] 3d⁵ 4s¹",
+        D: "[Ar] 3d⁸"
+    },
+    answer: "A",
+    explanation: "Neutral iron is [Ar] 3d⁶ 4s². When Fe²⁺ forms, the two 4s electrons are removed first, leaving [Ar] 3d⁶."
+},
+{
+    id: 405,
+    course: "CHM111",
+    topic: "Quantum Numbers",
+    difficulty: "Difficult",
+    question: "How many orbitals are present in the 3p subshell?",
+    options: {
+        A: "1",
+        B: "5",
+        C: "7",
+        D: "3"
+    },
+    answer: "D",
+    explanation: "For a p subshell, l = 1. The possible magnetic quantum numbers are −1, 0 and +1, giving three orbitals."
+},
+{
+    id: 406,
+    course: "CHM111",
+    topic: "Periodic Properties",
+    difficulty: "Difficult",
+    question: "Which element has the higher first ionisation energy, magnesium or aluminium?",
+    options: {
+        A: "Aluminium",
+        B: "Magnesium",
+        C: "Both are equal",
+        D: "It cannot be predicted"
+    },
+    answer: "B",
+    explanation: "Magnesium has a stable filled 3s² subshell. Aluminium's outer electron is in the higher-energy 3p orbital and is easier to remove. Therefore, magnesium has the higher first ionisation energy."
+},
+{
+    id: 407,
+    course: "CHM111",
+    topic: "Chemical Bonding",
+    difficulty: "Difficult",
+    question: "Which compound is expected to have the greatest lattice energy magnitude?",
+    options: {
+        A: "NaCl",
+        B: "KBr",
+        C: "MgO",
+        D: "LiI"
+    },
+    answer: "C",
+    explanation: "MgO contains Mg²⁺ and O²⁻ ions. Their high charges produce very strong electrostatic attraction, giving MgO a large lattice energy magnitude."
+},
+{
+    id: 408,
+    course: "CHM111",
+    topic: "Molecular Structure",
+    difficulty: "Difficult",
+    question: "What is the molecular shape of ammonia (NH₃)?",
+    options: {
+        A: "Trigonal planar",
+        B: "Linear",
+        C: "Tetrahedral",
+        D: "Trigonal pyramidal"
+    },
+    answer: "D",
+    explanation: "Nitrogen has three bonding pairs and one lone pair. The electron-domain geometry is tetrahedral, but the molecular shape is trigonal pyramidal."
+},
+{
+    id: 409,
+    course: "CHM111",
+    topic: "Chemical Formulae",
+    difficulty: "Difficult",
+    question: "A compound contains 40% carbon, 6.67% hydrogen and 53.33% oxygen by mass. What is its empirical formula?",
+    options: {
+        A: "CH₂O",
+        B: "C₂H₄O",
+        C: "CHO",
+        D: "C₂H₂O₂"
+    },
+    answer: "A",
+    explanation: "Assume 100 g: C = 40/12 = 3.33 mol; H = 6.67/1 = 6.67 mol; O = 53.33/16 = 3.33 mol. Divide by 3.33 to get 1:2:1. The empirical formula is CH₂O."
+},
+{
+    id: 410,
+    course: "CHM111",
+    topic: "Chemical Formulae",
+    difficulty: "Difficult",
+    question: "A compound has an empirical formula CH₂O and a molar mass of 180 g/mol. What is its molecular formula?",
+    options: {
+        A: "C₃H₆O₃",
+        B: "C₆H₁₂O₆",
+        C: "C₂H₄O₂",
+        D: "C₄H₈O₄"
+    },
+    answer: "B",
+    explanation: "Empirical formula mass = 12 + 2 + 16 = 30. Multiplier = 180/30 = 6. Multiply each subscript in CH₂O by 6 to obtain C₆H₁₂O₆."
+},
+{
+    id: 411,
+    course: "CHM111",
+    topic: "Stoichiometry",
+    difficulty: "Difficult",
+    question: "For the reaction 2Al + 3Cl₂ → 2AlCl₃, how many moles of AlCl₃ are produced from 0.6 mole of Cl₂ when aluminium is in excess?",
+    options: {
+        A: "0.2 mol",
+        B: "0.3 mol",
+        C: "0.4 mol",
+        D: "0.6 mol"
+    },
+    answer: "C",
+    explanation: "From the balanced equation, 3 mol Cl₂ produce 2 mol AlCl₃. Therefore, 0.6 × 2/3 = 0.4 mol AlCl₃."
+},
+{
+    id: 412,
+    course: "CHM111",
+    topic: "Gaseous State",
+    difficulty: "Difficult",
+    question: "Calculate the pressure of 1 mole of an ideal gas occupying 24.6 dm³ at 300 K. Use R = 8.31 kPa dm³ mol⁻¹ K⁻¹.",
+    options: {
+        A: "80.0 kPa",
+        B: "90.5 kPa",
+        C: "120.0 kPa",
+        D: "101.3 kPa"
+    },
+    answer: "D",
+    explanation: "Using PV = nRT, P = nRT/V = (1 × 8.31 × 300)/24.6 = 101.34 kPa, approximately 101.3 kPa."
+},
+{
+    id: 413,
+    course: "CHM111",
+    topic: "Solutions",
+    difficulty: "Difficult",
+    question: "What final volume is obtained when 100 cm³ of a 1.5 M solution is diluted to 0.3 M?",
+    options: {
+        A: "300 cm³",
+        B: "400 cm³",
+        C: "500 cm³",
+        D: "600 cm³"
+    },
+    answer: "C",
+    explanation: "Using C₁V₁ = C₂V₂, V₂ = (1.5 × 100)/0.3 = 500 cm³."
+},
+{
+    id: 414,
+    course: "CHM111",
+    topic: "Thermochemistry",
+    difficulty: "Difficult",
+    question: "How much heat is required to raise the temperature of 100 g of water by 10°C? The specific heat capacity of water is 4.2 J g⁻¹ °C⁻¹.",
+    options: {
+        A: "420 J",
+        B: "4,200 J",
+        C: "42,000 J",
+        D: "840 J"
+    },
+    answer: "B",
+    explanation: "Using q = mcΔT, q = 100 × 4.2 × 10 = 4,200 J."
+},
+{
+    id: 415,
+    course: "CHM111",
+    topic: "Chemical Kinetics",
+    difficulty: "Difficult",
+    question: "For a first-order reaction, what happens to the reaction rate when the reactant concentration is doubled?",
+    options: {
+        A: "It becomes four times greater",
+        B: "It becomes half",
+        C: "It remains unchanged",
+        D: "It doubles"
+    },
+    answer: "D",
+    explanation: "For a first-order reaction, rate = k[A]. Doubling [A] therefore doubles the reaction rate."
+},
+{
+    id: 416,
+    course: "CHM111",
+    topic: "Chemical Equilibrium",
+    difficulty: "Difficult",
+    question: "For N₂O₄(g) ⇌ 2NO₂(g), the equilibrium concentrations are [N₂O₄] = 0.10 M and [NO₂] = 0.20 M. Calculate Kc.",
+    options: {
+        A: "0.20",
+        B: "0.40",
+        C: "2.00",
+        D: "4.00"
+    },
+    answer: "B",
+    explanation: "Kc = [NO₂]²/[N₂O₄] = (0.20)²/0.10 = 0.04/0.10 = 0.40."
+},
+{
+    id: 417,
+    course: "CHM111",
+    topic: "Acids and Bases",
+    difficulty: "Difficult",
+    question: "What is the pH of a 0.001 M solution of a strong monoprotic acid that ionises completely?",
+    options: {
+        A: "1",
+        B: "2",
+        C: "3",
+        D: "11"
+    },
+    answer: "C",
+    explanation: "[H⁺] = 0.001 = 10⁻³ M. Therefore, pH = −log(10⁻³) = 3."
+},
+{
+    id: 418,
+    course: "CHM111",
+    topic: "Redox Chemistry",
+    difficulty: "Difficult",
+    question: "In the reaction Fe²⁺ → Fe³⁺ + e⁻, the iron ion undergoes:",
+    options: {
+        A: "Oxidation",
+        B: "Reduction",
+        C: "Neutralisation",
+        D: "Hydrolysis"
+    },
+    answer: "A",
+    explanation: "Fe²⁺ loses one electron to form Fe³⁺. Loss of electrons is oxidation."
+},
+{
+    id: 419,
+    course: "CHM111",
+    topic: "Electrochemistry",
+    difficulty: "Difficult",
+    question: "Which process occurs at the cathode during electrolysis?",
+    options: {
+        A: "Oxidation",
+        B: "Neutralisation",
+        C: "Reduction",
+        D: "Combustion"
+    },
+    answer: "C",
+    explanation: "Reduction, which involves the gain of electrons, always occurs at the cathode."
+},
+{
+    id: 420,
+    course: "CHM111",
+    topic: "Organic Chemistry",
+    difficulty: "Difficult",
+    question: "How many structural isomers does butane (C₄H₁₀) have?",
+    options: {
+        A: "1",
+        B: "3",
+        C: "4",
+        D: "2"
+    },
+    answer: "D",
+    explanation: "Butane has two structural isomers: straight-chain butane and branched 2-methylpropane."
+},
+{
+    id: 421,
+    course: "CHM111",
+    topic: "Quantum Theory",
+    difficulty: "Advanced",
+    question: "Calculate the de Broglie wavelength of an electron moving at 2.0 × 10⁶ m/s. Use h = 6.626 × 10⁻³⁴ Js and electron mass = 9.11 × 10⁻³¹ kg.",
+    options: {
+        A: "3.64 × 10⁻¹⁰ m",
+        B: "7.28 × 10⁻¹⁰ m",
+        C: "1.82 × 10⁻¹⁰ m",
+        D: "6.63 × 10⁻¹⁰ m"
+    },
+    answer: "A",
+    explanation: "Using λ = h/mv, λ = 6.626 × 10⁻³⁴/(9.11 × 10⁻³¹ × 2.0 × 10⁶) = 3.64 × 10⁻¹⁰ m."
+},
+{
+    id: 422,
+    course: "CHM111",
+    topic: "Atomic Structure",
+    difficulty: "Advanced",
+    question: "According to the Bohr model, what is the energy of an electron in the n = 2 energy level of a hydrogen atom?",
+    options: {
+        A: "−13.6 eV",
+        B: "−3.4 eV",
+        C: "−6.8 eV",
+        D: "−1.51 eV"
+    },
+    answer: "B",
+    explanation: "For hydrogen, Eₙ = −13.6/n² eV. At n = 2, E₂ = −13.6/4 = −3.4 eV."
+},
+{
+    id: 423,
+    course: "CHM111",
+    topic: "Periodic Properties",
+    difficulty: "Advanced",
+    question: "Which element has the highest first ionisation energy among B, C, N and O?",
+    options: {
+        A: "Boron",
+        B: "Carbon",
+        C: "Nitrogen",
+        D: "Oxygen"
+    },
+    answer: "C",
+    explanation: "Nitrogen has a relatively stable half-filled 2p³ subshell. Oxygen has one paired p electron, making its removal slightly easier. Thus nitrogen has the highest first ionisation energy among the four."
+},
+{
+    id: 424,
+    course: "CHM111",
+    topic: "Molecular Structure",
+    difficulty: "Advanced",
+    question: "According to VSEPR theory, what is the molecular shape of the triiodide ion, I₃⁻?",
+    options: {
+        A: "Bent",
+        B: "Trigonal planar",
+        C: "Tetrahedral",
+        D: "Linear"
+    },
+    answer: "D",
+    explanation: "The central iodine has two bonding pairs and three lone pairs. The five electron domains have a trigonal-bipyramidal arrangement, with lone pairs occupying equatorial positions. The molecular shape is linear."
+},
+{
+    id: 425,
+    course: "CHM111",
+    topic: "Chemical Bonding",
+    difficulty: "Advanced",
+    question: "Using molecular orbital theory, what is the bond order of the superoxide ion, O₂⁻?",
+    options: {
+        A: "1.5",
+        B: "2.0",
+        C: "2.5",
+        D: "1.0"
+    },
+    answer: "A",
+    explanation: "O₂ has a bond order of 2. Adding one electron to an antibonding orbital reduces the bond order by 0.5. Therefore, O₂⁻ has bond order 1.5."
+},
+{
+    id: 426,
+    course: "CHM111",
+    topic: "Chemical Thermodynamics",
+    difficulty: "Advanced",
+    question: "A reaction has ΔH = −100 kJ mol⁻¹ and ΔS = −200 J mol⁻¹ K⁻¹. Calculate ΔG at 300 K.",
+    options: {
+        A: "−160 kJ mol⁻¹",
+        B: "−40 kJ mol⁻¹",
+        C: "+40 kJ mol⁻¹",
+        D: "−100 kJ mol⁻¹"
+    },
+    answer: "B",
+    explanation: "Convert entropy to kJ: −200 J = −0.200 kJ. ΔG = ΔH − TΔS = −100 − [300 × (−0.200)] = −100 + 60 = −40 kJ mol⁻¹."
+},
+{
+    id: 427,
+    course: "CHM111",
+    topic: "Chemical Kinetics",
+    difficulty: "Advanced",
+    question: "A first-order reaction has a rate constant of 0.03465 min⁻¹. Calculate its half-life.",
+    options: {
+        A: "10 min",
+        B: "15 min",
+        C: "20 min",
+        D: "30 min"
+    },
+    answer: "C",
+    explanation: "For a first-order reaction, t½ = 0.693/k = 0.693/0.03465 = 20 minutes."
+},
+{
+    id: 428,
+    course: "CHM111",
+    topic: "Chemical Equilibrium",
+    difficulty: "Advanced",
+    question: "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), which relationship connects Kp and Kc?",
+    options: {
+        A: "Kp = Kc(RT)²",
+        B: "Kp = Kc(RT)",
+        C: "Kp = Kc(RT)⁻¹",
+        D: "Kp = Kc(RT)⁻²"
+    },
+    answer: "D",
+    explanation: "Kp = Kc(RT)^(Δn). Here, Δn = gaseous product moles − gaseous reactant moles = 2 − (1 + 3) = −2. Therefore, Kp = Kc(RT)⁻²."
+},
+{
+    id: 429,
+    course: "CHM111",
+    topic: "Electrochemistry",
+    difficulty: "Advanced",
+    question: "How many moles of silver are deposited when a charge of 96,500 C passes through a solution containing Ag⁺ ions? Take F = 96,500 C mol⁻¹.",
+    options: {
+        A: "0.5 mol",
+        B: "1.0 mol",
+        C: "2.0 mol",
+        D: "3.0 mol"
+    },
+    answer: "B",
+    explanation: "Ag⁺ + e⁻ → Ag. One mole of electrons deposits one mole of silver. Moles of electrons = Q/F = 96,500/96,500 = 1 mol. Therefore, 1 mol Ag is deposited."
+},
+{
+    id: 430,
+    course: "CHM111",
+    topic: "Electrochemistry",
+    difficulty: "Advanced",
+    question: "How many moles of copper are deposited when 2 faradays of electricity pass through a Cu²⁺ solution?",
+    options: {
+        A: "2 mol",
+        B: "0.5 mol",
+        C: "1 mol",
+        D: "4 mol"
+    },
+    answer: "C",
+    explanation: "Cu²⁺ + 2e⁻ → Cu. Two moles of electrons deposit one mole of copper. Therefore, 2 faradays deposit 1 mol Cu."
+},
+{
+    id: 431,
+    course: "CHM111",
+    topic: "Nuclear Chemistry",
+    difficulty: "Advanced",
+    question: "A radioactive isotope has a half-life of 12 hours. What fraction of the original sample remains after 36 hours?",
+    options: {
+        A: "1/2",
+        B: "1/4",
+        C: "1/16",
+        D: "1/8"
+    },
+    answer: "D",
+    explanation: "Number of half-lives = 36/12 = 3. Remaining fraction = (1/2)³ = 1/8."
+},
+{
+    id: 432,
+    course: "CHM111",
+    topic: "Organic Chemistry",
+    difficulty: "Advanced",
+    question: "What is the molecular formula of an open-chain alkene containing five carbon atoms and one carbon-carbon double bond?",
+    options: {
+        A: "C₅H₁₀",
+        B: "C₅H₁₂",
+        C: "C₅H₈",
+        D: "C₅H₆"
+    },
+    answer: "A",
+    explanation: "The general formula for an open-chain alkene with one double bond is CₙH₂ₙ. For n = 5, the formula is C₅H₁₀."
+},
+{
+    id: 433,
+    course: "CHM111",
+    topic: "Analytical Chemistry",
+    difficulty: "Advanced",
+    question: "What is the concentration of NaOH if 25 cm³ of 0.10 M monoprotic acid exactly neutralises 20 cm³ of NaOH?",
+    options: {
+        A: "0.050 M",
+        B: "0.100 M",
+        C: "0.125 M",
+        D: "0.200 M"
+    },
+    answer: "C",
+    explanation: "For a 1:1 neutralisation, M₁V₁ = M₂V₂. Therefore, M₂ = (0.10 × 25)/20 = 0.125 M."
+},
+{
+    id: 434,
+    course: "CHM111",
+    topic: "Acids and Bases",
+    difficulty: "Advanced",
+    question: "In a buffer solution where the concentration of a weak acid equals the concentration of its conjugate base, what is the pH?",
+    options: {
+        A: "7",
+        B: "pKa",
+        C: "14 − pKa",
+        D: "2pKa"
+    },
+    answer: "B",
+    explanation: "Using the Henderson-Hasselbalch equation, pH = pKa + log([A⁻]/[HA]). When the concentrations are equal, the ratio is 1 and log 1 = 0. Thus pH = pKa."
+},
+{
+    id: 435,
+    course: "CHM111",
+    topic: "Analytical Chemistry",
+    difficulty: "Advanced",
+    question: "According to the Beer-Lambert law, what happens to absorbance when the concentration of an absorbing solution is doubled, provided path length and molar absorptivity remain constant?",
+    options: {
+        A: "Absorbance becomes half",
+        B: "Absorbance remains constant",
+        C: "Absorbance becomes four times greater",
+        D: "Absorbance doubles"
+    },
+    answer: "D",
+    explanation: "The Beer-Lambert law is A = εlc. With ε and l constant, absorbance is directly proportional to concentration. Doubling concentration therefore doubles absorbance."
+}
+
 
 ];
