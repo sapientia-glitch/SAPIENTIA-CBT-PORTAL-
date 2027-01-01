@@ -335,6 +335,119 @@ examSetupForm.addEventListener("submit", function (event) {
 });
 </script>
 
-    
+    <script>
+const courseSelect = document.getElementById("course");
+const topicContainer = document.getElementById("topic-container");
+
+const courseTopics = {
+
+    CHM111: [
+        "Introduction to Chemistry",
+        "Matter and Measurement",
+        "Laws of Chemical Combination",
+        "Atomic Structure",
+        "Quantum Theory",
+        "Quantum Numbers",
+        "Electronic Configuration",
+        "Periodic Table",
+        "Periodic Properties",
+        "Chemical Bonding",
+        "Molecular Structure",
+        "Chemical Formulae",
+        "Mole Concept",
+        "Chemical Equations",
+        "Stoichiometry",
+        "Gaseous State",
+        "Liquid and Solid States",
+        "Solutions",
+        "Thermochemistry",
+        "Chemical Thermodynamics",
+        "Chemical Kinetics",
+        "Chemical Equilibrium",
+        "Acids and Bases",
+        "Salt Chemistry",
+        "Redox Chemistry",
+        "Electrochemistry",
+        "Nuclear Chemistry",
+        "Organic Chemistry",
+        "Analytical Chemistry",
+        "Laboratory Chemistry"
+    ]
+
+};
+
+courseSelect.addEventListener("change", function () {
+
+    const selectedCourse = this.value;
+    topicContainer.innerHTML = "";
+
+    if (!selectedCourse) {
+        topicContainer.innerHTML =
+            "<p>Please select a course first.</p>";
+        return;
+    }
+
+    const topics = courseTopics[selectedCourse];
+
+    if (!topics) {
+        topicContainer.innerHTML =
+            "<p>Topics are being prepared for this course.</p>";
+        return;
+    }
+
+    const allLabel = document.createElement("label");
+    const allCheckbox = document.createElement("input");
+
+    allCheckbox.type = "checkbox";
+
+    allLabel.appendChild(allCheckbox);
+    allLabel.append(" Select All Topics");
+
+    topicContainer.appendChild(allLabel);
+
+    topics.forEach(function (topic) {
+
+        const label = document.createElement("label");
+        const checkbox = document.createElement("input");
+
+        checkbox.type = "checkbox";
+        checkbox.name = "topic";
+        checkbox.value = topic;
+
+        label.appendChild(checkbox);
+        label.append(" " + topic);
+
+        topicContainer.appendChild(label);
+
+    });
+
+    const topicCheckboxes =
+        topicContainer.querySelectorAll(
+            'input[name="topic"]'
+        );
+
+    allCheckbox.addEventListener("change", function () {
+
+        topicCheckboxes.forEach(function (checkbox) {
+            checkbox.checked = allCheckbox.checked;
+        });
+
+    });
+
+    topicCheckboxes.forEach(function (checkbox) {
+
+        checkbox.addEventListener("change", function () {
+
+            allCheckbox.checked =
+                Array.from(topicCheckboxes).every(
+                    item => item.checked
+                );
+
+        });
+
+    });
+
+});
+</script>
 </body>
 </html>
