@@ -488,7 +488,7 @@ main:has(.homepage-buttons) {
     margin: 0 !important;
 }
 .submit-modal {
-    display: none !important;
+    display: none 
     position: fixed !important;
     top: 0 !important;
     left: 0 !important;
