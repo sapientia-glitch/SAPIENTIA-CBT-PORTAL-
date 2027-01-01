@@ -487,7 +487,65 @@ main:has(.homepage-buttons) {
     align-self: center !important;
     margin: 0 !important;
 }
+/* SAPIENTIA EXAM SUBMISSION MODAL */
 
+.submit-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 9999;
+}
+
+.submit-modal-content {
+    background: #0B1425;
+    color: #B8C3D3;
+    border: 1px solid #C6A45B;
+    border-radius: 15px;
+    padding: 30px 22px;
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.submit-modal-content h2 {
+    color: #C6A45B;
+    margin-bottom: 18px;
+}
+
+.submit-modal-content p {
+    line-height: 1.6;
+}
+
+.modal-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.modal-buttons button {
+    flex: 1;
+    min-height: 48px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#cancel-submit {
+    background: transparent;
+    color: #C6A45B;
+    border: 1px solid #C6A45B;
+}
+
+#confirm-submit {
+    background: #C6A45B;
+    color: #0B1425;
+    border: none;
+}
 #options-container label {
     overflow-wrap: anywhere !important;
     line-height: 1.6 !important;
