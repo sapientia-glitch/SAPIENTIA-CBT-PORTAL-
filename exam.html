@@ -141,6 +141,23 @@ function displayQuestion() {
 }
 
 displayQuestion();
+    document.getElementById("next-btn").addEventListener("click", function() {
+
+    if (currentQuestionIndex < selectedQuestions.length - 1) {
+        currentQuestionIndex++;
+        displayQuestion();
+    }
+
+});
+
+document.getElementById("previous-btn").addEventListener("click", function() {
+
+    if (currentQuestionIndex > 0) {
+        currentQuestionIndex--;
+        displayQuestion();
+    }
+
+});
 </script>
 </body>
 </html>
