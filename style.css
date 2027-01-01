@@ -281,7 +281,47 @@ main section a:hover {
         font-size: 10px;
     }
 
+    
     .summary-card .summary-number {
         font-size: 21px;
+    }
+}
+/* SAPIENTIA MAIN NAVIGATION */
+
+.main-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 18px 12px;
+    background-color: #162238;
+    border-bottom: 1px solid #C6A45B;
+}
+
+.main-navigation a {
+    color: #B8C3D3;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 9px 12px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.main-navigation a:hover {
+    background-color: #C6A45B;
+    color: #0B1425;
+}
+
+@media (max-width: 600px) {
+    .main-navigation {
+        justify-content: flex-start;
+        gap: 5px;
+    }
+
+    .main-navigation a {
+        font-size: 11px;
+        padding: 9px;
     }
 }
