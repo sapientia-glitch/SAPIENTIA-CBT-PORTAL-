@@ -77,4 +77,19 @@ const questionBank = [
         answer: "A",
         explanation: "Avogadro's constant is approximately 6.02 × 10²³ entities per mole."
     },
-    ];
+    {
+        id: 5,
+        course: "CHM111",
+        topic: "Mole Concept",
+        difficulty: "Easy",
+        question: "What is the approximate value of Avogadro's constant?",
+        options: {
+            A: "6.02 × 10²³",
+            B: "3.00 × 10⁸",
+            C: "9.81",
+            D: "1.60 × 10⁻¹⁹"
+        },
+        answer: "A",
+        explanation: "Avogadro's constant is approximately 6.02 × 10²³ entities per mole."
+    },  
+        ];
