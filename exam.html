@@ -191,12 +191,7 @@ document.addEventListener("DOMContentLoaded", function () {
         previousButton.disabled = true;
         submitButton.disabled = true;
 
-        alert(
-            "Examination submitted!\n\n" +
-            "Score: " + score + " / " +
-            selectedQuestions.length + "\n" +
-            "Percentage: " + result.percentage + "%"
-        );
+    window.location.href = "results.html";
     }
 
     function startTimer() {
