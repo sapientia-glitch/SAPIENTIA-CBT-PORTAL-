@@ -96,6 +96,8 @@ result.review.forEach(function(item, index) {
     const questionBox = document.createElement("div");
     questionBox.className = "review-question";
 
+    const isCorrect = item.selectedAnswer === item.correctAnswer;
+
     const heading = document.createElement("h3");
     heading.textContent = "Question " + (index + 1);
 
@@ -116,11 +118,47 @@ result.review.forEach(function(item, index) {
         }
 
         if (key === item.selectedAnswer) {
-            option.textContent += " — YOUR ANSWER";
+            option.textContent += " ← YOUR SELECTION";
         }
 
         questionBox.appendChild(option);
     });
+
+    const selected = document.createElement("p");
+
+    selected.textContent = item.selectedAnswer
+        ? "Your answer: " + item.selectedAnswer + ". " +
+          item.options[item.selectedAnswer]
+        : "Your answer: Not answered";
+
+    questionBox.appendChild(selected);
+
+    const correct = document.createElement("p");
+
+    correct.textContent = "Correct answer: " +
+        item.correctAnswer + ". " +
+        item.options[item.correctAnswer];
+
+    questionBox.appendChild(correct);
+
+    const status = document.createElement("h3");
+
+    status.textContent = isCorrect ? "CORRECT ✓" : "INCORRECT ✗";
+
+    status.style.color = isCorrect ? "#4CAF50" : "#E57373";
+
+    questionBox.appendChild(status);
+
+    const explanation = document.createElement("p");
+
+    explanation.textContent =
+        "Explanation: " + item.explanation;
+
+    questionBox.appendChild(explanation);
+
+    reviewContainer.appendChild(questionBox);
+
+});
 
     const explanation = document.createElement("p");
     explanation.textContent = "Explanation: " + item.explanation;
