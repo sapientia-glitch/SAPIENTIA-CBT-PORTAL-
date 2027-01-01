@@ -303,6 +303,50 @@ courseSelect.addEventListener("change", function () {
 
 });
 </script>
+
+<script>
+const examForm = document.getElementById("exam-setup-form");
+
+examForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const course = document.getElementById("course").value;
+    const questionCount = document.getElementById("question-count").value;
+    const difficulty = document.getElementById("difficulty").value;
+    const duration = document.getElementById("exam-duration").value;
+
+    const selectedTopics = Array.from(
+        document.querySelectorAll(
+            '#topic-container input[name="topic"]:checked'
+        )
+    ).map(function(checkbox) {
+        return checkbox.value;
+    });
+
+    if (selectedTopics.length === 0) {
+        alert("Please select at least one topic.");
+        return;
+    }
+
+    const examSettings = {
+        course: course,
+        topics: selectedTopics,
+        questionCount: Number(questionCount),
+        difficulty: difficulty,
+        duration: duration
+    };
+
+    sessionStorage.setItem(
+        "sapientiaExamSettings",
+        JSON.stringify(examSettings)
+    );
+
+    window.location.href = "exam.html";
+
+});
+</script>
+    
 <script src="questions.js"></script>
 </body>
 </html>
