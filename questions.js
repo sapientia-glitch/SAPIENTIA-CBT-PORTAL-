@@ -47,5 +47,19 @@ const questionBank = [
         answer: "C",
         explanation: "Horizontal rows in the periodic table are called periods."
     }
-
+    {
+        id: 4,
+        course: "CHM111",
+        topic: "Atomic Structure",
+        difficulty: "Easy",
+        question: "Which subatomic particle has no electrical charge?",
+        options: {
+            A: "Proton",
+            B: "Electron",
+            C: "Neutron",
+            D: "Positron"
+        },
+        answer: "C",
+        explanation: "A neutron is electrically neutral."
+    },
 ];
