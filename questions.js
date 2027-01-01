@@ -556,4 +556,807 @@ const questionBank = [
         answer: "C",
         explanation: "Hund's rule states that electrons occupy orbitals of equal energy singly before pairing."
     }
+
+    {
+        id: 36,
+        course: "CHM111",
+        topic: "Introduction to Chemistry",
+        difficulty: "Easy",
+        question: "Which branch of chemistry deals mainly with carbon-containing compounds?",
+        options: {
+            A: "Physical chemistry",
+            B: "Organic chemistry",
+            C: "Analytical chemistry",
+            D: "Inorganic chemistry"
+        },
+        answer: "B",
+        explanation: "Organic chemistry primarily studies carbon-containing compounds."
+    },
+
+    {
+        id: 37,
+        course: "CHM111",
+        topic: "Matter and Measurement",
+        difficulty: "Easy",
+        question: "What is the SI base unit of mass?",
+        options: {
+            A: "Gram",
+            B: "Milligram",
+            C: "Kilogram",
+            D: "Tonne"
+        },
+        answer: "C",
+        explanation: "The kilogram (kg) is the SI base unit of mass."
+    },
+
+    {
+        id: 38,
+        course: "CHM111",
+        topic: "Laws of Chemical Combination",
+        difficulty: "Easy",
+        question: "Which law states that matter cannot be created or destroyed during an ordinary chemical reaction?",
+        options: {
+            A: "Law of conservation of mass",
+            B: "Law of multiple proportions",
+            C: "Law of definite proportions",
+            D: "Avogadro's law"
+        },
+        answer: "A",
+        explanation: "The law of conservation of mass states that total mass remains constant during a chemical reaction."
+    },
+
+    {
+        id: 39,
+        course: "CHM111",
+        topic: "Quantum Theory",
+        difficulty: "Difficult",
+        question: "The energy of a photon is directly proportional to which quantity?",
+        options: {
+            A: "Wavelength",
+            B: "Frequency",
+            C: "Atomic radius",
+            D: "Mass number"
+        },
+        answer: "B",
+        explanation: "According to Planck's equation, E = hν, where frequency is directly proportional to photon energy."
+    },
+
+    {
+        id: 40,
+        course: "CHM111",
+        topic: "Quantum Numbers",
+        difficulty: "Difficult",
+        question: "What are the possible values of the magnetic quantum number for an orbital with l = 2?",
+        options: {
+            A: "0 and 1 only",
+            B: "-1, 0 and +1",
+            C: "-2, -1, 0, +1 and +2",
+            D: "-3 to +3"
+        },
+        answer: "C",
+        explanation: "The magnetic quantum number ranges from -l to +l. For l = 2, there are five possible values."
+    },
+
+    {
+        id: 41,
+        course: "CHM111",
+        topic: "Electronic Configuration",
+        difficulty: "Difficult",
+        question: "Which principle determines the order in which atomic orbitals are filled by electrons?",
+        options: {
+            A: "Hund's rule",
+            B: "Pauli exclusion principle",
+            C: "Heisenberg principle",
+            D: "Aufbau principle"
+        },
+        answer: "D",
+        explanation: "The Aufbau principle states that electrons occupy lower-energy orbitals before higher-energy orbitals."
+    },
+
+    {
+        id: 42,
+        course: "CHM111",
+        topic: "Periodic Properties",
+        difficulty: "Difficult",
+        question: "Which factor mainly explains the general increase in first ionization energy across a period?",
+        options: {
+            A: "Increasing effective nuclear charge",
+            B: "Increasing atomic radius",
+            C: "Decreasing nuclear charge",
+            D: "Increasing number of occupied shells"
+        },
+        answer: "A",
+        explanation: "Effective nuclear charge generally increases across a period, making electrons more strongly attracted to the nucleus."
+    },
+
+    {
+        id: 43,
+        course: "CHM111",
+        topic: "Chemical Bonding",
+        difficulty: "Easy",
+        question: "Which type of bond involves the transfer of electrons from one atom to another?",
+        options: {
+            A: "Covalent bond",
+            B: "Ionic bond",
+            C: "Metallic bond",
+            D: "Hydrogen bond"
+        },
+        answer: "B",
+        explanation: "Ionic bonding involves electron transfer and electrostatic attraction between oppositely charged ions."
+    },
+
+    {
+        id: 44,
+        course: "CHM111",
+        topic: "Molecular Structure",
+        difficulty: "Difficult",
+        question: "What is the molecular geometry of methane (CH4)?",
+        options: {
+            A: "Linear",
+            B: "Trigonal planar",
+            C: "Tetrahedral",
+            D: "Bent"
+        },
+        answer: "C",
+        explanation: "Methane has four bonding electron pairs around carbon, producing a tetrahedral molecular geometry."
+    },
+
+    {
+        id: 45,
+        course: "CHM111",
+        topic: "Chemical Formulae",
+        difficulty: "Easy",
+        question: "What is the chemical formula of calcium chloride?",
+        options: {
+            A: "CaCl",
+            B: "Ca2Cl",
+            C: "CaCl3",
+            D: "CaCl2"
+        },
+        answer: "D",
+        explanation: "Calcium forms Ca2+ ions while chlorine forms Cl- ions. Two chloride ions balance one calcium ion."
+    },
+
+    {
+        id: 46,
+        course: "CHM111",
+        topic: "Chemical Equations",
+        difficulty: "Difficult",
+        question: "What is the coefficient of oxygen when the equation CH4 + O2 → CO2 + H2O is balanced using the smallest whole numbers?",
+        options: {
+            A: "1",
+            B: "2",
+            C: "3",
+            D: "4"
+        },
+        answer: "B",
+        explanation: "The balanced equation is CH4 + 2O2 → CO2 + 2H2O."
+    },
+
+    {
+        id: 47,
+        course: "CHM111",
+        topic: "Stoichiometry",
+        difficulty: "Difficult",
+        question: "According to 2H2 + O2 → 2H2O, how many moles of water are produced from 3 moles of oxygen when hydrogen is in excess?",
+        options: {
+            A: "2 moles",
+            B: "3 moles",
+            C: "6 moles",
+            D: "9 moles"
+        },
+        answer: "C",
+        explanation: "The mole ratio of O2 to H2O is 1:2. Therefore, 3 moles of oxygen produce 6 moles of water."
+    },
+
+    {
+        id: 48,
+        course: "CHM111",
+        topic: "Gaseous State",
+        difficulty: "Easy",
+        question: "Which gas law states that the volume of a fixed mass of gas is directly proportional to its absolute temperature at constant pressure?",
+        options: {
+            A: "Charles's law",
+            B: "Boyle's law",
+            C: "Dalton's law",
+            D: "Graham's law"
+        },
+        answer: "A",
+        explanation: "Charles's law states that V/T is constant at constant pressure."
+    },
+
+    {
+        id: 49,
+        course: "CHM111",
+        topic: "Liquid and Solid States",
+        difficulty: "Advanced",
+        question: "Which type of solid has a regular, repeating arrangement of particles over long distances?",
+        options: {
+            A: "Amorphous solid",
+            B: "Crystalline solid",
+            C: "Liquid crystal only",
+            D: "Supercooled liquid"
+        },
+        answer: "B",
+        explanation: "Crystalline solids possess long-range, ordered arrangements of their constituent particles."
+    },
+
+    {
+        id: 50,
+        course: "CHM111",
+        topic: "Solutions",
+        difficulty: "Easy",
+        question: "A solution containing the maximum amount of dissolved solute at a given temperature is described as:",
+        options: {
+            A: "Dilute",
+            B: "Unsaturated",
+            C: "Saturated",
+            D: "Concentrated gas"
+        },
+        answer: "C",
+        explanation: "A saturated solution contains the maximum amount of solute that can dissolve under specified conditions."
+    },
+
+    {
+        id: 51,
+        course: "CHM111",
+        topic: "Thermochemistry",
+        difficulty: "Difficult",
+        question: "A reaction that releases heat into its surroundings is described as:",
+        options: {
+            A: "Endothermic",
+            B: "Exothermic",
+            C: "Isothermal",
+            D: "Adiabatic"
+        },
+        answer: "B",
+        explanation: "An exothermic reaction releases heat and has a negative enthalpy change."
+    },
+
+    {
+        id: 52,
+        course: "CHM111",
+        topic: "Chemical Thermodynamics",
+        difficulty: "Advanced",
+        question: "Which expression represents Gibbs free energy change?",
+        options: {
+            A: "ΔG = ΔH + TΔS",
+            B: "ΔG = ΔS - TΔH",
+            C: "ΔG = ΔH - TΔS",
+            D: "ΔG = TΔS - ΔH"
+        },
+        answer: "C",
+        explanation: "At constant temperature and pressure, Gibbs free energy change is ΔG = ΔH - TΔS."
+    },
+
+    {
+        id: 53,
+        course: "CHM111",
+        topic: "Chemical Kinetics",
+        difficulty: "Easy",
+        question: "What does the rate of a chemical reaction measure?",
+        options: {
+            A: "Change in concentration per unit time",
+            B: "Total mass of the container",
+            C: "Final volume only",
+            D: "Number of atoms in the nucleus"
+        },
+        answer: "A",
+        explanation: "Reaction rate measures the change in concentration of a reactant or product per unit time."
+    },
+
+    {
+        id: 54,
+        course: "CHM111",
+        topic: "Chemical Equilibrium",
+        difficulty: "Difficult",
+        question: "At dynamic chemical equilibrium in a closed system, what is true?",
+        options: {
+            A: "All reactions stop",
+            B: "Reactant concentrations become zero",
+            C: "The forward and reverse reaction rates are equal",
+            D: "Products are always more concentrated"
+        },
+        answer: "C",
+        explanation: "At dynamic equilibrium, forward and reverse reaction rates are equal, so concentrations remain constant."
+    },
+
+    {
+        id: 55,
+        course: "CHM111",
+        topic: "Acids and Bases",
+        difficulty: "Easy",
+        question: "According to the Brønsted-Lowry theory, an acid is a substance that:",
+        options: {
+            A: "Accepts an electron pair",
+            B: "Donates a proton",
+            C: "Produces only hydroxide ions",
+            D: "Donates an electron pair"
+        },
+        answer: "B",
+        explanation: "A Brønsted-Lowry acid is a proton (H+) donor."
+    },
+
+    {
+        id: 56,
+        course: "CHM111",
+        topic: "Salt Chemistry",
+        difficulty: "Difficult",
+        question: "Which salt is formed by the complete neutralization of sulfuric acid with sodium hydroxide?",
+        options: {
+            A: "NaHSO4",
+            B: "Na2SO4",
+            C: "Na2S",
+            D: "NaSO3"
+        },
+        answer: "B",
+        explanation: "H2SO4 + 2NaOH → Na2SO4 + 2H2O. Complete neutralization produces sodium sulfate."
+    },
+
+    {
+        id: 57,
+        course: "CHM111",
+        topic: "Redox Chemistry",
+        difficulty: "Difficult",
+        question: "What happens to the oxidation number of an element when it is oxidized?",
+        options: {
+            A: "It decreases",
+            B: "It remains unchanged",
+            C: "It increases",
+            D: "It becomes zero in every case"
+        },
+        answer: "C",
+        explanation: "Oxidation involves an increase in oxidation number, corresponding to electron loss."
+    },
+
+    {
+        id: 58,
+        course: "CHM111",
+        topic: "Electrochemistry",
+        difficulty: "Advanced",
+        question: "In a galvanic cell, oxidation occurs at which electrode?",
+        options: {
+            A: "Cathode",
+            B: "Anode",
+            C: "Salt bridge",
+            D: "Electrolyte surface only"
+        },
+        answer: "B",
+        explanation: "Oxidation always occurs at the anode. In a galvanic cell, the anode is negative."
+    },
+
+    {
+        id: 59,
+        course: "CHM111",
+        topic: "Nuclear Chemistry",
+        difficulty: "Difficult",
+        question: "During alpha decay, how does the mass number of a nucleus change?",
+        options: {
+            A: "It increases by four",
+            B: "It decreases by four",
+            C: "It decreases by one",
+            D: "It remains unchanged"
+        },
+        answer: "B",
+        explanation: "An alpha particle contains two protons and two neutrons, so the parent nucleus loses four units of mass number."
+    },
+
+    {
+        id: 60,
+        course: "CHM111",
+        topic: "Organic Chemistry",
+        difficulty: "Easy",
+        question: "What is the general formula of an acyclic alkane?",
+        options: {
+            A: "CnH2n",
+            B: "CnH2n-2",
+            C: "CnH2n+2",
+            D: "CnHn"
+        },
+        answer: "C",
+        explanation: "Acyclic alkanes have the general molecular formula CnH2n+2."
+    },
+
+    {
+        id: 61,
+        course: "CHM111",
+        topic: "Analytical Chemistry",
+        difficulty: "Difficult",
+        question: "What is the main purpose of a primary standard in volumetric analysis?",
+        options: {
+            A: "To provide a substance of known high purity for preparing or standardizing a solution",
+            B: "To change the colour of every solution",
+            C: "To increase reaction temperature",
+            D: "To measure gas pressure"
+        },
+        answer: "A",
+        explanation: "A primary standard is highly pure and stable, allowing accurate preparation or standardization of a solution."
+    },
+
+    {
+        id: 62,
+        course: "CHM111",
+        topic: "Laboratory Chemistry",
+        difficulty: "Easy",
+        question: "Which instrument is most suitable for accurately measuring a fixed volume of liquid in titration work?",
+        options: {
+            A: "Beaker",
+            B: "Conical flask",
+            C: "Pipette",
+            D: "Evaporating dish"
+        },
+        answer: "C",
+        explanation: "A volumetric pipette is designed to deliver a specific volume accurately."
+    },
+
+    {
+        id: 63,
+        course: "CHM111",
+        topic: "Matter and Measurement",
+        difficulty: "Difficult",
+        question: "A liquid has a mass of 40 g and occupies a volume of 20 cm3. What is its density?",
+        options: {
+            A: "0.5 g/cm3",
+            B: "2.0 g/cm3",
+            C: "20 g/cm3",
+            D: "800 g/cm3"
+        },
+        answer: "B",
+        explanation: "Density = mass/volume = 40/20 = 2.0 g/cm3."
+    },
+
+    {
+        id: 64,
+        course: "CHM111",
+        topic: "Laws of Chemical Combination",
+        difficulty: "Advanced",
+        question: "Carbon forms CO and CO2. For a fixed mass of carbon, the masses of oxygen that combine with it are in a simple whole-number ratio. Which law explains this?",
+        options: {
+            A: "Law of conservation of mass",
+            B: "Law of definite proportions",
+            C: "Law of multiple proportions",
+            D: "Avogadro's law"
+        },
+        answer: "C",
+        explanation: "The law of multiple proportions describes how elements combine in different compounds in simple whole-number mass ratios."
+    },
+
+    {
+        id: 65,
+        course: "CHM111",
+        topic: "Quantum Theory",
+        difficulty: "Advanced",
+        question: "Which equation relates the wavelength of a particle to its momentum?",
+        options: {
+            A: "E = mc2",
+            B: "λ = h/p",
+            C: "PV = nRT",
+            D: "E = hν"
+        },
+        answer: "B",
+        explanation: "The de Broglie equation is λ = h/p, where h is Planck's constant and p is momentum."
+    },
+
+    {
+        id: 66,
+        course: "CHM111",
+        topic: "Quantum Numbers",
+        difficulty: "Advanced",
+        question: "How many orbitals are present in a subshell for which the azimuthal quantum number l = 3?",
+        options: {
+            A: "3",
+            B: "5",
+            C: "7",
+            D: "9"
+        },
+        answer: "C",
+        explanation: "The number of orbitals in a subshell is 2l + 1. For l = 3, there are 7 orbitals."
+    },
+
+    {
+        id: 67,
+        course: "CHM111",
+        topic: "Electronic Configuration",
+        difficulty: "Advanced",
+        question: "Which electronic configuration represents the ground state of chromium (atomic number 24)?",
+        options: {
+            A: "[Ar] 3d4 4s2",
+            B: "[Ar] 3d5 4s1",
+            C: "[Ar] 3d6",
+            D: "[Ar] 3d3 4s3"
+        },
+        answer: "B",
+        explanation: "Chromium has the exceptional ground-state configuration [Ar] 3d5 4s1, with a half-filled d subshell."
+    },
+
+    {
+        id: 68,
+        course: "CHM111",
+        topic: "Periodic Properties",
+        difficulty: "Advanced",
+        question: "Which species has the smallest radius among the following isoelectronic species?",
+        options: {
+            A: "O2-",
+            B: "F-",
+            C: "Na+",
+            D: "Mg2+"
+        },
+        answer: "D",
+        explanation: "All four species have ten electrons. Mg2+ has the greatest nuclear charge and therefore the smallest radius."
+    },
+
+    {
+        id: 69,
+        course: "CHM111",
+        topic: "Chemical Bonding",
+        difficulty: "Difficult",
+        question: "Which molecule contains a non-polar covalent bond?",
+        options: {
+            A: "HCl",
+            B: "HF",
+            C: "Cl2",
+            D: "H2O"
+        },
+        answer: "C",
+        explanation: "Cl2 contains identical atoms that share electrons equally, producing a non-polar covalent bond."
+    },
+
+    {
+        id: 70,
+        course: "CHM111",
+        topic: "Molecular Structure",
+        difficulty: "Advanced",
+        question: "According to VSEPR theory, what is the molecular shape of NH3?",
+        options: {
+            A: "Trigonal planar",
+            B: "Trigonal pyramidal",
+            C: "Tetrahedral",
+            D: "Linear"
+        },
+        answer: "B",
+        explanation: "NH3 has three bonding pairs and one lone pair around nitrogen, giving it a trigonal pyramidal shape."
+    },
+
+    {
+        id: 71,
+        course: "CHM111",
+        topic: "Chemical Formulae",
+        difficulty: "Difficult",
+        question: "What is the empirical formula of a compound containing 40% carbon, 6.7% hydrogen and 53.3% oxygen by mass?",
+        options: {
+            A: "CH2O",
+            B: "C2H4O2",
+            C: "CHO",
+            D: "C2H2O"
+        },
+        answer: "A",
+        explanation: "For 100 g: C = 40/12 ≈ 3.33 mol, H = 6.7/1 = 6.7 mol, O = 53.3/16 ≈ 3.33 mol. Dividing by the smallest gives approximately 1:2:1, so the empirical formula is CH2O."
+    },
+
+    {
+        id: 72,
+        course: "CHM111",
+        topic: "Stoichiometry",
+        difficulty: "Advanced",
+        question: "For 2Al + 3Cl2 → 2AlCl3, how many moles of AlCl3 can form from 4 moles of Al when chlorine is in excess?",
+        options: {
+            A: "2 moles",
+            B: "4 moles",
+            C: "6 moles",
+            D: "8 moles"
+        },
+        answer: "B",
+        explanation: "The mole ratio of Al to AlCl3 is 2:2, or 1:1. Therefore, 4 moles of Al produce 4 moles of AlCl3."
+    },
+
+    {
+        id: 73,
+        course: "CHM111",
+        topic: "Gaseous State",
+        difficulty: "Advanced",
+        question: "A gas occupies 2 L at 300 K. What volume will it occupy at 450 K if pressure remains constant?",
+        options: {
+            A: "1.33 L",
+            B: "2.5 L",
+            C: "3.0 L",
+            D: "4.0 L"
+        },
+        answer: "C",
+        explanation: "Using Charles's law, V1/T1 = V2/T2. V2 = (2 × 450)/300 = 3.0 L."
+    },
+
+    {
+        id: 74,
+        course: "CHM111",
+        topic: "Liquid and Solid States",
+        difficulty: "Advanced",
+        question: "What type of intermolecular force is especially important in explaining the unusually high boiling point of water?",
+        options: {
+            A: "London dispersion forces only",
+            B: "Hydrogen bonding",
+            C: "Ionic bonding",
+            D: "Metallic bonding"
+        },
+        answer: "B",
+        explanation: "Extensive hydrogen bonding between water molecules raises its boiling point compared with similar-sized molecules."
+    },
+
+    {
+        id: 75,
+        course: "CHM111",
+        topic: "Solutions",
+        difficulty: "Advanced",
+        question: "What is the molarity of a solution containing 0.5 mole of solute in 2 litres of solution?",
+        options: {
+            A: "0.25 mol/L",
+            B: "1.0 mol/L",
+            C: "2.5 mol/L",
+            D: "4.0 mol/L"
+        },
+        answer: "A",
+        explanation: "Molarity = moles/volume in litres = 0.5/2 = 0.25 mol/L."
+    },
+
+    {
+        id: 76,
+        course: "CHM111",
+        topic: "Thermochemistry",
+        difficulty: "Advanced",
+        question: "How much heat is required to raise the temperature of 100 g of water by 10°C? Use specific heat capacity = 4.2 J g-1 °C-1.",
+        options: {
+            A: "420 J",
+            B: "840 J",
+            C: "4200 J",
+            D: "8400 J"
+        },
+        answer: "C",
+        explanation: "q = mcΔT = 100 × 4.2 × 10 = 4200 J."
+    },
+
+    {
+        id: 77,
+        course: "CHM111",
+        topic: "Chemical Thermodynamics",
+        difficulty: "Advanced",
+        question: "For a process to be spontaneous at constant temperature and pressure, which condition must be satisfied?",
+        options: {
+            A: "ΔG must be positive",
+            B: "ΔG must be zero in every case",
+            C: "ΔG must be negative",
+            D: "ΔH must always be positive"
+        },
+        answer: "C",
+        explanation: "A process is thermodynamically spontaneous at constant temperature and pressure when ΔG is negative."
+    },
+
+    {
+        id: 78,
+        course: "CHM111",
+        topic: "Chemical Kinetics",
+        difficulty: "Advanced",
+        question: "For a first-order reaction, what is the relationship between half-life and the rate constant k?",
+        options: {
+            A: "t1/2 = k/0.693",
+            B: "t1/2 = 0.693/k",
+            C: "t1/2 = 1/k2",
+            D: "t1/2 = 2k"
+        },
+        answer: "B",
+        explanation: "For a first-order reaction, half-life is constant and is given by t1/2 = 0.693/k."
+    },
+
+    {
+        id: 79,
+        course: "CHM111",
+        topic: "Chemical Equilibrium",
+        difficulty: "Advanced",
+        question: "For N2(g) + 3H2(g) ⇌ 2NH3(g), what happens to the equilibrium position when pressure is increased at constant temperature?",
+        options: {
+            A: "It shifts to the left",
+            B: "It shifts to the right",
+            C: "It does not shift",
+            D: "The reaction stops"
+        },
+        answer: "B",
+        explanation: "Increasing pressure favours the side with fewer gaseous moles. The right side has two moles compared with four on the left."
+    },
+
+    {
+        id: 80,
+        course: "CHM111",
+        topic: "Acids and Bases",
+        difficulty: "Advanced",
+        question: "What is the approximate pH of a 1.0 × 10-3 mol/L strong monoprotic acid solution at 25°C?",
+        options: {
+            A: "1",
+            B: "2",
+            C: "3",
+            D: "11"
+        },
+        answer: "C",
+        explanation: "For a strong monoprotic acid, [H+] = 1.0 × 10-3 mol/L. pH = -log[H+] = 3."
+    },
+
+    {
+        id: 81,
+        course: "CHM111",
+        topic: "Salt Chemistry",
+        difficulty: "Advanced",
+        question: "Which type of salt generally produces an acidic solution when dissolved in water?",
+        options: {
+            A: "A salt formed from a strong acid and a weak base",
+            B: "A salt formed from a strong acid and a strong base",
+            C: "A salt formed from a weak acid and a strong base",
+            D: "Every salt produces a neutral solution"
+        },
+        answer: "A",
+        explanation: "The cation of a salt formed from a strong acid and weak base can hydrolyse water, producing an acidic solution."
+    },
+
+    {
+        id: 82,
+        course: "CHM111",
+        topic: "Redox Chemistry",
+        difficulty: "Advanced",
+        question: "In the reaction Zn + Cu2+ → Zn2+ + Cu, which species acts as the reducing agent?",
+        options: {
+            A: "Cu2+",
+            B: "Zn",
+            C: "Cu",
+            D: "Zn2+"
+        },
+        answer: "B",
+        explanation: "Zinc loses electrons and is oxidized. It causes Cu2+ to be reduced, so zinc is the reducing agent."
+    },
+
+    {
+        id: 83,
+        course: "CHM111",
+        topic: "Electrochemistry",
+        difficulty: "Advanced",
+        question: "What is the standard cell potential for a galvanic cell when E°cathode = +0.80 V and E°anode = -0.34 V?",
+        options: {
+            A: "0.46 V",
+            B: "0.80 V",
+            C: "1.14 V",
+            D: "-1.14 V"
+        },
+        answer: "C",
+        explanation: "E°cell = E°cathode - E°anode = 0.80 - (-0.34) = 1.14 V."
+    },
+
+    {
+        id: 84,
+        course: "CHM111",
+        topic: "Nuclear Chemistry",
+        difficulty: "Advanced",
+        question: "A radioactive sample has a half-life of 10 days. What fraction remains after 30 days?",
+        options: {
+            A: "1/2",
+            B: "1/4",
+            C: "1/8",
+            D: "1/16"
+        },
+        answer: "C",
+        explanation: "Thirty days represent three half-lives. The remaining fraction is (1/2)^3 = 1/8."
+    },
+
+    {
+        id: 85,
+        course: "CHM111",
+        topic: "Organic Chemistry",
+        difficulty: "Advanced",
+        question: "Which functional group characterizes carboxylic acids?",
+        options: {
+            A: "-OH",
+            B: "-CHO",
+            C: "-COOH",
+            D: "-NH2"
+        },
+        answer: "C",
+        explanation: "Carboxylic acids contain the carboxyl functional group, -COOH."
+    }
+
+
+
 ];
