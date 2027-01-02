@@ -33594,5 +33594,3909 @@ explanation: "The constant term occurs when two factors contribute 2/x and one c
     explanation: "Execution time = (Instruction count × CPI) / Clock rate = (1.2 × 10⁹ × 2.5) / (3 × 10⁹) = 1 second."
 },
 
-    
+{
+id:2501,course:"GST111",topic:"The English Language",difficulty:"Easy",
+question:"Which of the following best describes language?",
+options:{A:"A system of communication using symbols and rules",B:"A collection of random sounds",C:"A form of writing only",D:"A system used only by humans in schools"},
+answer:"A",explanation:"Language is a structured system of symbols used for communication."
+},
+{
+id:2502,course:"GST111",topic:"The English Language",difficulty:"Easy",
+question:"The smallest meaningful unit of language is the:",
+options:{A:"Phoneme",B:"Morpheme",C:"Sentence",D:"Paragraph"},
+answer:"B",explanation:"A morpheme is the smallest unit that carries meaning."
+},
+{
+id:2503,course:"GST111",topic:"The English Language",difficulty:"Easy",
+question:"Which of these is a major characteristic of human language?",
+options:{A:"It never changes",B:"It has no rules",C:"It is systematic",D:"It is always written"},
+answer:"C",explanation:"Human language follows systematic patterns and rules."
+},
+{
+id:2504,course:"GST111",topic:"The English Language",difficulty:"Easy",
+question:"The English language belongs to which language family?",
+options:{A:"Sino-Tibetan",B:"Niger-Congo",C:"Afro-Asiatic",D:"Indo-European"},
+answer:"D",explanation:"English is a Germanic language within the Indo-European family."
+},
+{
+id:2505,course:"GST111",topic:"The English Language",difficulty:"Easy",
+question:"Which variety of English is commonly used in formal academic writing in Nigeria?",
+options:{A:"Standard Nigerian English",B:"Pidgin English",C:"Slang",D:"Jargon only"},
+answer:"A",explanation:"Formal academic communication generally uses Standard English."
+},
+{
+id:2506,course:"GST111",topic:"History and Development of English",difficulty:"Easy",
+question:"English developed primarily from which branch of the Indo-European family?",
+options:{A:"Romance",B:"Germanic",C:"Celtic",D:"Slavic"},
+answer:"B",explanation:"English is classified as a West Germanic language."
+},
+{
+id:2507,course:"GST111",topic:"History and Development of English",difficulty:"Easy",
+question:"The Norman Conquest of England took place in:",
+options:{A:"1066",B:"1215",C:"1492",D:"1603"},
+answer:"A",explanation:"The Norman Conquest occurred in 1066 and greatly influenced English vocabulary."
+},
+{
+id:2508,course:"GST111",topic:"History and Development of English",difficulty:"Easy",
+question:"Which language contributed many words to English after the Norman Conquest?",
+options:{A:"Arabic",B:"French",C:"Chinese",D:"Swahili"},
+answer:"B",explanation:"Norman French had a major influence on English vocabulary."
+},
+{
+id:2509,course:"GST111",topic:"History and Development of English",difficulty:"Easy",
+question:"The earliest historical stage of English is known as:",
+options:{A:"Modern English",B:"Middle English",C:"Old English",D:"Contemporary English"},
+answer:"C",explanation:"Old English was used approximately from the fifth to the eleventh century."
+},
+{
+id:2510,course:"GST111",topic:"Varieties of English",difficulty:"Easy",
+question:"A variety of language associated with a particular geographical region is called a:",
+options:{A:"Dialect",B:"Morpheme",C:"Phoneme",D:"Syllable"},
+answer:"A",explanation:"A dialect is a language variety associated with a particular region or social group."
+},
+{
+id:2511,course:"GST111",topic:"Varieties of English",difficulty:"Easy",
+question:"Which of the following is a recognised variety of English?",
+options:{A:"Nigerian English",B:"Latin English",C:"Greek English",D:"Roman English"},
+answer:"A",explanation:"Nigerian English is an established variety shaped by local usage and context."
+},
+{
+id:2512,course:"GST111",topic:"Language and Communication",difficulty:"Easy",
+question:"The person who originates and sends a message is the:",
+options:{A:"Receiver",B:"Sender",C:"Channel",D:"Audience"},
+answer:"B",explanation:"The sender is the source of the message."
+},
+{
+id:2513,course:"GST111",topic:"Language and Communication",difficulty:"Easy",
+question:"In communication, feedback refers to:",
+options:{A:"The response to a message",B:"The language barrier",C:"The physical environment",D:"The original message"},
+answer:"A",explanation:"Feedback is the receiver's response to a communication."
+},
+{
+id:2514,course:"GST111",topic:"Language and Communication",difficulty:"Easy",
+question:"Which of these is a channel of communication?",
+options:{A:"Noise",B:"A telephone",C:"A misunderstanding",D:"A disagreement"},
+answer:"B",explanation:"A telephone can transmit a message from sender to receiver."
+},
+{
+id:2515,course:"GST111",topic:"Functions of Language",difficulty:"Easy",
+question:"The use of language to express personal feelings is primarily:",
+options:{A:"Expressive",B:"Regulatory",C:"Instrumental",D:"Phatic"},
+answer:"A",explanation:"The expressive function communicates emotions and personal attitudes."
+},
+{
+id:2516,course:"GST111",topic:"Functions of Language",difficulty:"Easy",
+question:"Language used to give instructions performs which function?",
+options:{A:"Regulatory",B:"Poetic",C:"Expressive",D:"Phatic"},
+answer:"A",explanation:"The regulatory function is used to influence or direct behaviour."
+},
+{
+id:2517,course:"GST111",topic:"Listening and Hearing",difficulty:"Easy",
+question:"Hearing differs from listening because hearing is generally:",
+options:{A:"An automatic physical process",B:"Always intentional",C:"A form of writing",D:"A method of reading"},
+answer:"A",explanation:"Hearing is the physical reception of sound, while listening involves attention and interpretation."
+},
+{
+id:2518,course:"GST111",topic:"Listening and Hearing",difficulty:"Easy",
+question:"Active listening requires the listener to:",
+options:{A:"Ignore the speaker",B:"Pay attention and respond appropriately",C:"Interrupt continuously",D:"Avoid feedback"},
+answer:"B",explanation:"Active listening involves concentration, understanding and appropriate responses."
+},
+{
+id:2519,course:"GST111",topic:"Listening and Hearing",difficulty:"Easy",
+question:"Which behaviour demonstrates attentive listening?",
+options:{A:"Looking away constantly",B:"Interrupting the speaker",C:"Maintaining appropriate eye contact",D:"Talking over the speaker"},
+answer:"C",explanation:"Appropriate eye contact can indicate attention and engagement."
+},
+{
+id:2520,course:"GST111",topic:"Speech Sounds",difficulty:"Easy",
+question:"The study of speech sounds is known as:",
+options:{A:"Syntax",B:"Phonetics",C:"Semantics",D:"Morphology"},
+answer:"B",explanation:"Phonetics examines the production, transmission and perception of speech sounds."
+},
+{
+id:2521,course:"GST111",topic:"Speech Sounds",difficulty:"Easy",
+question:"A speech sound produced with vibration of the vocal cords is:",
+options:{A:"Voiced",B:"Voiceless",C:"Silent",D:"Nasal only"},
+answer:"A",explanation:"Voiced sounds involve vibration of the vocal folds."
+},
+{
+id:2522,course:"GST111",topic:"Speech Sounds",difficulty:"Easy",
+question:"Which of these is a voiceless consonant?",
+options:{A:"/b/",B:"/d/",C:"/p/",D:"/z/"},
+answer:"C",explanation:"The consonant /p/ is produced without vocal-fold vibration."
+},
+{
+id:2523,course:"GST111",topic:"Speech Sounds",difficulty:"Easy",
+question:"The organs used in producing speech are collectively called:",
+options:{A:"Speech organs",B:"Writing organs",C:"Reading organs",D:"Listening organs"},
+answer:"A",explanation:"The lungs, vocal folds, tongue and lips are among the speech organs."
+},
+{
+id:2524,course:"GST111",topic:"Phonetics and Phonology",difficulty:"Easy",
+question:"Phonology is primarily concerned with:",
+options:{A:"The sound system of a language",B:"The history of books",C:"Sentence punctuation",D:"Paragraph arrangement"},
+answer:"A",explanation:"Phonology studies how sounds function and pattern within a language."
+},
+{
+id:2525,course:"GST111",topic:"Vowels and Consonants",difficulty:"Easy",
+question:"A vowel sound is generally produced with:",
+options:{A:"Complete closure of the vocal tract",B:"No significant obstruction of airflow",C:"The lips always closed",D:"The tongue completely blocking airflow"},
+answer:"B",explanation:"Vowels are produced without a significant obstruction in the vocal tract."
+},
+{
+id:2526,course:"GST111",topic:"Vowels and Consonants",difficulty:"Easy",
+question:"Which of the following is a vowel letter in English?",
+options:{A:"B",B:"T",C:"E",D:"K"},
+answer:"C",explanation:"The five principal vowel letters are A, E, I, O and U."
+},
+{
+id:2527,course:"GST111",topic:"Stress and Intonation",difficulty:"Easy",
+question:"In spoken English, stress refers to:",
+options:{A:"The prominence given to a syllable or word",B:"The spelling of a word",C:"The number of paragraphs",D:"The speed of handwriting"},
+answer:"A",explanation:"Stress makes a syllable or word more prominent in speech."
+},
+{
+id:2528,course:"GST111",topic:"Stress and Intonation",difficulty:"Easy",
+question:"Intonation refers to the:",
+options:{A:"Pitch movement in speech",B:"Length of a written essay",C:"Spelling of consonants",D:"Number of letters in a word"},
+answer:"A",explanation:"Intonation concerns the rise and fall of pitch during speech."
+},
+{
+id:2529,course:"GST111",topic:"Public Speaking and Rhetoric",difficulty:"Easy",
+question:"The person delivering a speech to an audience is the:",
+options:{A:"Speaker",B:"Printer",C:"Editor",D:"Listener"},
+answer:"A",explanation:"The speaker is the person who presents the speech."
+},
+{
+id:2530,course:"GST111",topic:"Public Speaking and Rhetoric",difficulty:"Easy",
+question:"A speech intended to convince an audience is:",
+options:{A:"Persuasive",B:"Narrative only",C:"Silent",D:"Descriptive only"},
+answer:"A",explanation:"Persuasive speaking aims to influence the audience's beliefs or actions."
+},
+{
+id:2531,course:"GST111",topic:"Reading Skills",difficulty:"Easy",
+question:"Reading quickly to obtain the general idea of a passage is:",
+options:{A:"Skimming",B:"Scanning",C:"Copying",D:"Proofreading"},
+answer:"A",explanation:"Skimming is used to identify the general meaning of a text."
+},
+{
+id:2532,course:"GST111",topic:"Reading Skills",difficulty:"Easy",
+question:"Reading to locate a particular date or name is:",
+options:{A:"Skimming",B:"Scanning",C:"Extensive writing",D:"Summarising"},
+answer:"B",explanation:"Scanning involves searching a text for specific information."
+},
+{
+id:2533,course:"GST111",topic:"Reading Comprehension",difficulty:"Easy",
+question:"Reading comprehension involves:",
+options:{A:"Understanding what is read",B:"Memorising every letter",C:"Reading without meaning",D:"Copying a passage"},
+answer:"A",explanation:"Comprehension is the process of understanding and interpreting written information."
+},
+{
+id:2534,course:"GST111",topic:"Reading Comprehension",difficulty:"Easy",
+question:"The central idea of a passage is its:",
+options:{A:"Main point",B:"Page number",C:"Last punctuation mark",D:"Bibliography"},
+answer:"A",explanation:"The central idea expresses the main point developed in a passage."
+},
+{
+id:2535,course:"GST111",topic:"Critical Reading",difficulty:"Easy",
+question:"Critical reading requires a reader to:",
+options:{A:"Evaluate arguments and evidence",B:"Accept every statement",C:"Ignore the author's purpose",D:"Read only the title"},
+answer:"A",explanation:"Critical readers assess claims, reasoning, evidence and assumptions."
+},
+{
+id:2536,course:"GST111",topic:"Summary Writing",difficulty:"Easy",
+question:"A good summary should:",
+options:{A:"Include every example",B:"Present only the main ideas concisely",C:"Introduce unrelated opinions",D:"Be longer than the original text"},
+answer:"B",explanation:"A summary condenses the important ideas without unnecessary details."
+},
+{
+id:2537,course:"GST111",topic:"Word Formation Processes",difficulty:"Easy",
+question:"Adding a prefix to a word is an example of:",
+options:{A:"Affixation",B:"Clipping",C:"Blending",D:"Back-formation"},
+answer:"A",explanation:"Affixation forms words by adding prefixes or suffixes."
+},
+{
+id:2538,course:"GST111",topic:"Word Formation Processes",difficulty:"Easy",
+question:"The word 'brunch', formed from 'breakfast' and 'lunch', illustrates:",
+options:{A:"Clipping",B:"Blending",C:"Borrowing",D:"Conversion"},
+answer:"B",explanation:"Blending combines parts of two words to create a new word."
+},
+{
+id:2539,course:"GST111",topic:"Vocabulary Development",difficulty:"Easy",
+question:"A word that has the opposite meaning of another word is an:",
+options:{A:"Antonym",B:"Synonym",C:"Homophone",D:"Acronym"},
+answer:"A",explanation:"Antonyms are words with opposite meanings."
+},
+{
+id:2540,course:"GST111",topic:"Vocabulary Development",difficulty:"Easy",
+question:"Words that have similar meanings are called:",
+options:{A:"Antonyms",B:"Synonyms",C:"Homographs",D:"Prefixes"},
+answer:"B",explanation:"Synonyms have the same or nearly the same meaning."
+},
+{
+id:2541,course:"GST111",topic:"The Sentence",difficulty:"Easy",
+question:"A complete English sentence normally contains:",
+options:{A:"A subject and a predicate",B:"Only an adjective",C:"Only a preposition",D:"Only a punctuation mark"},
+answer:"A",explanation:"A complete sentence normally expresses a complete thought through a subject and predicate."
+},
+{
+id:2542,course:"GST111",topic:"The Sentence",difficulty:"Easy",
+question:"Identify the subject in: 'The students completed the assignment.'",
+options:{A:"Completed",B:"The assignment",C:"The students",D:"Assignment"},
+answer:"C",explanation:"'The students' is the subject performing the action."
+},
+{
+id:2543,course:"GST111",topic:"Sentence Types and Structures",difficulty:"Easy",
+question:"A sentence that asks a question is:",
+options:{A:"Declarative",B:"Interrogative",C:"Imperative",D:"Exclamatory"},
+answer:"B",explanation:"Interrogative sentences are used to ask questions."
+},
+{
+id:2544,course:"GST111",topic:"Sentence Types and Structures",difficulty:"Easy",
+question:"A sentence that gives a command is:",
+options:{A:"Imperative",B:"Declarative",C:"Interrogative",D:"Exclamatory"},
+answer:"A",explanation:"Imperative sentences express commands, requests or instructions."
+},
+{
+id:2545,course:"GST111",topic:"Phrases and Clauses",difficulty:"Easy",
+question:"A group of words containing a subject and a finite verb is generally a:",
+options:{A:"Clause",B:"Phrase",C:"Morpheme",D:"Syllable"},
+answer:"A",explanation:"A clause contains a subject and a verb, although not every clause is a complete sentence."
+},
+{
+id:2546,course:"GST111",topic:"Phrases and Clauses",difficulty:"Easy",
+question:"Which of these is a noun phrase?",
+options:{A:"Very quickly",B:"The tall student",C:"Because he came",D:"Ran away"},
+answer:"B",explanation:"'The tall student' is a phrase headed by the noun 'student'."
+},
+{
+id:2547,course:"GST111",topic:"Concord and Agreement",difficulty:"Easy",
+question:"Choose the correct sentence.",
+options:{A:"She go to class daily.",B:"She goes to class daily.",C:"She going to class daily.",D:"She gone to class daily."},
+answer:"B",explanation:"A third-person singular subject takes 'goes' in the simple present tense."
+},
+{
+id:2548,course:"GST111",topic:"Concord and Agreement",difficulty:"Easy",
+question:"Choose the correct verb: 'The boys ___ playing football.'",
+options:{A:"is",B:"am",C:"are",D:"was"},
+answer:"C",explanation:"The plural subject 'boys' agrees with 'are'."
+},
+{
+id:2549,course:"GST111",topic:"Tenses and Aspects",difficulty:"Easy",
+question:"Which sentence is in the simple past tense?",
+options:{A:"I write daily.",B:"I am writing.",C:"I wrote yesterday.",D:"I will write."},
+answer:"C",explanation:"'Wrote' is the simple past form of 'write'."
+},
+{
+id:2550,course:"GST111",topic:"Tenses and Aspects",difficulty:"Easy",
+question:"Which sentence expresses an action happening now?",
+options:{A:"He walks daily.",B:"He is walking now.",C:"He walked yesterday.",D:"He will walk tomorrow."},
+answer:"B",explanation:"The present progressive describes an ongoing action."
+},
+{
+id:2551,course:"GST111",topic:"Active and Passive Voice",difficulty:"Easy",
+question:"Choose the passive form of 'The lecturer marked the scripts.'",
+options:{A:"The scripts marked the lecturer.",B:"The scripts were marked by the lecturer.",C:"The lecturer was marked by the scripts.",D:"The scripts are marking the lecturer."},
+answer:"B",explanation:"The object becomes the subject, and the verb changes to 'were marked'."
+},
+{
+id:2552,course:"GST111",topic:"Active and Passive Voice",difficulty:"Easy",
+question:"In an active sentence, the subject usually:",
+options:{A:"Receives the action",B:"Performs the action",C:"Is always omitted",D:"Is always an adjective"},
+answer:"B",explanation:"The subject of an active construction normally performs the action."
+},
+{
+id:2553,course:"GST111",topic:"Direct and Indirect Speech",difficulty:"Easy",
+question:"Direct speech presents:",
+options:{A:"The speaker's exact words",B:"Only a summary",C:"An editor's opinion",D:"A list of synonyms"},
+answer:"A",explanation:"Direct speech quotes the exact words spoken."
+},
+{
+id:2554,course:"GST111",topic:"Direct and Indirect Speech",difficulty:"Easy",
+question:"Which punctuation mark commonly introduces a direct quotation?",
+options:{A:"Colon only",B:"Quotation marks",C:"Apostrophe only",D:"Hyphen"},
+answer:"B",explanation:"Quotation marks identify the exact words being quoted."
+},
+{
+id:2555,course:"GST111",topic:"Punctuation and Capitalization",difficulty:"Easy",
+question:"Which punctuation mark ends a direct question?",
+options:{A:"Full stop",B:"Comma",C:"Question mark",D:"Colon"},
+answer:"C",explanation:"A question mark is placed at the end of a direct question."
+},
+{
+id:2556,course:"GST111",topic:"Punctuation and Capitalization",difficulty:"Easy",
+question:"Which word should be capitalised in the sentence 'we visited lagos on monday'?",
+options:{A:"Visited only",B:"We, Lagos and Monday",C:"On only",D:"None of the words"},
+answer:"B",explanation:"The first word, proper place name and day of the week require capitals."
+},
+{
+id:2557,course:"GST111",topic:"Writing Skills",difficulty:"Easy",
+question:"The first stage of the writing process is commonly:",
+options:{A:"Planning",B:"Publishing",C:"Proofreading",D:"Printing"},
+answer:"A",explanation:"Planning helps a writer establish purpose, audience and ideas."
+},
+{
+id:2558,course:"GST111",topic:"Writing Skills",difficulty:"Easy",
+question:"Proofreading mainly involves checking a text for:",
+options:{A:"Spelling and grammatical errors",B:"New research topics",C:"Audience size",D:"Publication cost"},
+answer:"A",explanation:"Proofreading identifies surface errors before a text is submitted or published."
+},
+{
+id:2559,course:"GST111",topic:"Letter Writing",difficulty:"Easy",
+question:"Which feature is essential in a formal letter?",
+options:{A:"Informal slang",B:"Appropriate salutation",C:"Unrelated jokes",D:"No clear purpose"},
+answer:"B",explanation:"A formal letter uses an appropriate salutation and professional structure."
+},
+{
+id:2560,course:"GST111",topic:"Essay Writing",difficulty:"Easy",
+question:"The paragraph that introduces the subject of an essay is the:",
+options:{A:"Conclusion",B:"Introduction",C:"Appendix",D:"Reference list"},
+answer:"B",explanation:"The introduction presents the topic and establishes the direction of the essay."
+},
+
+{
+id:2561,course:"GST111",topic:"The English Language",difficulty:"Difficult",
+question:"The property of language that allows speakers to create and understand new sentences is called:",
+options:{A:"Displacement",B:"Productivity",C:"Arbitrariness",D:"Duality"},
+answer:"B",explanation:"Productivity allows users to generate an unlimited number of meaningful expressions from finite resources."
+},
+{
+id:2562,course:"GST111",topic:"The English Language",difficulty:"Difficult",
+question:"The linguistic principle that the relationship between most words and their meanings is conventional rather than natural is:",
+options:{A:"Displacement",B:"Arbitrariness",C:"Recursion",D:"Intonation"},
+answer:"B",explanation:"Arbitrariness means there is generally no natural connection between a word's form and its meaning."
+},
+{
+id:2563,course:"GST111",topic:"History and Development of English",difficulty:"Difficult",
+question:"The influence of Scandinavian languages on English is especially associated with:",
+options:{A:"Viking settlement",B:"The Roman conquest of Greece",C:"The invention of printing in China",D:"The Industrial Revolution"},
+answer:"A",explanation:"Old Norse influenced English through Scandinavian settlement and contact."
+},
+{
+id:2564,course:"GST111",topic:"History and Development of English",difficulty:"Difficult",
+question:"The Great Vowel Shift mainly involved:",
+options:{A:"Changes in the pronunciation of long vowels",B:"The disappearance of all consonants",C:"The replacement of English by Latin",D:"The introduction of punctuation"},
+answer:"A",explanation:"The Great Vowel Shift was a major series of changes in the pronunciation of English long vowels."
+},
+{
+id:2565,course:"GST111",topic:"Varieties of English",difficulty:"Difficult",
+question:"The term 'register' refers to language variation according to:",
+options:{A:"Communicative situation and purpose",B:"The speaker's height",C:"The alphabet used",D:"The number of letters in a name"},
+answer:"A",explanation:"Register varies with context, subject matter, audience and communicative purpose."
+},
+{
+id:2566,course:"GST111",topic:"Varieties of English",difficulty:"Difficult",
+question:"A sociolect is a variety of language associated primarily with:",
+options:{A:"A social group",B:"A single alphabet",C:"A writing instrument",D:"A particular punctuation mark"},
+answer:"A",explanation:"Sociolects are varieties associated with social groups or classes."
+},
+{
+id:2567,course:"GST111",topic:"Language and Communication",difficulty:"Difficult",
+question:"In the communication process, encoding means:",
+options:{A:"Interpreting a received message",B:"Converting ideas into symbols or language",C:"Rejecting feedback",D:"Removing the communication channel"},
+answer:"B",explanation:"Encoding is the process of turning ideas into a form that can be communicated."
+},
+{
+id:2568,course:"GST111",topic:"Language and Communication",difficulty:"Difficult",
+question:"A communication barrier caused by unfamiliar technical vocabulary is:",
+options:{A:"Semantic barrier",B:"Physical barrier",C:"Mechanical barrier",D:"Geographical barrier"},
+answer:"A",explanation:"Semantic barriers arise when words or expressions are misunderstood."
+},
+{
+id:2569,course:"GST111",topic:"Functions of Language",difficulty:"Difficult",
+question:"The phatic function of language is primarily used to:",
+options:{A:"Maintain social contact",B:"Present mathematical proofs",C:"Issue legal judgments",D:"Describe chemical reactions"},
+answer:"A",explanation:"Phatic communication maintains social relationships, as in greetings and small talk."
+},
+{
+id:2570,course:"GST111",topic:"Functions of Language",difficulty:"Difficult",
+question:"A lecturer's statement, 'Submit your assignments by Friday,' mainly performs which function?",
+options:{A:"Regulatory",B:"Poetic",C:"Expressive",D:"Imaginative"},
+answer:"A",explanation:"The statement directs the behaviour of the students."
+},
+{
+id:2571,course:"GST111",topic:"Listening and Hearing",difficulty:"Difficult",
+question:"Listening for the speaker's central argument while ignoring minor examples is best described as:",
+options:{A:"Critical listening",B:"Selective hearing",C:"Passive hearing",D:"Mechanical listening"},
+answer:"A",explanation:"Critical listening evaluates and identifies the main reasoning in a message."
+},
+{
+id:2572,course:"GST111",topic:"Listening and Hearing",difficulty:"Difficult",
+question:"Which factor is an internal barrier to effective listening?",
+options:{A:"Poor public-address equipment",B:"Personal prejudice",C:"Traffic noise",D:"A faulty microphone"},
+answer:"B",explanation:"Personal prejudice can affect how a listener interprets a message."
+},
+{
+id:2573,course:"GST111",topic:"Speech Sounds",difficulty:"Difficult",
+question:"The consonant /ŋ/ in the word 'sing' is classified as a:",
+options:{A:"Voiceless bilabial plosive",B:"Voiced velar nasal",C:"Voiced dental fricative",D:"Voiceless alveolar affricate"},
+answer:"B",explanation:"/ŋ/ is produced at the velum with airflow passing through the nose."
+},
+{
+id:2574,course:"GST111",topic:"Speech Sounds",difficulty:"Difficult",
+question:"Which pair differs mainly in voicing?",
+options:{A:"/p/ and /b/",B:"/m/ and /n/",C:"/l/ and /r/",D:"/iː/ and /uː/"},
+answer:"A",explanation:"/p/ is voiceless while /b/ is voiced; both are bilabial plosives."
+},
+{
+id:2575,course:"GST111",topic:"Speech Sounds",difficulty:"Difficult",
+question:"The place of articulation of /t/ in standard English is:",
+options:{A:"Bilabial",B:"Alveolar",C:"Velar",D:"Glottal"},
+answer:"B",explanation:"The tongue tip or blade makes contact near the alveolar ridge."
+},
+{
+id:2576,course:"GST111",topic:"Phonetics and Phonology",difficulty:"Difficult",
+question:"A phoneme is best defined as:",
+options:{A:"A contrastive sound unit in a language",B:"A written paragraph",C:"A complete sentence",D:"A unit of punctuation"},
+answer:"A",explanation:"Phonemes distinguish meaning in a particular language."
+},
+{
+id:2577,course:"GST111",topic:"Phonetics and Phonology",difficulty:"Difficult",
+question:"The pair 'ship' and 'sheep' illustrates a contrast between:",
+options:{A:"Two different phonemes",B:"Two punctuation marks",C:"Two morphemes only",D:"Two identical vowels"},
+answer:"A",explanation:"The vowel contrast changes the meaning of the words."
+},
+{
+id:2578,course:"GST111",topic:"Vowels and Consonants",difficulty:"Difficult",
+question:"The vowel /iː/ in standard English is generally described as:",
+options:{A:"Close front unrounded vowel",B:"Open back rounded vowel",C:"Close back rounded vowel",D:"Central mid vowel"},
+answer:"A",explanation:"/iː/ is produced with the tongue high and forward and the lips unrounded."
+},
+{
+id:2579,course:"GST111",topic:"Vowels and Consonants",difficulty:"Difficult",
+question:"Which feature distinguishes a diphthong from a pure vowel?",
+options:{A:"A noticeable glide between two vowel qualities",B:"Complete closure of the mouth",C:"Absence of vocal-fold vibration",D:"Production through the nose only"},
+answer:"A",explanation:"A diphthong involves movement from one vowel quality towards another within one syllable."
+},
+{
+id:2580,course:"GST111",topic:"Stress and Intonation",difficulty:"Difficult",
+question:"In English, a change in word stress can sometimes:",
+options:{A:"Change grammatical category or meaning",B:"Remove all vowels",C:"Change the alphabet",D:"Eliminate sentence structure"},
+answer:"A",explanation:"Stress placement can distinguish noun and verb uses, as in 'REcord' and 'reCORD'."
+},
+{
+id:2581,course:"GST111",topic:"Stress and Intonation",difficulty:"Difficult",
+question:"A falling intonation pattern is commonly associated with:",
+options:{A:"Many statements and commands",B:"Every yes/no question without exception",C:"Unfinished lists only",D:"The spelling of words"},
+answer:"A",explanation:"Falling intonation commonly marks completed statements and commands."
+},
+{
+id:2582,course:"GST111",topic:"Public Speaking and Rhetoric",difficulty:"Difficult",
+question:"In classical rhetoric, ethos refers to:",
+options:{A:"The speaker's credibility",B:"The audience's emotional response",C:"The logical structure of an argument",D:"The length of a speech"},
+answer:"A",explanation:"Ethos appeals to the character and credibility of the speaker."
+},
+{
+id:2583,course:"GST111",topic:"Public Speaking and Rhetoric",difficulty:"Difficult",
+question:"In rhetoric, pathos is an appeal to:",
+options:{A:"Emotion",B:"Numerical calculation",C:"Grammar alone",D:"Chronology"},
+answer:"A",explanation:"Pathos seeks to influence an audience through emotional appeal."
+},
+{
+id:2584,course:"GST111",topic:"Public Speaking and Rhetoric",difficulty:"Difficult",
+question:"A speaker who supports a claim with verifiable facts is mainly using:",
+options:{A:"Logos",B:"Pathos",C:"Ethos only",D:"Irony"},
+answer:"A",explanation:"Logos appeals to reason through evidence and logical argument."
+},
+{
+id:2585,course:"GST111",topic:"Reading Skills",difficulty:"Difficult",
+question:"The ability to infer a writer's unstated meaning depends mainly on:",
+options:{A:"Combining textual clues with prior knowledge",B:"Counting every word",C:"Reading only the final sentence",D:"Ignoring the context"},
+answer:"A",explanation:"Inference involves using evidence and background knowledge to reach a reasonable interpretation."
+},
+{
+id:2586,course:"GST111",topic:"Reading Skills",difficulty:"Difficult",
+question:"Intensive reading is most appropriate when a reader needs to:",
+options:{A:"Examine a text closely for detailed understanding",B:"Locate a single telephone number",C:"Read only headings",D:"Estimate the length of a book"},
+answer:"A",explanation:"Intensive reading focuses on close analysis and detailed comprehension."
+},
+{
+id:2587,course:"GST111",topic:"Reading Comprehension",difficulty:"Difficult",
+question:"An author's tone refers to the:",
+options:{A:"Attitude conveyed towards the subject",B:"Number of paragraphs",C:"Size of the printed page",D:"Order of the chapters"},
+answer:"A",explanation:"Tone communicates the writer's attitude through language and style."
+},
+{
+id:2588,course:"GST111",topic:"Reading Comprehension",difficulty:"Difficult",
+question:"A statement that can be verified as true or false is a:",
+options:{A:"Fact",B:"Preference",C:"Wish",D:"Personal taste"},
+answer:"A",explanation:"A fact is capable of verification through evidence."
+},
+{
+id:2589,course:"GST111",topic:"Critical Reading",difficulty:"Difficult",
+question:"An assumption in an argument is:",
+options:{A:"An unstated belief supporting the reasoning",B:"A directly quoted source",C:"A punctuation error",D:"The conclusion's page number"},
+answer:"A",explanation:"An assumption is a premise that an argument relies on, often without stating it explicitly."
+},
+{
+id:2590,course:"GST111",topic:"Critical Reading",difficulty:"Difficult",
+question:"Which question is most useful when evaluating a source's credibility?",
+options:{A:"Who produced it and what evidence supports it?",B:"Is the title attractive?",C:"Is the text long?",D:"Does it contain many pictures?"},
+answer:"A",explanation:"Authorship, evidence and reliability are central to source evaluation."
+},
+{
+id:2591,course:"GST111",topic:"Summary Writing",difficulty:"Difficult",
+question:"A summary should preserve the original text's:",
+options:{A:"Central meaning",B:"Every sentence structure",C:"Exact paragraph length",D:"All illustrations"},
+answer:"A",explanation:"A summary should accurately retain the main ideas while using fewer words."
+},
+{
+id:2592,course:"GST111",topic:"Summary Writing",difficulty:"Difficult",
+question:"Which practice should be avoided in an objective summary?",
+options:{A:"Introducing personal opinions",B:"Identifying main points",C:"Using concise language",D:"Maintaining the author's central meaning"},
+answer:"A",explanation:"A summary reports the source's main ideas rather than adding the writer's personal judgment."
+},
+{
+id:2593,course:"GST111",topic:"Word Formation Processes",difficulty:"Difficult",
+question:"The formation of 'exam' from 'examination' is an example of:",
+options:{A:"Clipping",B:"Blending",C:"Compounding",D:"Borrowing"},
+answer:"A",explanation:"Clipping shortens a longer word without changing its basic meaning."
+},
+{
+id:2594,course:"GST111",topic:"Word Formation Processes",difficulty:"Difficult",
+question:"The word 'to email' formed from the noun 'email' illustrates:",
+options:{A:"Conversion",B:"Back-formation",C:"Blending",D:"Reduplication"},
+answer:"A",explanation:"Conversion changes a word's grammatical category without adding an affix."
+},
+{
+id:2595,course:"GST111",topic:"Vocabulary Development",difficulty:"Difficult",
+question:"The meaning of a word as determined by the words surrounding it is its:",
+options:{A:"Contextual meaning",B:"Phonetic transcription",C:"Syllabic stress",D:"Etymological spelling"},
+answer:"A",explanation:"Context helps readers determine the intended meaning of a word."
+},
+{
+id:2596,course:"GST111",topic:"Vocabulary Development",difficulty:"Difficult",
+question:"A homophone is a word that:",
+options:{A:"Sounds like another word but differs in meaning and often spelling",B:"Has the opposite meaning of another word",C:"Contains no vowel",D:"Always has several syllables"},
+answer:"A",explanation:"Homophones share pronunciation but differ in meaning and sometimes spelling."
+},
+{
+id:2597,course:"GST111",topic:"The Sentence",difficulty:"Difficult",
+question:"In the sentence 'Although it rained, the match continued,' the main clause is:",
+options:{A:"Although it rained",B:"The match continued",C:"Although it",D:"It rained the match"},
+answer:"B",explanation:"'The match continued' can stand independently as a complete clause."
+},
+{
+id:2598,course:"GST111",topic:"The Sentence",difficulty:"Difficult",
+question:"A sentence fragment is:",
+options:{A:"An incomplete sentence presented as a complete one",B:"A sentence with two independent clauses",C:"A sentence containing a conjunction",D:"A sentence with a subject and finite predicate"},
+answer:"A",explanation:"A fragment lacks the structure or completeness required of an independent sentence."
+},
+{
+id:2599,course:"GST111",topic:"Sentence Types and Structures",difficulty:"Difficult",
+question:"A sentence containing one independent clause and at least one dependent clause is:",
+options:{A:"Simple",B:"Compound",C:"Complex",D:"Compound-complex only"},
+answer:"C",explanation:"A complex sentence combines an independent clause with one or more dependent clauses."
+},
+{
+id:2600,course:"GST111",topic:"Sentence Types and Structures",difficulty:"Difficult",
+question:"Which sentence is compound?",
+options:{A:"Although he studied, he failed.",B:"She came, and he left.",C:"The boy who arrived is my brother.",D:"Running quickly, he fell."},
+answer:"B",explanation:"A compound sentence contains two independent clauses joined by a coordinating conjunction."
+},
+{
+id:2601,course:"GST111",topic:"Phrases and Clauses",difficulty:"Difficult",
+question:"In 'The book on the table is mine,' the expression 'on the table' is a:",
+options:{A:"Prepositional phrase",B:"Independent clause",C:"Finite verb phrase",D:"Noun clause"},
+answer:"A",explanation:"'On the table' begins with a preposition and functions as a prepositional phrase."
+},
+{
+id:2602,course:"GST111",topic:"Phrases and Clauses",difficulty:"Difficult",
+question:"In 'I know that she is honest,' the clause 'that she is honest' functions as a:",
+options:{A:"Noun clause",B:"Adverbial phrase",C:"Adjective phrase",D:"Main clause"},
+answer:"A",explanation:"The that-clause functions as the object of the verb 'know'."
+},
+{
+id:2603,course:"GST111",topic:"Concord and Agreement",difficulty:"Difficult",
+question:"Choose the correct expression.",
+options:{A:"Neither of the answers are correct.",B:"Neither of the answers is correct.",C:"Neither answers is correct.",D:"Neither of answer are correct."},
+answer:"B",explanation:"In formal standard usage, 'neither' is generally treated as singular."
+},
+{
+id:2604,course:"GST111",topic:"Concord and Agreement",difficulty:"Difficult",
+question:"Choose the correct sentence.",
+options:{A:"The committee have submitted its report.",B:"The committee has submitted its report.",C:"The committee are submits its report.",D:"The committee were submit its report."},
+answer:"B",explanation:"When the committee is treated as a single body, the singular verb 'has' is appropriate."
+},
+{
+id:2605,course:"GST111",topic:"Tenses and Aspects",difficulty:"Difficult",
+question:"Choose the correct completion: 'By the time we arrived, the lecture ___.",
+options:{A:"starts",B:"has started",C:"had started",D:"will start"},
+answer:"C",explanation:"The past perfect marks an action completed before another past event."
+},
+{
+id:2606,course:"GST111",topic:"Tenses and Aspects",difficulty:"Difficult",
+question:"Which sentence uses the present perfect correctly?",
+options:{A:"She has completed the assignment.",B:"She have completed the assignment.",C:"She had completes the assignment.",D:"She is complete the assignment."},
+answer:"A",explanation:"The present perfect uses has or have followed by the past participle."
+},
+{
+id:2607,course:"GST111",topic:"Active and Passive Voice",difficulty:"Difficult",
+question:"Choose the correct passive form of 'They will announce the results tomorrow.'",
+options:{A:"The results will announce tomorrow.",B:"The results will be announced tomorrow.",C:"The results are announcing tomorrow.",D:"The results have announce tomorrow."},
+answer:"B",explanation:"The future passive is formed with 'will be' plus the past participle."
+},
+{
+id:2608,course:"GST111",topic:"Active and Passive Voice",difficulty:"Difficult",
+question:"Which sentence is in the passive voice?",
+options:{A:"The researcher analysed the data.",B:"The data were analysed by the researcher.",C:"The researcher is analysing the data.",D:"The researcher will analyse the data."},
+answer:"B",explanation:"The subject 'data' receives the action expressed by 'were analysed'."
+},
+{
+id:2609,course:"GST111",topic:"Direct and Indirect Speech",difficulty:"Difficult",
+question:"Change to reported speech: He said, 'I am tired.'",
+options:{A:"He said that I am tired.",B:"He said that he was tired.",C:"He says that he were tired.",D:"He said that he is tiring."},
+answer:"B",explanation:"With a past reporting verb, the present form commonly shifts to the past in reported speech."
+},
+{
+id:2610,course:"GST111",topic:"Direct and Indirect Speech",difficulty:"Difficult",
+question:"Change to reported speech: Mary said, 'I will come tomorrow.'",
+options:{A:"Mary said that she would come the following day.",B:"Mary said that I will come tomorrow.",C:"Mary said she comes yesterday.",D:"Mary said that she would came tomorrow."},
+answer:"A",explanation:"'Will' changes to 'would', and 'tomorrow' normally changes to 'the following day'."
+},
+{
+id:2611,course:"GST111",topic:"Punctuation and Capitalization",difficulty:"Difficult",
+question:"Which sentence correctly uses the apostrophe?",
+options:{A:"The students books are missing.",B:"The student's books are missing.",C:"The students's books are missing.",D:"The student books' are missing."},
+answer:"B",explanation:"The apostrophe in 'student's' marks possession by one student."
+},
+{
+id:2612,course:"GST111",topic:"Punctuation and Capitalization",difficulty:"Difficult",
+question:"Which punctuation mark is most appropriate to introduce a list after a complete clause?",
+options:{A:"Colon",B:"Apostrophe",C:"Question mark",D:"Hyphen"},
+answer:"A",explanation:"A colon can introduce a list following an independent clause."
+},
+{
+id:2613,course:"GST111",topic:"Common Errors in English",difficulty:"Difficult",
+question:"Choose the correct expression.",
+options:{A:"He is senior than me.",B:"He is senior to me.",C:"He is more senior than to me.",D:"He is senior from me."},
+answer:"B",explanation:"The adjective 'senior' is conventionally followed by 'to'."
+},
+{
+id:2614,course:"GST111",topic:"Common Errors in English",difficulty:"Difficult",
+question:"Choose the correct expression.",
+options:{A:"Discuss about the issue",B:"Discuss the issue",C:"Discuss on the issue",D:"Discuss over about the issue"},
+answer:"B",explanation:"The verb 'discuss' takes a direct object and does not require 'about' in this construction."
+},
+{
+id:2615,course:"GST111",topic:"Writing Skills",difficulty:"Difficult",
+question:"The main purpose of revising a draft is to:",
+options:{A:"Improve content, organisation and clarity",B:"Correct only spelling",C:"Increase the number of pages",D:"Remove all supporting evidence"},
+answer:"A",explanation:"Revision improves the overall quality and effectiveness of a written work."
+},
+{
+id:2616,course:"GST111",topic:"Writing Skills",difficulty:"Difficult",
+question:"A topic sentence primarily:",
+options:{A:"States the controlling idea of a paragraph",B:"Lists all references",C:"Provides the final bibliography",D:"Introduces an unrelated topic"},
+answer:"A",explanation:"A topic sentence communicates the main idea developed in the paragraph."
+},
+{
+id:2617,course:"GST111",topic:"Letter Writing",difficulty:"Difficult",
+question:"A letter written to request information from an organisation is usually:",
+options:{A:"An enquiry letter",B:"A condolence letter",C:"A resignation letter",D:"A personal diary"},
+answer:"A",explanation:"An enquiry letter formally requests information or clarification."
+},
+{
+id:2618,course:"GST111",topic:"Letter Writing",difficulty:"Difficult",
+question:"The subject line of a formal letter should:",
+options:{A:"Briefly identify its purpose",B:"Contain an unrelated quotation",C:"Replace the body entirely",D:"Be omitted in every situation"},
+answer:"A",explanation:"A clear subject line helps the recipient understand the purpose of the correspondence."
+},
+{
+id:2619,course:"GST111",topic:"Essay Writing",difficulty:"Difficult",
+question:"A thesis statement should normally:",
+options:{A:"Present the essay's central argument or position",B:"List every reference in full",C:"Repeat the title without explanation",D:"Introduce unrelated examples"},
+answer:"A",explanation:"The thesis statement establishes the main claim or controlling position of an essay."
+},
+{
+id:2620,course:"GST111",topic:"Essay Writing",difficulty:"Difficult",
+question:"An argumentative essay is primarily intended to:",
+options:{A:"Defend a position using reasons and evidence",B:"Describe a person without a purpose",C:"List events without interpretation",D:"Present unrelated definitions"},
+answer:"A",explanation:"Argumentative writing supports a position through logical reasoning and evidence."
+},
+{
+id:2621,course:"GST111",topic:"Report Writing",difficulty:"Difficult",
+question:"A formal report should generally be:",
+options:{A:"Objective and systematically organised",B:"Entirely emotional",C:"Based only on rumours",D:"Written without a clear purpose"},
+answer:"A",explanation:"Reports present information in an organised, factual and objective manner."
+},
+{
+id:2622,course:"GST111",topic:"Report Writing",difficulty:"Difficult",
+question:"Which section commonly presents the major findings of a report?",
+options:{A:"Findings",B:"Greeting",C:"Salutation",D:"Complimentary close"},
+answer:"A",explanation:"The findings section presents the results obtained from the investigation."
+},
+{
+id:2623,course:"GST111",topic:"Reasoning and Writing",difficulty:"Difficult",
+question:"An argument is valid when:",
+options:{A:"Its conclusion follows logically from its premises",B:"Its conclusion is popular",C:"It contains emotional language",D:"It is necessarily very long"},
+answer:"A",explanation:"Validity concerns whether the conclusion logically follows from the premises."
+},
+{
+id:2624,course:"GST111",topic:"Reasoning and Writing",difficulty:"Difficult",
+question:"A conclusion drawn from several observations or examples is usually an example of:",
+options:{A:"Inductive reasoning",B:"Deductive reasoning",C:"Circular definition",D:"Random association"},
+answer:"A",explanation:"Inductive reasoning moves from particular observations towards a general conclusion."
+},
+{
+id:2625,course:"GST111",topic:"Reasoning and Writing",difficulty:"Difficult",
+question:"The fallacy of attacking the person instead of addressing the argument is:",
+options:{A:"Ad hominem",B:"Straw man",C:"False dilemma",D:"Post hoc"},
+answer:"A",explanation:"An ad hominem fallacy attacks the person rather than evaluating the argument."
+},
+{
+id:2626,course:"GST111",topic:"Ethical Considerations",difficulty:"Difficult",
+question:"Plagiarism occurs when a writer:",
+options:{A:"Uses another person's work without proper acknowledgement",B:"Provides accurate citations",C:"Writes an original argument",D:"Uses a recognised referencing style correctly"},
+answer:"A",explanation:"Plagiarism involves presenting another person's words or ideas as one's own without appropriate acknowledgement."
+},
+{
+id:2627,course:"GST111",topic:"Ethical Considerations",difficulty:"Difficult",
+question:"Which practice demonstrates academic integrity?",
+options:{A:"Inventing research results",B:"Acknowledging borrowed ideas",C:"Copying an essay without citation",D:"Changing data to support a claim"},
+answer:"B",explanation:"Acknowledging sources gives proper credit and supports honest scholarship."
+},
+{
+id:2628,course:"GST111",topic:"Ethical Considerations",difficulty:"Difficult",
+question:"Confidentiality in academic research requires researchers to:",
+options:{A:"Protect participants' private information",B:"Publish every participant's identity",C:"Ignore consent",D:"Alter participants' responses"},
+answer:"A",explanation:"Confidentiality protects information that participants provide in confidence."
+},
+{
+id:2629,course:"GST111",topic:"The English Language",difficulty:"Difficult",
+question:"The study of how context influences the interpretation of utterances is:",
+options:{A:"Pragmatics",B:"Phonetics",C:"Orthography",D:"Morphology"},
+answer:"A",explanation:"Pragmatics examines meaning in relation to context and language use."
+},
+{
+id:2630,course:"GST111",topic:"The English Language",difficulty:"Difficult",
+question:"The study of meaning in language is broadly known as:",
+options:{A:"Semantics",B:"Phonology",C:"Graphology",D:"Syntax"},
+answer:"A",explanation:"Semantics investigates linguistic meaning."
+},
+{
+id:2631,course:"GST111",topic:"Speech Sounds",difficulty:"Difficult",
+question:"The consonant /ʃ/ in 'ship' is a:",
+options:{A:"Voiced alveolar plosive",B:"Voiceless postalveolar fricative",C:"Voiced bilabial nasal",D:"Voiceless velar stop"},
+answer:"B",explanation:"/ʃ/ is a voiceless fricative articulated in the postalveolar region."
+},
+{
+id:2632,course:"GST111",topic:"Phonetics and Phonology",difficulty:"Difficult",
+question:"Two sounds are allophones of the same phoneme when they:",
+options:{A:"Are contextually conditioned variants without changing word meaning",B:"Always distinguish separate words",C:"Have identical spellings",D:"Occur only in writing"},
+answer:"A",explanation:"Allophones are phonetic realisations of one phoneme that do not create a meaning contrast in that language."
+},
+{
+id:2633,course:"GST111",topic:"Stress and Intonation",difficulty:"Difficult",
+question:"The primary stress in the noun 'photograph' falls on the:",
+options:{A:"First syllable",B:"Second syllable",C:"Third syllable",D:"Final consonant"},
+answer:"A",explanation:"The usual pronunciation is PHO-to-graph, with primary stress on the first syllable."
+},
+{
+id:2634,course:"GST111",topic:"Reading Comprehension",difficulty:"Difficult",
+question:"A writer's purpose in a text can best be identified by examining:",
+options:{A:"The content, language and intended audience",B:"The paper colour alone",C:"The number of commas only",D:"The font size alone"},
+answer:"A",explanation:"Purpose is revealed through what the writer says, how it is presented and whom it addresses."
+},
+{
+id:2635,course:"GST111",topic:"Summary Writing",difficulty:"Difficult",
+question:"When summarising a passage, the best approach to examples is to:",
+options:{A:"Retain every example word for word",B:"Omit minor examples unless essential to the main idea",C:"Replace the main ideas with examples",D:"Add unrelated examples"},
+answer:"B",explanation:"Minor examples are usually omitted to keep a summary concise."
+},
+{
+id:2636,course:"GST111",topic:"Word Formation Processes",difficulty:"Difficult",
+question:"The word ' UNESCO' is an example of:",
+options:{A:"An acronym",B:"A clipped word",C:"A compound verb",D:"A reduplicated form"},
+answer:"A",explanation:"UNESCO is formed from the initial letters of a longer organisation name and is pronounced as a word."
+},
+{
+id:2637,course:"GST111",topic:"The Sentence",difficulty:"Difficult",
+question:"In 'The woman who teaches us is absent,' the clause 'who teaches us' is:",
+options:{A:"A relative clause",B:"A main clause",C:"An independent sentence",D:"A coordinate clause"},
+answer:"A",explanation:"The relative clause modifies the noun 'woman'."
+},
+{
+id:2638,course:"GST111",topic:"Concord and Agreement",difficulty:"Difficult",
+question:"Choose the correct sentence.",
+options:{A:"Each of the players have a jersey.",B:"Each of the players has a jersey.",C:"Each players has a jersey.",D:"Each of players have jersey."},
+answer:"B",explanation:"'Each' is singular and takes the singular verb 'has'."
+},
+{
+id:2639,course:"GST111",topic:"Essay Writing",difficulty:"Difficult",
+question:"A paragraph that presents an opposing position before responding to it is useful in:",
+options:{A:"Argumentative writing",B:"A list of references only",C:"A personal greeting",D:"A title page"},
+answer:"A",explanation:"Addressing counterarguments strengthens an argumentative essay."
+},
+{
+id:2640,course:"GST111",topic:"Report Writing",difficulty:"Difficult",
+question:"The recommendations section of a report should:",
+options:{A:"Suggest actions based on the findings",B:"Introduce unsupported rumours",C:"Repeat the title only",D:"Replace the evidence"},
+answer:"A",explanation:"Recommendations propose practical steps arising from the report's findings."
+},
+
+{
+id:2641,course:"GST111",topic:"The English Language",difficulty:"Advanced",
+question:"Which statement best distinguishes competence from performance in linguistic theory?",
+options:{A:"Competence is underlying knowledge of language; performance is its actual use",B:"Competence is writing; performance is reading",C:"Competence concerns pronunciation only; performance concerns spelling only",D:"The terms mean exactly the same thing"},
+answer:"A",explanation:"Competence refers to a speaker's internalised linguistic knowledge, while performance is actual language production and comprehension."
+},
+{
+id:2642,course:"GST111",topic:"The English Language",difficulty:"Advanced",
+question:"The linguistic concept of displacement refers to the ability to:",
+options:{A:"Communicate about things beyond the immediate time and place",B:"Change every noun into a verb",C:"Remove grammatical rules",D:"Produce only present-tense statements"},
+answer:"A",explanation:"Displacement allows language users to refer to distant places, past events and future possibilities."
+},
+{
+id:2643,course:"GST111",topic:"History and Development of English",difficulty:"Advanced",
+question:"Which development most directly helped standardise written English in the early modern period?",
+options:{A:"The spread of printing and the growth of printed texts",B:"The disappearance of all regional speech",C:"The replacement of English by Old Norse",D:"The end of literacy"},
+answer:"A",explanation:"Printing encouraged wider circulation of texts and helped stabilise written conventions."
+},
+{
+id:2644,course:"GST111",topic:"History and Development of English",difficulty:"Advanced",
+question:"The term 'Great Vowel Shift' is historically significant because it:",
+options:{A:"Helps explain differences between many English vowel spellings and pronunciations",B:"Explains the origin of all English consonants",C:"Introduced the Roman alphabet to Europe",D:"Removed stress from English words"},
+answer:"A",explanation:"Major vowel pronunciation changes occurred while many older spellings remained."
+},
+{
+id:2645,course:"GST111",topic:"Varieties of English",difficulty:"Advanced",
+question:"In sociolinguistics, code-switching refers to:",
+options:{A:"Alternating between languages or varieties within a conversation or situation",B:"Replacing all verbs with nouns",C:"Changing the spelling system of a language",D:"Speaking without grammatical structure"},
+answer:"A",explanation:"Code-switching involves movement between linguistic codes according to context and communicative purpose."
+},
+{
+id:2646,course:"GST111",topic:"Varieties of English",difficulty:"Advanced",
+question:"A speaker's idiolect is best described as:",
+options:{A:"The distinctive language use of an individual",B:"The official language of a country",C:"A language family's common ancestor",D:"A universal writing system"},
+answer:"A",explanation:"An idiolect is the particular linguistic pattern associated with one individual."
+},
+{
+id:2647,course:"GST111",topic:"Language and Communication",difficulty:"Advanced",
+question:"In a communication model, noise is best understood as:",
+options:{A:"Anything that interferes with accurate message transmission or interpretation",B:"Only loud music",C:"The message's main idea",D:"The receiver's reply"},
+answer:"A",explanation:"Noise may be physical, psychological, semantic or technical."
+},
+{
+id:2648,course:"GST111",topic:"Language and Communication",difficulty:"Advanced",
+question:"A lecturer uses an unfamiliar technical term, causing students to misunderstand the message. This is primarily:",
+options:{A:"Semantic noise",B:"Physical noise",C:"Channel redundancy",D:"Feedback delay"},
+answer:"A",explanation:"The unfamiliar meaning of the term creates a semantic communication barrier."
+},
+{
+id:2649,course:"GST111",topic:"Functions of Language",difficulty:"Advanced",
+question:"A statement such as 'I hereby declare the meeting open' is an example of language that:",
+options:{A:"Performs an action through being uttered in an appropriate context",B:"Only describes an event",C:"Has no social function",D:"Functions solely as a greeting"},
+answer:"A",explanation:"This is a performative utterance: under appropriate conditions, saying it performs the declared act."
+},
+{
+id:2650,course:"GST111",topic:"Listening and Hearing",difficulty:"Advanced",
+question:"A listener who evaluates the strength of evidence in a lecture is primarily engaging in:",
+options:{A:"Critical listening",B:"Discriminative hearing only",C:"Casual listening",D:"Selective ignoring"},
+answer:"A",explanation:"Critical listening involves analysing claims, evidence and reasoning."
+},
+{
+id:2651,course:"GST111",topic:"Speech Sounds",difficulty:"Advanced",
+question:"The sound /dʒ/ in 'judge' is classified as a:",
+options:{A:"Voiced postalveolar affricate",B:"Voiceless bilabial plosive",C:"Voiced velar nasal",D:"Voiceless dental fricative"},
+answer:"A",explanation:"/dʒ/ begins with a stop closure and releases into frication at the postalveolar region."
+},
+{
+id:2652,course:"GST111",topic:"Speech Sounds",difficulty:"Advanced",
+question:"Which articulatory feature distinguishes a nasal consonant from an oral consonant?",
+options:{A:"Air passes through the nasal cavity during production",B:"The vocal folds never vibrate",C:"The tongue is always absent from articulation",D:"The lips must remain closed in every case"},
+answer:"A",explanation:"Nasal consonants are produced with the velum lowered, allowing airflow through the nose."
+},
+{
+id:2653,course:"GST111",topic:"Phonetics and Phonology",difficulty:"Advanced",
+question:"The existence of a minimal pair provides evidence that:",
+options:{A:"Two sounds function as separate phonemes in that language",B:"Two words have identical meanings",C:"All speech sounds are interchangeable",D:"Spelling always represents pronunciation exactly"},
+answer:"A",explanation:"A minimal pair differs in one sound and has a different meaning, demonstrating a phonemic contrast."
+},
+{
+id:2654,course:"GST111",topic:"Phonetics and Phonology",difficulty:"Advanced",
+question:"Assimilation in connected speech occurs when:",
+options:{A:"A sound becomes more like a neighbouring sound",B:"A speaker removes all syllables",C:"A sentence changes into a paragraph",D:"A word gains a new written definition"},
+answer:"A",explanation:"Assimilation is a phonological process in which a sound takes on features of a nearby sound."
+},
+{
+id:2655,course:"GST111",topic:"Vowels and Consonants",difficulty:"Advanced",
+question:"Which description correctly identifies the vowel /uː/?",
+options:{A:"Close back rounded vowel",B:"Open front unrounded vowel",C:"Mid central unrounded vowel",D:"Open back unrounded vowel"},
+answer:"A",explanation:"/uː/ is produced with a high back tongue position and rounded lips."
+},
+{
+id:2656,course:"GST111",topic:"Stress and Intonation",difficulty:"Advanced",
+question:"In the sentence 'I wanted the BLUE book, not the red one,' the contrastive stress on 'blue' primarily:",
+options:{A:"Highlights a correction or contrast",B:"Indicates a past-tense verb",C:"Changes the sentence into a question",D:"Marks the end of a paragraph"},
+answer:"A",explanation:"Contrastive stress highlights the particular item being distinguished from alternatives."
+},
+{
+id:2657,course:"GST111",topic:"Public Speaking and Rhetoric",difficulty:"Advanced",
+question:"A speaker commits a straw man fallacy when the speaker:",
+options:{A:"Misrepresents an opponent's argument to make it easier to attack",B:"Uses reliable statistics",C:"Acknowledges opposing evidence accurately",D:"Explains a conclusion with valid premises"},
+answer:"A",explanation:"A straw man replaces an opponent's actual position with a distorted, weaker version."
+},
+{
+id:2658,course:"GST111",topic:"Public Speaking and Rhetoric",difficulty:"Advanced",
+question:"Which strategy is most effective for adapting a speech to a specialist audience?",
+options:{A:"Use relevant technical language while ensuring clarity",B:"Avoid all evidence",C:"Use unrelated jokes throughout",D:"Ignore the audience's existing knowledge"},
+answer:"A",explanation:"Audience adaptation involves selecting appropriate detail, terminology and explanations."
+},
+{
+id:2659,course:"GST111",topic:"Reading Skills",difficulty:"Advanced",
+question:"A reader who compares an author's claims with independent sources is practising:",
+options:{A:"Evaluative reading",B:"Mechanical copying",C:"Scanning only",D:"Oral repetition"},
+answer:"A",explanation:"Evaluative reading tests the reliability and consistency of claims against other evidence."
+},
+{
+id:2660,course:"GST111",topic:"Reading Comprehension",difficulty:"Advanced",
+question:"When a passage contains irony, the intended meaning may differ from the literal wording because:",
+options:{A:"Context signals an implied or contrasting meaning",B:"Every word becomes meaningless",C:"Punctuation is always absent",D:"The reader must ignore the surrounding text"},
+answer:"A",explanation:"Irony depends on contextual clues that reveal a contrast between literal expression and intended meaning."
+},
+{
+id:2661,course:"GST111",topic:"Skimming and Scanning",difficulty:"Advanced",
+question:"A researcher wants to identify whether a long article discusses a particular policy before reading it fully. The most efficient initial technique is:",
+options:{A:"Skimming headings and opening sections",B:"Reading every sentence word by word",C:"Copying the bibliography",D:"Memorising the final paragraph"},
+answer:"A",explanation:"Skimming provides a quick overview that helps establish the text's relevance."
+},
+{
+id:2662,course:"GST111",topic:"Critical Reading",difficulty:"Advanced",
+question:"A source presents a conclusion but provides no supporting evidence. The strongest critical response is to:",
+options:{A:"Treat the conclusion as unsubstantiated until adequate evidence is provided",B:"Accept it because it is confidently written",C:"Reject every statement by the author",D:"Assume the conclusion is true because it is widely repeated"},
+answer:"A",explanation:"A claim requires relevant and sufficient evidence before it can be accepted as well supported."
+},
+{
+id:2663,course:"GST111",topic:"Summary Writing",difficulty:"Advanced",
+question:"A summary of a research article should normally distinguish between:",
+options:{A:"The study's findings and the writer's personal interpretation",B:"The title and the page colour",C:"The author's name and the font size",D:"The references and the paper's margins"},
+answer:"A",explanation:"Accurate summaries report what the study found without confusing results with personal opinion."
+},
+{
+id:2664,course:"GST111",topic:"Word Formation Processes",difficulty:"Advanced",
+question:"The formation of 'edit' from the older noun 'editor' is commonly analysed as:",
+options:{A:"Back-formation",B:"Blending",C:"Borrowing",D:"Reduplication"},
+answer:"A",explanation:"Back-formation creates a new word by removing an apparent affix from an existing word."
+},
+{
+id:2665,course:"GST111",topic:"Vocabulary Development",difficulty:"Advanced",
+question:"The term 'connotation' refers to:",
+options:{A:"Associative or emotional meanings attached to a word",B:"The exact number of syllables in a word",C:"The grammatical tense of a sentence",D:"The written shape of a punctuation mark"},
+answer:"A",explanation:"Connotation concerns associations and emotional implications beyond a word's basic denotation."
+},
+{
+id:2666,course:"GST111",topic:"The Sentence",difficulty:"Advanced",
+question:"In the sentence 'What she proposed surprised everyone,' the clause 'What she proposed' functions as:",
+options:{A:"The subject",B:"The direct object of 'surprised'",C:"An adverbial modifier",D:"A parenthetical expression"},
+answer:"A",explanation:"The entire nominal clause performs the subject function in the sentence."
+},
+{
+id:2667,course:"GST111",topic:"Sentence Types and Structures",difficulty:"Advanced",
+question:"Which sentence is compound-complex?",
+options:{A:"Although it rained, we continued, and the organisers stayed.",B:"The students arrived early.",C:"She smiled and waved.",D:"Because he was late."},
+answer:"A",explanation:"It contains a dependent clause and two independent clauses joined by 'and'."
+},
+{
+id:2668,course:"GST111",topic:"Phrases and Clauses",difficulty:"Advanced",
+question:"In 'The claim that the earth is flat is false,' the clause 'that the earth is flat' is:",
+options:{A:"A content clause complementing the noun 'claim'",B:"An independent main clause",C:"A prepositional phrase",D:"An adverbial clause of time"},
+answer:"A",explanation:"The that-clause specifies the content of the noun 'claim'."
+},
+{
+id:2669,course:"GST111",topic:"Concord and Agreement",difficulty:"Advanced",
+question:"Choose the sentence with correct agreement.",
+options:{A:"The quality of the essays are impressive.",B:"The quality of the essays is impressive.",C:"The quality of the essays were impressive.",D:"The quality of the essays have impressive."},
+answer:"B",explanation:"The head of the subject is the singular noun 'quality', so the singular verb 'is' is required."
+},
+{
+id:2670,course:"GST111",topic:"Tenses and Aspects",difficulty:"Advanced",
+question:"Choose the correct completion: 'If she had studied harder, she ___ the examination.'",
+options:{A:"would pass",B:"will pass",C:"would have passed",D:"has passed"},
+answer:"C",explanation:"The third conditional uses 'if' plus past perfect and 'would have' plus past participle."
+},
+{
+id:2671,course:"GST111",topic:"Active and Passive Voice",difficulty:"Advanced",
+question:"Choose the correct passive form of 'Someone has stolen the documents.'",
+options:{A:"The documents have been stolen.",B:"The documents had stole.",C:"The documents are stealing.",D:"The documents has been stole."},
+answer:"A",explanation:"The present perfect passive uses 'have/has been' followed by the past participle."
+},
+{
+id:2672,course:"GST111",topic:"Direct and Indirect Speech",difficulty:"Advanced",
+question:"Change to reported speech: The teacher said, 'Do not make noise.'",
+options:{A:"The teacher told us not to make noise.",B:"The teacher said us do not make noise.",C:"The teacher told us did not make noise.",D:"The teacher said that not make noise."},
+answer:"A",explanation:"Negative commands are commonly reported with 'told' plus object plus 'not to' and the base verb."
+},
+{
+id:2673,course:"GST111",topic:"Punctuation and Capitalization",difficulty:"Advanced",
+question:"Which sentence correctly uses a semicolon?",
+options:{A:"The evidence was convincing; the conclusion was accepted.",B:"The evidence; was convincing the conclusion.",C:"The evidence was; convincing, the conclusion.",D:"The; evidence was convincing the conclusion was accepted."},
+answer:"A",explanation:"A semicolon can join closely related independent clauses without a coordinating conjunction."
+},
+{
+id:2674,course:"GST111",topic:"Common Errors in English",difficulty:"Advanced",
+question:"Choose the grammatically correct sentence.",
+options:{A:"No sooner had he arrived than the meeting began.",B:"No sooner he had arrived when the meeting began.",C:"No sooner had he arrived when the meeting began.",D:"No sooner he arrived than the meeting had began."},
+answer:"A",explanation:"The standard correlative construction is 'no sooner ... than', with inversion after 'no sooner'."
+},
+{
+id:2675,course:"GST111",topic:"Writing Skills",difficulty:"Advanced",
+question:"A writer discovers that several paragraphs repeat the same idea. The most appropriate revision is to:",
+options:{A:"Consolidate repetitive material and improve the progression of ideas",B:"Add more repetition",C:"Delete the thesis statement",D:"Replace evidence with unrelated quotations"},
+answer:"A",explanation:"Effective revision removes redundancy and strengthens the logical development of a text."
+},
+{
+id:2676,course:"GST111",topic:"Letter Writing",difficulty:"Advanced",
+question:"A formal letter of complaint is strongest when it:",
+options:{A:"States the problem clearly, provides relevant details and requests a reasonable remedy",B:"Uses insults and threats",C:"Avoids explaining the issue",D:"Contains unrelated personal stories"},
+answer:"A",explanation:"A professional complaint letter is specific, factual and clear about the action requested."
+},
+{
+id:2677,course:"GST111",topic:"Essay Writing",difficulty:"Advanced",
+question:"An essay's coherence is mainly achieved through:",
+options:{A:"Logical progression and clear relationships between ideas",B:"Random paragraph arrangement",C:"Frequent unrelated quotations",D:"Using the same sentence repeatedly"},
+answer:"A",explanation:"Coherence ensures that ideas connect logically and the argument develops meaningfully."
+},
+{
+id:2678,course:"GST111",topic:"Report Writing",difficulty:"Advanced",
+question:"A report's executive summary should:",
+options:{A:"Briefly present the purpose, major findings and key recommendations",B:"Contain every raw data entry",C:"Replace all evidence with personal opinions",D:"Discuss only the author's biography"},
+answer:"A",explanation:"An executive summary gives readers a concise overview of the report's essential content."
+},
+{
+id:2679,course:"GST111",topic:"Reasoning and Writing",difficulty:"Advanced",
+question:"Consider the argument: 'All lecturers are educated. Ada is a lecturer. Therefore, Ada is educated.' This is:",
+options:{A:"A valid deductive argument",B:"An inductive generalisation",C:"An ad hominem argument",D:"A false dilemma"},
+answer:"A",explanation:"The conclusion necessarily follows from the two premises if they are accepted."
+},
+{
+id:2680,course:"GST111",topic:"Reasoning and Writing",difficulty:"Advanced",
+question:"An argument commits a false dilemma when it:",
+options:{A:"Presents two options as the only possibilities when more exist",B:"Uses sufficient evidence",C:"Defines its terms carefully",D:"Draws a valid conclusion from its premises"},
+answer:"A",explanation:"A false dilemma incorrectly limits the available choices to two alternatives."
+},
+{
+id:2681,course:"GST111",topic:"Ethical Considerations",difficulty:"Advanced",
+question:"A researcher changes inconvenient results to make a hypothesis appear correct. This is:",
+options:{A:"Data falsification",B:"Proper paraphrasing",C:"Peer review",D:"Accurate referencing"},
+answer:"A",explanation:"Falsification involves manipulating research materials, processes or data dishonestly."
+},
+{
+id:2682,course:"GST111",topic:"Ethical Considerations",difficulty:"Advanced",
+question:"When a researcher uses another author's exact words, academic integrity requires:",
+options:{A:"Quotation marks or appropriate block quotation and a citation",B:"Changing one word and omitting the source",C:"Removing the author's name",D:"Presenting the passage as original writing"},
+answer:"A",explanation:"Direct quotations must be clearly identified and attributed to their source."
+},
+{
+id:2683,course:"GST111",topic:"Ethical Considerations",difficulty:"Advanced",
+question:"Informed consent requires research participants to:",
+options:{A:"Receive adequate information and voluntarily agree to participate",B:"Be forced to participate",C:"Remain unaware of the study's purpose",D:"Give up all privacy rights automatically"},
+answer:"A",explanation:"Informed consent is based on adequate information, understanding and voluntary participation."
+},
+{
+id:2684,course:"GST111",topic:"Ethical Considerations",difficulty:"Advanced",
+question:"Which situation most clearly represents a conflict of interest in academic research?",
+options:{A:"A researcher's financial relationship may influence the interpretation of findings",B:"A researcher cites a relevant book",C:"A student submits original work",D:"A lecturer explains a research method"},
+answer:"A",explanation:"A conflict of interest arises when personal or financial interests could improperly influence professional judgment."
+},
+{
+id:2685,course:"GST111",topic:"Public Speaking and Rhetoric",difficulty:"Advanced",
+question:"A speaker repeats a phrase at the beginning of successive clauses for rhetorical effect. This device is:",
+options:{A:"Anaphora",B:"Euphemism",C:"Litotes",D:"Onomatopoeia"},
+answer:"A",explanation:"Anaphora is the repetition of a word or phrase at the beginning of successive clauses or sentences."
+},
+{
+id:2686,course:"GST111",topic:"Public Speaking and Rhetoric",difficulty:"Advanced",
+question:"A speaker says, 'We must act today, we must act tomorrow, we must act together.' The repeated opening phrase is an example of:",
+options:{A:"Anaphora",B:"Hyperbole",C:"Irony",D:"Metonymy"},
+answer:"A",explanation:"The repeated phrase at the beginning of successive clauses is anaphora."
+},
+{
+id:2687,course:"GST111",topic:"Reading Comprehension",difficulty:"Advanced",
+question:"A passage contains evidence that supports a claim but also acknowledges limitations. This approach is best described as:",
+options:{A:"Qualified argumentation",B:"Circular reasoning",C:"Personal attack",D:"Unsupported assertion"},
+answer:"A",explanation:"A qualified argument recognises limitations while presenting a reasoned position."
+},
+{
+id:2688,course:"GST111",topic:"Critical Reading",difficulty:"Advanced",
+question:"A study reports a correlation between two variables. Which conclusion is most justified?",
+options:{A:"The variables are associated, but causation is not established by correlation alone",B:"One variable definitely causes the other",C:"The relationship must be accidental",D:"Neither variable can be measured"},
+answer:"A",explanation:"Correlation indicates association but does not by itself demonstrate a causal relationship."
+},
+{
+id:2689,course:"GST111",topic:"Summary Writing",difficulty:"Advanced",
+question:"When a source contains contradictory claims, an accurate summary should:",
+options:{A:"Represent the relevant claims fairly and preserve the contradiction",B:"Silently remove one claim",C:"Invent a compromise unsupported by the source",D:"Replace both claims with personal opinion"},
+answer:"A",explanation:"A faithful summary should not distort the source's position or conceal important contradictions."
+},
+{
+id:2690,course:"GST111",topic:"Word Formation Processes",difficulty:"Advanced",
+question:"The word 'smog', formed from 'smoke' and 'fog', illustrates:",
+options:{A:"Blending",B:"Back-formation",C:"Conversion",D:"Clipping only"},
+answer:"A",explanation:"Smog combines parts of 'smoke' and 'fog'."
+},
+{
+id:2691,course:"GST111",topic:"The Sentence",difficulty:"Advanced",
+question:"In 'It is essential that every applicant be present,' the verb form 'be' is an example of:",
+options:{A:"The mandative subjunctive",B:"The past progressive",C:"The future perfect",D:"The passive infinitive"},
+answer:"A",explanation:"The mandative subjunctive uses the base form of the verb in certain that-clauses expressing necessity or recommendation."
+},
+{
+id:2692,course:"GST111",topic:"Sentence Types and Structures",difficulty:"Advanced",
+question:"Which sentence contains a non-finite clause?",
+options:{A:"To complete the project on time requires cooperation.",B:"The project was completed yesterday.",C:"The students are ready.",D:"The lecturer explains the topic."},
+answer:"A",explanation:"'To complete the project on time' is an infinitival non-finite clause functioning as the subject."
+},
+{
+id:2693,course:"GST111",topic:"Phrases and Clauses",difficulty:"Advanced",
+question:"In 'Having completed the experiment, the students wrote their report,' the opening expression is:",
+options:{A:"A non-finite participial clause",B:"An independent interrogative clause",C:"A noun phrase",D:"A finite relative clause"},
+answer:"A",explanation:"'Having completed the experiment' is a perfect participial non-finite clause."
+},
+{
+id:2694,course:"GST111",topic:"Concord and Agreement",difficulty:"Advanced",
+question:"Choose the sentence with correct agreement.",
+options:{A:"The number of applicants has increased.",B:"The number of applicants have increased.",C:"A number of applicant has increased.",D:"The number of applicants are increased."},
+answer:"A",explanation:"'The number' is singular and takes 'has'; compare 'a number of applicants have'."
+},
+{
+id:2695,course:"GST111",topic:"Tenses and Aspects",difficulty:"Advanced",
+question:"Which sentence correctly uses the past perfect progressive?",
+options:{A:"They had been waiting for an hour before the bus arrived.",B:"They have been waited for an hour.",C:"They were been waiting before the bus arrived.",D:"They had wait for an hour."},
+answer:"A",explanation:"The past perfect progressive is formed with 'had been' plus the -ing form."
+},
+{
+id:2696,course:"GST111",topic:"Active and Passive Voice",difficulty:"Advanced",
+question:"Choose the correct passive form of 'They are repairing the laboratory.'",
+options:{A:"The laboratory is being repaired.",B:"The laboratory has repairing.",C:"The laboratory was being repair.",D:"The laboratory is repaired them."},
+answer:"A",explanation:"The present progressive passive uses 'am/is/are being' plus the past participle."
+},
+{
+id:2697,course:"GST111",topic:"Direct and Indirect Speech",difficulty:"Advanced",
+question:"Change to reported speech: The student asked, 'Where does the lecturer work?'",
+options:{A:"The student asked where the lecturer worked.",B:"The student asked where did the lecturer work.",C:"The student asked where does the lecturer worked.",D:"The student asked where the lecturer does work?"},
+answer:"A",explanation:"Reported questions use statement word order; the present simple commonly shifts to past after a past reporting verb."
+},
+{
+id:2698,course:"GST111",topic:"Essay Writing",difficulty:"Advanced",
+question:"A writer's argument is logically sound but relies on outdated sources. The most important improvement is to:",
+options:{A:"Evaluate and incorporate current, credible evidence",B:"Increase the font size",C:"Remove the conclusion",D:"Add decorative language without new evidence"},
+answer:"A",explanation:"An effective academic argument should be supported by relevant and sufficiently current evidence."
+},
+{
+id:2699,course:"GST111",topic:"Report Writing",difficulty:"Advanced",
+question:"A report recommends a policy but provides no findings to support it. The main weakness is:",
+options:{A:"The recommendations lack an evidential basis",B:"The report contains too much evidence",C:"The title is necessarily incorrect",D:"The report is automatically a letter"},
+answer:"A",explanation:"Recommendations should be logically connected to the report's findings and analysis."
+},
+{
+id:2700,course:"GST111",topic:"Reasoning and Writing",difficulty:"Advanced",
+question:"A writer argues that a policy must be effective because it has always been used. This reasoning is an example of:",
+options:{A:"Appeal to tradition",B:"Ad hominem",C:"Straw man",D:"False analogy"},
+answer:"A",explanation:"An appeal to tradition treats long-standing practice as sufficient proof that something is correct or effective."
+},
+
+{
+id:2701,course:"GST111",topic:"The English Language",difficulty:"Easy",
+question:"Which branch of linguistics studies the structure of words?",
+options:{A:"Syntax",B:"Morphology",C:"Phonetics",D:"Pragmatics"},
+answer:"B",explanation:"Morphology examines word formation and internal word structure."
+},
+{
+id:2702,course:"GST111",topic:"The English Language",difficulty:"Easy",
+question:"Which of these is a primary function of language?",
+options:{A:"Communication",B:"Decoration",C:"Calculation only",D:"Measurement only"},
+answer:"A",explanation:"Language enables people to exchange information, ideas and feelings."
+},
+{
+id:2703,course:"GST111",topic:"The English Language",difficulty:"Easy",
+question:"The rules governing how words combine to form sentences are called:",
+options:{A:"Syntax",B:"Phonetics",C:"Semantics",D:"Etymology"},
+answer:"A",explanation:"Syntax studies the arrangement of words and phrases into sentences."
+},
+{
+id:2704,course:"GST111",topic:"History and Development of English",difficulty:"Easy",
+question:"Which group brought a Germanic language to Britain in the early medieval period?",
+options:{A:"Anglo-Saxons",B:"Aztecs",C:"Mongols",D:"Persians"},
+answer:"A",explanation:"The Angles, Saxons and Jutes contributed to the development of Old English."
+},
+{
+id:2705,course:"GST111",topic:"History and Development of English",difficulty:"Easy",
+question:"The language of Shakespeare belongs mainly to which historical stage?",
+options:{A:"Old English",B:"Middle English",C:"Early Modern English",D:"Proto-Germanic"},
+answer:"C",explanation:"Shakespeare wrote during the Early Modern English period."
+},
+{
+id:2706,course:"GST111",topic:"Varieties of English",difficulty:"Easy",
+question:"A person's individual way of speaking is called:",
+options:{A:"Idiolect",B:"Sociolect",C:"Register",D:"Accent group"},
+answer:"A",explanation:"An idiolect is the distinctive language variety of an individual."
+},
+{
+id:2707,course:"GST111",topic:"Varieties of English",difficulty:"Easy",
+question:"An accent mainly concerns differences in:",
+options:{A:"Pronunciation",B:"Paragraph structure",C:"Essay organisation",D:"Punctuation"},
+answer:"A",explanation:"Accent refers chiefly to distinctive patterns of pronunciation."
+},
+{
+id:2708,course:"GST111",topic:"Language and Communication",difficulty:"Easy",
+question:"The person who receives and interprets a message is the:",
+options:{A:"Sender",B:"Receiver",C:"Encoder",D:"Channel"},
+answer:"B",explanation:"The receiver is the intended recipient who interprets the message."
+},
+{
+id:2709,course:"GST111",topic:"Language and Communication",difficulty:"Easy",
+question:"Communication without spoken or written words is called:",
+options:{A:"Verbal communication",B:"Non-verbal communication",C:"Written communication",D:"Formal writing"},
+answer:"B",explanation:"Non-verbal communication uses gestures, facial expressions and other non-linguistic signals."
+},
+{
+id:2710,course:"GST111",topic:"Functions of Language",difficulty:"Easy",
+question:"Language used to obtain goods or services performs the:",
+options:{A:"Instrumental function",B:"Poetic function",C:"Metalingual function",D:"Phatic function"},
+answer:"A",explanation:"The instrumental function uses language to satisfy needs or obtain something."
+},
+{
+id:2711,course:"GST111",topic:"Listening and Hearing",difficulty:"Easy",
+question:"Which of the following is an example of poor listening?",
+options:{A:"Asking relevant questions",B:"Taking useful notes",C:"Interrupting repeatedly",D:"Maintaining attention"},
+answer:"C",explanation:"Repeated interruptions prevent the speaker from communicating effectively."
+},
+{
+id:2712,course:"GST111",topic:"Listening and Hearing",difficulty:"Easy",
+question:"Listening to enjoy a song is an example of:",
+options:{A:"Appreciative listening",B:"Critical reading",C:"Scanning",D:"Proofreading"},
+answer:"A",explanation:"Appreciative listening involves listening for enjoyment or pleasure."
+},
+{
+id:2713,course:"GST111",topic:"Speech Sounds",difficulty:"Easy",
+question:"The branch of phonetics that studies how speech sounds are produced is:",
+options:{A:"Acoustic phonetics",B:"Articulatory phonetics",C:"Auditory phonetics",D:"Historical phonetics"},
+answer:"B",explanation:"Articulatory phonetics examines the movements and positions of speech organs."
+},
+{
+id:2714,course:"GST111",topic:"Speech Sounds",difficulty:"Easy",
+question:"Which organ plays a major role in shaping many speech sounds?",
+options:{A:"Tongue",B:"Knee",C:"Elbow",D:"Shoulder"},
+answer:"A",explanation:"The tongue changes position to help produce many vowels and consonants."
+},
+{
+id:2715,course:"GST111",topic:"Speech Sounds",difficulty:"Easy",
+question:"A consonant produced by completely stopping and then releasing airflow is a:",
+options:{A:"Plosive",B:"Vowel",C:"Diphthong",D:"Trill vowel"},
+answer:"A",explanation:"Plosives involve a complete closure followed by a release of air."
+},
+{
+id:2716,course:"GST111",topic:"Phonetics and Phonology",difficulty:"Easy",
+question:"The International Phonetic Alphabet is commonly abbreviated as:",
+options:{A:"IPA",B:"ICT",C:"IELTS",D:"ISO"},
+answer:"A",explanation:"IPA stands for International Phonetic Alphabet."
+},
+{
+id:2717,course:"GST111",topic:"Vowels and Consonants",difficulty:"Easy",
+question:"Which word begins with a consonant sound?",
+options:{A:"Hour",B:"Honest",C:"University",D:"Apple"},
+answer:"C",explanation:"'University' begins with the consonant sound /j/, despite beginning with the vowel letter U."
+},
+{
+id:2718,course:"GST111",topic:"Stress and Intonation",difficulty:"Easy",
+question:"A syllable is:",
+options:{A:"A unit of pronunciation organised around a vowel sound",B:"A complete paragraph",C:"A punctuation mark",D:"A type of sentence"},
+answer:"A",explanation:"A syllable is a unit of spoken language typically organised around a vowel or syllabic sound."
+},
+{
+id:2719,course:"GST111",topic:"Public Speaking and Rhetoric",difficulty:"Easy",
+question:"The opening section of a speech is called the:",
+options:{A:"Introduction",B:"Appendix",C:"Bibliography",D:"Footnote"},
+answer:"A",explanation:"The introduction establishes the subject and attracts the audience's attention."
+},
+{
+id:2720,course:"GST111",topic:"Public Speaking and Rhetoric",difficulty:"Easy",
+question:"Which quality is important for an effective public speaker?",
+options:{A:"Clarity",B:"Unnecessary complexity",C:"Constant interruption",D:"Lack of preparation"},
+answer:"A",explanation:"Clarity helps an audience understand the speaker's message."
+},
+{
+id:2721,course:"GST111",topic:"Reading Skills",difficulty:"Easy",
+question:"Reading extensively means:",
+options:{A:"Reading widely for general understanding and enjoyment",B:"Studying one word for hours",C:"Copying every sentence",D:"Reading only punctuation marks"},
+answer:"A",explanation:"Extensive reading involves reading larger amounts of material for broad understanding."
+},
+{
+id:2722,course:"GST111",topic:"Reading Skills",difficulty:"Easy",
+question:"The table of contents in a book helps readers to:",
+options:{A:"Locate chapters and sections",B:"Identify every spelling error",C:"Determine the author's age",D:"Calculate the book's weight"},
+answer:"A",explanation:"A table of contents lists the main sections and their page locations."
+},
+{
+id:2723,course:"GST111",topic:"Reading Comprehension",difficulty:"Easy",
+question:"A word's meaning in a particular passage can often be determined through:",
+options:{A:"Context clues",B:"Page colour",C:"Font size",D:"Paragraph length alone"},
+answer:"A",explanation:"Context clues provide surrounding information that helps establish meaning."
+},
+{
+id:2724,course:"GST111",topic:"Critical Reading",difficulty:"Easy",
+question:"A reliable academic source should generally provide:",
+options:{A:"Credible evidence",B:"Unsupported rumours",C:"Anonymous claims only",D:"Unverifiable statements"},
+answer:"A",explanation:"Credible academic sources support their claims with evidence."
+},
+{
+id:2725,course:"GST111",topic:"Summary Writing",difficulty:"Easy",
+question:"A summary is normally:",
+options:{A:"Shorter than the original text",B:"Longer than the original text",C:"A word-for-word duplicate",D:"A list of unrelated opinions"},
+answer:"A",explanation:"A summary condenses the main ideas of a longer text."
+},
+{
+id:2726,course:"GST111",topic:"Word Formation Processes",difficulty:"Easy",
+question:"The word 'blackboard' is formed through:",
+options:{A:"Compounding",B:"Clipping",C:"Blending",D:"Back-formation"},
+answer:"A",explanation:"Compounding combines two independent words into one lexical item."
+},
+{
+id:2727,course:"GST111",topic:"Vocabulary Development",difficulty:"Easy",
+question:"A word with several related meanings is described as:",
+options:{A:"Polysemous",B:"Voiceless",C:"Uninflected",D:"Unpronounceable"},
+answer:"A",explanation:"Polysemy occurs when one word has multiple related meanings."
+},
+{
+id:2728,course:"GST111",topic:"The Sentence",difficulty:"Easy",
+question:"Which punctuation mark normally ends a declarative sentence?",
+options:{A:"Question mark",B:"Full stop",C:"Colon",D:"Apostrophe"},
+answer:"B",explanation:"A full stop normally marks the end of a declarative sentence."
+},
+{
+id:2729,course:"GST111",topic:"Sentence Types and Structures",difficulty:"Easy",
+question:"A sentence that expresses strong emotion is:",
+options:{A:"Exclamatory",B:"Interrogative",C:"Declarative",D:"Conditional"},
+answer:"A",explanation:"Exclamatory sentences express strong feelings or reactions."
+},
+{
+id:2730,course:"GST111",topic:"Phrases and Clauses",difficulty:"Easy",
+question:"Which of these is a verb phrase?",
+options:{A:"Has been working",B:"The old building",C:"Very beautiful",D:"Under the bridge"},
+answer:"A",explanation:"'Has been working' is a verb phrase containing auxiliary verbs and a main verb."
+},
+{
+id:2731,course:"GST111",topic:"Concord and Agreement",difficulty:"Easy",
+question:"Choose the correct sentence.",
+options:{A:"The child play outside.",B:"The child plays outside.",C:"The child playing outside.",D:"The child have played outside."},
+answer:"B",explanation:"The singular subject 'child' takes 'plays' in the simple present tense."
+},
+{
+id:2732,course:"GST111",topic:"Tenses and Aspects",difficulty:"Easy",
+question:"Which sentence is in the future tense?",
+options:{A:"She travelled yesterday.",B:"She travels daily.",C:"She will travel tomorrow.",D:"She is travelling now."},
+answer:"C",explanation:"'Will travel' expresses a future action."
+},
+{
+id:2733,course:"GST111",topic:"Active and Passive Voice",difficulty:"Easy",
+question:"The passive construction usually places emphasis on:",
+options:{A:"The receiver of the action",B:"The person speaking",C:"The time of writing only",D:"The sentence's punctuation"},
+answer:"A",explanation:"Passive voice often places the affected participant in the subject position."
+},
+{
+id:2734,course:"GST111",topic:"Direct and Indirect Speech",difficulty:"Easy",
+question:"Which sentence is an example of indirect speech?",
+options:{A:"John said, 'I am ready.'",B:"John said that he was ready.",C:"John shouted, 'Ready!'",D:"'I am ready,' John said."},
+answer:"B",explanation:"Indirect speech reports the meaning of someone's words without quoting them exactly."
+},
+{
+id:2735,course:"GST111",topic:"Punctuation and Capitalization",difficulty:"Easy",
+question:"Which punctuation mark separates items in a simple list?",
+options:{A:"Comma",B:"Question mark",C:"Apostrophe",D:"Exclamation mark"},
+answer:"A",explanation:"Commas commonly separate items in a series."
+},
+{
+id:2736,course:"GST111",topic:"Common Errors in English",difficulty:"Easy",
+question:"Choose the correct expression.",
+options:{A:"One of my friend",B:"One of my friends",C:"One from my friends is",D:"One of my friends are"},
+answer:"B",explanation:"'One of' is followed by a plural noun in this construction."
+},
+{
+id:2737,course:"GST111",topic:"Writing Skills",difficulty:"Easy",
+question:"The final stage of the writing process commonly includes:",
+options:{A:"Editing and proofreading",B:"Choosing a topic only",C:"Brainstorming only",D:"Collecting unrelated ideas"},
+answer:"A",explanation:"Editing and proofreading help prepare the completed text for submission or publication."
+},
+{
+id:2738,course:"GST111",topic:"Letter Writing",difficulty:"Easy",
+question:"A letter written to apply for employment is called:",
+options:{A:"Application letter",B:"Condolence letter",C:"Invitation letter",D:"Circular letter"},
+answer:"A",explanation:"An application letter formally expresses interest in a job or position."
+},
+{
+id:2739,course:"GST111",topic:"Essay Writing",difficulty:"Easy",
+question:"The concluding paragraph of an essay should normally:",
+options:{A:"Bring the discussion to a logical close",B:"Introduce an unrelated argument",C:"Begin a completely new topic",D:"List random quotations"},
+answer:"A",explanation:"The conclusion reinforces the central discussion and provides closure."
+},
+{
+id:2740,course:"GST111",topic:"Report Writing",difficulty:"Easy",
+question:"The title of a report should:",
+options:{A:"Clearly indicate its subject",B:"Hide the report's purpose",C:"Contain unrelated jokes",D:"Be written as a bibliography"},
+answer:"A",explanation:"A clear title identifies the subject of the report."
+},
+{
+id:2741,course:"GST111",topic:"Reasoning and Writing",difficulty:"Easy",
+question:"A conclusion in an argument is:",
+options:{A:"A claim supported by premises",B:"An unrelated greeting",C:"A punctuation symbol",D:"A list of page numbers"},
+answer:"A",explanation:"A conclusion is the claim that the premises are intended to support."
+},
+{
+id:2742,course:"GST111",topic:"Ethical Considerations",difficulty:"Easy",
+question:"Acknowledging the source of borrowed information is called:",
+options:{A:"Citation",B:"Fabrication",C:"Falsification",D:"Impersonation"},
+answer:"A",explanation:"Citation identifies the source of information, ideas or quotations."
+},
+{
+id:2743,course:"GST111",topic:"The English Language",difficulty:"Difficult",
+question:"Which linguistic level examines how meaning is constructed from sentence structure?",
+options:{A:"Syntax",B:"Articulatory phonetics",C:"Graphology",D:"Orthography"},
+answer:"A",explanation:"Syntax examines grammatical structure and how words combine into phrases and sentences."
+},
+{
+id:2744,course:"GST111",topic:"The English Language",difficulty:"Difficult",
+question:"The relationship between a word's dictionary meaning and its emotional associations is the distinction between:",
+options:{A:"Denotation and connotation",B:"Stress and intonation",C:"Syntax and morphology",D:"Speech and hearing"},
+answer:"A",explanation:"Denotation is a word's basic meaning, while connotation involves associated meanings and feelings."
+},
+{
+id:2745,course:"GST111",topic:"History and Development of English",difficulty:"Difficult",
+question:"The introduction of many Latin words into English was influenced by:",
+options:{A:"Christianisation and scholarly contact",B:"The invention of radio",C:"The discovery of electricity",D:"The development of modern computers"},
+answer:"A",explanation:"Christianisation and education brought Latin vocabulary into English."
+},
+{
+id:2746,course:"GST111",topic:"History and Development of English",difficulty:"Difficult",
+question:"Which historical event contributed significantly to the introduction of French vocabulary into English?",
+options:{A:"Norman Conquest",B:"American Civil War",C:"French Revolution",D:"First World War"},
+answer:"A",explanation:"The Norman Conquest brought French-speaking rulers and institutions into England."
+},
+{
+id:2747,course:"GST111",topic:"Varieties of English",difficulty:"Difficult",
+question:"The term 'standard language' generally refers to a variety that:",
+options:{A:"Has established conventions and recognised institutional use",B:"Has no grammatical structure",C:"Is spoken by only one person",D:"Cannot be written"},
+answer:"A",explanation:"A standard variety has widely recognised conventions used in formal and institutional contexts."
+},
+{
+id:2748,course:"GST111",topic:"Varieties of English",difficulty:"Difficult",
+question:"Which factor is most likely to influence a speaker's choice of register?",
+options:{A:"Audience and communicative purpose",B:"The speaker's shoe size",C:"The colour of the room",D:"The number of letters in the alphabet"},
+answer:"A",explanation:"Register choices depend on audience, subject, setting and purpose."
+},
+{
+id:2749,course:"GST111",topic:"Language and Communication",difficulty:"Difficult",
+question:"In the Shannon-Weaver communication model, the channel is:",
+options:{A:"The medium through which a message travels",B:"The final conclusion",C:"The receiver's personal opinion",D:"The speaker's intention"},
+answer:"A",explanation:"The channel carries the message from sender to receiver."
+},
+{
+id:2750,course:"GST111",topic:"Language and Communication",difficulty:"Difficult",
+question:"Which example best illustrates psychological noise?",
+options:{A:"A listener is distracted by anxiety",B:"A microphone is broken",C:"Traffic is very loud",D:"A telephone line is disconnected"},
+answer:"A",explanation:"Psychological noise arises from internal mental or emotional distractions."
+},
+{
+id:2751,course:"GST111",topic:"Functions of Language",difficulty:"Difficult",
+question:"The metalingual function of language involves:",
+options:{A:"Using language to discuss language itself",B:"Using language to request food",C:"Using language only for entertainment",D:"Using language to express anger"},
+answer:"A",explanation:"The metalingual function explains or examines linguistic forms and meanings."
+},
+{
+id:2752,course:"GST111",topic:"Listening and Hearing",difficulty:"Difficult",
+question:"Listening for specific details during a lecture is an example of:",
+options:{A:"Selective listening",B:"Appreciative reading",C:"Extensive writing",D:"Silent speaking"},
+answer:"A",explanation:"Selective listening focuses attention on particular information."
+},
+{
+id:2753,course:"GST111",topic:"Listening and Hearing",difficulty:"Difficult",
+question:"Which action is most appropriate when a speaker's point is unclear?",
+options:{A:"Ask a relevant clarification question",B:"Assume the worst interpretation",C:"Interrupt with an unrelated story",D:"Stop listening immediately"},
+answer:"A",explanation:"Clarification helps resolve misunderstanding and improve communication."
+},
+{
+id:2754,course:"GST111",topic:"Speech Sounds",difficulty:"Difficult",
+question:"The sound /f/ is classified as a:",
+options:{A:"Voiceless labiodental fricative",B:"Voiced bilabial plosive",C:"Voiced velar nasal",D:"Voiceless glottal stop"},
+answer:"A",explanation:"/f/ is produced by bringing the lower lip close to the upper teeth and forcing air through."
+},
+{
+id:2755,course:"GST111",topic:"Speech Sounds",difficulty:"Difficult",
+question:"The sound /m/ is a:",
+options:{A:"Voiced bilabial nasal",B:"Voiceless alveolar plosive",C:"Voiced dental fricative",D:"Voiceless velar fricative"},
+answer:"A",explanation:"/m/ is voiced, produced with both lips together and air flowing through the nose."
+},
+{
+id:2756,course:"GST111",topic:"Phonetics and Phonology",difficulty:"Difficult",
+question:"The study of the physical properties of speech sound waves is:",
+options:{A:"Acoustic phonetics",B:"Articulatory phonetics",C:"Syntax",D:"Morphology"},
+answer:"A",explanation:"Acoustic phonetics examines the physical characteristics of speech signals."
+},
+{
+id:2757,course:"GST111",topic:"Phonetics and Phonology",difficulty:"Difficult",
+question:"A phonological rule describes:",
+options:{A:"A regular pattern in the organisation or pronunciation of sounds",B:"The arrangement of essay paragraphs",C:"The meaning of a proverb only",D:"The spelling of every proper noun"},
+answer:"A",explanation:"Phonological rules account for systematic sound patterns in a language."
+},
+{
+id:2758,course:"GST111",topic:"Vowels and Consonants",difficulty:"Difficult",
+question:"Which feature is used to classify vowels?",
+options:{A:"Tongue height and position, and lip rounding",B:"Paragraph length",C:"Sentence mood only",D:"The number of written letters"},
+answer:"A",explanation:"Vowels are described using tongue height, tongue position and lip shape."
+},
+{
+id:2759,course:"GST111",topic:"Stress and Intonation",difficulty:"Difficult",
+question:"Which word has primary stress on its second syllable?",
+options:{A:"TAble",B:"aBOUT",C:"DOCtor",D:"HAPpy"},
+answer:"B",explanation:"The usual pronunciation of 'about' places primary stress on the second syllable."
+},
+{
+id:2760,course:"GST111",topic:"Public Speaking and Rhetoric",difficulty:"Difficult",
+question:"A speech designed to explain a concept without necessarily persuading the audience is:",
+options:{A:"Informative",B:"Persuasive",C:"Ceremonial only",D:"Satirical"},
+answer:"A",explanation:"Informative speeches aim to increase the audience's knowledge or understanding."
+},
+{
+id:2761,course:"GST111",topic:"Reading Skills",difficulty:"Difficult",
+question:"A reader who studies the headings, diagrams and summary before reading a chapter is using:",
+options:{A:"Previewing",B:"Proofreading",C:"Dictation",D:"Copy-editing"},
+answer:"A",explanation:"Previewing gives the reader an overview of a text before detailed reading."
+},
+{
+id:2762,course:"GST111",topic:"Reading Comprehension",difficulty:"Difficult",
+question:"The implied meaning of a passage is often referred to as:",
+options:{A:"Inference",B:"Pagination",C:"Transcription",D:"Capitalisation"},
+answer:"A",explanation:"Inference is a conclusion reached from textual clues and background knowledge."
+},
+{
+id:2763,course:"GST111",topic:"Critical Reading",difficulty:"Difficult",
+question:"A source that reports only evidence supporting its preferred position may demonstrate:",
+options:{A:"Selection bias",B:"Perfect neutrality",C:"Complete objectivity",D:"Accurate sampling automatically"},
+answer:"A",explanation:"Selection bias occurs when evidence is chosen in a way that distorts the overall picture."
+},
+{
+id:2764,course:"GST111",topic:"Summary Writing",difficulty:"Difficult",
+question:"Which is the best method of avoiding accidental copying when summarising?",
+options:{A:"Understand the source, write in one's own words and cite it",B:"Change only the punctuation",C:"Copy the original and remove its title",D:"Replace two words with synonyms"},
+answer:"A",explanation:"A genuine summary requires independent wording and appropriate source acknowledgement."
+},
+{
+id:2765,course:"GST111",topic:"Word Formation Processes",difficulty:"Difficult",
+question:"The word 'smoke-free' illustrates:",
+options:{A:"Compounding",B:"Back-formation",C:"Clipping",D:"Acronym formation"},
+answer:"A",explanation:"The expression combines two lexical elements into a compound form."
+},
+{
+id:2766,course:"GST111",topic:"Vocabulary Development",difficulty:"Difficult",
+question:"The words 'affect' and 'effect' are commonly confused because they:",
+options:{A:"Have similar pronunciation but different meanings and grammatical uses",B:"Are always interchangeable",C:"Are both punctuation marks",D:"Have exactly the same spelling"},
+answer:"A",explanation:"'Affect' is commonly a verb, while 'effect' is commonly a noun."
+},
+{
+id:2767,course:"GST111",topic:"The Sentence",difficulty:"Difficult",
+question:"In the sentence 'The students in the laboratory are careful,' the head of the subject noun phrase is:",
+options:{A:"Students",B:"Laboratory",C:"Careful",D:"In"},
+answer:"A",explanation:"'Students' is the central noun in the subject phrase."
+},
+{
+id:2768,course:"GST111",topic:"Sentence Types and Structures",difficulty:"Difficult",
+question:"Which sentence is simple?",
+options:{A:"The lecturer explained the topic clearly.",B:"The lecturer explained the topic, and students took notes.",C:"Although it was late, the class continued.",D:"The class ended, but students remained because they had questions."},
+answer:"A",explanation:"The sentence contains one independent clause."
+},
+{
+id:2769,course:"GST111",topic:"Phrases and Clauses",difficulty:"Difficult",
+question:"In 'The student who won the prize is my friend,' the clause 'who won the prize' is:",
+options:{A:"An adjectival relative clause",B:"A noun clause functioning as subject",C:"An independent clause",D:"An adverbial clause of purpose"},
+answer:"A",explanation:"The relative clause modifies the noun 'student'."
+},
+{
+id:2770,course:"GST111",topic:"Concord and Agreement",difficulty:"Difficult",
+question:"Choose the correct sentence.",
+options:{A:"Either the lecturer or the students is responsible.",B:"Either the lecturer or the students are responsible.",C:"Either the lecturer or the students was responsible.",D:"Either the lecturer or the students has responsible."},
+answer:"B",explanation:"With 'either...or', the verb commonly agrees with the nearer subject, 'students'."
+},
+{
+id:2771,course:"GST111",topic:"Tenses and Aspects",difficulty:"Difficult",
+question:"Choose the correct completion: 'She ___ in this institution since 2022.'",
+options:{A:"has worked",B:"worked",C:"is work",D:"had work"},
+answer:"A",explanation:"The present perfect is appropriate for an activity that began in the past and continues to the present."
+},
+{
+id:2772,course:"GST111",topic:"Active and Passive Voice",difficulty:"Difficult",
+question:"Choose the passive form of 'The committee is reviewing the proposal.'",
+options:{A:"The proposal is being reviewed by the committee.",B:"The proposal has reviewing the committee.",C:"The proposal was review by the committee.",D:"The proposal is reviewed the committee."},
+answer:"A",explanation:"The present progressive passive uses 'is being' plus the past participle."
+},
+{
+id:2773,course:"GST111",topic:"Direct and Indirect Speech",difficulty:"Difficult",
+question:"Change to reported speech: She said, 'I have finished my work.'",
+options:{A:"She said that she had finished her work.",B:"She said that I have finished my work.",C:"She said she has finish her work.",D:"She said that she finished tomorrow."},
+answer:"A",explanation:"The present perfect commonly shifts to the past perfect after a past reporting verb."
+},
+{
+id:2774,course:"GST111",topic:"Punctuation and Capitalization",difficulty:"Difficult",
+question:"Which sentence correctly uses a colon?",
+options:{A:"Bring the following items: a pen, a notebook and a ruler.",B:"Bring: the following items a pen and a ruler.",C:"Bring the following: items a pen, a notebook.",D:"Bring the following items a: pen and ruler."},
+answer:"A",explanation:"A colon can introduce a list after a complete introductory clause."
+},
+{
+id:2775,course:"GST111",topic:"Common Errors in English",difficulty:"Difficult",
+question:"Choose the correct expression.",
+options:{A:"He insisted to go.",B:"He insisted on going.",C:"He insisted for going.",D:"He insisted go to."},
+answer:"B",explanation:"The verb 'insist' is commonly followed by 'on' and a gerund when referring to an action."
+},
+{
+id:2776,course:"GST111",topic:"Writing Skills",difficulty:"Difficult",
+question:"The process of arranging ideas before drafting an essay is called:",
+options:{A:"Prewriting",B:"Proofreading",C:"Publishing",D:"Typesetting"},
+answer:"A",explanation:"Prewriting includes brainstorming, outlining and planning."
+},
+{
+id:2777,course:"GST111",topic:"Letter Writing",difficulty:"Difficult",
+question:"Which closing is most appropriate for a formal letter beginning 'Dear Sir or Madam'?",
+options:{A:"Yours faithfully",B:"See you soon",C:"Cheers mate",D:"Love always"},
+answer:"A",explanation:"'Yours faithfully' is a conventional formal closing when the recipient is not named."
+},
+{
+id:2778,course:"GST111",topic:"Essay Writing",difficulty:"Difficult",
+question:"A descriptive essay primarily aims to:",
+options:{A:"Create a clear picture of a subject through details",B:"Prove a mathematical theorem",C:"List only research references",D:"Issue instructions without description"},
+answer:"A",explanation:"Descriptive writing uses details to help readers imagine a person, place, object or experience."
+},
+{
+id:2779,course:"GST111",topic:"Report Writing",difficulty:"Difficult",
+question:"A methodology section explains:",
+options:{A:"How the investigation was conducted",B:"The author's favourite topic",C:"Only the final recommendation",D:"The report's decorative design"},
+answer:"A",explanation:"The methodology describes the procedures and methods used to collect or analyse information."
+},
+{
+id:2780,course:"GST111",topic:"Reasoning and Writing",difficulty:"Difficult",
+question:"An argument is sound when it is:",
+options:{A:"Valid and has true premises",B:"Popular and emotional",C:"Long and complicated",D:"Based on personal attacks"},
+answer:"A",explanation:"A sound deductive argument is valid and has premises that are actually true."
+},
+{
+id:2781,course:"GST111",topic:"Ethical Considerations",difficulty:"Difficult",
+question:"Self-plagiarism occurs when a writer:",
+options:{A:"Reuses substantial previously submitted work without appropriate disclosure",B:"Cites another author's work",C:"Writes a new original paragraph",D:"Corrects a typographical error"},
+answer:"A",explanation:"Self-plagiarism involves presenting previously used work as new without proper disclosure."
+},
+{
+id:2782,course:"GST111",topic:"The English Language",difficulty:"Difficult",
+question:"Which branch of linguistics examines how language changes over time?",
+options:{A:"Historical linguistics",B:"Applied phonetics only",C:"Descriptive geometry",D:"Literary punctuation"},
+answer:"A",explanation:"Historical linguistics investigates language development and change."
+},
+{
+id:2783,course:"GST111",topic:"History and Development of English",difficulty:"Difficult",
+question:"The printing press associated with William Caxton was introduced into England in:",
+options:{A:"1476",B:"1066",C:"1660",D:"1804"},
+answer:"A",explanation:"William Caxton established the first printing press in England in 1476."
+},
+{
+id:2784,course:"GST111",topic:"Varieties of English",difficulty:"Difficult",
+question:"A pidgin typically develops when:",
+options:{A:"Groups without a common language need a contact language",B:"A language has no speakers",C:"A writing system is abolished",D:"A dialect becomes a spelling rule"},
+answer:"A",explanation:"Pidgins can emerge as practical contact languages between groups speaking different languages."
+},
+{
+id:2785,course:"GST111",topic:"Language and Communication",difficulty:"Difficult",
+question:"The process of interpreting a received message is known as:",
+options:{A:"Decoding",B:"Encoding",C:"Transmission",D:"Broadcasting"},
+answer:"A",explanation:"Decoding is the interpretation of symbols and signals by the receiver."
+},
+{
+id:2786,course:"GST111",topic:"Listening and Hearing",difficulty:"Difficult",
+question:"A listener who restates a speaker's message to confirm understanding is using:",
+options:{A:"Paraphrasing",B:"Interruption",C:"Distraction",D:"Selective silence"},
+answer:"A",explanation:"Paraphrasing allows a listener to check understanding in their own words."
+},
+{
+id:2787,course:"GST111",topic:"Speech Sounds",difficulty:"Difficult",
+question:"The sound /θ/ in 'think' is a:",
+options:{A:"Voiceless dental fricative",B:"Voiced alveolar plosive",C:"Voiceless bilabial nasal",D:"Voiced velar stop"},
+answer:"A",explanation:"/θ/ is produced by placing the tongue near the teeth and allowing air to pass continuously."
+},
+{
+id:2788,course:"GST111",topic:"Phonetics and Phonology",difficulty:"Difficult",
+question:"A syllable consisting of a consonant followed by a vowel is represented as:",
+options:{A:"CV",B:"VC",C:"CVC",D:"CCV"},
+answer:"A",explanation:"CV represents a consonant followed by a vowel."
+},
+{
+id:2789,course:"GST111",topic:"Vowels and Consonants",difficulty:"Difficult",
+question:"Which of these is a diphthong in standard English?",
+options:{A:"/aɪ/",B:"/m/",C:"/t/",D:"/ŋ/"},
+answer:"A",explanation:"/aɪ/ is a vowel glide, as heard in the word 'my'."
+},
+{
+id:2790,course:"GST111",topic:"Stress and Intonation",difficulty:"Difficult",
+question:"The usual stress pattern of the noun 'PHOtograph' differs from that of:",
+options:{A:"phoTOGraphy",B:"HAPpiness",C:"TAble",D:"DOCtor"},
+answer:"A",explanation:"'Photograph' has first-syllable stress, while 'photography' has stress on the second syllable."
+},
+{
+id:2791,course:"GST111",topic:"Public Speaking and Rhetoric",difficulty:"Difficult",
+question:"A rhetorical question is primarily asked to:",
+options:{A:"Make a point rather than obtain an actual answer",B:"Collect survey data",C:"Test spelling",D:"Request a formal document"},
+answer:"A",explanation:"Rhetorical questions are used for emphasis or persuasion rather than to seek information."
+},
+{
+id:2792,course:"GST111",topic:"Reading Skills",difficulty:"Difficult",
+question:"Which reading technique is most suitable for locating a particular statistic in a long report?",
+options:{A:"Scanning",B:"Skimming only",C:"Extensive reading",D:"Reading aloud"},
+answer:"A",explanation:"Scanning helps locate specific facts, figures or names quickly."
+},
+{
+id:2793,course:"GST111",topic:"Reading Comprehension",difficulty:"Difficult",
+question:"A passage's supporting details are used mainly to:",
+options:{A:"Develop or explain its main idea",B:"Replace its main idea",C:"Provide unrelated information",D:"Avoid the topic"},
+answer:"A",explanation:"Supporting details explain, illustrate or provide evidence for the central idea."
+},
+{
+id:2794,course:"GST111",topic:"Critical Reading",difficulty:"Difficult",
+question:"When evaluating a research claim, which is the strongest evidence?",
+options:{A:"Relevant findings from a well-designed study",B:"An anonymous social media comment",C:"A rumour repeated by friends",D:"An unsupported personal belief"},
+answer:"A",explanation:"Well-designed research provides stronger evidence than unsupported opinion or hearsay."
+},
+{
+id:2795,course:"GST111",topic:"Summary Writing",difficulty:"Difficult",
+question:"A summary should normally be written in:",
+options:{A:"The writer's own words",B:"The source's exact sentences throughout",C:"Unrelated quotations",D:"A series of questions only"},
+answer:"A",explanation:"A summary expresses the source's main ideas concisely in the summariser's own wording."
+},
+{
+id:2796,course:"GST111",topic:"Word Formation Processes",difficulty:"Difficult",
+question:"The word 'brunch' is formed by combining parts of two words. This is:",
+options:{A:"Blending",B:"Conversion",C:"Borrowing",D:"Back-formation"},
+answer:"A",explanation:"Blending combines parts of two existing words."
+},
+{
+id:2797,course:"GST111",topic:"Vocabulary Development",difficulty:"Difficult",
+question:"Which word is an antonym of 'reluctant'?",
+options:{A:"Unwilling",B:"Hesitant",C:"Willing",D:"Unenthusiastic"},
+answer:"C",explanation:"Reluctant means unwilling or hesitant; willing expresses the opposite."
+},
+{
+id:2798,course:"GST111",topic:"The Sentence",difficulty:"Difficult",
+question:"In 'The lecturer gave the students an assignment,' the indirect object is:",
+options:{A:"The lecturer",B:"The students",C:"An assignment",D:"Gave"},
+answer:"B",explanation:"'The students' are the recipients of the assignment."
+},
+{
+id:2799,course:"GST111",topic:"Sentence Types and Structures",difficulty:"Difficult",
+question:"Which sentence contains a subordinate adverbial clause?",
+options:{A:"We left when the rain stopped.",B:"The rain stopped.",C:"The students are attentive.",D:"The lecturer and the students arrived."},
+answer:"A",explanation:"'When the rain stopped' is a subordinate clause indicating time."
+},
+{
+id:2800,course:"GST111",topic:"Phrases and Clauses",difficulty:"Difficult",
+question:"In 'The book that I borrowed is useful,' the clause 'that I borrowed' modifies:",
+options:{A:"Book",B:"Useful",C:"I",D:"Is"},
+answer:"A",explanation:"The relative clause identifies or describes the noun 'book'."
+},
+{
+id:2801,course:"GST111",topic:"Concord and Agreement",difficulty:"Difficult",
+question:"Choose the correct sentence.",
+options:{A:"More than one student has complained.",B:"More than one student have complained.",C:"More than one students has complained.",D:"More than one student are complained."},
+answer:"A",explanation:"The expression 'more than one' normally takes a singular noun and singular verb."
+},
+{
+id:2802,course:"GST111",topic:"Tenses and Aspects",difficulty:"Difficult",
+question:"Choose the correct completion: 'By next month, they ___ the project.'",
+options:{A:"will have completed",B:"completed",C:"have complete",D:"will completing"},
+answer:"A",explanation:"The future perfect describes an action expected to be completed before a future time."
+},
+{
+id:2803,course:"GST111",topic:"Active and Passive Voice",difficulty:"Difficult",
+question:"Choose the passive form of 'The police arrested the suspect.'",
+options:{A:"The suspect was arrested by the police.",B:"The suspect arrested the police.",C:"The suspect has arrest by police.",D:"The police were arrested the suspect."},
+answer:"A",explanation:"The object becomes the subject and the simple past passive uses 'was arrested'."
+},
+{
+id:2804,course:"GST111",topic:"Direct and Indirect Speech",difficulty:"Difficult",
+question:"Change to reported speech: He said, 'Can you help me?'",
+options:{A:"He asked whether I could help him.",B:"He said can you help me.",C:"He asked whether could I help him.",D:"He asked that I can helped him."},
+answer:"A",explanation:"A reported yes/no question uses 'whether' or 'if' and statement word order."
+},
+{
+id:2805,course:"GST111",topic:"Punctuation and Capitalization",difficulty:"Difficult",
+question:"Which sentence correctly uses a comma after an introductory phrase?",
+options:{A:"After the lecture, the students went home.",B:"After, the lecture the students went home.",C:"After the lecture the, students went home.",D:"After the, lecture students went home."},
+answer:"A",explanation:"A comma commonly separates an introductory phrase from the main clause."
+},
+{
+id:2806,course:"GST111",topic:"Common Errors in English",difficulty:"Difficult",
+question:"Choose the correct expression.",
+options:{A:"Despite of the rain, we continued.",B:"Despite the rain, we continued.",C:"Despite to the rain, we continued.",D:"Despite from the rain, we continued."},
+answer:"B",explanation:"'Despite' is used directly before a noun phrase and does not take 'of'."
+},
+{
+id:2807,course:"GST111",topic:"Writing Skills",difficulty:"Difficult",
+question:"A writer uses an outline mainly to:",
+options:{A:"Organise ideas and establish a logical sequence",B:"Replace all research",C:"Avoid developing paragraphs",D:"Correct pronunciation"},
+answer:"A",explanation:"An outline provides a structure for organising the main points of a text."
+},
+{
+id:2808,course:"GST111",topic:"Letter Writing",difficulty:"Difficult",
+question:"Which information is essential in a letter of application?",
+options:{A:"The position being applied for",B:"An unrelated family history",C:"A list of personal rumours",D:"An irrelevant poem"},
+answer:"A",explanation:"The application should clearly identify the position and explain the applicant's suitability."
+},
+{
+id:2809,course:"GST111",topic:"Essay Writing",difficulty:"Difficult",
+question:"A narrative essay is primarily organised around:",
+options:{A:"A sequence of events",B:"A list of definitions only",C:"A set of mathematical equations",D:"A bibliography"},
+answer:"A",explanation:"Narrative essays tell a story or recount events in a meaningful sequence."
+},
+{
+id:2810,course:"GST111",topic:"Report Writing",difficulty:"Difficult",
+question:"Which feature distinguishes a report from an informal personal account?",
+options:{A:"Systematic presentation of findings and evidence",B:"Unstructured emotional expression",C:"Absence of a defined purpose",D:"Use of rumours as the main source"},
+answer:"A",explanation:"Reports are organised documents that present information and findings systematically."
+},
+{
+id:2811,course:"GST111",topic:"Reasoning and Writing",difficulty:"Difficult",
+question:"A deductive argument moves from:",
+options:{A:"General premises to a particular conclusion",B:"A particular observation to a generalisation only",C:"Emotion to personal preference",D:"A question to an unrelated story"},
+answer:"A",explanation:"Deductive reasoning applies general principles to reach a logically derived conclusion."
+},
+{
+id:2812,course:"GST111",topic:"Ethical Considerations",difficulty:"Difficult",
+question:"Which practice is an example of fabrication in research?",
+options:{A:"Inventing data that were never collected",B:"Reporting genuine results",C:"Acknowledging limitations",D:"Citing a published source"},
+answer:"A",explanation:"Fabrication is making up data or results and recording or reporting them as genuine."
+},
+{
+id:2813,course:"GST111",topic:"The English Language",difficulty:"Advanced",
+question:"The principle of linguistic duality refers to:",
+options:{A:"Meaningless sound units combining to form meaningful linguistic units",B:"Every word having exactly two meanings",C:"Every sentence having two subjects",D:"The existence of only two world languages"},
+answer:"A",explanation:"Duality of patterning describes how meaningless individual sounds combine into meaningful units."
+},
+{
+id:2814,course:"GST111",topic:"The English Language",difficulty:"Advanced",
+question:"Which statement best explains the distinction between semantics and pragmatics?",
+options:{A:"Semantics studies conventional linguistic meaning, while pragmatics studies meaning in context",B:"Semantics studies spelling, while pragmatics studies handwriting",C:"Both study only speech organs",D:"Pragmatics studies word origins only"},
+answer:"A",explanation:"Semantics focuses on linguistic meaning, while pragmatics considers context and intended meaning."
+},
+{
+id:2815,course:"GST111",topic:"History and Development of English",difficulty:"Advanced",
+question:"The term 'Anglo-Saxon' is historically associated with the development of:",
+options:{A:"Old English",B:"Contemporary Nigerian Pidgin",C:"Modern Mandarin",D:"Classical Arabic"},
+answer:"A",explanation:"The languages of the Anglo-Saxon settlers formed the foundation of Old English."
+},
+{
+id:2816,course:"GST111",topic:"History and Development of English",difficulty:"Advanced",
+question:"The distinction between strong and weak verbs in Old English is associated mainly with:",
+options:{A:"Different ways of forming past tense and past participles",B:"Different methods of writing essays",C:"Differences in paragraph length",D:"The use of punctuation marks"},
+answer:"A",explanation:"Strong verbs historically used vowel changes, while weak verbs used a dental suffix."
+},
+{
+id:2817,course:"GST111",topic:"Varieties of English",difficulty:"Advanced",
+question:"In language variation, a continuum refers to:",
+options:{A:"A range of varieties with gradual differences between them",B:"A language with only one speaker",C:"A fixed list of spelling rules",D:"A speech sound without variation"},
+answer:"A",explanation:"A continuum describes gradual variation rather than sharply separated categories."
+},
+{
+id:2818,course:"GST111",topic:"Varieties of English",difficulty:"Advanced",
+question:"Which statement about Nigerian English is most defensible?",
+options:{A:"It reflects local linguistic and cultural influences while functioning as an English variety",B:"It has no systematic patterns",C:"It is identical in every respect to every other English variety",D:"It cannot be used in formal communication"},
+answer:"A",explanation:"Nigerian English has recognisable patterns influenced by the country's multilingual and cultural setting."
+},
+{
+id:2819,course:"GST111",topic:"Language and Communication",difficulty:"Advanced",
+question:"A lecturer says 'It is cold here' while expecting a student to close a window. This illustrates:",
+options:{A:"An indirect speech act",B:"A spelling error",C:"A phoneme contrast",D:"A compound word"},
+answer:"A",explanation:"The utterance is grammatically a statement but may function as an indirect request in context."
+},
+{
+id:2820,course:"GST111",topic:"Language and Communication",difficulty:"Advanced",
+question:"In speech act theory, the perlocutionary effect refers to:",
+options:{A:"The effect an utterance has on the listener",B:"The grammatical structure of a word",C:"The physical production of a consonant",D:"The spelling of a sentence"},
+answer:"A",explanation:"Perlocution concerns the effect produced by an utterance on its audience."
+},
+{
+id:2821,course:"GST111",topic:"Functions of Language",difficulty:"Advanced",
+question:"A statement that changes a person's institutional status when spoken by an authorised official is an example of:",
+options:{A:"A performative utterance",B:"A purely descriptive adjective",C:"A phonological process",D:"A lexical borrowing"},
+answer:"A",explanation:"Some utterances perform institutional acts when stated by an authorised person under appropriate conditions."
+},
+{
+id:2822,course:"GST111",topic:"Listening and Hearing",difficulty:"Advanced",
+question:"A listener who identifies the speaker's assumptions and evaluates their supporting evidence is using:",
+options:{A:"Critical listening",B:"Discriminative hearing only",C:"Appreciative listening only",D:"Passive reception"},
+answer:"A",explanation:"Critical listening involves analysing the reasoning and evidence within a message."
+},
+{
+id:2823,course:"GST111",topic:"Speech Sounds",difficulty:"Advanced",
+question:"The sound /ʒ/ in 'measure' is classified as a:",
+options:{A:"Voiced postalveolar fricative",B:"Voiceless bilabial plosive",C:"Voiced velar nasal",D:"Voiceless dental stop"},
+answer:"A",explanation:"/ʒ/ is a voiced fricative articulated in the postalveolar region."
+},
+{
+id:2824,course:"GST111",topic:"Phonetics and Phonology",difficulty:"Advanced",
+question:"The process in which a sound is deleted in connected speech is called:",
+options:{A:"Elision",B:"Assimilation",C:"Epenthesis",D:"Metathesis"},
+answer:"A",explanation:"Elision is the omission of a sound in particular phonetic contexts."
+},
+{
+id:2825,course:"GST111",topic:"Vowels and Consonants",difficulty:"Advanced",
+question:"Which pair consists of two front vowels in standard English?",
+options:{A:"/iː/ and /e/",B:"/uː/ and /ɔː/",C:"/ɑː/ and /uː/",D:"/ɔː/ and /ɒ/"},
+answer:"A",explanation:"/iː/ and /e/ are front vowels, produced with the tongue positioned towards the front of the mouth."
+},
+{
+id:2826,course:"GST111",topic:"Stress and Intonation",difficulty:"Advanced",
+question:"In the sentence 'You finished the assignment?', a rising intonation may indicate:",
+options:{A:"A request for confirmation",B:"A completed command only",C:"A spelling distinction",D:"A change in word class"},
+answer:"A",explanation:"Rising intonation can signal uncertainty or a request for confirmation."
+},
+{
+id:2827,course:"GST111",topic:"Public Speaking and Rhetoric",difficulty:"Advanced",
+question:"The rhetorical device in which a speaker deliberately exaggerates for emphasis is:",
+options:{A:"Hyperbole",B:"Euphemism",C:"Alliteration",D:"Understatement"},
+answer:"A",explanation:"Hyperbole uses deliberate exaggeration to create emphasis or effect."
+},
+{
+id:2828,course:"GST111",topic:"Public Speaking and Rhetoric",difficulty:"Advanced",
+question:"A speaker uses a sequence of increasingly important ideas to build towards a climax. This device is:",
+options:{A:"Climax",B:"Antithesis",C:"Euphemism",D:"Onomatopoeia"},
+answer:"A",explanation:"Climax arranges ideas in an ascending order of importance or intensity."
+},
+{
+id:2829,course:"GST111",topic:"Reading Skills",difficulty:"Advanced",
+question:"When reading a complex academic text, annotating the margins is useful because it:",
+options:{A:"Records questions, connections and key ideas",B:"Changes the author's argument",C:"Eliminates the need for comprehension",D:"Replaces all citations"},
+answer:"A",explanation:"Annotations help readers engage with, analyse and remember important information."
+},
+{
+id:2830,course:"GST111",topic:"Reading Comprehension",difficulty:"Advanced",
+question:"A passage's implicit premise is:",
+options:{A:"An assumption necessary to the argument but not directly stated",B:"A sentence printed in bold",C:"The title of the passage",D:"A quotation unrelated to the argument"},
+answer:"A",explanation:"An implicit premise is an unstated assumption on which the argument depends."
+},
+{
+id:2831,course:"GST111",topic:"Critical Reading",difficulty:"Advanced",
+question:"A researcher evaluates a source's methodology before accepting its conclusion. This is important because:",
+options:{A:"Weak methods may undermine the reliability of the findings",B:"Methodology is unrelated to evidence",C:"Every published conclusion is automatically correct",D:"A long report cannot contain errors"},
+answer:"A",explanation:"The quality of research methods affects the credibility of the resulting conclusions."
+},
+{
+id:2832,course:"GST111",topic:"Summary Writing",difficulty:"Advanced",
+question:"A summary that changes the author's position while retaining the same topic is:",
+options:{A:"Inaccurate",B:"Objective",C:"Faithful",D:"Complete by definition"},
+answer:"A",explanation:"A summary must preserve the original author's central meaning and position."
+},
+{
+id:2833,course:"GST111",topic:"Word Formation Processes",difficulty:"Advanced",
+question:"The word 'babysit' formed from 'babysitter' is commonly cited as:",
+options:{A:"Back-formation",B:"Blending",C:"Borrowing",D:"Reduplication"},
+answer:"A",explanation:"Back-formation removes an apparent suffix to create a shorter word."
+},
+{
+id:2834,course:"GST111",topic:"Vocabulary Development",difficulty:"Advanced",
+question:"The expression 'spill the beans' is an example of:",
+options:{A:"An idiom",B:"A literal technical definition",C:"A phoneme",D:"A grammatical tense"},
+answer:"A",explanation:"An idiom is an expression whose overall meaning cannot always be predicted from its individual words."
+},
+{
+id:2835,course:"GST111",topic:"The Sentence",difficulty:"Advanced",
+question:"In 'What the committee decided remains confidential,' the opening clause functions as:",
+options:{A:"The subject of the sentence",B:"An adjective modifying 'committee'",C:"An adverbial clause of time",D:"A direct quotation"},
+answer:"A",explanation:"The noun clause 'What the committee decided' functions as the subject."
+},
+{
+id:2836,course:"GST111",topic:"Sentence Types and Structures",difficulty:"Advanced",
+question:"Which sentence contains a coordinate structure?",
+options:{A:"The students read and discussed the article.",B:"Although the students arrived, the class had ended.",C:"Because the lecturer was absent.",D:"The student who spoke is my friend."},
+answer:"A",explanation:"The verbs 'read' and 'discussed' are coordinated within the sentence."
+},
+{
+id:2837,course:"GST111",topic:"Phrases and Clauses",difficulty:"Advanced",
+question:"In 'The proposal, which was submitted yesterday, has been approved,' the relative clause is:",
+options:{A:"Non-restrictive",B:"Restrictive",C:"An independent clause",D:"A noun complement"},
+answer:"A",explanation:"The commas indicate supplementary information rather than essential identification."
+},
+{
+id:2838,course:"GST111",topic:"Concord and Agreement",difficulty:"Advanced",
+question:"Choose the correct sentence.",
+options:{A:"The data are consistent with the hypothesis.",B:"The data is consistent with the hypothesis in all formal contexts.",C:"The data has consistent with the hypothesis.",D:"The data was consistent with the hypotheses are."},
+answer:"A",explanation:"In traditional formal academic usage, 'data' is treated as a plural noun and takes 'are'."
+},
+{
+id:2839,course:"GST111",topic:"Tenses and Aspects",difficulty:"Advanced",
+question:"Choose the correct completion: 'By the time the examination begins, we ___ for three hours.'",
+options:{A:"will have been studying",B:"will studied",C:"have been study",D:"had studying"},
+answer:"A",explanation:"The future perfect progressive expresses an activity continuing up to a future point."
+},
+{
+id:2840,course:"GST111",topic:"Active and Passive Voice",difficulty:"Advanced",
+question:"Choose the correct passive form of 'They had completed the investigation before the deadline.'",
+options:{A:"The investigation had been completed before the deadline.",B:"The investigation has complete before the deadline.",C:"The investigation was completing before the deadline.",D:"The investigation had completed them."},
+answer:"A",explanation:"The past perfect passive is formed with 'had been' plus the past participle."
+},
+{
+id:2841,course:"GST111",topic:"Direct and Indirect Speech",difficulty:"Advanced",
+question:"Change to reported speech: The lecturer said, 'The earth revolves around the sun.'",
+options:{A:"The lecturer said that the earth revolves around the sun.",B:"The lecturer said that the earth revolved around the sun yesterday.",C:"The lecturer said that the earth had revolved tomorrow.",D:"The lecturer asked whether the earth revolves around the sun."},
+answer:"A",explanation:"A universal scientific truth normally retains the present tense in reported speech."
+},
+{
+id:2842,course:"GST111",topic:"Punctuation and Capitalization",difficulty:"Advanced",
+question:"Which sentence correctly uses a semicolon to separate complex list items?",
+options:{A:"The participants came from Uyo, Akwa Ibom; Lagos, Lagos State; and Abuja, FCT.",B:"The participants came from Uyo; Akwa Ibom, Lagos; Lagos State and Abuja.",C:"The participants; came from Uyo, Akwa Ibom, Lagos, Lagos State.",D:"The participants came; from Uyo, Akwa Ibom; Lagos."},
+answer:"A",explanation:"Semicolons can separate list items that already contain internal commas."
+},
+{
+id:2843,course:"GST111",topic:"Common Errors in English",difficulty:"Advanced",
+question:"Choose the correct sentence.",
+options:{A:"Hardly had the lecture begun when the power failed.",B:"Hardly the lecture had begun than the power failed.",C:"Hardly had the lecture begun than the power failed.",D:"Hardly the lecture began when the power had fail."},
+answer:"A",explanation:"The standard construction is 'hardly...when', with inversion after 'hardly'."
+},
+{
+id:2844,course:"GST111",topic:"Writing Skills",difficulty:"Advanced",
+question:"A paragraph lacks unity when it:",
+options:{A:"Contains sentences unrelated to its controlling idea",B:"Develops one clear central idea",C:"Uses relevant supporting details",D:"Maintains a logical sequence"},
+answer:"A",explanation:"Paragraph unity requires all sentences to contribute to the same main idea."
+},
+{
+id:2845,course:"GST111",topic:"Letter Writing",difficulty:"Advanced",
+question:"In a formal letter, the 'through' line is commonly used to:",
+options:{A:"Indicate the official channel through which the letter is forwarded",B:"Replace the recipient's address",C:"Introduce a poem",D:"State the writer's examination score"},
+answer:"A",explanation:"A through line identifies an intermediary or official channel in certain institutional correspondence."
+},
+{
+id:2846,course:"GST111",topic:"Essay Writing",difficulty:"Advanced",
+question:"A writer's use of a counterargument followed by a rebuttal primarily:",
+options:{A:"Acknowledges an opposing position and explains why it is less persuasive",B:"Avoids the essay's main issue",C:"Replaces evidence with emotion",D:"Removes the thesis statement"},
+answer:"A",explanation:"A rebuttal responds to an opposing argument and strengthens the writer's case."
+},
+{
+id:2847,course:"GST111",topic:"Report Writing",difficulty:"Advanced",
+question:"A report's limitations section should:",
+options:{A:"Identify constraints that may affect interpretation of the findings",B:"Hide weaknesses in the investigation",C:"Introduce unsupported conclusions",D:"Repeat the report title"},
+answer:"A",explanation:"Acknowledging limitations helps readers interpret the scope and reliability of the findings."
+},
+{
+id:2848,course:"GST111",topic:"Reasoning and Writing",difficulty:"Advanced",
+question:"An argument commits the post hoc fallacy when it:",
+options:{A:"Assumes that an earlier event caused a later event merely because it came first",B:"Uses valid deduction",C:"Provides independent supporting evidence",D:"Defines its terms clearly"},
+answer:"A",explanation:"Post hoc reasoning mistakes temporal sequence for proof of causation."
+},
+{
+id:2849,course:"GST111",topic:"Ethical Considerations",difficulty:"Advanced",
+question:"A researcher discovers an error in a published paper and reports it transparently. This action demonstrates:",
+options:{A:"Research accountability",B:"Data fabrication",C:"Plagiarism",D:"Suppression of evidence"},
+answer:"A",explanation:"Research accountability includes acknowledging and correcting errors honestly."
+},
+{
+id:2850,course:"GST111",topic:"Ethical Considerations",difficulty:"Advanced",
+question:"Which situation is most likely to violate research ethics?",
+options:{A:"Collecting identifiable personal data without appropriate consent or safeguards",B:"Explaining the study to participants",C:"Reporting limitations honestly",D:"Securing research records appropriately"},
+answer:"A",explanation:"Researchers must respect consent and protect participants' personal information."
+},
+{
+id:2851,course:"GST111",topic:"Academic Writing",difficulty:"Easy",
+question:"Academic writing should generally be:",
+options:{A:"Clear and evidence-based",B:"Filled with unsupported claims",C:"Entirely conversational",D:"Unrelated to its topic"},
+answer:"A",explanation:"Academic writing values clarity, accuracy and support from credible evidence."
+},
+{
+id:2852,course:"GST111",topic:"Note-taking and Note-making",difficulty:"Easy",
+question:"Note-taking involves:",
+options:{A:"Recording important information while listening or reading",B:"Copying an entire textbook without selection",C:"Writing unrelated stories",D:"Avoiding important ideas"},
+answer:"A",explanation:"Note-taking captures key information from a source for later use."
+},
+{
+id:2853,course:"GST111",topic:"Referencing and Plagiarism",difficulty:"Easy",
+question:"A bibliography is a list of:",
+options:{A:"Sources consulted or cited in a work",B:"Only the writer's personal opinions",C:"All grammatical errors",D:"Unrelated vocabulary words"},
+answer:"A",explanation:"A bibliography lists sources relevant to the preparation of a work."
+},
+{
+id:2854,course:"GST111",topic:"Research and Information Literacy",difficulty:"Easy",
+question:"Information literacy includes the ability to:",
+options:{A:"Find, evaluate and use information effectively",B:"Accept every online claim",C:"Avoid checking sources",D:"Copy information without acknowledgement"},
+answer:"A",explanation:"Information literacy involves locating, assessing and responsibly using information."
+},
+{
+id:2855,course:"GST111",topic:"Parts of Speech",difficulty:"Easy",
+question:"In the sentence 'She spoke softly,' the word 'softly' is an:",
+options:{A:"Adverb",B:"Noun",C:"Pronoun",D:"Conjunction"},
+answer:"A",explanation:"'Softly' modifies the verb 'spoke' and is an adverb."
+},
+{
+id:2856,course:"GST111",topic:"Parts of Speech",difficulty:"Easy",
+question:"Which word is a conjunction?",
+options:{A:"Although",B:"Beautiful",C:"Quickly",D:"Student"},
+answer:"A",explanation:"'Although' is a subordinating conjunction."
+},
+{
+id:2857,course:"GST111",topic:"Sentence Types and Structures",difficulty:"Easy",
+question:"A simple sentence contains:",
+options:{A:"One independent clause",B:"Two dependent clauses only",C:"No verb",D:"Three unrelated paragraphs"},
+answer:"A",explanation:"A simple sentence contains one independent clause."
+},
+{
+id:2858,course:"GST111",topic:"Phrases and Clauses",difficulty:"Easy",
+question:"Which expression is an adjective phrase?",
+options:{A:"Extremely happy",B:"Under the bed",C:"The old house",D:"They arrived"},
+answer:"A",explanation:"'Extremely happy' is an adjective phrase headed by 'happy'."
+},
+{
+id:2859,course:"GST111",topic:"Tenses and Aspects",difficulty:"Easy",
+question:"The past participle of 'write' is:",
+options:{A:"Wrote",B:"Written",C:"Writing",D:"Writes"},
+answer:"B",explanation:"The principal forms are write, wrote and written."
+},
+{
+id:2860,course:"GST111",topic:"Punctuation and Capitalization",difficulty:"Easy",
+question:"Which punctuation mark indicates possession in 'the teacher's book'?",
+options:{A:"Apostrophe",B:"Colon",C:"Semicolon",D:"Question mark"},
+answer:"A",explanation:"The apostrophe marks possession in 'teacher's'."
+},
+{
+id:2861,course:"GST111",topic:"Common Errors in English",difficulty:"Easy",
+question:"Choose the correct expression.",
+options:{A:"She is good in mathematics.",B:"She is good at mathematics.",C:"She is good on mathematics.",D:"She is good for mathematics."},
+answer:"B",explanation:"The conventional expression is 'good at' a subject or activity."
+},
+{
+id:2862,course:"GST111",topic:"Academic Writing",difficulty:"Easy",
+question:"A formal academic paragraph should normally have:",
+options:{A:"A clear central idea",B:"Unrelated sentences",C:"Only slang expressions",D:"No organisation"},
+answer:"A",explanation:"A focused central idea helps maintain paragraph unity."
+},
+{
+id:2863,course:"GST111",topic:"Note-taking and Note-making",difficulty:"Easy",
+question:"A useful note-taking method is to:",
+options:{A:"Record key ideas in an organised form",B:"Write every word without listening",C:"Ignore headings",D:"Avoid abbreviations completely"},
+answer:"A",explanation:"Organised notes make important information easier to review."
+},
+{
+id:2864,course:"GST111",topic:"Referencing and Plagiarism",difficulty:"Easy",
+question:"A citation is used to:",
+options:{A:"Acknowledge the source of information",B:"Replace the introduction",C:"Decorate a page",D:"Hide the author's identity"},
+answer:"A",explanation:"Citations identify where borrowed ideas or information originated."
+},
+{
+id:2865,course:"GST111",topic:"Research and Information Literacy",difficulty:"Easy",
+question:"Which is generally the most suitable source for a university research assignment?",
+options:{A:"A relevant peer-reviewed journal article",B:"An anonymous rumour",C:"An unverified comment",D:"An unrelated advertisement"},
+answer:"A",explanation:"Relevant peer-reviewed research is generally a strong academic source."
+},
+{
+id:2866,course:"GST111",topic:"Academic Writing",difficulty:"Difficult",
+question:"A claim in academic writing is strongest when it is:",
+options:{A:"Supported by relevant evidence and sound reasoning",B:"Repeated several times without support",C:"Based entirely on popularity",D:"Presented without explanation"},
+answer:"A",explanation:"Academic claims should be justified by appropriate evidence and logical reasoning."
+},
+{
+id:2867,course:"GST111",topic:"Note-taking and Note-making",difficulty:"Difficult",
+question:"The Cornell note-taking system divides a page into areas for:",
+options:{A:"Notes, cues and summary",B:"Titles, drawings and advertisements",C:"Questions, references and bibliography only",D:"Paragraphs, punctuation and spelling"},
+answer:"A",explanation:"The Cornell method uses a notes area, a cue column and a summary section."
+},
+{
+id:2868,course:"GST111",topic:"Referencing and Plagiarism",difficulty:"Difficult",
+question:"In an author-date referencing system, an in-text citation normally includes:",
+options:{A:"Author's surname and publication year",B:"Only the book's colour",C:"The author's home address",D:"The publisher's telephone number"},
+answer:"A",explanation:"Author-date systems identify sources through the author's name and publication year."
+},
+{
+id:2869,course:"GST111",topic:"Research and Information Literacy",difficulty:"Difficult",
+question:"A primary source is:",
+options:{A:"An original record or direct account relevant to the research",B:"A textbook summarising many studies only",C:"An opinion about an unrelated topic",D:"A general dictionary entry in every context"},
+answer:"A",explanation:"Primary sources provide original evidence or firsthand material."
+},
+{
+id:2870,course:"GST111",topic:"Academic Writing",difficulty:"Difficult",
+question:"The use of cautious language such as 'may suggest' rather than 'proves' is known as:",
+options:{A:"Hedging",B:"Plagiarism",C:"Clipping",D:"Alliteration"},
+answer:"A",explanation:"Hedging expresses appropriate caution about the strength or certainty of a claim."
+},
+{
+id:2871,course:"GST111",topic:"Note-taking and Note-making",difficulty:"Difficult",
+question:"The main advantage of paraphrasing information in personal notes is that it:",
+options:{A:"Encourages understanding and reduces dependence on verbatim copying",B:"Eliminates the need to identify sources",C:"Guarantees that every interpretation is correct",D:"Makes all notes longer"},
+answer:"A",explanation:"Paraphrasing requires processing the information and expressing it independently."
+},
+{
+id:2872,course:"GST111",topic:"Referencing and Plagiarism",difficulty:"Difficult",
+question:"A reference list differs from a general bibliography because a reference list normally contains:",
+options:{A:"Sources specifically cited in the text",B:"Every book ever published",C:"Only unpublished personal opinions",D:"All websites visited for entertainment"},
+answer:"A",explanation:"A reference list identifies the sources actually cited in the work."
+},
+{
+id:2873,course:"GST111",topic:"Research and Information Literacy",difficulty:"Difficult",
+question:"The peer-review process involves:",
+options:{A:"Evaluation of scholarly work by other experts in the field",B:"Approval by random readers only",C:"Automatic acceptance of every submission",D:"Checking the author's handwriting"},
+answer:"A",explanation:"Peer review involves expert assessment of research quality and suitability."
+},
+{
+id:2874,course:"GST111",topic:"Academic Writing",difficulty:"Advanced",
+question:"A literature review should primarily:",
+options:{A:"Synthesize and critically evaluate relevant existing research",B:"List article titles without discussion",C:"Present only the researcher's biography",D:"Replace the study's findings"},
+answer:"A",explanation:"A literature review organises, compares and evaluates existing scholarship."
+},
+{
+id:2875,course:"GST111",topic:"Note-taking and Note-making",difficulty:"Advanced",
+question:"A student combines notes from several sources and records each source separately. This practice is useful because it:",
+options:{A:"Preserves source traceability and supports accurate synthesis",B:"Removes the need for citations",C:"Makes all sources identical",D:"Prevents comparison of ideas"},
+answer:"A",explanation:"Recording source details helps the student attribute ideas correctly and compare evidence."
+},
+{
+id:2876,course:"GST111",topic:"Referencing and Plagiarism",difficulty:"Advanced",
+question:"A student paraphrases a source accurately but provides no citation. This is problematic because:",
+options:{A:"The underlying idea still requires acknowledgement",B:"Paraphrasing always makes citation unnecessary",C:"Only direct quotations require attribution",D:"The source becomes public domain"},
+answer:"A",explanation:"Paraphrased ideas must still be attributed to their original source."
+},
+{
+id:2877,course:"GST111",topic:"Research and Information Literacy",difficulty:"Advanced",
+question:"When two credible studies reach different conclusions, a researcher should first:",
+options:{A:"Compare their methods, samples and contexts",B:"Automatically reject the newer study",C:"Choose the conclusion that is more popular",D:"Ignore both studies"},
+answer:"A",explanation:"Differences in research design and context may explain apparently conflicting findings."
+},
+{
+id:2878,course:"GST111",topic:"Academic Writing",difficulty:"Advanced",
+question:"A synthesis paragraph differs from a simple summary because synthesis:",
+options:{A:"Combines and relates ideas from multiple sources",B:"Repeats one source word for word",C:"Avoids comparison",D:"Contains only personal opinions"},
+answer:"A",explanation:"Synthesis connects findings and perspectives across different sources."
+},
+{
+id:2879,course:"GST111",topic:"Note-taking and Note-making",difficulty:"Advanced",
+question:"A concept map is particularly useful for:",
+options:{A:"Showing relationships among concepts",B:"Recording only the date of a lecture",C:"Replacing all written explanations",D:"Counting syllables in a passage"},
+answer:"A",explanation:"Concept maps visually represent connections between ideas and concepts."
+},
+{
+id:2880,course:"GST111",topic:"Referencing and Plagiarism",difficulty:"Advanced",
+question:"A student uses a quotation from a secondary source without consulting the original work. The most accurate practice is to:",
+options:{A:"Identify it as a secondary citation according to the required style",B:"Pretend to have read the original source",C:"Remove the original author's name",D:"Present it as the student's own idea"},
+answer:"A",explanation:"Secondary citations should transparently identify the source actually consulted and follow the required referencing style."
+},
+{
+id:2881,course:"GST111",topic:"Research and Information Literacy",difficulty:"Advanced",
+question:"Which factor most directly affects the external validity of a study?",
+options:{A:"The extent to which findings can be generalised to other populations or settings",B:"The spelling of the title",C:"The colour of the questionnaire",D:"The number of headings alone"},
+answer:"A",explanation:"External validity concerns the generalisability of findings beyond the study conditions."
+},
+{
+id:2882,course:"GST111",topic:"Academic Writing",difficulty:"Advanced",
+question:"A researcher reports only statistically significant results while hiding non-significant findings. This practice risks:",
+options:{A:"Selective reporting and a distorted evidence base",B:"Improved transparency",C:"More balanced reporting",D:"Greater reproducibility automatically"},
+answer:"A",explanation:"Selective reporting can misrepresent the full pattern of research findings."
+},
+{
+id:2883,course:"GST111",topic:"The English Language",difficulty:"Advanced",
+question:"The distinction between synchronic and diachronic language study is that:",
+options:{A:"Synchronic study examines language at a particular time; diachronic study examines change over time",B:"Synchronic study examines speech organs; diachronic study examines handwriting",C:"Both terms refer only to punctuation",D:"Diachronic study excludes historical evidence"},
+answer:"A",explanation:"Synchronic linguistics studies a language state, while diachronic linguistics studies its historical development."
+},
+{
+id:2884,course:"GST111",topic:"Language and Communication",difficulty:"Advanced",
+question:"Grice's cooperative principle proposes that conversation is generally guided by expectations of:",
+options:{A:"Quantity, quality, relation and manner",B:"Stress, rhyme, rhythm and spelling",C:"Subject, object, tense and aspect",D:"Introduction, body, conclusion and references"},
+answer:"A",explanation:"Grice identified four conversational maxims: quantity, quality, relation and manner."
+},
+{
+id:2885,course:"GST111",topic:"Speech Sounds",difficulty:"Advanced",
+question:"The sound /k/ is classified as a:",
+options:{A:"Voiceless velar plosive",B:"Voiced dental fricative",C:"Voiced bilabial nasal",D:"Voiceless postalveolar affricate"},
+answer:"A",explanation:"/k/ is produced by forming a closure at the velum and releasing it without vocal-fold vibration."
+},
+{
+id:2886,course:"GST111",topic:"Phonetics and Phonology",difficulty:"Advanced",
+question:"Epenthesis is a phonological process involving:",
+options:{A:"Insertion of a sound",B:"Deletion of a sound",C:"Replacement of a noun",D:"Reordering of paragraphs"},
+answer:"A",explanation:"Epenthesis is the insertion of a sound into a word or sequence."
+},
+{
+id:2887,course:"GST111",topic:"Stress and Intonation",difficulty:"Advanced",
+question:"A rising-falling intonation pattern can be used to express:",
+options:{A:"Complex attitudes such as emphasis or strong feeling",B:"A spelling rule",C:"A plural noun ending",D:"A written footnote"},
+answer:"A",explanation:"Intonation contours can convey nuanced attitudes and discourse meanings."
+},
+{
+id:2888,course:"GST111",topic:"Public Speaking and Rhetoric",difficulty:"Advanced",
+question:"The rhetorical device that places contrasting ideas in balanced grammatical structures is:",
+options:{A:"Antithesis",B:"Onomatopoeia",C:"Euphemism",D:"Clipping"},
+answer:"A",explanation:"Antithesis presents contrasting ideas in a balanced structure."
+},
+{
+id:2889,course:"GST111",topic:"Reading Comprehension",difficulty:"Advanced",
+question:"A writer's use of a concession in an argument involves:",
+options:{A:"Acknowledging a valid point made by an opposing position",B:"Ignoring all contrary evidence",C:"Repeating the thesis without support",D:"Changing the topic completely"},
+answer:"A",explanation:"A concession recognises an opposing point before the writer develops a response."
+},
+{
+id:2890,course:"GST111",topic:"Critical Reading",difficulty:"Advanced",
+question:"A claim that relies on a small, unrepresentative sample is vulnerable to:",
+options:{A:"Hasty generalisation",B:"Valid deduction",C:"Accurate universal inference",D:"A grammatical agreement error"},
+answer:"A",explanation:"A hasty generalisation draws a broad conclusion from insufficient or unrepresentative evidence."
+},
+{
+id:2891,course:"GST111",topic:"Essay Writing",difficulty:"Advanced",
+question:"The logical relationship between a thesis statement and supporting paragraphs should be:",
+options:{A:"Each supporting paragraph should develop an aspect of the thesis",B:"Each paragraph should contradict the thesis without explanation",C:"The thesis should be unrelated to the body",D:"The paragraphs should contain unrelated topics"},
+answer:"A",explanation:"A coherent essay develops its central argument through relevant supporting paragraphs."
+},
+{
+id:2892,course:"GST111",topic:"Report Writing",difficulty:"Advanced",
+question:"A report that presents percentages without explaining the sample size may be difficult to evaluate because:",
+options:{A:"The reader cannot adequately assess the basis of the percentages",B:"Percentages never require interpretation",C:"Sample size is always irrelevant",D:"The report automatically becomes a letter"},
+answer:"A",explanation:"Sample size provides essential context for interpreting percentages and the strength of findings."
+},
+{
+id:2893,course:"GST111",topic:"Reasoning and Writing",difficulty:"Advanced",
+question:"The fallacy of affirming the consequent has the form:",
+options:{A:"If P then Q; Q; therefore P",B:"If P then Q; P; therefore Q",C:"P and Q; therefore P",D:"Not P; therefore not Q in every case"},
+answer:"A",explanation:"Affirming the consequent incorrectly infers the antecedent from the truth of the consequent."
+},
+{
+id:2894,course:"GST111",topic:"Ethical Considerations",difficulty:"Advanced",
+question:"A researcher has a duty to report findings that contradict the researcher's original hypothesis because:",
+options:{A:"Research integrity requires honest reporting of results",B:"Only supportive findings are scientifically useful",C:"Contradictory results must always be deleted",D:"A hypothesis cannot be questioned"},
+answer:"A",explanation:"Scientific integrity requires reporting results honestly, whether or not they support the hypothesis."
+},
+{
+id:2895,course:"GST111",topic:"Letter Writing",difficulty:"Advanced",
+question:"A well-structured appeal letter should primarily:",
+options:{A:"Identify the decision being appealed, state the grounds and provide supporting evidence",B:"Attack the recipient personally",C:"Avoid mentioning the decision",D:"Include unrelated complaints only"},
+answer:"A",explanation:"An effective appeal is specific, respectful and supported by relevant facts."
+},
+{
+id:2896,course:"GST111",topic:"Writing Skills",difficulty:"Advanced",
+question:"A text demonstrates cohesion when:",
+options:{A:"Grammatical and lexical devices connect its sentences and parts",B:"Every sentence discusses a different subject",C:"It contains no linking expressions",D:"Its paragraphs are randomly ordered"},
+answer:"A",explanation:"Cohesion is created through linguistic links such as reference, conjunction and lexical relationships."
+},
+{
+id:2897,course:"GST111",topic:"The Sentence",difficulty:"Advanced",
+question:"In 'The fact that he resigned surprised the staff,' the clause 'that he resigned' functions as:",
+options:{A:"A complement of the noun 'fact'",B:"The main predicate",C:"An adverbial clause of time",D:"An independent question"},
+answer:"A",explanation:"The that-clause specifies the content of the noun 'fact'."
+},
+{
+id:2898,course:"GST111",topic:"Concord and Agreement",difficulty:"Advanced",
+question:"Choose the correct sentence.",
+options:{A:"The principal, together with the teachers, is attending the meeting.",B:"The principal, together with the teachers, are attending the meeting.",C:"The principal together with the teachers have attending.",D:"The principal, together with the teachers, were attends."},
+answer:"A",explanation:"The main subject is the singular noun 'principal'; the intervening phrase does not change the agreement."
+},
+{
+id:2899,course:"GST111",topic:"Direct and Indirect Speech",difficulty:"Advanced",
+question:"Change to reported speech: The manager said, 'Please submit the report today.'",
+options:{A:"The manager requested us to submit the report that day.",B:"The manager said please submit the report today.",C:"The manager requested that we submitted yesterday.",D:"The manager asked whether the report was submitted today."},
+answer:"A",explanation:"A polite request can be reported using 'requested' followed by an object and an infinitive."
+},
+{
+id:2900,course:"GST111",topic:"Reasoning and Writing",difficulty:"Advanced",
+question:"A conclusion is stronger when it is:",
+options:{A:"Proportionate to the quality and amount of available evidence",B:"More certain than the evidence permits",C:"Based on unrelated examples",D:"Independent of all premises"},
+answer:"A",explanation:"A defensible conclusion should not claim more than the supporting evidence establishes."
+},
+
+{
+    id: 2901,
+    course: "GST111",
+    topic: "The English Language",
+    difficulty: "Easy",
+    question: "Which language family does English belong to?",
+    options: {
+        A: "Romance",
+        B: "Germanic",
+        C: "Slavic",
+        D: "Celtic"
+    },
+    answer: "B",
+    explanation: "English belongs to the West Germanic branch of the Indo-European language family."
+},
+{
+    id: 2902,
+    course: "GST111",
+    topic: "Listening and Hearing",
+    difficulty: "Easy",
+    question: "Which of the following best describes active listening?",
+    options: {
+        A: "Hearing sounds without attention",
+        B: "Interrupting the speaker frequently",
+        C: "Concentrating on and interpreting a speaker's message",
+        D: "Memorising every word mechanically"
+    },
+    answer: "C",
+    explanation: "Active listening involves attention, interpretation and appropriate response."
+},
+{
+    id: 2903,
+    course: "GST111",
+    topic: "Speech Sounds",
+    difficulty: "Easy",
+    question: "The smallest distinctive sound unit in a language is called a:",
+    options: {
+        A: "Phoneme",
+        B: "Morpheme",
+        C: "Syllable",
+        D: "Clause"
+    },
+    answer: "A",
+    explanation: "A phoneme is a sound unit capable of distinguishing meaning."
+},
+{
+    id: 2904,
+    course: "GST111",
+    topic: "Reading Skills",
+    difficulty: "Easy",
+    question: "Reading quickly to obtain the general idea of a passage is known as:",
+    options: {
+        A: "Scanning",
+        B: "Proofreading",
+        C: "Intensive reading",
+        D: "Skimming"
+    },
+    answer: "D",
+    explanation: "Skimming helps readers identify the main idea quickly."
+},
+{
+    id: 2905,
+    course: "GST111",
+    topic: "Writing Skills",
+    difficulty: "Easy",
+    question: "Which stage of writing involves correcting grammatical and spelling errors?",
+    options: {
+        A: "Brainstorming",
+        B: "Editing",
+        C: "Outlining",
+        D: "Topic selection"
+    },
+    answer: "B",
+    explanation: "Editing involves improving language accuracy, clarity and correctness."
+},
+{
+    id: 2906,
+    course: "GST111",
+    topic: "Letter Writing",
+    difficulty: "Easy",
+    question: "Which salutation is most appropriate for a formal letter when the recipient's name is unknown?",
+    options: {
+        A: "Hi friend",
+        B: "Hello there",
+        C: "Dear Sir or Madam",
+        D: "My dear buddy"
+    },
+    answer: "C",
+    explanation: "Dear Sir or Madam is a conventional formal salutation when the recipient is unidentified."
+},
+{
+    id: 2907,
+    course: "GST111",
+    topic: "Essay Writing",
+    difficulty: "Easy",
+    question: "The central argument or main controlling idea of an essay is called the:",
+    options: {
+        A: "Thesis statement",
+        B: "Bibliography",
+        C: "Footnote",
+        D: "Appendix"
+    },
+    answer: "A",
+    explanation: "A thesis statement communicates the central argument of an essay."
+},
+{
+    id: 2908,
+    course: "GST111",
+    topic: "Report Writing",
+    difficulty: "Easy",
+    question: "A report should primarily be:",
+    options: {
+        A: "Emotional and informal",
+        B: "Entirely fictional",
+        C: "Based on personal attacks",
+        D: "Clear, factual and organised"
+    },
+    answer: "D",
+    explanation: "Effective reports present information objectively and systematically."
+},
+{
+    id: 2909,
+    course: "GST111",
+    topic: "Reasoning and Writing",
+    difficulty: "Easy",
+    question: "An argument is best described as:",
+    options: {
+        A: "A disagreement without evidence",
+        B: "A set of claims supported by reasons or evidence",
+        C: "A collection of unrelated sentences",
+        D: "A personal insult"
+    },
+    answer: "B",
+    explanation: "An argument presents a conclusion supported by premises or evidence."
+},
+{
+    id: 2910,
+    course: "GST111",
+    topic: "Word Formation Processes",
+    difficulty: "Easy",
+    question: "The process of forming 'unhappy' from 'happy' is called:",
+    options: {
+        A: "Compounding",
+        B: "Clipping",
+        C: "Prefixation",
+        D: "Blending"
+    },
+    answer: "C",
+    explanation: "The prefix 'un-' is added to the base word 'happy'."
+},
+{
+    id: 2911,
+    course: "GST111",
+    topic: "The Sentence",
+    difficulty: "Easy",
+    question: "Which of the following is a complete sentence?",
+    options: {
+        A: "Although he was tired.",
+        B: "Because the rain stopped.",
+        C: "When the lecturer arrived.",
+        D: "The students completed the assignment."
+    },
+    answer: "D",
+    explanation: "It expresses a complete thought and contains an independent clause."
+},
+{
+    id: 2912,
+    course: "GST111",
+    topic: "Public Speaking and Rhetoric",
+    difficulty: "Easy",
+    question: "The person delivering a speech to an audience is called the:",
+    options: {
+        A: "Speaker",
+        B: "Listener",
+        C: "Editor",
+        D: "Typist"
+    },
+    answer: "A",
+    explanation: "The speaker is the person who delivers the oral message."
+},
+{
+    id: 2913,
+    course: "GST111",
+    topic: "Ethical Considerations",
+    difficulty: "Easy",
+    question: "Presenting another person's ideas as one's own without acknowledgement is:",
+    options: {
+        A: "Paraphrasing",
+        B: "Plagiarism",
+        C: "Summarising",
+        D: "Referencing"
+    },
+    answer: "B",
+    explanation: "Plagiarism involves using another person's intellectual work without proper acknowledgement."
+},
+{
+    id: 2914,
+    course: "GST111",
+    topic: "Reading Comprehension",
+    difficulty: "Easy",
+    question: "The meaning of a word as used in a particular passage is its:",
+    options: {
+        A: "Etymology",
+        B: "Pronunciation",
+        C: "Contextual meaning",
+        D: "Spelling pattern"
+    },
+    answer: "C",
+    explanation: "Context helps determine the intended meaning of a word."
+},
+{
+    id: 2915,
+    course: "GST111",
+    topic: "Vocabulary Development",
+    difficulty: "Easy",
+    question: "A word that has nearly the same meaning as another word is a:",
+    options: {
+        A: "Synonym",
+        B: "Antonym",
+        C: "Homophone",
+        D: "Homograph"
+    },
+    answer: "A",
+    explanation: "Synonyms are words with similar meanings."
+},
+{
+    id: 2916,
+    course: "GST111",
+    topic: "The Sentence",
+    difficulty: "Easy",
+    question: "Which punctuation mark normally ends a direct question?",
+    options: {
+        A: "Comma",
+        B: "Colon",
+        C: "Semicolon",
+        D: "Question mark"
+    },
+    answer: "D",
+    explanation: "A question mark is used at the end of a direct question."
+},
+{
+    id: 2917,
+    course: "GST111",
+    topic: "Essay Writing",
+    difficulty: "Easy",
+    question: "The paragraph that introduces an essay is the:",
+    options: {
+        A: "Concluding paragraph",
+        B: "Introductory paragraph",
+        C: "Supporting paragraph",
+        D: "Reference paragraph"
+    },
+    answer: "B",
+    explanation: "The introductory paragraph introduces the topic and often presents the thesis."
+},
+{
+    id: 2918,
+    course: "GST111",
+    topic: "Listening and Hearing",
+    difficulty: "Easy",
+    question: "Which of the following is a possible barrier to effective listening?",
+    options: {
+        A: "Concentration",
+        B: "Eye contact",
+        C: "Excessive background noise",
+        D: "Asking relevant questions"
+    },
+    answer: "C",
+    explanation: "Background noise can interfere with receiving and interpreting spoken messages."
+},
+{
+    id: 2919,
+    course: "GST111",
+    topic: "Speech Sounds",
+    difficulty: "Easy",
+    question: "A sound produced with vibration of the vocal folds is described as:",
+    options: {
+        A: "Voiced",
+        B: "Voiceless",
+        C: "Silent",
+        D: "Nasalised only"
+    },
+    answer: "A",
+    explanation: "Voiced sounds involve vibration of the vocal folds."
+},
+{
+    id: 2920,
+    course: "GST111",
+    topic: "Letter Writing",
+    difficulty: "Easy",
+    question: "Which of these is commonly included in a formal letter?",
+    options: {
+        A: "Unrelated jokes",
+        B: "Personal nicknames",
+        C: "Informal slang",
+        D: "Sender's address"
+    },
+    answer: "D",
+    explanation: "A formal letter commonly includes the sender's address and other conventional elements."
+},
+{
+    id: 2921,
+    course: "GST111",
+    topic: "Report Writing",
+    difficulty: "Easy",
+    question: "The section of a report that briefly presents its major findings is often called the:",
+    options: {
+        A: "Appendix",
+        B: "Executive summary",
+        C: "Acknowledgement",
+        D: "Index"
+    },
+    answer: "B",
+    explanation: "An executive summary gives a concise overview of the report's important contents."
+},
+{
+    id: 2922,
+    course: "GST111",
+    topic: "Word Formation Processes",
+    difficulty: "Easy",
+    question: "The formation of 'toothbrush' from 'tooth' and 'brush' is an example of:",
+    options: {
+        A: "Clipping",
+        B: "Back-formation",
+        C: "Compounding",
+        D: "Conversion"
+    },
+    answer: "C",
+    explanation: "Compounding combines two or more independent bases to form a new word."
+},
+{
+    id: 2923,
+    course: "GST111",
+    topic: "Public Speaking and Rhetoric",
+    difficulty: "Easy",
+    question: "Maintaining appropriate eye contact during a speech can help to:",
+    options: {
+        A: "Establish audience engagement",
+        B: "Eliminate the need for preparation",
+        C: "Replace all supporting evidence",
+        D: "Prevent the audience from listening"
+    },
+    answer: "A",
+    explanation: "Appropriate eye contact helps establish connection and engagement with listeners."
+},
+{
+    id: 2924,
+    course: "GST111",
+    topic: "Reasoning and Writing",
+    difficulty: "Easy",
+    question: "A conclusion drawn from specific observations to form a general principle is an example of:",
+    options: {
+        A: "Deduction",
+        B: "Definition",
+        C: "Description",
+        D: "Induction"
+    },
+    answer: "D",
+    explanation: "Inductive reasoning moves from particular observations towards a general conclusion."
+},
+{
+    id: 2925,
+    course: "GST111",
+    topic: "Writing Skills",
+    difficulty: "Easy",
+    question: "A group of sentences developing one central idea is called a:",
+    options: {
+        A: "Footnote",
+        B: "Paragraph",
+        C: "Bibliography",
+        D: "Title"
+    },
+    answer: "B",
+    explanation: "A paragraph develops a central idea through related sentences."
+},
+{
+    id: 2926,
+    course: "GST111",
+    topic: "Ethical Considerations",
+    difficulty: "Easy",
+    question: "Which practice demonstrates academic honesty?",
+    options: {
+        A: "Inventing research results",
+        B: "Copying without citation",
+        C: "Acknowledging sources accurately",
+        D: "Misrepresenting another author's position"
+    },
+    answer: "C",
+    explanation: "Proper acknowledgement recognises the contributions of other writers."
+},
+{
+    id: 2927,
+    course: "GST111",
+    topic: "Reading Skills",
+    difficulty: "Easy",
+    question: "Searching a passage for a particular date or name is called:",
+    options: {
+        A: "Scanning",
+        B: "Skimming",
+        C: "Extensive reading",
+        D: "Silent rehearsal"
+    },
+    answer: "A",
+    explanation: "Scanning is used to locate specific information quickly."
+},
+{
+    id: 2928,
+    course: "GST111",
+    topic: "The English Language",
+    difficulty: "Easy",
+    question: "Which of the following is a major function of language?",
+    options: {
+        A: "Preventing communication",
+        B: "Eliminating thought",
+        C: "Replacing every cultural practice",
+        D: "Communicating ideas and information"
+    },
+    answer: "D",
+    explanation: "Language enables people to communicate thoughts, feelings and information."
+},
+{
+    id: 2929,
+    course: "GST111",
+    topic: "Speech Sounds",
+    difficulty: "Easy",
+    question: "A syllable that ends in a consonant sound is described as:",
+    options: {
+        A: "Open",
+        B: "Closed",
+        C: "Stressed",
+        D: "Unvoiced"
+    },
+    answer: "B",
+    explanation: "A closed syllable has a consonant sound at its end."
+},
+{
+    id: 2930,
+    course: "GST111",
+    topic: "Essay Writing",
+    difficulty: "Easy",
+    question: "Which essay type mainly aims to convince readers to accept a position?",
+    options: {
+        A: "Narrative",
+        B: "Descriptive",
+        C: "Argumentative",
+        D: "Recount"
+    },
+    answer: "C",
+    explanation: "An argumentative essay presents claims and supporting evidence to persuade readers."
+},
+{
+    id: 2931,
+    course: "GST111",
+    topic: "The Sentence",
+    difficulty: "Difficult",
+    question: "In the sentence 'The student who won the prize is my friend', the clause 'who won the prize' functions as a:",
+    options: {
+        A: "Noun clause",
+        B: "Adverbial clause",
+        C: "Independent clause",
+        D: "Relative adjective clause"
+    },
+    answer: "D",
+    explanation: "The relative clause modifies the noun 'student'."
+},
+{
+    id: 2932,
+    course: "GST111",
+    topic: "Speech Sounds",
+    difficulty: "Difficult",
+    question: "Which pair illustrates a minimal pair in English?",
+    options: {
+        A: "Pin and bin",
+        B: "Book and books",
+        C: "Teacher and teaching",
+        D: "Walk and walking"
+    },
+    answer: "A",
+    explanation: "Pin and bin differ in one phoneme, /p/ and /b/, and have different meanings."
+},
+{
+    id: 2933,
+    course: "GST111",
+    topic: "Listening and Hearing",
+    difficulty: "Difficult",
+    question: "Listening for the speaker's emotional state and attitude is primarily:",
+    options: {
+        A: "Discriminative listening",
+        B: "Critical reading",
+        C: "Empathetic listening",
+        D: "Mechanical hearing"
+    },
+    answer: "C",
+    explanation: "Empathetic listening involves understanding the speaker's feelings and perspective."
+},
+{
+    id: 2934,
+    course: "GST111",
+    topic: "Essay Writing",
+    difficulty: "Difficult",
+    question: "A paragraph that presents an opposing position before responding to it is commonly used in:",
+    options: {
+        A: "Narrative writing",
+        B: "Argumentative writing",
+        C: "Descriptive writing",
+        D: "Diary writing"
+    },
+    answer: "B",
+    explanation: "Counterargument paragraphs acknowledge opposing views and may refute them with evidence."
+},
+{
+    id: 2935,
+    course: "GST111",
+    topic: "Word Formation Processes",
+    difficulty: "Difficult",
+    question: "The word 'brunch', formed from 'breakfast' and 'lunch', illustrates:",
+    options: {
+        A: "Blending",
+        B: "Borrowing",
+        C: "Affixation",
+        D: "Reduplication"
+    },
+    answer: "A",
+    explanation: "Blending combines parts of two words to create a new lexical item."
+},
+{
+    id: 2936,
+    course: "GST111",
+    topic: "The Sentence",
+    difficulty: "Difficult",
+    question: "Identify the type of sentence: 'Although the examination was difficult, most students passed.'",
+    options: {
+        A: "Simple",
+        B: "Compound",
+        C: "Compound-complex",
+        D: "Complex"
+    },
+    answer: "D",
+    explanation: "It contains one independent clause and one dependent adverbial clause."
+},
+{
+    id: 2937,
+    course: "GST111",
+    topic: "Reasoning and Writing",
+    difficulty: "Difficult",
+    question: "Which fallacy assumes that because one event follows another, the first event necessarily caused the second?",
+    options: {
+        A: "Ad hominem",
+        B: "False dilemma",
+        C: "Post hoc fallacy",
+        D: "Straw man"
+    },
+    answer: "C",
+    explanation: "Post hoc reasoning wrongly assumes that temporal sequence proves causation."
+},
+{
+    id: 2938,
+    course: "GST111",
+    topic: "Letter Writing",
+    difficulty: "Difficult",
+    question: "In a formal application letter, the subject line should primarily:",
+    options: {
+        A: "Contain a personal story",
+        B: "State the purpose of the letter concisely",
+        C: "Replace the body of the letter",
+        D: "Include unrelated quotations"
+    },
+    answer: "B",
+    explanation: "A subject line identifies the main purpose of the correspondence."
+},
+{
+    id: 2939,
+    course: "GST111",
+    topic: "Report Writing",
+    difficulty: "Difficult",
+    question: "Which section of a research report normally explains the procedures used to obtain data?",
+    options: {
+        A: "Methodology",
+        B: "Acknowledgement",
+        C: "Conclusion",
+        D: "Bibliography"
+    },
+    answer: "A",
+    explanation: "The methodology explains the research design, methods and procedures."
+},
+{
+    id: 2940,
+    course: "GST111",
+    topic: "Speech Sounds",
+    difficulty: "Difficult",
+    question: "Which articulatory feature distinguishes /p/ from /b/ in English?",
+    options: {
+        A: "Place of articulation",
+        B: "Manner of articulation",
+        C: "Nasality",
+        D: "Voicing"
+    },
+    answer: "D",
+    explanation: "Both are bilabial plosives, but /p/ is voiceless while /b/ is voiced."
+},
+{
+    id: 2941,
+    course: "GST111",
+    topic: "Reading Skills",
+    difficulty: "Difficult",
+    question: "The ability to distinguish an author's claims from the evidence supporting them is an aspect of:",
+    options: {
+        A: "Skimming",
+        B: "Critical reading",
+        C: "Copy reading",
+        D: "Speed reading only"
+    },
+    answer: "B",
+    explanation: "Critical reading evaluates claims, evidence, assumptions and reasoning."
+},
+{
+    id: 2942,
+    course: "GST111",
+    topic: "Writing Skills",
+    difficulty: "Difficult",
+    question: "Which device creates cohesion by referring back to an earlier noun phrase?",
+    options: {
+        A: "Metaphor",
+        B: "Hyperbole",
+        C: "Anaphoric reference",
+        D: "Onomatopoeia"
+    },
+    answer: "C",
+    explanation: "Anaphoric reference points back to an entity already mentioned in a text."
+},
+{
+    id: 2943,
+    course: "GST111",
+    topic: "The Sentence",
+    difficulty: "Difficult",
+    question: "Choose the sentence with correct subject-verb agreement.",
+    options: {
+        A: "Neither the lecturer nor the students are absent.",
+        B: "Neither the lecturer nor the students is absent.",
+        C: "Neither the lecturer or the students are absent.",
+        D: "Neither the lecturer nor the students was absent."
+    },
+    answer: "A",
+    explanation: "With 'neither...nor', the verb agrees with the nearer subject, 'students', which is plural."
+},
+{
+    id: 2944,
+    course: "GST111",
+    topic: "Public Speaking and Rhetoric",
+    difficulty: "Difficult",
+    question: "The rhetorical appeal based on the credibility and character of a speaker is:",
+    options: {
+        A: "Pathos",
+        B: "Logos",
+        C: "Kairos",
+        D: "Ethos"
+    },
+    answer: "D",
+    explanation: "Ethos appeals to the audience through the speaker's credibility and character."
+},
+{
+    id: 2945,
+    course: "GST111",
+    topic: "Ethical Considerations",
+    difficulty: "Difficult",
+    question: "Which action is the most appropriate when a writer paraphrases a published idea?",
+    options: {
+        A: "Remove the original author's name",
+        B: "Rewrite the idea and acknowledge the source",
+        C: "Change only a few words without citation",
+        D: "Present it as common knowledge automatically"
+    },
+    answer: "B",
+    explanation: "Paraphrasing requires genuine restatement and appropriate source acknowledgement."
+},
+{
+    id: 2946,
+    course: "GST111",
+    topic: "Word Formation Processes",
+    difficulty: "Difficult",
+    question: "The formation of 'edit' from the earlier noun 'editor' is an example of:",
+    options: {
+        A: "Clipping",
+        B: "Blending",
+        C: "Back-formation",
+        D: "Borrowing"
+    },
+    answer: "C",
+    explanation: "Back-formation creates a shorter word by removing an apparent affix from an existing word."
+},
+{
+    id: 2947,
+    course: "GST111",
+    topic: "The English Language",
+    difficulty: "Difficult",
+    question: "The term 'lingua franca' refers to a language that:",
+    options: {
+        A: "Is used for communication among people with different first languages",
+        B: "Has no grammatical rules",
+        C: "Is spoken only in one village",
+        D: "Cannot be written"
+    },
+    answer: "A",
+    explanation: "A lingua franca serves as a common means of communication among speakers of different languages."
+},
+{
+    id: 2948,
+    course: "GST111",
+    topic: "Listening and Hearing",
+    difficulty: "Difficult",
+    question: "A listener who evaluates the validity of a speaker's claims is practising:",
+    options: {
+        A: "Appreciative listening",
+        B: "Empathetic listening",
+        C: "Discriminative listening",
+        D: "Critical listening"
+    },
+    answer: "D",
+    explanation: "Critical listening involves evaluating arguments, evidence and reliability."
+},
+{
+    id: 2949,
+    course: "GST111",
+    topic: "Essay Writing",
+    difficulty: "Difficult",
+    question: "A well-developed argumentative paragraph should normally contain:",
+    options: {
+        A: "Only unrelated quotations",
+        B: "A topic claim, supporting evidence and explanation",
+        C: "Several unrelated thesis statements",
+        D: "Only a concluding sentence"
+    },
+    answer: "B",
+    explanation: "A coherent argumentative paragraph develops one claim with relevant support and analysis."
+},
+{
+    id: 2950,
+    course: "GST111",
+    topic: "Report Writing",
+    difficulty: "Difficult",
+    question: "Which feature most clearly distinguishes an objective report from a personal narrative?",
+    options: {
+        A: "Use of emotional exaggeration",
+        B: "Frequent unsupported opinions",
+        C: "Evidence-based presentation of findings",
+        D: "Use of fictional characters"
+    },
+    answer: "C",
+    explanation: "An objective report prioritises verifiable information and evidence."
+},
+{
+    id: 2951,
+    course: "GST111",
+    topic: "Speech Sounds",
+    difficulty: "Difficult",
+    question: "Which of the following is a voiced alveolar fricative?",
+    options: {
+        A: "/z/",
+        B: "/s/",
+        C: "/f/",
+        D: "/ʃ/"
+    },
+    answer: "A",
+    explanation: "/z/ is voiced, alveolar and fricative."
+},
+{
+    id: 2952,
+    course: "GST111",
+    topic: "The Sentence",
+    difficulty: "Difficult",
+    question: "In 'The book on the table belongs to Ada', the phrase 'on the table' functions as:",
+    options: {
+        A: "A main clause",
+        B: "A noun clause",
+        C: "A finite verb",
+        D: "A prepositional phrase modifying 'book'"
+    },
+    answer: "D",
+    explanation: "The prepositional phrase gives additional information about the book."
+},
+{
+    id: 2953,
+    course: "GST111",
+    topic: "Reasoning and Writing",
+    difficulty: "Difficult",
+    question: "An argument is valid when:",
+    options: {
+        A: "Its premises are always popular",
+        B: "Its conclusion necessarily follows if its premises are true",
+        C: "Its conclusion is emotionally appealing",
+        D: "It contains at least five premises"
+    },
+    answer: "B",
+    explanation: "Validity concerns the logical relationship between premises and conclusion."
+},
+{
+    id: 2954,
+    course: "GST111",
+    topic: "Reading Skills",
+    difficulty: "Difficult",
+    question: "An inference in reading is best described as:",
+    options: {
+        A: "A direct quotation from the passage",
+        B: "A repeated sentence",
+        C: "A conclusion drawn from textual clues and prior knowledge",
+        D: "A list of unfamiliar words"
+    },
+    answer: "C",
+    explanation: "Readers infer information by combining textual evidence with relevant knowledge."
+},
+{
+    id: 2955,
+    course: "GST111",
+    topic: "Letter Writing",
+    difficulty: "Difficult",
+    question: "A letter written to complain about poor service should primarily:",
+    options: {
+        A: "Explain the problem clearly and state the desired resolution",
+        B: "Attack the recipient personally",
+        C: "Include unrelated personal history",
+        D: "Avoid identifying the complaint"
+    },
+    answer: "A",
+    explanation: "An effective complaint letter is specific, factual and clear about the requested action."
+},
+{
+    id: 2956,
+    course: "GST111",
+    topic: "Writing Skills",
+    difficulty: "Difficult",
+    question: "Which transition best expresses contrast between two ideas?",
+    options: {
+        A: "Furthermore",
+        B: "Consequently",
+        C: "Similarly",
+        D: "Nevertheless"
+    },
+    answer: "D",
+    explanation: "'Nevertheless' introduces a contrasting or concessive idea."
+},
+{
+    id: 2957,
+    course: "GST111",
+    topic: "Public Speaking and Rhetoric",
+    difficulty: "Difficult",
+    question: "The rhetorical appeal that relies mainly on logical reasoning and evidence is:",
+    options: {
+        A: "Ethos",
+        B: "Logos",
+        C: "Pathos",
+        D: "Irony"
+    },
+    answer: "B",
+    explanation: "Logos appeals to reason through logical arguments and evidence."
+},
+{
+    id: 2958,
+    course: "GST111",
+    topic: "Ethical Considerations",
+    difficulty: "Difficult",
+    question: "Fabricating data in an academic report is primarily a violation of:",
+    options: {
+        A: "Paragraph unity",
+        B: "Sentence variety",
+        C: "Research integrity",
+        D: "Reading speed"
+    },
+    answer: "C",
+    explanation: "Fabrication involves inventing data and seriously undermines research integrity."
+},
+{
+    id: 2959,
+    course: "GST111",
+    topic: "Word Formation Processes",
+    difficulty: "Difficult",
+    question: "Using the noun 'email' as a verb in 'Please email me' illustrates:",
+    options: {
+        A: "Conversion",
+        B: "Compounding",
+        C: "Blending",
+        D: "Reduplication"
+    },
+    answer: "A",
+    explanation: "Conversion changes a word's grammatical category without changing its form."
+},
+{
+    id: 2960,
+    course: "GST111",
+    topic: "The English Language",
+    difficulty: "Difficult",
+    question: "The standardisation of English primarily involves:",
+    options: {
+        A: "Eliminating all regional accents",
+        B: "Preventing language change",
+        C: "Replacing spoken English with silence",
+        D: "Developing accepted conventions of spelling, grammar and usage"
+    },
+    answer: "D",
+    explanation: "Standardisation develops and promotes widely accepted linguistic conventions."
+},
+{
+    id: 2961,
+    course: "GST111",
+    topic: "Listening and Hearing",
+    difficulty: "Difficult",
+    question: "When a listener restates a speaker's message in their own words to confirm understanding, the strategy is called:",
+    options: {
+        A: "Distraction",
+        B: "Paraphrasing",
+        C: "Contradiction",
+        D: "Imitation"
+    },
+    answer: "B",
+    explanation: "Paraphrasing checks understanding by restating the message in different words."
+},
+{
+    id: 2962,
+    course: "GST111",
+    topic: "Speech Sounds",
+    difficulty: "Difficult",
+    question: "Which term describes the relative prominence given to a syllable in pronunciation?",
+    options: {
+        A: "Assimilation",
+        B: "Elision",
+        C: "Stress",
+        D: "Juncture"
+    },
+    answer: "C",
+    explanation: "Stress gives a syllable greater prominence through features such as loudness, length or pitch."
+},
+{
+    id: 2963,
+    course: "GST111",
+    topic: "The Sentence",
+    difficulty: "Difficult",
+    question: "Which sentence contains a dangling modifier?",
+    options: {
+        A: "Walking to the library, the rain began to fall.",
+        B: "Walking to the library, Ada met her friend.",
+        C: "After finishing the work, the student rested.",
+        D: "Having studied hard, Musa passed the examination."
+    },
+    answer: "A",
+    explanation: "The opening modifier incorrectly appears to describe 'the rain' rather than a person walking."
+},
+{
+    id: 2964,
+    course: "GST111",
+    topic: "Reasoning and Writing",
+    difficulty: "Difficult",
+    question: "Attacking the character of a person instead of addressing their argument is the:",
+    options: {
+        A: "Slippery slope fallacy",
+        B: "False analogy",
+        C: "Appeal to authority",
+        D: "Ad hominem fallacy"
+    },
+    answer: "D",
+    explanation: "An ad hominem fallacy attacks the person rather than evaluating the argument."
+},
+{
+    id: 2965,
+    course: "GST111",
+    topic: "Report Writing",
+    difficulty: "Difficult",
+    question: "In a formal investigative report, recommendations should generally be:",
+    options: {
+        A: "Unrelated to the findings",
+        B: "Supported by the report's findings",
+        C: "Based entirely on rumours",
+        D: "Written before any investigation"
+    },
+    answer: "B",
+    explanation: "Recommendations should follow logically from the evidence and findings."
+},
+{
+    id: 2966,
+    course: "GST111",
+    topic: "Essay Writing",
+    difficulty: "Difficult",
+    question: "The principle of paragraph unity requires that:",
+    options: {
+        A: "Every sentence must have the same length",
+        B: "A paragraph must contain only one sentence",
+        C: "All sentences contribute to one controlling idea",
+        D: "Every paragraph must include a quotation"
+    },
+    answer: "C",
+    explanation: "Unity means that all supporting sentences relate to the paragraph's central idea."
+},
+{
+    id: 2967,
+    course: "GST111",
+    topic: "Public Speaking and Rhetoric",
+    difficulty: "Difficult",
+    question: "A speaker who adapts vocabulary and examples to the audience demonstrates:",
+    options: {
+        A: "Audience awareness",
+        B: "Mechanical repetition",
+        C: "Linguistic isolation",
+        D: "Unplanned delivery"
+    },
+    answer: "A",
+    explanation: "Audience awareness involves adapting a speech to listeners' needs, knowledge and expectations."
+},
+{
+    id: 2968,
+    course: "GST111",
+    topic: "Ethical Considerations",
+    difficulty: "Difficult",
+    question: "Which practice best protects the confidentiality of research participants?",
+    options: {
+        A: "Publishing their private details without permission",
+        B: "Sharing identifiable responses publicly",
+        C: "Ignoring consent requirements",
+        D: "Removing identifying details where appropriate"
+    },
+    answer: "D",
+    explanation: "Anonymising or removing identifying information helps protect participants' privacy."
+},
+{
+    id: 2969,
+    course: "GST111",
+    topic: "Reading Comprehension",
+    difficulty: "Difficult",
+    question: "The main purpose of identifying an author's tone is to determine the author's:",
+    options: {
+        A: "Handwriting style",
+        B: "Attitude towards the subject",
+        C: "Number of paragraphs",
+        D: "Preferred font"
+    },
+    answer: "B",
+    explanation: "Tone reflects the writer's attitude as conveyed through language."
+},
+{
+    id: 2970,
+    course: "GST111",
+    topic: "Writing Skills",
+    difficulty: "Difficult",
+    question: "Which revision most effectively improves coherence?",
+    options: {
+        A: "Adding unrelated examples",
+        B: "Removing every transition",
+        C: "Reordering ideas into a logical sequence",
+        D: "Repeating the same sentence"
+    },
+    answer: "C",
+    explanation: "Logical organisation helps readers follow the relationship between ideas."
+},
+{
+    id: 2971,
+    course: "GST111",
+    topic: "The Sentence",
+    difficulty: "Advanced",
+    question: "In the sentence 'What the committee recommended remains unclear', the opening clause functions as:",
+    options: {
+        A: "An adverbial clause",
+        B: "A relative adjective clause",
+        C: "An independent clause",
+        D: "A nominal clause functioning as subject"
+    },
+    answer: "D",
+    explanation: "The clause 'What the committee recommended' functions as the subject of 'remains unclear'."
+},
+{
+    id: 2972,
+    course: "GST111",
+    topic: "Speech Sounds",
+    difficulty: "Advanced",
+    question: "Which statement correctly distinguishes a phoneme from an allophone?",
+    options: {
+        A: "Phonemes distinguish meaning, while allophones are contextual realisations of a phoneme",
+        B: "Allophones always change word meaning",
+        C: "Phonemes are written letters only",
+        D: "Allophones cannot occur in spoken language"
+    },
+    answer: "A",
+    explanation: "Phonemes are contrastive sound units; allophones are non-contrastive variants of a phoneme."
+},
+{
+    id: 2973,
+    course: "GST111",
+    topic: "Reasoning and Writing",
+    difficulty: "Advanced",
+    question: "Consider the argument: 'All researchers are critical thinkers. Ada is a researcher. Therefore, Ada is a critical thinker.' This is an example of:",
+    options: {
+        A: "Inductive generalisation",
+        B: "False analogy",
+        C: "Modus ponens",
+        D: "Post hoc reasoning"
+    },
+    answer: "C",
+    explanation: "The argument applies a general conditional relationship to a specific case and validly derives the conclusion."
+},
+{
+    id: 2974,
+    course: "GST111",
+    topic: "Essay Writing",
+    difficulty: "Advanced",
+    question: "A thesis statement that is too broad is most likely to create which problem?",
+    options: {
+        A: "Perfect paragraph unity",
+        B: "Difficulty developing a focused and adequately supported argument",
+        C: "Automatic improvement in evidence quality",
+        D: "Elimination of the need for organisation"
+    },
+    answer: "B",
+    explanation: "An overly broad thesis makes it difficult to sustain a precise, manageable argument."
+},
+{
+    id: 2975,
+    course: "GST111",
+    topic: "The Sentence",
+    difficulty: "Advanced",
+    question: "In 'The lecturer gave whoever answered correctly a certificate', the clause 'whoever answered correctly' functions as:",
+    options: {
+        A: "An adverbial clause of time",
+        B: "A relative clause modifying lecturer",
+        C: "A subordinate conjunction",
+        D: "A nominal clause functioning as indirect object"
+    },
+    answer: "D",
+    explanation: "The nominal clause identifies the recipient of the certificate and functions as the indirect object."
+},
+{
+    id: 2976,
+    course: "GST111",
+    topic: "Word Formation Processes",
+    difficulty: "Advanced",
+    question: "The word 'smog', formed from 'smoke' and 'fog', is best classified as:",
+    options: {
+        A: "A blend",
+        B: "A back-formation",
+        C: "A conversion",
+        D: "A loanword"
+    },
+    answer: "A",
+    explanation: "Smog combines parts of the words 'smoke' and 'fog'."
+},
+{
+    id: 2977,
+    course: "GST111",
+    topic: "Ethical Considerations",
+    difficulty: "Advanced",
+    question: "A researcher changes a few words in a source sentence but retains its structure and ideas without citation. This is best described as:",
+    options: {
+        A: "Proper summarising",
+        B: "Independent discovery",
+        C: "Inadequate paraphrasing and plagiarism",
+        D: "Acceptable common knowledge"
+    },
+    answer: "C",
+    explanation: "Changing only a few words does not make borrowed material original; proper acknowledgement is still required."
+},
+{
+    id: 2978,
+    course: "GST111",
+    topic: "Public Speaking and Rhetoric",
+    difficulty: "Advanced",
+    question: "A speaker uses emotionally charged stories to influence an audience's feelings. Which rhetorical appeal is most prominent?",
+    options: {
+        A: "Logos",
+        B: "Pathos",
+        C: "Ethos",
+        D: "Syntax"
+    },
+    answer: "B",
+    explanation: "Pathos appeals to the audience's emotions."
+},
+{
+    id: 2979,
+    course: "GST111",
+    topic: "Report Writing",
+    difficulty: "Advanced",
+    question: "A report presents survey results but fails to explain sampling limitations. Which major quality is most affected?",
+    options: {
+        A: "Font consistency",
+        B: "Paragraph length",
+        C: "Decorative style",
+        D: "Transparency about the strength and limitations of evidence"
+    },
+    answer: "D",
+    explanation: "Reporting limitations helps readers judge the reliability and generalisability of findings."
+},
+{
+    id: 2980,
+    course: "GST111",
+    topic: "Reading Skills",
+    difficulty: "Advanced",
+    question: "A writer repeatedly presents evidence supporting a position while ignoring strong contradictory evidence. This may indicate:",
+    options: {
+        A: "Confirmation bias",
+        B: "Perfect objectivity",
+        C: "Phonological awareness",
+        D: "Grammatical concord"
+    },
+    answer: "A",
+    explanation: "Confirmation bias involves favouring information that supports existing beliefs."
+},
+{
+    id: 2981,
+    course: "GST111",
+    topic: "The Sentence",
+    difficulty: "Advanced",
+    question: "Which sentence demonstrates correct parallel structure?",
+    options: {
+        A: "She enjoys reading, to write and debates.",
+        B: "She enjoys reading, writing and debating.",
+        C: "She enjoys to read, writing and to debate.",
+        D: "She enjoys reading, to write and debating."
+    },
+    answer: "B",
+    explanation: "The three activities are expressed in parallel -ing forms."
+},
+{
+    id: 2982,
+    course: "GST111",
+    topic: "Speech Sounds",
+    difficulty: "Advanced",
+    question: "In phonological analysis, complementary distribution generally suggests that two sounds are:",
+    options: {
+        A: "Always separate phonemes",
+        B: "Identical in every environment",
+        C: "Allophones of the same phoneme",
+        D: "Unrelated to pronunciation"
+    },
+    answer: "C",
+    explanation: "Sounds occurring in mutually exclusive environments may be allophones of one phoneme, subject to further evidence."
+},
+{
+    id: 2983,
+    course: "GST111",
+    topic: "Reasoning and Writing",
+    difficulty: "Advanced",
+    question: "An argument commits a false dilemma when it:",
+    options: {
+        A: "Presents only two options as possible when additional alternatives exist",
+        B: "Provides several independent sources",
+        C: "Uses a valid syllogism",
+        D: "Distinguishes premises from conclusions"
+    },
+    answer: "A",
+    explanation: "A false dilemma wrongly restricts a situation to two alternatives."
+},
+{
+    id: 2984,
+    course: "GST111",
+    topic: "Essay Writing",
+    difficulty: "Advanced",
+    question: "In academic argumentation, a qualification in a thesis statement serves to:",
+    options: {
+        A: "Remove the central claim completely",
+        B: "Introduce irrelevant information",
+        C: "Make the argument impossible to evaluate",
+        D: "Limit the claim to conditions under which it is defensible"
+    },
+    answer: "D",
+    explanation: "Qualification makes a claim more precise by acknowledging its scope or limitations."
+},
+{
+    id: 2985,
+    course: "GST111",
+    topic: "The Sentence",
+    difficulty: "Advanced",
+    question: "Which sentence contains a non-finite infinitival clause?",
+    options: {
+        A: "She knows that he arrived.",
+        B: "To complete the project on time requires careful planning.",
+        C: "Because the lecturer spoke, students listened.",
+        D: "The students who passed celebrated."
+    },
+    answer: "B",
+    explanation: "'To complete the project on time' is a non-finite infinitival clause functioning as subject."
+},
+{
+    id: 2986,
+    course: "GST111",
+    topic: "Writing Skills",
+    difficulty: "Advanced",
+    question: "A text may be cohesive but lack coherence when:",
+    options: {
+        A: "It contains no grammatical connections",
+        B: "It has no punctuation",
+        C: "Its linking devices are present but its ideas do not form a meaningful whole",
+        D: "Every sentence supports a clear argument"
+    },
+    answer: "C",
+    explanation: "Cohesion concerns linguistic links, while coherence concerns the meaningful organisation of ideas."
+},
+{
+    id: 2987,
+    course: "GST111",
+    topic: "Ethical Considerations",
+    difficulty: "Advanced",
+    question: "A student cites a source that they have not actually consulted, relying only on another author's description of it. What is the most ethical approach?",
+    options: {
+        A: "Cite the original as if it had been read",
+        B: "Invent publication details",
+        C: "Omit all acknowledgement",
+        D: "Use an appropriate secondary citation and identify the source actually consulted"
+    },
+    answer: "D",
+    explanation: "Secondary citation should transparently identify the original work and the source through which it was consulted, following the required style."
+},
+{
+    id: 2988,
+    course: "GST111",
+    topic: "Public Speaking and Rhetoric",
+    difficulty: "Advanced",
+    question: "The rhetorical concept of kairos is concerned primarily with:",
+    options: {
+        A: "The appropriateness of timing and context",
+        B: "The grammatical number of nouns",
+        C: "The pronunciation of vowels",
+        D: "The length of a bibliography"
+    },
+    answer: "A",
+    explanation: "Kairos refers to the opportune moment and contextual suitability of communication."
+},
+{
+    id: 2989,
+    course: "GST111",
+    topic: "Word Formation Processes",
+    difficulty: "Advanced",
+    question: "The word 'NASA' is formed from the initial letters of a longer name and is pronounced as a word. It is an:",
+    options: {
+        A: "Initialism",
+        B: "Clipped form",
+        C: "Acronym",
+        D: "Inflection"
+    },
+    answer: "C",
+    explanation: "An acronym is formed from initial letters and pronounced as a word."
+},
+{
+    id: 2990,
+    course: "GST111",
+    topic: "The English Language",
+    difficulty: "Advanced",
+    question: "In sociolinguistics, code-switching refers to:",
+    options: {
+        A: "Changing the spelling of a word",
+        B: "Alternating between languages or language varieties in communication",
+        C: "Removing all borrowed words",
+        D: "Replacing speech with writing"
+    },
+    answer: "B",
+    explanation: "Code-switching involves alternating between linguistic codes within a conversation or discourse."
+},
+{
+    id: 2991,
+    course: "GST111",
+    topic: "Listening and Hearing",
+    difficulty: "Advanced",
+    question: "A listener interprets a message differently because of cultural assumptions. This illustrates the influence of:",
+    options: {
+        A: "Typography",
+        B: "Word length",
+        C: "Sentence punctuation alone",
+        D: "Perceptual and cultural filters"
+    },
+    answer: "D",
+    explanation: "Cultural expectations and prior experiences influence how listeners interpret messages."
+},
+{
+    id: 2992,
+    course: "GST111",
+    topic: "Report Writing",
+    difficulty: "Advanced",
+    question: "A report claims that a new teaching method caused higher examination scores based only on a correlation between method use and scores. What is the main reasoning problem?",
+    options: {
+        A: "It assumes correlation establishes causation",
+        B: "It uses a formal heading",
+        C: "It includes numerical evidence",
+        D: "It presents a conclusion"
+    },
+    answer: "A",
+    explanation: "Correlation alone does not establish causation; other explanations may account for the relationship."
+},
+{
+    id: 2993,
+    course: "GST111",
+    topic: "Speech Sounds",
+    difficulty: "Advanced",
+    question: "Which process occurs when a sound becomes more similar to a neighbouring sound?",
+    options: {
+        A: "Metathesis",
+        B: "Epenthesis",
+        C: "Assimilation",
+        D: "Dissimilation"
+    },
+    answer: "C",
+    explanation: "Assimilation occurs when a sound takes on features of a neighbouring sound."
+},
+{
+    id: 2994,
+    course: "GST111",
+    topic: "Reasoning and Writing",
+    difficulty: "Advanced",
+    question: "Which statement best describes the difference between a sound deductive argument and a merely valid argument?",
+    options: {
+        A: "A sound argument must contain emotional language",
+        B: "A sound argument is valid and has true premises",
+        C: "A valid argument always has a false conclusion",
+        D: "Soundness depends only on the number of premises"
+    },
+    answer: "B",
+    explanation: "Soundness requires both valid logical structure and true premises."
+},
+{
+    id: 2995,
+    course: "GST111",
+    topic: "Essay Writing",
+    difficulty: "Advanced",
+    question: "A writer uses a concession before defending a thesis. The main rhetorical purpose is to:",
+    options: {
+        A: "Avoid addressing opposing views",
+        B: "Replace evidence with emotion",
+        C: "Abandon the thesis",
+        D: "Acknowledge a reasonable opposing point while maintaining the central position"
+    },
+    answer: "D",
+    explanation: "Concession recognises a valid opposing point and can make an argument more balanced and persuasive."
+},
+{
+    id: 2996,
+    course: "GST111",
+    topic: "The Sentence",
+    difficulty: "Advanced",
+    question: "In 'The fact that she resigned surprised everyone', the clause 'that she resigned' is:",
+    options: {
+        A: "A content clause complementing the noun 'fact'",
+        B: "An adverbial clause of reason",
+        C: "A relative clause modifying 'everyone'",
+        D: "An independent interrogative clause"
+    },
+    answer: "A",
+    explanation: "The that-clause provides the content of the noun 'fact'."
+},
+{
+    id: 2997,
+    course: "GST111",
+    topic: "Ethical Considerations",
+    difficulty: "Advanced",
+    question: "A writer selectively reports only favourable findings while concealing contradictory results. This most directly undermines:",
+    options: {
+        A: "Sentence complexity",
+        B: "Paragraph length",
+        C: "Research transparency and integrity",
+        D: "Vocabulary variety"
+    },
+    answer: "C",
+    explanation: "Selective reporting misrepresents the evidence and compromises research integrity."
+},
+{
+    id: 2998,
+    course: "GST111",
+    topic: "Public Speaking and Rhetoric",
+    difficulty: "Advanced",
+    question: "A speaker's argument is logically strong, but the audience distrusts the speaker because of a lack of credibility. Which rhetorical appeal is weakest?",
+    options: {
+        A: "Logos",
+        B: "Ethos",
+        C: "Pathos",
+        D: "Kairos"
+    },
+    answer: "B",
+    explanation: "Ethos concerns the credibility and trustworthiness of the speaker."
+},
+{
+    id: 2999,
+    course: "GST111",
+    topic: "Reading Skills",
+    difficulty: "Advanced",
+    question: "When evaluating a research article, which factor is most useful in assessing whether its conclusions are justified?",
+    options: {
+        A: "The attractiveness of its title",
+        B: "The number of pages alone",
+        C: "The author's use of complex vocabulary",
+        D: "The quality of its methods, evidence and reasoning"
+    },
+    answer: "D",
+    explanation: "Reliable evaluation considers research methods, evidence quality and the logical connection between findings and conclusions."
+},
+{
+    id: 3000,
+    course: "GST111",
+    topic: "Reasoning and Writing",
+    difficulty: "Advanced",
+    question: "An argument has true premises and a conclusion that follows necessarily from those premises. It is best described as:",
+    options: {
+        A: "Sound",
+        B: "Inductive but weak",
+        C: "Fallacious",
+        D: "An unsupported opinion"
+    },
+    answer: "A",
+    explanation: "A sound deductive argument is valid and has true premises; therefore, its conclusion is true."
+},
+  
 ];
