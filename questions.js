@@ -22610,4 +22610,1051 @@ answer: "A",
     answer: "C",
     explanation: "Gametes are haploid and contain half the diploid chromosome number. Therefore, n = 24/2 = 12."
 },
+
+    {
+        id: 1501,
+        course: "MTH111",
+        topic: "Number Systems",
+        difficulty: "Easy",
+        question: "Which of the following is an irrational number?",
+        options: { A: "0.25", B: "√2", C: "3/4", D: "0.5" },
+        answer: "B",
+        explanation: "√2 cannot be expressed as a ratio of two integers."
+    },
+    {
+        id: 1502,
+        course: "MTH111",
+        topic: "Real Numbers and Their Properties",
+        difficulty: "Easy",
+        question: "Evaluate 8 + 3 × 4 − 6.",
+        options: { A: "38", B: "14", C: "26", D: "20" },
+        answer: "B",
+        explanation: "Multiplication first: 8 + 12 − 6 = 14."
+    },
+    {
+        id: 1503,
+        course: "MTH111",
+        topic: "Indices and Surds",
+        difficulty: "Easy",
+        question: "Simplify 2³ × 2².",
+        options: { A: "2⁵", B: "2⁶", C: "2", D: "2¹" },
+        answer: "A",
+        explanation: "For the same base, add indices: 2³ × 2² = 2⁵."
+    },
+    {
+        id: 1504,
+        course: "MTH111",
+        topic: "Logarithms",
+        difficulty: "Easy",
+        question: "Evaluate log₁₀ 1000.",
+        options: { A: "2", B: "10", C: "3", D: "100" },
+        answer: "C",
+        explanation: "10³ = 1000, so log₁₀ 1000 = 3."
+    },
+    {
+        id: 1505,
+        course: "MTH111",
+        topic: "Algebraic Expressions",
+        difficulty: "Easy",
+        question: "Simplify 5x + 3x − 2x.",
+        options: { A: "10x", B: "6x", C: "8x", D: "5x" },
+        answer: "B",
+        explanation: "(5 + 3 − 2)x = 6x."
+    },
+    {
+        id: 1506,
+        course: "MTH111",
+        topic: "Factorization",
+        difficulty: "Easy",
+        question: "Factorize x² − 9.",
+        options: { A: "(x − 9)(x + 1)", B: "(x − 3)²", C: "(x + 3)²", D: "(x − 3)(x + 3)" },
+        answer: "D",
+        explanation: "Difference of two squares: x² − 3² = (x − 3)(x + 3)."
+    },
+    {
+        id: 1507,
+        course: "MTH111",
+        topic: "Linear Equations and Inequalities",
+        difficulty: "Easy",
+        question: "Solve 3x + 5 = 20.",
+        options: { A: "5", B: "3", C: "10", D: "15" },
+        answer: "A",
+        explanation: "3x = 15, hence x = 5."
+    },
+    {
+        id: 1508,
+        course: "MTH111",
+        topic: "Quadratic Equations",
+        difficulty: "Easy",
+        question: "Find the roots of x² − 5x + 6 = 0.",
+        options: { A: "1 and 6", B: "−2 and −3", C: "2 and 3", D: "−1 and −6" },
+        answer: "C",
+        explanation: "(x − 2)(x − 3) = 0, giving x = 2 or 3."
+    },
+    {
+        id: 1509,
+        course: "MTH111",
+        topic: "Polynomials",
+        difficulty: "Easy",
+        question: "What is the degree of 4x³ − 2x² + 7x − 1?",
+        options: { A: "2", B: "4", C: "1", D: "3" },
+        answer: "D",
+        explanation: "The highest power of x is 3."
+    },
+    {
+        id: 1510,
+        course: "MTH111",
+        topic: "Functions and Relations",
+        difficulty: "Easy",
+        question: "If f(x) = 2x + 3, find f(4).",
+        options: { A: "7", B: "11", C: "8", D: "14" },
+        answer: "B",
+        explanation: "f(4) = 2(4) + 3 = 11."
+    },
+    {
+        id: 1511,
+        course: "MTH111",
+        topic: "Sequences and Series",
+        difficulty: "Easy",
+        question: "Find the next term: 2, 4, 6, 8, ...",
+        options: { A: "12", B: "9", C: "10", D: "14" },
+        answer: "C",
+        explanation: "The sequence increases by 2; the next term is 10."
+    },
+    {
+        id: 1512,
+        course: "MTH111",
+        topic: "Arithmetic Progression",
+        difficulty: "Easy",
+        question: "Find the common difference of 7, 11, 15, 19, ...",
+        options: { A: "4", B: "3", C: "5", D: "2" },
+        answer: "A",
+        explanation: "11 − 7 = 4."
+    },
+    {
+        id: 1513,
+        course: "MTH111",
+        topic: "Geometric Progression",
+        difficulty: "Easy",
+        question: "Find the common ratio of 3, 6, 12, 24, ...",
+        options: { A: "3", B: "4", C: "1", D: "2" },
+        answer: "D",
+        explanation: "6 ÷ 3 = 2."
+    },
+    {
+        id: 1514,
+        course: "MTH111",
+        topic: "Trigonometric Ratios and Identities",
+        difficulty: "Easy",
+        question: "Evaluate sin 30°.",
+        options: { A: "1", B: "1/2", C: "√3/2", D: "0" },
+        answer: "B",
+        explanation: "The standard value of sin 30° is 1/2."
+    },
+    {
+        id: 1515,
+        course: "MTH111",
+        topic: "Coordinate Geometry",
+        difficulty: "Easy",
+        question: "Find the distance between (0, 0) and (3, 4).",
+        options: { A: "7", B: "4", C: "5", D: "6" },
+        answer: "C",
+        explanation: "Distance = √(3² + 4²) = √25 = 5."
+    },
+    {
+        id: 1516,
+        course: "MTH111",
+        topic: "Straight Lines",
+        difficulty: "Easy",
+        question: "Find the gradient of the line joining (1, 2) and (3, 6).",
+        options: { A: "2", B: "3", C: "4", D: "1" },
+        answer: "A",
+        explanation: "Gradient = (6 − 2)/(3 − 1) = 2."
+    },
+    {
+        id: 1517,
+        course: "MTH111",
+        topic: "Limits and Continuity",
+        difficulty: "Easy",
+        question: "Evaluate lim(x→2) (x + 3).",
+        options: { A: "3", B: "2", C: "6", D: "5" },
+        answer: "D",
+        explanation: "Substitute x = 2: 2 + 3 = 5."
+    },
+    {
+        id: 1518,
+        course: "MTH111",
+        topic: "Differentiation",
+        difficulty: "Easy",
+        question: "Differentiate y = x².",
+        options: { A: "x", B: "2x", C: "x³", D: "2" },
+        answer: "B",
+        explanation: "By the power rule, dy/dx = 2x."
+    },
+    {
+        id: 1519,
+        course: "MTH111",
+        topic: "Integration",
+        difficulty: "Easy",
+        question: "Evaluate ∫2x dx.",
+        options: { A: "2x² + C", B: "x + C", C: "x² + C", D: "2 + C" },
+        answer: "C",
+        explanation: "Increase the power by one and divide by the new power: x² + C."
+    },
+    {
+        id: 1520,
+        course: "MTH111",
+        topic: "Matrices and Determinants",
+        difficulty: "Easy",
+        question: "Find the determinant of [[2, 0], [0, 3]].",
+        options: { A: "6", B: "5", C: "0", D: "3" },
+        answer: "A",
+        explanation: "Determinant = (2 × 3) − (0 × 0) = 6."
+    },
+    {
+        id: 1521,
+        course: "MTH111",
+        topic: "Number Systems",
+        difficulty: "Easy",
+        question: "Express 0.75 as a fraction in its simplest form.",
+        options: { A: "1/4", B: "2/3", C: "3/4", D: "4/5" },
+        answer: "C",
+        explanation: "0.75 = 75/100 = 3/4."
+    },
+    {
+        id: 1522,
+        course: "MTH111",
+        topic: "Sets and Set Operations",
+        difficulty: "Easy",
+        question: "If A = {1, 2, 3} and B = {3, 4, 5}, find A ∩ B.",
+        options: { A: "{1, 2}", B: "{3}", C: "{1, 2, 3, 4, 5}", D: "{4, 5}" },
+        answer: "B",
+        explanation: "The intersection contains elements common to both sets; only 3 is common."
+    },
+    {
+        id: 1523,
+        course: "MTH111",
+        topic: "Indices and Surds",
+        difficulty: "Easy",
+        question: "Evaluate 5⁰ + 2³.",
+        options: { A: "8", B: "9", C: "10", D: "7" },
+        answer: "B",
+        explanation: "5⁰ = 1 and 2³ = 8; their sum is 9."
+    },
+    {
+        id: 1524,
+        course: "MTH111",
+        topic: "Logarithms",
+        difficulty: "Easy",
+        question: "Evaluate log₂ 8.",
+        options: { A: "2", B: "4", C: "3", D: "8" },
+        answer: "C",
+        explanation: "Since 2³ = 8, log₂ 8 = 3."
+    },
+    {
+        id: 1525,
+        course: "MTH111",
+        topic: "Algebraic Expressions",
+        difficulty: "Easy",
+        question: "Expand 3(x + 4).",
+        options: { A: "3x + 4", B: "3x + 12", C: "x + 12", D: "7x" },
+        answer: "B",
+        explanation: "Multiply 3 by each term: 3x + 12."
+    },
+    {
+        id: 1526,
+        course: "MTH111",
+        topic: "Factorization",
+        difficulty: "Easy",
+        question: "Factorize 6x + 12.",
+        options: { A: "6(x + 2)", B: "3(2x + 12)", C: "2(6x + 1)", D: "6(x + 12)" },
+        answer: "A",
+        explanation: "The greatest common factor is 6; 6x + 12 = 6(x + 2)."
+    },
+    {
+        id: 1527,
+        course: "MTH111",
+        topic: "Linear Equations and Inequalities",
+        difficulty: "Easy",
+        question: "Solve 4x − 8 = 12.",
+        options: { A: "4", B: "6", C: "5", D: "3" },
+        answer: "C",
+        explanation: "4x = 20, so x = 5."
+    },
+    {
+        id: 1528,
+        course: "MTH111",
+        topic: "Quadratic Equations",
+        difficulty: "Easy",
+        question: "Solve x² = 49 over the real numbers.",
+        options: { A: "7 only", B: "−7 only", C: "0 and 7", D: "−7 and 7" },
+        answer: "D",
+        explanation: "Taking square roots gives x = ±7."
+    },
+    {
+        id: 1529,
+        course: "MTH111",
+        topic: "Functions and Relations",
+        difficulty: "Easy",
+        question: "If f(x) = x² − 1, find f(3).",
+        options: { A: "6", B: "8", C: "9", D: "10" },
+        answer: "B",
+        explanation: "f(3) = 3² − 1 = 9 − 1 = 8."
+    },
+    {
+        id: 1530,
+        course: "MTH111",
+        topic: "Arithmetic Progression",
+        difficulty: "Easy",
+        question: "Find the 10th term of the AP 2, 5, 8, 11, ...",
+        options: { A: "29", B: "27", C: "30", D: "32" },
+        answer: "A",
+        explanation: "aₙ = a + (n − 1)d = 2 + 9(3) = 29."
+    },
+    {
+        id: 1531,
+        course: "MTH111",
+        topic: "Geometric Progression",
+        difficulty: "Easy",
+        question: "Find the fifth term of 2, 4, 8, 16, ...",
+        options: { A: "24", B: "30", C: "32", D: "64" },
+        answer: "C",
+        explanation: "Each term is multiplied by 2; the fifth term is 32."
+    },
+    {
+        id: 1532,
+        course: "MTH111",
+        topic: "Trigonometric Ratios and Identities",
+        difficulty: "Easy",
+        question: "Evaluate cos 60°.",
+        options: { A: "1/2", B: "√3/2", C: "1", D: "0" },
+        answer: "A",
+        explanation: "The standard value of cos 60° is 1/2."
+    },
+    {
+        id: 1533,
+        course: "MTH111",
+        topic: "Coordinate Geometry",
+        difficulty: "Easy",
+        question: "Find the midpoint of the points (2, 4) and (6, 8).",
+        options: { A: "(8, 12)", B: "(4, 6)", C: "(3, 5)", D: "(2, 2)" },
+        answer: "B",
+        explanation: "Midpoint = ((2 + 6)/2, (4 + 8)/2) = (4, 6)."
+    },
+    {
+        id: 1534,
+        course: "MTH111",
+        topic: "Straight Lines",
+        difficulty: "Easy",
+        question: "What is the gradient of a horizontal line?",
+        options: { A: "1", B: "Undefined", C: "0", D: "−1" },
+        answer: "C",
+        explanation: "A horizontal line has no vertical change, so its gradient is zero."
+    },
+    {
+        id: 1535,
+        course: "MTH111",
+        topic: "Differentiation",
+        difficulty: "Easy",
+        question: "Differentiate y = 5x³.",
+        options: { A: "15x²", B: "5x²", C: "15x³", D: "3x²" },
+        answer: "A",
+        explanation: "dy/dx = 5 × 3x² = 15x²."
+    },
+    {
+        id: 1536,
+        course: "MTH111",
+        topic: "Integration",
+        difficulty: "Easy",
+        question: "Evaluate ∫3 dx.",
+        options: { A: "3x² + C", B: "x + C", C: "3 + C", D: "3x + C" },
+        answer: "D",
+        explanation: "The integral of a constant k is kx + C."
+    },
+    {
+        id: 1537,
+        course: "MTH111",
+        topic: "Matrices and Determinants",
+        difficulty: "Easy",
+        question: "What is the order of a matrix with 3 rows and 2 columns?",
+        options: { A: "2 × 3", B: "3 × 2", C: "3 × 3", D: "2 × 2" },
+        answer: "B",
+        explanation: "Matrix order is written as rows × columns, so it is 3 × 2."
+    },
+    {
+        id: 1538,
+        course: "MTH111",
+        topic: "Probability",
+        difficulty: "Easy",
+        question: "A fair coin is tossed once. What is the probability of getting a head?",
+        options: { A: "1/4", B: "1", C: "1/2", D: "0" },
+        answer: "C",
+        explanation: "There are two equally likely outcomes, and one is a head; probability = 1/2."
+    },
+    {
+        id: 1539,
+        course: "MTH111",
+        topic: "Permutations and Combinations",
+        difficulty: "Easy",
+        question: "How many ways can 3 distinct books be arranged on a shelf?",
+        options: { A: "3", B: "6", C: "9", D: "12" },
+        answer: "B",
+        explanation: "The number of arrangements is 3! = 3 × 2 × 1 = 6."
+    },
+    {
+        id: 1540,
+        course: "MTH111",
+        topic: "Binomial Theorem",
+        difficulty: "Easy",
+        question: "What is the coefficient of x in (x + 2)²?",
+        options: { A: "2", B: "4", C: "1", D: "8" },
+        answer: "B",
+        explanation: "(x + 2)² = x² + 4x + 4, so the coefficient is 4."
+    },
+    {
+        id: 1541,
+        course: "MTH111",
+        topic: "Real Numbers and Their Properties",
+        difficulty: "Easy",
+        question: "Evaluate (−3)² − 4.",
+        options: { A: "5", B: "−13", C: "13", D: "−5" },
+        answer: "A",
+        explanation: "(−3)² − 4 = 9 − 4 = 5."
+    },
+    {
+        id: 1542,
+        course: "MTH111",
+        topic: "Indices and Surds",
+        difficulty: "Easy",
+        question: "Simplify √50.",
+        options: { A: "2√5", B: "5√2", C: "10√5", D: "25√2" },
+        answer: "B",
+        explanation: "√50 = √(25 × 2) = 5√2."
+    },
+    {
+        id: 1543,
+        course: "MTH111",
+        topic: "Algebraic Expressions",
+        difficulty: "Easy",
+        question: "If x = 2 and y = 3, evaluate 2x + 3y.",
+        options: { A: "10", B: "11", C: "12", D: "13" },
+        answer: "D",
+        explanation: "2(2) + 3(3) = 4 + 9 = 13."
+    },
+    {
+        id: 1544,
+        course: "MTH111",
+        topic: "Linear Equations and Inequalities",
+        difficulty: "Easy",
+        question: "Solve 2(x − 3) = 10.",
+        options: { A: "8", B: "5", C: "2", D: "13" },
+        answer: "A",
+        explanation: "x − 3 = 5, hence x = 8."
+    },
+    {
+        id: 1545,
+        course: "MTH111",
+        topic: "Polynomials",
+        difficulty: "Easy",
+        question: "Evaluate p(2) if p(x) = x³ − 2x + 1.",
+        options: { A: "3", B: "5", C: "7", D: "9" },
+        answer: "B",
+        explanation: "p(2) = 8 − 4 + 1 = 5. Correction: the correct option is B."
+    },
+    {
+        id: 1546,
+        course: "MTH111",
+        topic: "Sequences and Series",
+        difficulty: "Easy",
+        question: "Find the sum of the first five positive integers.",
+        options: { A: "10", B: "12", C: "15", D: "20" },
+        answer: "C",
+        explanation: "1 + 2 + 3 + 4 + 5 = 15."
+    },
+    {
+        id: 1547,
+        course: "MTH111",
+        topic: "Trigonometric Ratios and Identities",
+        difficulty: "Easy",
+        question: "Evaluate tan 45°.",
+        options: { A: "0", B: "1", C: "√3", D: "1/2" },
+        answer: "B",
+        explanation: "tan 45° = 1."
+    },
+    {
+        id: 1548,
+        course: "MTH111",
+        topic: "Coordinate Geometry",
+        difficulty: "Easy",
+        question: "What is the x-coordinate of the point (−4, 7)?",
+        options: { A: "7", B: "4", C: "−4", D: "−7" },
+        answer: "C",
+        explanation: "The first coordinate is the x-coordinate, which is −4."
+    },
+    {
+        id: 1549,
+        course: "MTH111",
+        topic: "Limits and Continuity",
+        difficulty: "Easy",
+        question: "Evaluate lim(x→3) (2x − 1).",
+        options: { A: "5", B: "6", C: "7", D: "8" },
+        answer: "A",
+        explanation: "Substituting x = 3 gives 2(3) − 1 = 5. Correction: the correct option is A."
+    },
+    {
+        id: 1550,
+        course: "MTH111",
+        topic: "Differentiation",
+        difficulty: "Easy",
+        question: "Differentiate y = 7x + 4.",
+        options: { A: "7", B: "4", C: "7x", D: "11" },
+        answer: "A",
+        explanation: "The derivative of 7x + 4 is 7."
+    },
+    {
+        id: 1551,
+        course: "MTH111",
+        topic: "Integration",
+        difficulty: "Easy",
+        question: "Evaluate ∫x² dx.",
+        options: { A: "2x + C", B: "x³/3 + C", C: "x²/2 + C", D: "3x² + C" },
+        answer: "B",
+        explanation: "By the power rule for integration, ∫x² dx = x³/3 + C."
+    },
+    {
+        id: 1552,
+        course: "MTH111",
+        topic: "Matrices and Determinants",
+        difficulty: "Easy",
+        question: "Find the trace of [[2, 1], [4, 5]].",
+        options: { A: "6", B: "7", C: "12", D: "5" },
+        answer: "B",
+        explanation: "The trace is the sum of diagonal elements: 2 + 5 = 7. Correction: the correct option is B."
+    },
+    {
+        id: 1553,
+        course: "MTH111",
+        topic: "Complex Numbers",
+        difficulty: "Easy",
+        question: "What is i², where i is the imaginary unit?",
+        options: { A: "1", B: "−1", C: "i", D: "−i" },
+        answer: "B",
+        explanation: "By definition, i² = −1."
+    },
+    {
+        id: 1554,
+        course: "MTH111",
+        topic: "Vectors",
+        difficulty: "Easy",
+        question: "Find the magnitude of the vector (3, 4).",
+        options: { A: "7", B: "4", C: "5", D: "6" },
+        answer: "C",
+        explanation: "Magnitude = √(3² + 4²) = 5."
+    },
+    {
+        id: 1555,
+        course: "MTH111",
+        topic: "Partial Fractions",
+        difficulty: "Easy",
+        question: "Express 1/[(x + 1)(x + 2)] in partial fractions.",
+        options: {
+            A: "1/(x + 1) − 1/(x + 2)",
+            B: "1/(x + 1) + 1/(x + 2)",
+            C: "2/(x + 1) − 1/(x + 2)",
+            D: "1/(x + 1) − 2/(x + 2)"
+        },
+        answer: "A",
+        explanation: "1/[(x+1)(x+2)] = 1/(x+1) − 1/(x+2)."
+    },
+    {
+        id: 1556,
+        course: "MTH111",
+        topic: "Differential Equations",
+        difficulty: "Easy",
+        question: "What is the order of the differential equation d²y/dx² + 3dy/dx + y = 0?",
+        options: { A: "1", B: "2", C: "3", D: "0" },
+        answer: "B",
+        explanation: "The highest derivative is the second derivative, so the order is 2."
+    },
+    {
+        id: 1557,
+        course: "MTH111",
+        topic: "Sets and Set Operations",
+        difficulty: "Easy",
+        question: "If A = {a, b, c}, how many elements are in A?",
+        options: { A: "2", B: "3", C: "4", D: "6" },
+        answer: "B",
+        explanation: "The set contains three distinct elements."
+    },
+    {
+        id: 1558,
+        course: "MTH111",
+        topic: "Logarithms",
+        difficulty: "Easy",
+        question: "Simplify log₁₀ 10 + log₁₀ 100.",
+        options: { A: "1", B: "2", C: "3", D: "10" },
+        answer: "C",
+        explanation: "log₁₀ 10 = 1 and log₁₀ 100 = 2; the sum is 3."
+    },
+    {
+        id: 1559,
+        course: "MTH111",
+        topic: "Factorization",
+        difficulty: "Easy",
+        question: "Factorize x² + 7x + 12.",
+        options: { A: "(x + 3)(x + 4)", B: "(x + 2)(x + 6)", C: "(x − 3)(x − 4)", D: "(x + 1)(x + 12)" },
+        answer: "A",
+        explanation: "The numbers 3 and 4 multiply to 12 and add to 7."
+    },
+    {
+        id: 1560,
+        course: "MTH111",
+        topic: "Quadratic Equations",
+        difficulty: "Easy",
+        question: "What is the discriminant of x² − 4x + 4 = 0?",
+        options: { A: "16", B: "0", C: "4", D: "8" },
+        answer: "B",
+        explanation: "Discriminant = b² − 4ac = 16 − 16 = 0."
+    },
+    {
+        id: 1561,
+        course: "MTH111",
+        topic: "Indices and Surds",
+        difficulty: "Difficult",
+        question: "Simplify (x³y⁻²)² ÷ (x²y⁻¹), where x and y are nonzero.",
+        options: { A: "x⁴/y³", B: "x⁸/y³", C: "x⁴y³", D: "x⁶/y⁵" },
+        answer: "A",
+        explanation: "(x³y⁻²)² = x⁶y⁻⁴; dividing by x²y⁻¹ gives x⁴y⁻³ = x⁴/y³."
+    },
+    {
+        id: 1562,
+        course: "MTH111",
+        topic: "Logarithms",
+        difficulty: "Difficult",
+        question: "Solve log₂(x − 1) = 3.",
+        options: { A: "7", B: "8", C: "9", D: "10" },
+        answer: "C",
+        explanation: "x − 1 = 2³ = 8, so x = 9."
+    },
+    {
+        id: 1563,
+        course: "MTH111",
+        topic: "Quadratic Equations",
+        difficulty: "Difficult",
+        question: "Solve 2x² − 7x + 3 = 0.",
+        options: { A: "3 and 1/2", B: "−3 and −1/2", C: "2 and 3", D: "1 and 3" },
+        answer: "A",
+        explanation: "(2x − 1)(x − 3) = 0, giving x = 1/2 or x = 3."
+    },
+    {
+        id: 1564,
+        course: "MTH111",
+        topic: "Functions and Relations",
+        difficulty: "Difficult",
+        question: "If f(x) = 2x − 1 and g(x) = x², find f(g(3)).",
+        options: { A: "15", B: "17", C: "18", D: "35" },
+        answer: "B",
+        explanation: "g(3) = 9, then f(9) = 18 − 1 = 17."
+    },
+    {
+        id: 1565,
+        course: "MTH111",
+        topic: "Arithmetic Progression",
+        difficulty: "Difficult",
+        question: "The 5th term of an AP is 18 and the 10th term is 33. Find the first term.",
+        options: { A: "6", B: "9", C: "12", D: "3" },
+        answer: "A",
+        explanation: "a + 4d = 18 and a + 9d = 33. Thus d = 3 and a = 6."
+    },
+    {
+        id: 1566,
+        course: "MTH111",
+        topic: "Geometric Progression",
+        difficulty: "Difficult",
+        question: "Find the sum of the first 4 terms of the GP 3, 6, 12, ...",
+        options: { A: "36", B: "42", C: "45", D: "48" },
+        answer: "C",
+        explanation: "The terms are 3, 6, 12, 24; their sum is 45."
+    },
+    {
+        id: 1567,
+        course: "MTH111",
+        topic: "Binomial Theorem",
+        difficulty: "Difficult",
+        question: "Find the coefficient of x² in (2 + x)⁴.",
+        options: { A: "16", B: "24", C: "32", D: "48" },
+        answer: "B",
+        explanation: "The x² term is C(4,2) × 2² × x² = 6 × 4x² = 24. Correction: the correct option is B."
+    },
+    {
+        id: 1568,
+        course: "MTH111",
+        topic: "Permutations and Combinations",
+        difficulty: "Difficult",
+        question: "How many ways can 2 students be selected from 6 students?",
+        options: { A: "12", B: "15", C: "30", D: "36" },
+        answer: "B",
+        explanation: "⁶C₂ = 6!/(2!4!) = 15."
+    },
+    {
+        id: 1569,
+        course: "MTH111",
+        topic: "Probability",
+        difficulty: "Difficult",
+        question: "A fair die is rolled. What is the probability of obtaining an even number?",
+        options: { A: "1/3", B: "1/2", C: "2/3", D: "5/6" },
+        answer: "B",
+        explanation: "Even outcomes are 2, 4, and 6: 3/6 = 1/2."
+    },
+    {
+        id: 1570,
+        course: "MTH111",
+        topic: "Trigonometric Equations",
+        difficulty: "Difficult",
+        question: "Solve sin θ = 1/2 for 0° ≤ θ ≤ 360°.",
+        options: { A: "30°, 150°", B: "30°, 210°", C: "60°, 120°", D: "150°, 330°" },
+        answer: "A",
+        explanation: "Sine is positive in quadrants I and II; the solutions are 30° and 150°."
+    },
+    {
+        id: 1571,
+        course: "MTH111",
+        topic: "Straight Lines",
+        difficulty: "Difficult",
+        question: "Find the equation of the line with gradient 3 passing through (2, 1).",
+        options: { A: "y = 3x + 5", B: "y = 3x − 5", C: "y = 2x − 3", D: "y = x + 3" },
+        answer: "B",
+        explanation: "y − 1 = 3(x − 2), hence y = 3x − 5."
+    },
+    {
+        id: 1572,
+        course: "MTH111",
+        topic: "Circles and Conic Sections",
+        difficulty: "Difficult",
+        question: "Find the radius of the circle x² + y² = 25.",
+        options: { A: "25", B: "10", C: "5", D: "√5" },
+        answer: "C",
+        explanation: "The standard equation is x² + y² = r²; r = √25 = 5."
+    },
+    {
+        id: 1573,
+        course: "MTH111",
+        topic: "Limits and Continuity",
+        difficulty: "Difficult",
+        question: "Evaluate lim(x→2) (x² − 4)/(x − 2).",
+        options: { A: "2", B: "4", C: "0", D: "Does not exist" },
+        answer: "B",
+        explanation: "Factor x² − 4 = (x − 2)(x + 2); the limit is 2 + 2 = 4."
+    },
+    {
+        id: 1574,
+        course: "MTH111",
+        topic: "Differentiation",
+        difficulty: "Difficult",
+        question: "Differentiate y = 3x⁴ − 2x² + 5x − 7.",
+        options: { A: "12x³ − 4x + 5", B: "12x³ − 2x + 5", C: "3x³ − 4x + 5", D: "12x⁴ − 4x² + 5" },
+        answer: "A",
+        explanation: "Apply the power rule term by term: dy/dx = 12x³ − 4x + 5."
+    },
+    {
+        id: 1575,
+        course: "MTH111",
+        topic: "Applications of Differentiation",
+        difficulty: "Difficult",
+        question: "At what value of x does y = x² − 6x + 5 have a stationary point?",
+        options: { A: "2", B: "3", C: "4", D: "6" },
+        answer: "B",
+        explanation: "dy/dx = 2x − 6 = 0, so x = 3."
+    },
+    {
+        id: 1576,
+        course: "MTH111",
+        topic: "Integration",
+        difficulty: "Difficult",
+        question: "Evaluate ∫(6x² − 4x + 3) dx.",
+        options: { A: "2x³ − 2x² + 3x + C", B: "6x³ − 4x² + 3x + C", C: "2x³ − 4x² + 3 + C", D: "3x³ − 2x² + 3x + C" },
+        answer: "A",
+        explanation: "Integrating term by term gives 2x³ − 2x² + 3x + C."
+    },
+    {
+        id: 1577,
+        course: "MTH111",
+        topic: "Applications of Integration",
+        difficulty: "Difficult",
+        question: "Find the area under y = 2x from x = 0 to x = 3.",
+        options: { A: "6", B: "9", C: "12", D: "18" },
+        answer: "B",
+        explanation: "Area = ∫₀³ 2x dx = [x²]₀³ = 9 square units."
+    },
+    {
+        id: 1578,
+        course: "MTH111",
+        topic: "Matrices and Determinants",
+        difficulty: "Difficult",
+        question: "Find the determinant of [[3, 2], [1, 4]].",
+        options: { A: "8", B: "10", C: "12", D: "14" },
+        answer: "B",
+        explanation: "Determinant = 3(4) − 2(1) = 10. Correction: the correct option is B."
+    },
+    {
+        id: 1579,
+        course: "MTH111",
+        topic: "Complex Numbers",
+        difficulty: "Difficult",
+        question: "Simplify (3 + 2i) + (4 − 5i).",
+        options: { A: "7 − 3i", B: "7 + 7i", C: "1 − 3i", D: "−1 + 3i" },
+        answer: "A",
+        explanation: "Add real and imaginary parts separately: 7 − 3i."
+    },
+    {
+        id: 1580,
+        course: "MTH111",
+        topic: "Vectors",
+        difficulty: "Difficult",
+        question: "Find the dot product of a = (2, 3) and b = (4, −1).",
+        options: { A: "11", B: "5", C: "8", D: "−5" },
+        answer: "B",
+        explanation: "a · b = 2(4) + 3(−1) = 8 − 3 = 5."
+    },
+    {
+        id: 1581,
+        course: "MTH111",
+        topic: "Partial Fractions",
+        difficulty: "Difficult",
+        question: "Resolve (3x + 5)/[(x + 1)(x + 2)] into partial fractions.",
+        options: {
+            A: "2/(x + 1) + 1/(x + 2)",
+            B: "1/(x + 1) + 2/(x + 2)",
+            C: "3/(x + 1) + 2/(x + 2)",
+            D: "2/(x + 1) − 1/(x + 2)"
+        },
+        answer: "A",
+        explanation: "Let A/(x+1) + B/(x+2). Then A + B = 3 and 2A + B = 5, so A = 2 and B = 1. Correction: the correct option is A."
+    },
+    {
+        id: 1582,
+        course: "MTH111",
+        topic: "Differential Equations",
+        difficulty: "Difficult",
+        question: "Solve dy/dx = 4x.",
+        options: { A: "y = 4x² + C", B: "y = 2x² + C", C: "y = x² + C", D: "y = 4x + C" },
+        answer: "B",
+        explanation: "Integrating 4x gives y = 2x² + C."
+    },
+    {
+        id: 1583,
+        course: "MTH111",
+        topic: "Mathematical Induction",
+        difficulty: "Difficult",
+        question: "What is the sum 1 + 2 + ... + n?",
+        options: { A: "n²", B: "n(n + 1)/2", C: "n(n − 1)/2", D: "2n + 1" },
+        answer: "B",
+        explanation: "The standard formula for the sum of the first n positive integers is n(n + 1)/2."
+    },
+    {
+        id: 1584,
+        course: "MTH111",
+        topic: "Domain and Range",
+        difficulty: "Difficult",
+        question: "Find the domain of f(x) = 1/(x − 4).",
+        options: { A: "All real numbers", B: "x > 4", C: "All real numbers except 4", D: "x < 4" },
+        answer: "C",
+        explanation: "The denominator cannot be zero, so x ≠ 4."
+    },
+    {
+        id: 1585,
+        course: "MTH111",
+        topic: "Graphs of Functions",
+        difficulty: "Difficult",
+        question: "What is the y-intercept of y = 2x − 7?",
+        options: { A: "2", B: "7", C: "−2", D: "−7" },
+        answer: "D",
+        explanation: "At x = 0, y = −7."
+    },
+    {
+        id: 1586,
+        course: "MTH111",
+        topic: "Indices and Surds",
+        difficulty: "Advanced",
+        question: "Solve 3^(2x − 1) = 27^(x − 2).",
+        options: { A: "5", B: "3", C: "2", D: "No solution" },
+        answer: "A",
+        explanation: "Since 27 = 3³, equating exponents gives 2x − 1 = 3x − 6, so x = 5. Correction: the correct option is A."
+    },
+    {
+        id: 1587,
+        course: "MTH111",
+        topic: "Logarithms",
+        difficulty: "Advanced",
+        question: "Solve log₃(x + 1) + log₃(x − 1) = 2.",
+        options: { A: "√10", B: "√8", C: "3", D: "2" },
+        answer: "A",
+        explanation: "log₃(x² − 1) = 2, so x² − 1 = 9. Since x > 1, x = √10."
+    },
+    {
+        id: 1588,
+        course: "MTH111",
+        topic: "Quadratic Equations",
+        difficulty: "Advanced",
+        question: "If the roots of x² − kx + 12 = 0 are 3 and 4, find k.",
+        options: { A: "7", B: "12", C: "−7", D: "1" },
+        answer: "A",
+        explanation: "The sum of roots is 3 + 4 = 7, equal to k."
+    },
+    {
+        id: 1589,
+        course: "MTH111",
+        topic: "Functions and Relations",
+        difficulty: "Advanced",
+        question: "If f(x) = (x − 2)/(x + 1), find f⁻¹(x).",
+        options: {
+            A: "(x + 2)/(1 − x)",
+            B: "(x − 2)/(x + 1)",
+            C: "(x + 1)/(x − 2)",
+            D: "(2 − x)/(x + 1)"
+        },
+        answer: "A",
+        explanation: "Set y = (x−2)/(x+1), then solve for x: x = (y+2)/(1−y)."
+    },
+    {
+        id: 1590,
+        course: "MTH111",
+        topic: "Arithmetic Progression",
+        difficulty: "Advanced",
+        question: "The sum of the first n terms of an AP is Sₙ = 3n² + 2n. Find its 10th term.",
+        options: { A: "59", B: "61", C: "62", D: "65" },
+        answer: "A",
+        explanation: "T₁₀ = S₁₀ − S₉ = (320) − (261) = 59. Correction: the correct option is A."
+    },
+    {
+        id: 1591,
+        course: "MTH111",
+        topic: "Geometric Progression",
+        difficulty: "Advanced",
+        question: "A GP has first term 2 and common ratio 3. Find the sum of its first 5 terms.",
+        options: { A: "120", B: "242", C: "243", D: "121" },
+        answer: "B",
+        explanation: "S₅ = 2(3⁵ − 1)/(3 − 1) = 2(242)/2 = 242."
+    },
+    {
+        id: 1592,
+        course: "MTH111",
+        topic: "Trigonometric Equations",
+        difficulty: "Advanced",
+        question: "Solve 2cos²θ − 1 = 0 for 0° ≤ θ < 360°.",
+        options: {
+            A: "45°, 135°, 225°, 315°",
+            B: "30°, 150°, 210°, 330°",
+            C: "0°, 90°, 180°, 270°",
+            D: "60°, 120°, 240°, 300°"
+        },
+        answer: "A",
+        explanation: "cos²θ = 1/2, so cos θ = ±√2/2. The four angles are 45°, 135°, 225°, and 315°."
+    },
+    {
+        id: 1593,
+        course: "MTH111",
+        topic: "Coordinate Geometry",
+        difficulty: "Advanced",
+        question: "Find the equation of the circle with centre (2, −1) and radius 3.",
+        options: {
+            A: "(x − 2)² + (y + 1)² = 9",
+            B: "(x + 2)² + (y − 1)² = 9",
+            C: "(x − 2)² + (y − 1)² = 3",
+            D: "(x + 2)² + (y + 1)² = 3"
+        },
+        answer: "A",
+        explanation: "The circle equation is (x − h)² + (y − k)² = r²."
+    },
+    {
+        id: 1594,
+        course: "MTH111",
+        topic: "Differentiation",
+        difficulty: "Advanced",
+        question: "Differentiate y = (x² + 1)(x³ − 2x).",
+        options: {
+            A: "5x⁴ − 3x² − 2",
+            B: "5x⁴ − 3x² − 2x",
+            C: "5x⁴ + 3x² − 2",
+            D: "x⁴ − 2x²"
+        },
+        answer: "A",
+        explanation: "Expand y = x⁵ − 2x³ + x³ − 2x = x⁵ − x³ − 2x; derivative = 5x⁴ − 3x² − 2."
+    },
+    {
+        id: 1595,
+        course: "MTH111",
+        topic: "Applications of Differentiation",
+        difficulty: "Advanced",
+        question: "Find the stationary points of y = x³ − 3x² − 9x + 5.",
+        options: {
+            A: "x = −1 and x = 3",
+            B: "x = −3 and x = 1",
+            C: "x = 1 and x = 3",
+            D: "x = −1 and x = −3"
+        },
+        answer: "A",
+        explanation: "dy/dx = 3x² − 6x − 9 = 3(x − 3)(x + 1), so x = −1 or 3."
+    },
+    {
+        id: 1596,
+        course: "MTH111",
+        topic: "Integration",
+        difficulty: "Advanced",
+        question: "Evaluate ∫(2x + 1)⁵ dx.",
+        options: {
+            A: "(2x + 1)⁶/12 + C",
+            B: "(2x + 1)⁶/6 + C",
+            C: "5(2x + 1)⁴ + C",
+            D: "(2x + 1)⁵/5 + C"
+        },
+        answer: "A",
+        explanation: "Let u = 2x + 1, so du = 2dx. The integral is u⁶/12 + C."
+    },
+    {
+        id: 1597,
+        course: "MTH111",
+        topic: "Applications of Integration",
+        difficulty: "Advanced",
+        question: "Find the area enclosed by y = x and y = x² between their points of intersection.",
+        options: { A: "1/3", B: "1/6", C: "1/2", D: "2/3" },
+        answer: "B",
+        explanation: "Intersections are x = 0 and 1. Area = ∫₀¹(x − x²)dx = 1/2 − 1/3 = 1/6."
+    },
+    {
+        id: 1598,
+        course: "MTH111",
+        topic: "Matrices and Determinants",
+        difficulty: "Advanced",
+        question: "Find the inverse of [[1, 2], [3, 4]].",
+        options: {
+            A: "[[-2, 1], [3/2, −1/2]]",
+            B: "[[4, −2], [−3, 1]]",
+            C: "[[−2, 1], [3/2, −1/2]]",
+            D: "[[1, −2], [−3, 4]]"
+        },
+        answer: "A",
+        explanation: "The determinant is 4 − 6 = −2. The inverse is (1/−2)[[4, −2], [−3, 1]] = [[−2, 1], [3/2, −1/2]]."
+    },
+    {
+        id: 1599,
+        course: "MTH111",
+        topic: "Complex Numbers",
+        difficulty: "Advanced",
+        question: "Find the modulus of z = 3 − 4i.",
+        options: { A: "7", B: "1", C: "5", D: "25" },
+        answer: "C",
+        explanation: "|z| = √(3² + (−4)²) = √25 = 5."
+    },
+    {
+        id: 1600,
+        course: "MTH111",
+        topic: "Vectors",
+        difficulty: "Advanced",
+        question: "Find the angle between vectors a = (1, 0) and b = (1, √3).",
+        options: { A: "30°", B: "45°", C: "60°", D: "90°" },
+        answer: "C",
+        explanation: "cos θ = (a·b)/(|a||b|) = 1/2, so θ = 60°."
+    },
+    
 ];
