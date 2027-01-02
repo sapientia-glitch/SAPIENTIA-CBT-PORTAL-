@@ -15110,5 +15110,757 @@ answer: "A",
     answer: "C",
     explanation: "v = ω√(A² − x²) = 10√(0.04 − 0.0144) = 10√0.0256 = 1.6 m/s."
 },
+{
+    id: 1001,
+    course: "BIO111",
+    topic: "Introduction to Biology",
+    difficulty: "Easy",
+    question: "Biology is primarily the scientific study of:",
+    options: {
+        A: "Non-living matter",
+        B: "Living organisms",
+        C: "Chemical reactions only",
+        D: "The physical universe only"
+    },
+    answer: "B",
+    explanation: "Biology is the scientific study of life and living organisms."
+},
+{
+    id: 1002,
+    course: "BIO111",
+    topic: "Characteristics of Living Things",
+    difficulty: "Easy",
+    question: "Which characteristic enables organisms to produce offspring?",
+    options: {
+        A: "Respiration",
+        B: "Excretion",
+        C: "Reproduction",
+        D: "Sensitivity"
+    },
+    answer: "C",
+    explanation: "Reproduction is the biological process through which organisms produce new individuals."
+},
+{
+    id: 1003,
+    course: "BIO111",
+    topic: "Scientific Method",
+    difficulty: "Easy",
+    question: "A proposed explanation that can be tested scientifically is called a:",
+    options: {
+        A: "Hypothesis",
+        B: "Conclusion",
+        C: "Law",
+        D: "Observation"
+    },
+    answer: "A",
+    explanation: "A hypothesis is a testable proposed explanation for an observation or phenomenon."
+},
+{
+    id: 1004,
+    course: "BIO111",
+    topic: "Cell Theory",
+    difficulty: "Easy",
+    question: "According to cell theory, all living organisms are composed of:",
+    options: {
+        A: "Tissues only",
+        B: "Organs",
+        C: "Molecules only",
+        D: "One or more cells"
+    },
+    answer: "D",
+    explanation: "Cell theory states that all living organisms consist of one or more cells."
+},
+{
+    id: 1005,
+    course: "BIO111",
+    topic: "Cell Structure and Function",
+    difficulty: "Easy",
+    question: "Which organelle is primarily responsible for producing ATP during aerobic respiration?",
+    options: {
+        A: "Golgi apparatus",
+        B: "Mitochondrion",
+        C: "Lysosome",
+        D: "Ribosome"
+    },
+    answer: "B",
+    explanation: "Mitochondria are the principal sites of aerobic ATP production in eukaryotic cells."
+},
+{
+    id: 1006,
+    course: "BIO111",
+    topic: "Biological Molecules",
+    difficulty: "Easy",
+    question: "The basic building blocks of proteins are:",
+    options: {
+        A: "Fatty acids",
+        B: "Monosaccharides",
+        C: "Amino acids",
+        D: "Nucleotides"
+    },
+    answer: "C",
+    explanation: "Proteins are polymers made from amino acid monomers joined by peptide bonds."
+},
+{
+    id: 1007,
+    course: "BIO111",
+    topic: "Enzymes",
+    difficulty: "Easy",
+    question: "The primary function of an enzyme is to:",
+    options: {
+        A: "Increase activation energy",
+        B: "Change the final equilibrium of a reaction",
+        C: "Become permanently consumed",
+        D: "Lower activation energy"
+    },
+    answer: "D",
+    explanation: "Enzymes act as biological catalysts by lowering the activation energy of reactions."
+},
+{
+    id: 1008,
+    course: "BIO111",
+    topic: "Cell Membrane and Transport",
+    difficulty: "Easy",
+    question: "The movement of water across a selectively permeable membrane from higher water potential to lower water potential is called:",
+    options: {
+        A: "Osmosis",
+        B: "Phagocytosis",
+        C: "Active transport",
+        D: "Exocytosis"
+    },
+    answer: "A",
+    explanation: "Osmosis is the net movement of water across a selectively permeable membrane down its water potential gradient."
+},
+{
+    id: 1009,
+    course: "BIO111",
+    topic: "Cell Division",
+    difficulty: "Easy",
+    question: "Which type of cell division normally produces two genetically similar daughter cells?",
+    options: {
+        A: "Meiosis",
+        B: "Mitosis",
+        C: "Fertilization",
+        D: "Crossing over"
+    },
+    answer: "B",
+    explanation: "Mitosis generally produces two daughter cells with the same chromosome number and genetic information as the parent cell."
+},
+{
+    id: 1010,
+    course: "BIO111",
+    topic: "Genetics",
+    difficulty: "Easy",
+    question: "The alternative forms of a gene are known as:",
+    options: {
+        A: "Chromatids",
+        B: "Centromeres",
+        C: "Alleles",
+        D: "Ribosomes"
+    },
+    answer: "C",
+    explanation: "Alleles are alternative versions of the same gene."
+},
+{
+    id: 1011,
+    course: "BIO111",
+    topic: "Mendelian Inheritance",
+    difficulty: "Easy",
+    question: "An organism with two identical alleles for a particular gene is described as:",
+    options: {
+        A: "Heterozygous",
+        B: "Hybrid",
+        C: "Hemizygous",
+        D: "Homozygous"
+    },
+    answer: "D",
+    explanation: "A homozygous organism possesses two identical alleles at a gene locus."
+},
+{
+    id: 1012,
+    course: "BIO111",
+    topic: "Evolution",
+    difficulty: "Easy",
+    question: "The process by which inherited characteristics become more or less common in populations over generations is:",
+    options: {
+        A: "Evolution",
+        B: "Respiration",
+        C: "Digestion",
+        D: "Transpiration"
+    },
+    answer: "A",
+    explanation: "Evolution involves changes in inherited characteristics of populations across generations."
+},
+{
+    id: 1013,
+    course: "BIO111",
+    topic: "Classification of Living Things",
+    difficulty: "Easy",
+    question: "The basic unit of biological classification is the:",
+    options: {
+        A: "Family",
+        B: "Species",
+        C: "Order",
+        D: "Kingdom"
+    },
+    answer: "B",
+    explanation: "Species is the basic unit of classification in traditional biological taxonomy."
+},
+{
+    id: 1014,
+    course: "BIO111",
+    topic: "Diversity of Life",
+    difficulty: "Easy",
+    question: "The variety of living organisms found in a particular area is commonly described as:",
+    options: {
+        A: "Biomass",
+        B: "Succession",
+        C: "Biodiversity",
+        D: "Productivity"
+    },
+    answer: "C",
+    explanation: "Biodiversity refers to the variety of life, including genetic, species and ecosystem diversity."
+},
+{
+    id: 1015,
+    course: "BIO111",
+    topic: "Viruses",
+    difficulty: "Easy",
+    question: "Viruses are generally described as:",
+    options: {
+        A: "Photosynthetic organisms",
+        B: "Free-living prokaryotic cells",
+        C: "Unicellular fungi",
+        D: "Acellular infectious agents"
+    },
+    answer: "D",
+    explanation: "Viruses are acellular infectious agents that require host-cell machinery to replicate."
+},
+{
+    id: 1016,
+    course: "BIO111",
+    topic: "Bacteria and Archaea",
+    difficulty: "Difficult",
+    question: "Which feature is characteristic of most bacterial cell walls?",
+    options: {
+        A: "Cellulose",
+        B: "Peptidoglycan",
+        C: "Chitin",
+        D: "Lignin"
+    },
+    answer: "B",
+    explanation: "Most bacterial cell walls contain peptidoglycan, a polymer of sugars and amino acids."
+},
+{
+    id: 1017,
+    course: "BIO111",
+    topic: "Protists",
+    difficulty: "Difficult",
+    question: "Amoeba moves and captures food using temporary cytoplasmic extensions called:",
+    options: {
+        A: "Cilia",
+        B: "Flagella",
+        C: "Pseudopodia",
+        D: "Hyphae"
+    },
+    answer: "C",
+    explanation: "Pseudopodia are temporary extensions of the cytoplasm used in amoeboid movement and feeding."
+},
+{
+    id: 1018,
+    course: "BIO111",
+    topic: "Fungi",
+    difficulty: "Difficult",
+    question: "The main structural component of most fungal cell walls is:",
+    options: {
+        A: "Chitin",
+        B: "Peptidoglycan",
+        C: "Cellulose",
+        D: "Glycogen"
+    },
+    answer: "A",
+    explanation: "Fungal cell walls commonly contain chitin and other polysaccharides."
+},
+{
+    id: 1019,
+    course: "BIO111",
+    topic: "Plant Biology",
+    difficulty: "Difficult",
+    question: "The vascular tissue responsible for transporting water and mineral salts from roots is:",
+    options: {
+        A: "Phloem",
+        B: "Epidermis",
+        C: "Cortex",
+        D: "Xylem"
+    },
+    answer: "D",
+    explanation: "Xylem transports water and dissolved mineral ions, mainly from roots towards aerial parts."
+},
+{
+    id: 1020,
+    course: "BIO111",
+    topic: "Animal Biology",
+    difficulty: "Difficult",
+    question: "Which embryonic germ layer gives rise to the nervous system in vertebrates?",
+    options: {
+        A: "Endoderm",
+        B: "Ectoderm",
+        C: "Mesoderm",
+        D: "Periderm"
+    },
+    answer: "B",
+    explanation: "The ectoderm forms the neural plate, which develops into the central nervous system."
+},
+{
+    id: 1021,
+    course: "BIO111",
+    topic: "Nutrition",
+    difficulty: "Difficult",
+    question: "Which vitamin is essential for the normal synthesis of several blood-clotting factors?",
+    options: {
+        A: "Vitamin C",
+        B: "Vitamin D",
+        C: "Vitamin K",
+        D: "Vitamin B12"
+    },
+    answer: "C",
+    explanation: "Vitamin K is required for the normal activation of several blood-clotting proteins."
+},
+{
+    id: 1022,
+    course: "BIO111",
+    topic: "Cellular Respiration",
+    difficulty: "Difficult",
+    question: "In eukaryotic cells, the electron transport chain of aerobic respiration is located mainly in the:",
+    options: {
+        A: "Inner mitochondrial membrane",
+        B: "Nuclear membrane",
+        C: "Cytosol",
+        D: "Golgi membrane"
+    },
+    answer: "A",
+    explanation: "The electron transport chain is embedded in the inner mitochondrial membrane."
+},
+{
+    id: 1023,
+    course: "BIO111",
+    topic: "Transport in Living Organisms",
+    difficulty: "Difficult",
+    question: "Which blood component is primarily responsible for transporting oxygen?",
+    options: {
+        A: "Platelets",
+        B: "Plasma proteins",
+        C: "White blood cells",
+        D: "Red blood cells"
+    },
+    answer: "D",
+    explanation: "Haemoglobin in red blood cells binds and transports most oxygen in the blood."
+},
+{
+    id: 1024,
+    course: "BIO111",
+    topic: "Excretion",
+    difficulty: "Difficult",
+    question: "The functional unit of the mammalian kidney is the:",
+    options: {
+        A: "Alveolus",
+        B: "Nephron",
+        C: "Neuron",
+        D: "Villus"
+    },
+    answer: "B",
+    explanation: "The nephron filters blood and modifies the filtrate to produce urine."
+},
+{
+    id: 1025,
+    course: "BIO111",
+    topic: "Coordination and Control",
+    difficulty: "Difficult",
+    question: "Which part of a neuron normally receives signals from other neurons?",
+    options: {
+        A: "Axon terminal",
+        B: "Myelin sheath",
+        C: "Dendrites",
+        D: "Node of Ranvier"
+    },
+    answer: "C",
+    explanation: "Dendrites receive many incoming signals and conduct them towards the cell body."
+},
+{
+    id: 1026,
+    course: "BIO111",
+    topic: "Reproduction",
+    difficulty: "Difficult",
+    question: "In flowering plants, double fertilization results in the formation of:",
+    options: {
+        A: "A diploid zygote and triploid endosperm",
+        B: "Two diploid zygotes",
+        C: "Two haploid embryos",
+        D: "A haploid zygote and diploid endosperm"
+    },
+    answer: "A",
+    explanation: "One sperm fertilizes the egg to form a diploid zygote; the other fuses with two polar nuclei to form usually triploid endosperm."
+},
+{
+    id: 1027,
+    course: "BIO111",
+    topic: "Ecology",
+    difficulty: "Difficult",
+    question: "An organism that feeds directly on producers in a food chain is a:",
+    options: {
+        A: "Decomposer",
+        B: "Secondary consumer",
+        C: "Tertiary consumer",
+        D: "Primary consumer"
+    },
+    answer: "D",
+    explanation: "Primary consumers feed directly on producers and are usually herbivores."
+},
+{
+    id: 1028,
+    course: "BIO111",
+    topic: "Ecosystems",
+    difficulty: "Difficult",
+    question: "The major ultimate source of energy for most terrestrial ecosystems is:",
+    options: {
+        A: "Soil minerals",
+        B: "The Sun",
+        C: "Decomposers",
+        D: "Atmospheric nitrogen"
+    },
+    answer: "B",
+    explanation: "Sunlight supplies energy captured by photosynthetic producers in most terrestrial ecosystems."
+},
+{
+    id: 1029,
+    course: "BIO111",
+    topic: "Population Ecology",
+    difficulty: "Difficult",
+    question: "The maximum population size that an environment can sustainably support is its:",
+    options: {
+        A: "Biotic potential",
+        B: "Natality",
+        C: "Carrying capacity",
+        D: "Population density"
+    },
+    answer: "C",
+    explanation: "Carrying capacity is the population size an environment can support over time with available resources."
+},
+{
+    id: 1030,
+    course: "BIO111",
+    topic: "Conservation Biology",
+    difficulty: "Difficult",
+    question: "The protection of species within their natural habitats is called:",
+    options: {
+        A: "In-situ conservation",
+        B: "Ex-situ conservation",
+        C: "Artificial selection",
+        D: "Domestication"
+    },
+    answer: "A",
+    explanation: "In-situ conservation protects organisms within their natural ecosystems."
+},
+{
+    id: 1031,
+    course: "BIO111",
+    topic: "Cell Structure and Function",
+    difficulty: "Difficult",
+    question: "A cell that actively secretes large quantities of protein would be expected to have abundant:",
+    options: {
+        A: "Smooth endoplasmic reticulum only",
+        B: "Peroxisomes only",
+        C: "Centrioles",
+        D: "Rough endoplasmic reticulum"
+    },
+    answer: "D",
+    explanation: "Rough endoplasmic reticulum contains ribosomes that synthesize proteins destined for secretion or membranes."
+},
+{
+    id: 1032,
+    course: "BIO111",
+    topic: "Biological Molecules",
+    difficulty: "Difficult",
+    question: "A peptide bond is formed between the:",
+    options: {
+        A: "Two phosphate groups",
+        B: "Amino group of one amino acid and carboxyl group of another",
+        C: "Two fatty acid chains",
+        D: "Two nitrogenous bases"
+    },
+    answer: "B",
+    explanation: "A peptide bond forms through a condensation reaction between amino and carboxyl groups of amino acids."
+},
+{
+    id: 1033,
+    course: "BIO111",
+    topic: "Enzymes",
+    difficulty: "Difficult",
+    question: "A competitive inhibitor reduces enzyme activity mainly by:",
+    options: {
+        A: "Destroying the enzyme's primary structure",
+        B: "Increasing the amount of product",
+        C: "Competing with the substrate for the active site",
+        D: "Removing all water from the reaction"
+    },
+    answer: "C",
+    explanation: "Competitive inhibitors bind at the active site and compete with substrate molecules."
+},
+{
+    id: 1034,
+    course: "BIO111",
+    topic: "Cell Membrane and Transport",
+    difficulty: "Difficult",
+    question: "The sodium-potassium pump normally transports, per ATP molecule hydrolysed:",
+    options: {
+        A: "Three Na+ out and two K+ in",
+        B: "Two Na+ out and three K+ in",
+        C: "Three Na+ in and two K+ out",
+        D: "Equal numbers of Na+ and K+ in the same direction"
+    },
+    answer: "A",
+    explanation: "The sodium-potassium ATPase typically moves three sodium ions out and two potassium ions into the cell per ATP."
+},
+{
+    id: 1035,
+    course: "BIO111",
+    topic: "Cell Division",
+    difficulty: "Difficult",
+    question: "Crossing over between homologous chromosomes normally occurs during:",
+    options: {
+        A: "Metaphase II",
+        B: "Anaphase I",
+        C: "Telophase I",
+        D: "Prophase I"
+    },
+    answer: "D",
+    explanation: "Crossing over occurs during prophase I of meiosis when homologous chromosomes pair."
+},
+{
+    id: 1036,
+    course: "BIO111",
+    topic: "Genetics",
+    difficulty: "Advanced",
+    question: "In a diploid organism, an individual has genotype AaBb. Assuming independent assortment, how many different types of gametes can it produce?",
+    options: {
+        A: "2",
+        B: "4",
+        C: "6",
+        D: "8"
+    },
+    answer: "B",
+    explanation: "The number of possible gamete types is 2^n, where n is the number of heterozygous gene pairs. Thus 2² = 4."
+},
+{
+    id: 1037,
+    course: "BIO111",
+    topic: "Mendelian Inheritance",
+    difficulty: "Advanced",
+    question: "In a monohybrid cross between two heterozygotes (Aa × Aa), what is the probability of obtaining a homozygous recessive offspring?",
+    options: {
+        A: "1/2",
+        B: "3/4",
+        C: "1/4",
+        D: "1"
+    },
+    answer: "C",
+    explanation: "The genotypic ratio is 1 AA : 2 Aa : 1 aa. Therefore, the probability of aa is 1/4."
+},
+{
+    id: 1038,
+    course: "BIO111",
+    topic: "Evolution",
+    difficulty: "Advanced",
+    question: "According to the Hardy-Weinberg principle, if p = 0.7 and q = 0.3, what is the expected frequency of heterozygotes?",
+    options: {
+        A: "0.42",
+        B: "0.49",
+        C: "0.09",
+        D: "0.21"
+    },
+    answer: "A",
+    explanation: "The heterozygote frequency is 2pq = 2 × 0.7 × 0.3 = 0.42."
+},
+{
+    id: 1039,
+    course: "BIO111",
+    topic: "Classification of Living Things",
+    difficulty: "Advanced",
+    question: "Two organisms belonging to the same genus must also belong to the same:",
+    options: {
+        A: "Species",
+        B: "Family only if they are identical",
+        C: "Order only if they have the same habitat",
+        D: "Family"
+    },
+    answer: "D",
+    explanation: "In the taxonomic hierarchy, genus is below family. Organisms in the same genus therefore belong to the same family."
+},
+{
+    id: 1040,
+    course: "BIO111",
+    topic: "Diversity of Life",
+    difficulty: "Advanced",
+    question: "Which evidence is most useful for reconstructing evolutionary relationships among organisms?",
+    options: {
+        A: "Their current geographical distance alone",
+        B: "Comparisons of homologous DNA sequences",
+        C: "Their body size alone",
+        D: "Their present-day population size"
+    },
+    answer: "B",
+    explanation: "Homologous DNA sequences provide molecular evidence of common ancestry and evolutionary relationships."
+},
+{
+    id: 1041,
+    course: "BIO111",
+    topic: "Viruses",
+    difficulty: "Advanced",
+    question: "In a typical lytic viral infection, the final stage involves:",
+    options: {
+        A: "Permanent integration into the host chromosome",
+        B: "Formation of a bacterial endospore",
+        C: "Release of newly assembled viral particles, often by host-cell lysis",
+        D: "Conversion of viral RNA into a plant cell wall"
+    },
+    answer: "C",
+    explanation: "In the lytic cycle, newly assembled virions are released, commonly through rupture of the host cell."
+},
+{
+    id: 1042,
+    course: "BIO111",
+    topic: "Bacteria and Archaea",
+    difficulty: "Advanced",
+    question: "A bacterial cell is exposed to an antibiotic that inhibits peptidoglycan cross-linking. Which process is most directly disrupted?",
+    options: {
+        A: "Cell wall synthesis",
+        B: "DNA replication",
+        C: "Protein translation",
+        D: "ATP synthesis in mitochondria"
+    },
+    answer: "A",
+    explanation: "Peptidoglycan cross-linking provides strength to bacterial cell walls. Its inhibition weakens wall formation."
+},
+{
+    id: 1043,
+    course: "BIO111",
+    topic: "Plant Biology",
+    difficulty: "Advanced",
+    question: "A plant experiences prolonged water shortage. Which immediate stomatal response helps reduce water loss?",
+    options: {
+        A: "Guard cells become fully turgid",
+        B: "The cuticle disappears",
+        C: "Xylem vessels reverse direction",
+        D: "Guard cells lose turgor and the stomata close"
+    },
+    answer: "D",
+    explanation: "Water stress promotes guard-cell turgor loss, often through abscisic acid signalling, leading to stomatal closure."
+},
+{
+    id: 1044,
+    course: "BIO111",
+    topic: "Cellular Respiration",
+    difficulty: "Advanced",
+    question: "During oxidative phosphorylation, the immediate driving force for ATP synthase is:",
+    options: {
+        A: "Direct transfer of electrons to ADP",
+        B: "The proton electrochemical gradient across the inner mitochondrial membrane",
+        C: "The breakdown of glucose in the nucleus",
+        D: "The movement of oxygen into the cytoplasm"
+    },
+    answer: "B",
+    explanation: "The proton-motive force drives protons through ATP synthase, providing energy for ATP formation."
+},
+{
+    id: 1045,
+    course: "BIO111",
+    topic: "Transport in Living Organisms",
+    difficulty: "Advanced",
+    question: "A decrease in haemoglobin concentration would most directly reduce the blood's:",
+    options: {
+        A: "Ability to transport oxygen",
+        B: "Ability to transport glucose in plasma",
+        C: "Platelet production",
+        D: "Ability to form antibodies"
+    },
+    answer: "A",
+    explanation: "Haemoglobin binds most oxygen transported in blood, so reduced haemoglobin lowers oxygen-carrying capacity."
+},
+{
+    id: 1046,
+    course: "BIO111",
+    topic: "Excretion",
+    difficulty: "Advanced",
+    question: "Which hormone increases water reabsorption in the collecting ducts of the mammalian kidney?",
+    options: {
+        A: "Insulin",
+        B: "Thyroxine",
+        C: "Antidiuretic hormone",
+        D: "Glucagon"
+    },
+    answer: "C",
+    explanation: "Antidiuretic hormone increases collecting-duct water permeability by promoting aquaporin insertion."
+},
+{
+    id: 1047,
+    course: "BIO111",
+    topic: "Coordination and Control",
+    difficulty: "Advanced",
+    question: "At a typical chemical synapse, neurotransmitter release from the presynaptic terminal is triggered directly by:",
+    options: {
+        A: "Sodium leaving the nucleus",
+        B: "DNA replication",
+        C: "Chloride synthesis",
+        D: "Calcium ions entering the presynaptic terminal"
+    },
+    answer: "D",
+    explanation: "Arrival of an action potential opens voltage-gated calcium channels. Calcium entry triggers synaptic vesicle fusion and neurotransmitter release."
+},
+{
+    id: 1048,
+    course: "BIO111",
+    topic: "Reproduction",
+    difficulty: "Advanced",
+    question: "In humans, fertilization normally occurs in the:",
+    options: {
+        A: "Uterine cavity",
+        B: "Ampulla of the uterine tube",
+        C: "Cervix",
+        D: "Vagina"
+    },
+    answer: "B",
+    explanation: "Fertilization most commonly occurs in the ampullary region of the uterine tube."
+},
+{
+    id: 1049,
+    course: "BIO111",
+    topic: "Ecology",
+    difficulty: "Advanced",
+    question: "If producers in an ecosystem contain 20,000 kJ of energy and approximately 10% is transferred to the next trophic level, how much energy is expected in primary consumers?",
+    options: {
+        A: "2,000 kJ",
+        B: "200 kJ",
+        C: "10,000 kJ",
+        D: "18,000 kJ"
+    },
+    answer: "A",
+    explanation: "Using the approximate 10% transfer rule: 0.10 × 20,000 = 2,000 kJ."
+},
+{
+    id: 1050,
+    course: "BIO111",
+    topic: "Conservation Biology",
+    difficulty: "Advanced",
+    question: "A conservation programme establishes a protected breeding population in a zoological park to support a threatened species. This is an example of:",
+    options: {
+        A: "In-situ conservation",
+        B: "Natural selection",
+        C: "Ex-situ conservation",
+        D: "Ecological succession"
+    },
+    answer: "C",
+    explanation: "Ex-situ conservation protects species outside their natural habitats, for example in zoos and botanical gardens."
+},
+
+
     
 ];
