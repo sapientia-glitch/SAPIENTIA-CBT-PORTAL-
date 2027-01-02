@@ -26716,7 +26716,7 @@ answer: "A",
     difficulty: "Easy",
     question: "Evaluate 5⁰ + 2².",
     options: { A: "4", B: "5", C: "6", D: "8" },
-    answer: "C",
+    answer: "B",
     explanation: "5⁰ = 1 and 2² = 4; therefore the sum is 5. Correction: the correct option is B."
 },
 {
@@ -26786,7 +26786,7 @@ answer: "A",
     difficulty: "Easy",
     question: "If f(x) = x - 5, find f(9).",
     options: { A: "3", B: "4", C: "5", D: "6" },
-    answer: "D",
+    answer: "B",
     explanation: "f(9) = 9 - 5 = 4. Correction: the correct option is B."
 },
 {
