@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -18,18 +19,16 @@
         <p>LEARN • PRACTISE • EXCEL</p>
     </header>
 
-<nav class="main-navigation">
-
-    <a href="index.html">Home</a>
-    <a href="dashboard.html">Dashboard</a>
-    <a href="courses.html">Courses</a>
-    <a href="study.html">Study Centre</a>
-    <a href="cbt.html">CBT Practice</a>
-    <a href="results.html">Results</a>
-    <a href="leaderboard.html">Leaderboard</a>
-    <a href="profile.html">Profile</a>
-
-</nav>
+    <nav class="main-navigation">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="courses.html">Courses</a>
+        <a href="study.html">Study Centre</a>
+        <a href="cbt.html">CBT Practice</a>
+        <a href="results.html">Results</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="profile.html">Profile</a>
+    </nav>
 
     <main>
 
@@ -40,41 +39,39 @@
         <form id="exam-setup-form">
 
             <h3>Select Course</h3>
-<select id="course" required>
-    <option value="">Choose a course</option>
-    <option value="CHM111">CHM 111 - General Chemistry</option>
-    <option value="PHY111">PHY 111 - General Physics</option>
-    <option value="BIO111">BIO 111 - Biology</option>
-    <option value="MTH111">MTH 111 - Mathematics</option>
-    <option value="COS111">COS 111 - Computer Science</option>
-    <option value="GST111">GST 111 - General Studies</option>
-</select>
+
+            <select id="course" required>
+                <option value="">Choose a course</option>
+                <option value="CHM111">CHM 111 - General Chemistry</option>
+                <option value="PHY111">PHY 111 - General Physics</option>
+                <option value="BIO111">BIO 111 - Biology</option>
+                <option value="MTH111">MTH 111 - Mathematics</option>
+                <option value="COS111">COS 111 - Computer Science</option>
+                <option value="GST111">GST 111 - General Studies</option>
+            </select>
 
             <br><br>
-            
-<h3>Select Topics</h3>
 
-<p>Choose one or more topics for your examination.</p>
+            <h3>Select Topics</h3>
 
-<div id="topic-container">
-    
-    <p>Please select a course first.</p>
-</div>
-            
+            <p>Choose one or more topics for your examination.</p>
+
+            <div id="topic-container">
+                <p>Please select a course first.</p>
+            </div>
 
             <br><br>
 
             <h3>Number of Questions</h3>
 
             <select id="question-count" required>
-             
-           <option value="">Choose number</option>
-                <option>10</option>
-                <option>20</option>
-                <option>30</option>
-                <option>40</option>
-                <option>50</option>
-                <option>100</option>
+                <option value="">Choose number</option>
+                <option value="10">10</option>
+                <option value="20">20</option>
+                <option value="30">30</option>
+                <option value="40">40</option>
+                <option value="50">50</option>
+                <option value="100">100</option>
             </select>
 
             <br><br>
@@ -83,9 +80,9 @@
 
             <select id="difficulty" required>
                 <option value="">Choose difficulty</option>
-                <option>Easy</option>
-                <option>Difficult</option>
-                <option>Advanced</option>
+                <option value="Easy">Easy</option>
+                <option value="Difficult">Difficult</option>
+                <option value="Advanced">Advanced</option>
             </select>
 
             <br><br>
@@ -94,18 +91,18 @@
 
             <select id="exam-duration" required>
                 <option value="">Choose duration</option>
-                <option>15 Minutes</option>
-                <option>30 Minutes</option>
-                <option>45 Minutes</option>
-                <option>60 Minutes</option>
-                <option>90 Minutes</option>
-                <option>No Timer</option>
+                <option value="15 Minutes">15 Minutes</option>
+                <option value="30 Minutes">30 Minutes</option>
+                <option value="45 Minutes">45 Minutes</option>
+                <option value="60 Minutes">60 Minutes</option>
+                <option value="90 Minutes">90 Minutes</option>
+                <option value="No Timer">No Timer</option>
             </select>
 
             <br><br>
 
             <button type="submit" id="start-exam">
-    START EXAMINATION
+                START EXAMINATION
             </button>
 
         </form>
@@ -116,309 +113,275 @@
 
     </main>
 
-<script>
-allLabel.append(" Select All Topics");
+    <script>
+        const courseSelect = document.getElementById("course");
+        const topicContainer = document.getElementById("topic-container");
+        const examForm = document.getElementById("exam-setup-form");
 
-    const courseSelect = document.getElementById("course");
-    const topicContainer = document.getElementById("topic-container");
+        const courseTopics = {
 
-    const courseTopics = {
-        CHM111: [
-            "Introduction to Chemistry",
-            "Matter and Measurement",
-            "Laws of Chemical Combination",
-            "Atomic Structure",
-            "Quantum Theory",
-            "Quantum Numbers",
-            "Electronic Configuration",
-            "Periodic Table",
-            "Periodic Properties",
-            "Chemical Bonding",
-            "Molecular Structure",
-            "Chemical Formulae",
-            "Mole Concept",
-            "Chemical Equations",
-            "Stoichiometry",
-            "Gaseous State",
-            "Liquid and Solid States",
-            "Solutions",
-            "Thermochemistry",
-            "Chemical Thermodynamics",
-            "Chemical Kinetics",
-            "Chemical Equilibrium",
-            "Acids and Bases",
-            "Salt Chemistry",
-            "Redox Chemistry",
-            "Electrochemistry",
-            "Nuclear Chemistry",
-            "Organic Chemistry",
-            "Analytical Chemistry",
-            "Laboratory Chemistry"
-        ],
-   
-  PHY111: [
-        "Physical Quantities and Units",
-        "Motion",
-        "Vectors",
-        "Force and Newton's Laws",
-        "Work, Energy and Power",
-        "Circular Motion",
-        "Gravitation",
-        "Simple Harmonic Motion"
-    ],
-        BIO111: [
-    "Introduction to Biology",
-    "Characteristics of Living Things",
-    "Scientific Method",
-    "Cell Theory",
-    "Cell Structure and Function",
-    "Biological Molecules",
-    "Enzymes",
-    "Cell Membrane and Transport",
-    "Cell Division",
-    "Genetics",
-    "Mendelian Inheritance",
-    "Evolution",
-    "Classification of Living Things",
-    "Diversity of Life",
-    "Viruses",
-    "Bacteria and Archaea",
-    "Protists",
-    "Fungi",
-    "Plant Biology",
-    "Animal Biology",
-    "Nutrition",
-    "Cellular Respiration",
-    "Transport in Living Organisms",
-    "Excretion",
-    "Coordination and Control",
-    "Reproduction",
-    "Ecology",
-    "Ecosystems",
-    "Population Ecology",
-    "Conservation Biology"
-],
-        MTH111: [
-    "Number Systems",
-    "Sets and Set Operations",
-    "Real Numbers and Their Properties",
-    "Indices and Surds",
-    "Logarithms",
-    "Algebraic Expressions",
-    "Factorization",
-    "Linear Equations and Inequalities",
-    "Quadratic Equations",
-    "Polynomials",
-    "Functions and Relations",
-    "Domain and Range",
-    "Graphs of Functions",
-    "Sequences and Series",
-    "Arithmetic Progression",
-    "Geometric Progression",
-    "Binomial Theorem",
-    "Mathematical Induction",
-    "Permutations and Combinations",
-    "Probability",
-    "Trigonometric Ratios and Identities",
-    "Trigonometric Equations",
-    "Coordinate Geometry",
-    "Straight Lines",
-    "Circles and Conic Sections",
-    "Limits and Continuity",
-    "Differentiation",
-    "Applications of Differentiation",
-    "Integration",
-    "Applications of Integration",
-    "Matrices and Determinants",
-    "Vectors",
-    "Complex Numbers",
-    "Partial Fractions",
-    "Differential Equations"
-],
-    };
+            CHM111: [
+                "Introduction to Chemistry",
+                "Matter and Measurement",
+                "Laws of Chemical Combination",
+                "Atomic Structure",
+                "Quantum Theory",
+                "Quantum Numbers",
+                "Electronic Configuration",
+                "Periodic Table",
+                "Periodic Properties",
+                "Chemical Bonding",
+                "Molecular Structure",
+                "Chemical Formulae",
+                "Mole Concept",
+                "Chemical Equations",
+                "Stoichiometry",
+                "Gaseous State",
+                "Liquid and Solid States",
+                "Solutions",
+                "Thermochemistry",
+                "Chemical Thermodynamics",
+                "Chemical Kinetics",
+                "Chemical Equilibrium",
+                "Acids and Bases",
+                "Salt Chemistry",
+                "Redox Chemistry",
+                "Electrochemistry",
+                "Nuclear Chemistry",
+                "Organic Chemistry",
+                "Analytical Chemistry",
+                "Laboratory Chemistry"
+            ],
 
-    courseSelect.addEventListener("change", function () {
+            PHY111: [
+                "Physical Quantities and Units",
+                "Motion",
+                "Vectors",
+                "Force and Newton's Laws",
+                "Work, Energy and Power",
+                "Circular Motion",
+                "Gravitation",
+                "Simple Harmonic Motion"
+            ],
 
-        topicContainer.innerHTML = "";
+            BIO111: [
+                "Introduction to Biology",
+                "Characteristics of Living Things",
+                "Scientific Method",
+                "Cell Theory",
+                "Cell Structure and Function",
+                "Biological Molecules",
+                "Enzymes",
+                "Cell Membrane and Transport",
+                "Cell Division",
+                "Genetics",
+                "Mendelian Inheritance",
+                "Evolution",
+                "Classification of Living Things",
+                "Diversity of Life",
+                "Viruses",
+                "Bacteria and Archaea",
+                "Protists",
+                "Fungi",
+                "Plant Biology",
+                "Animal Biology",
+                "Nutrition",
+                "Cellular Respiration",
+                "Transport in Living Organisms",
+                "Excretion",
+                "Coordination and Control",
+                "Reproduction",
+                "Ecology",
+                "Ecosystems",
+                "Population Ecology",
+                "Conservation Biology"
+            ],
 
-        const topics = courseTopics[this.value];
+            MTH111: [
+                "Number Systems",
+                "Sets and Set Operations",
+                "Real Numbers and Their Properties",
+                "Indices and Surds",
+                "Logarithms",
+                "Algebraic Expressions",
+                "Factorization",
+                "Linear Equations and Inequalities",
+                "Quadratic Equations",
+                "Polynomials",
+                "Functions and Relations",
+                "Domain and Range",
+                "Graphs of Functions",
+                "Sequences and Series",
+                "Arithmetic Progression",
+                "Geometric Progression",
+                "Binomial Theorem",
+                "Mathematical Induction",
+                "Permutations and Combinations",
+                "Probability",
+                "Trigonometric Ratios and Identities",
+                "Trigonometric Equations",
+                "Coordinate Geometry",
+                "Straight Lines",
+                "Circles and Conic Sections",
+                "Limits and Continuity",
+                "Differentiation",
+                "Applications of Differentiation",
+                "Integration",
+                "Applications of Integration",
+                "Matrices and Determinants",
+                "Vectors",
+                "Complex Numbers",
+                "Partial Fractions",
+                "Differential Equations"
+            ]
 
-        if (!topics) {
-            topicContainer.innerHTML =
-                "<p>Topics are being prepared for this course.</p>";
-            return;
-        }
+        };
 
-        topics.forEach(function (topic) {
+        // Display topics when a course is selected.
+        courseSelect.addEventListener("change", function () {
 
-            const label = document.createElement("label");
-            const checkbox = document.createElement("input");
+            const selectedCourse = this.value;
 
-            checkbox.type = "checkbox";
-            checkbox.name = "topic";
-            checkbox.value = topic;
+            topicContainer.innerHTML = "";
 
-            label.appendChild(checkbox);
-            label.append(" " + topic);
+            if (!selectedCourse) {
+                topicContainer.innerHTML =
+                    "<p>Please select a course first.</p>";
+                return;
+            }
 
-            topicContainer.appendChild(label);
+            const topics = courseTopics[selectedCourse];
+
+            if (!topics) {
+                topicContainer.innerHTML =
+                    "<p>Topics are being prepared for this course.</p>";
+                return;
+            }
+
+            // Create Select All Topics.
+            const allLabel = document.createElement("label");
+            const allCheckbox = document.createElement("input");
+
+            allCheckbox.type = "checkbox";
+            allCheckbox.id = "select-all-topics";
+
+            allLabel.appendChild(allCheckbox);
+            allLabel.append(" Select All Topics");
+
+            topicContainer.appendChild(allLabel);
+
+            topicContainer.appendChild(
+                document.createElement("br")
+            );
+
+            // Create individual topic checkboxes.
+            topics.forEach(function (topic) {
+
+                const label = document.createElement("label");
+                const checkbox = document.createElement("input");
+
+                checkbox.type = "checkbox";
+                checkbox.name = "topic";
+                checkbox.value = topic;
+
+                label.appendChild(checkbox);
+                label.append(" " + topic);
+
+                topicContainer.appendChild(label);
+
+                topicContainer.appendChild(
+                    document.createElement("br")
+                );
+
+            });
+
+            const topicCheckboxes =
+                topicContainer.querySelectorAll(
+                    'input[name="topic"]'
+                );
+
+            // Select or deselect every topic.
+            allCheckbox.addEventListener("change", function () {
+
+                topicCheckboxes.forEach(function (checkbox) {
+                    checkbox.checked = allCheckbox.checked;
+                });
+
+            });
+
+            // Keep Select All updated when individual topics change.
+            topicCheckboxes.forEach(function (checkbox) {
+
+                checkbox.addEventListener("change", function () {
+
+                    allCheckbox.checked =
+                        Array.from(topicCheckboxes).every(
+                            item => item.checked
+                        );
+
+                });
+
+            });
 
         });
 
-    });
+        // Save examination settings and open exam.html.
+        examForm.addEventListener("submit", function (event) {
 
-});
-</script>
-    <script>
-const courseSelect = document.getElementById("course");
-const topicContainer = document.getElementById("topic-container");
+            event.preventDefault();
 
-const courseTopics = {
+            const course =
+                document.getElementById("course").value;
 
-    CHM111: [
-        "Introduction to Chemistry",
-        "Matter and Measurement",
-        "Laws of Chemical Combination",
-        "Atomic Structure",
-        "Quantum Theory",
-        "Quantum Numbers",
-        "Electronic Configuration",
-        "Periodic Table",
-        "Periodic Properties",
-        "Chemical Bonding",
-        "Molecular Structure",
-        "Chemical Formulae",
-        "Mole Concept",
-        "Chemical Equations",
-        "Stoichiometry",
-        "Gaseous State",
-        "Liquid and Solid States",
-        "Solutions",
-        "Thermochemistry",
-        "Chemical Thermodynamics",
-        "Chemical Kinetics",
-        "Chemical Equilibrium",
-        "Acids and Bases",
-        "Salt Chemistry",
-        "Redox Chemistry",
-        "Electrochemistry",
-        "Nuclear Chemistry",
-        "Organic Chemistry",
-        "Analytical Chemistry",
-        "Laboratory Chemistry"
-    ],
+            const questionCount =
+                document.getElementById("question-count").value;
 
-    PHY111: [
-        "Physical Quantities and Units",
-        "Motion",
-        "Vectors",
-        "Force and Newton's Laws",
-        "Work, Energy and Power",
-        "Circular Motion",
-        "Gravitation",
-        "Simple Harmonic Motion"
-    ],
-    BIO111: [
-    "Introduction to Biology",
-    "Characteristics of Living Things",
-    "Scientific Method",
-    "Cell Theory",
-    "Cell Structure and Function",
-    "Biological Molecules",
-    "Enzymes",
-    "Cell Membrane and Transport",
-    "Cell Division",
-    "Genetics",
-    "Mendelian Inheritance",
-    "Evolution",
-    "Classification of Living Things",
-    "Diversity of Life",
-    "Viruses",
-    "Bacteria and Archaea",
-    "Protists",
-    "Fungi",
-    "Plant Biology",
-    "Animal Biology",
-    "Nutrition",
-    "Cellular Respiration",
-    "Transport in Living Organisms",
-    "Excretion",
-    "Coordination and Control",
-    "Reproduction",
-    "Ecology",
-    "Ecosystems",
-    "Population Ecology",
-    "Conservation Biology"
-],
-MTH111: [
-    "Number Systems",
-    "Sets and Set Operations",
-    "Real Numbers and Their Properties",
-    "Indices and Surds",
-    "Logarithms",
-    "Algebraic Expressions",
-    "Factorization",
-    "Linear Equations and Inequalities",
-    "Quadratic Equations",
-    "Polynomials",
-    "Functions and Relations",
-    "Domain and Range",
-    "Graphs of Functions",
-    "Sequences and Series",
-    "Arithmetic Progression",
-    "Geometric Progression",
-    "Binomial Theorem",
-    "Mathematical Induction",
-    "Permutations and Combinations",
-    "Probability",
-    "Trigonometric Ratios and Identities",
-    "Trigonometric Equations",
-    "Coordinate Geometry",
+            const difficulty =
+                document.getElementById("difficulty").value;
 
+            const duration =
+                document.getElementById("exam-duration").value;
 
-<script>
-const examForm = document.getElementById("exam-setup-form");
+            const selectedTopics = Array.from(
+                document.querySelectorAll(
+                    '#topic-container input[name="topic"]:checked'
+                )
+            ).map(function (checkbox) {
+                return checkbox.value;
+            });
 
-examForm.addEventListener("submit", function(event) {
+            if (!course) {
+                alert("Please select a course.");
+                return;
+            }
 
-    event.preventDefault();
+            if (selectedTopics.length === 0) {
+                alert("Please select at least one topic.");
+                return;
+            }
 
-    const course = document.getElementById("course").value;
-    const questionCount = document.getElementById("question-count").value;
-    const difficulty = document.getElementById("difficulty").value;
-    const duration = document.getElementById("exam-duration").value;
+            if (!questionCount || !difficulty || !duration) {
+                alert("Please complete all examination settings.");
+                return;
+            }
 
-    const selectedTopics = Array.from(
-        document.querySelectorAll(
-            '#topic-container input[name="topic"]:checked'
-        )
-    ).map(function(checkbox) {
-        return checkbox.value;
-    });
+            const examSettings = {
+                course: course,
+                topics: selectedTopics,
+                questionCount: Number(questionCount),
+                difficulty: difficulty,
+                duration: duration
+            };
 
-    if (selectedTopics.length === 0) {
-        alert("Please select at least one topic.");
-        return;
-    }
+            sessionStorage.setItem(
+                "sapientiaExamSettings",
+                JSON.stringify(examSettings)
+            );
 
-    const examSettings = {
-        course: course,
-        topics: selectedTopics,
-        questionCount: Number(questionCount),
-        difficulty: difficulty,
-        duration: duration
-    };
+            window.location.href = "exam.html";
 
-    sessionStorage.setItem(
-        "sapientiaExamSettings",
-        JSON.stringify(examSettings)
-    );
+        });
+    </script>
 
-    window.location.href = "exam.html";
-
-});
-</script>
-    
-<script src="questions.js"></script>
 </body>
 </html>
