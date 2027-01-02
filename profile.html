@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,7 +17,6 @@
 </header>
 
 <nav class="main-navigation">
-
     <a href="index.html">Home</a>
     <a href="dashboard.html">Dashboard</a>
     <a href="courses.html">Courses</a>
@@ -25,7 +25,6 @@
     <a href="results.html">Results</a>
     <a href="leaderboard.html">Leaderboard</a>
     <a href="profile.html">Profile</a>
-
 </nav>
 
 <main>
@@ -36,28 +35,127 @@
 
     <section>
         <h3>Personal Information</h3>
-        <p>Full Name: Not yet available</p>
-        <p>Display Name: Not yet available</p>
-        <p>Email Address: Not yet available</p>
+
+        <p>Full Name: <span id="fullName">Loading...</span></p>
+
+        <p>Display Name: <span id="displayName">Loading...</span></p>
+
+        <p>Email Address: <span id="email">Loading...</span></p>
     </section>
 
     <section>
         <h3>Academic Information</h3>
-        <p>Enrolled Courses: 0</p>
-        <p>Examinations Completed: 0</p>
+
+        <p>Enrolled Courses: 6</p>
+
+        <p>Examinations Completed: <span id="examCount">0</span></p>
     </section>
 
     <section>
         <h3>Account Information</h3>
-        <p>Account Status: Preview</p>
-        <p>Profile Settings: Coming soon</p>
+
+        <p>Account Status: <span id="accountStatus">Checking...</span></p>
+
+        <p>Registration Date: <span id="registrationDate">Loading...</span></p>
     </section>
 
     <br>
 
     <a href="dashboard.html">BACK TO DASHBOARD</a>
 
+    <br><br>
+
+    <button id="logoutButton">LOG OUT</button>
+
 </main>
+
+<script type="module">
+
+import { auth, db } from "./firebase.js";
+
+import {
+    onAuthStateChanged,
+    signOut
+} from "https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js";
+
+import {
+    doc,
+    getDoc
+} from "https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js";
+
+onAuthStateChanged(auth, async function(user) {
+
+    if (!user) {
+        window.location.replace("login.html");
+        return;
+    }
+
+    document.getElementById("fullName").textContent =
+        user.displayName || "Not available";
+
+    document.getElementById("displayName").textContent =
+        user.displayName || "Not available";
+
+    document.getElementById("email").textContent =
+        user.email || "Not available";
+
+    document.getElementById("accountStatus").textContent =
+        user.emailVerified ? "Verified" : "Active (email not verified)";
+
+    try {
+
+        const userDoc = await getDoc(doc(db, "users", user.uid));
+
+        if (userDoc.exists()) {
+
+            const data = userDoc.data();
+
+            if (data.createdAt) {
+                document.getElementById("registrationDate").textContent =
+                    data.createdAt.toDate().toLocaleDateString();
+            } else {
+                document.getElementById("registrationDate").textContent =
+                    "Not available";
+            }
+
+        } else {
+
+            document.getElementById("registrationDate").textContent =
+                "Not available";
+
+        }
+
+    } catch (error) {
+
+        console.error(error);
+
+        document.getElementById("registrationDate").textContent =
+            "Unable to load";
+
+    }
+
+});
+
+document.getElementById("logoutButton").addEventListener(
+    "click",
+    async function() {
+
+        try {
+
+            await signOut(auth);
+
+            window.location.replace("login.html");
+
+        } catch (error) {
+
+            alert("Unable to log out. Please try again.");
+
+        }
+
+    }
+);
+
+</script>
 
 </body>
 </html>
