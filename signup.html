@@ -93,12 +93,18 @@
 
 <script type="module">
 
-import { auth } from "./firebase.js";
+import { auth, db } from "./firebase.js";
 
 import {
     createUserWithEmailAndPassword,
     updateProfile
 } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js";
+
+import {
+    doc,
+    setDoc,
+    serverTimestamp
+} from "https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js";
 
 const form = document.getElementById("signupForm");
 const message = document.getElementById("message");
@@ -112,6 +118,11 @@ form.addEventListener("submit", async function(event) {
     const email = document.getElementById("email").value.trim();
     const password = document.getElementById("password").value;
     const confirmPassword = document.getElementById("confirmPassword").value;
+
+    if (!fullName) {
+        message.textContent = "Please enter your full name.";
+        return;
+    }
 
     if (password !== confirmPassword) {
         message.textContent = "Passwords do not match.";
@@ -135,8 +146,16 @@ form.addEventListener("submit", async function(event) {
             password
         );
 
-        await updateProfile(userCredential.user, {
+        const user = userCredential.user;
+
+        await updateProfile(user, {
             displayName: fullName
+        });
+
+        await setDoc(doc(db, "users", user.uid), {
+            displayName: fullName,
+            email: email,
+            createdAt: serverTimestamp()
         });
 
         message.textContent = "Account created successfully!";
@@ -153,6 +172,9 @@ form.addEventListener("submit", async function(event) {
             message.textContent = "Please enter a valid email address.";
         } else if (error.code === "auth/weak-password") {
             message.textContent = "Please choose a stronger password.";
+        } else if (error.code && error.code.startsWith("firestore/")) {
+            message.textContent =
+                "Your account was created, but your profile could not be saved. Please contact support.";
         } else {
             message.textContent = "Account creation failed. Please try again.";
         }
@@ -164,6 +186,7 @@ form.addEventListener("submit", async function(event) {
 });
 
 </script>
+
 
 </body>
 </html>
