@@ -13670,7 +13670,7 @@ answer: "A",
     answer: "D",
     explanation: "Leading zeros are not significant. The digits 5, 0, 7 and the final 0 are significant."
 },
-{
+    {
     id: 905,
     course: "PHY111",
     topic: "Physical Quantities and Units",
@@ -13682,8 +13682,8 @@ answer: "A",
         C: "11%",
         D: "13%"
     },
-    answer: "C",
-    explanation: "Maximum percentage uncertainty = 2(2%) + 3% + 3(1%) = 10%. Correction: 4 + 3 + 3 = 10%; therefore the correct answer is B."
+    answer: "B",
+    explanation: "Maximum percentage uncertainty = 2(2%) + 3% + 3(1%) = 4% + 3% + 3% = 10%."
 },
 {
     id: 906,
@@ -13817,8 +13817,8 @@ answer: "A",
         C: "24 m",
         D: "27 m"
     },
-    answer: "B",
-    explanation: "Displacement = ∫(4t + 3)dt from 0 to 3 = [2t² + 3t]₀³ = 18 + 9 = 27 m. Correction: the correct answer is D."
+    answer: "D",
+    explanation: "Displacement = ∫(4t + 3)dt from 0 to 3 = [2t² + 3t]₀³ = 18 + 9 = 27 m."
 },
 {
     id: 915,
@@ -13880,7 +13880,7 @@ answer: "A",
     answer: "B",
     explanation: "Acceleration is the rate of change of velocity with time."
 },
-{
+    {
     id: 919,
     course: "PHY111",
     topic: "Motion",
@@ -13892,8 +13892,8 @@ answer: "A",
         C: "18 m/s",
         D: "24 m/s"
     },
-    answer: "C",
-    explanation: "v = dx/dt = 6t² − 6t. At t = 2, v = 24 − 12 = 12 m/s. Correction: the correct answer is A."
+    answer: "A",
+    explanation: "v = dx/dt = 6t² − 6t. At t = 2, v = 24 − 12 = 12 m/s."
 },
 {
     id: 920,
@@ -14405,7 +14405,7 @@ answer: "A",
     answer: "D",
     explanation: "v = rω = 2 × 4 = 8 m/s."
 },
-{
+ {
     id: 954,
     course: "PHY111",
     topic: "Circular Motion",
@@ -14417,8 +14417,8 @@ answer: "A",
         C: "18 N",
         D: "36 N"
     },
-    answer: "D",
-    explanation: "Fc = mv²/r = 2 × 36/4 = 18 N. Correction: the correct answer is C."
+    answer: "C",
+    explanation: "Fc = mv²/r = 2 × 36/4 = 18 N."
 },
 {
     id: 955,
@@ -14477,8 +14477,8 @@ answer: "A",
         C: "2π² m/s²",
         D: "4π² m/s²"
     },
-    answer: "B",
-    explanation: "ω = 2π/T = π rad/s. Then a = rω² = 0.5π² m/s². Correction: the correct answer is A."
+    answer: "A",
+    explanation: "ω = 2π/T = π rad/s. Then a = rω² = 0.5π² m/s² = π²/2 m/s²."
 },
 {
     id: 959,
