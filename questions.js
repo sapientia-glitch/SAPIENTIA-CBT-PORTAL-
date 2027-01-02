@@ -10609,6 +10609,1505 @@ const questionBank = [
     answer: "C",
     explanation: "Rotational kinetic energy = ½Iω² = ½ × 2 × 3² = 9 J."
 },
-
+{
+    id: 701,
+    course: "PHY111",
+    topic: "Physical Quantities and Units",
+    difficulty: "Easy",
+    question: "Which of the following is an SI base quantity?",
+    options: {
+        A: "Force",
+        B: "Energy",
+        C: "Electric current",
+        D: "Pressure"
+    },
+    answer: "C",
+    explanation: "Electric current is an SI base quantity. Its SI unit is the ampere (A)."
+},
+{
+    id: 702,
+    course: "PHY111",
+    topic: "Physical Quantities and Units",
+    difficulty: "Easy",
+    question: "The SI unit of density is:",
+    options: {
+        A: "kg m⁻³",
+        B: "kg m⁻²",
+        C: "kg m s⁻¹",
+        D: "N m⁻²"
+    },
+    answer: "A",
+    explanation: "Density = mass/volume. Its SI unit is kg/m³."
+},
+{
+    id: 703,
+    course: "PHY111",
+    topic: "Physical Quantities and Units",
+    difficulty: "Difficult",
+    question: "The dimensions of pressure are:",
+    options: {
+        A: "MLT⁻²",
+        B: "ML⁻¹T⁻²",
+        C: "ML²T⁻²",
+        D: "M⁻¹LT⁻²"
+    },
+    answer: "B",
+    explanation: "Pressure = force/area = (MLT⁻²)/L² = ML⁻¹T⁻²."
+},
+{
+    id: 704,
+    course: "PHY111",
+    topic: "Physical Quantities and Units",
+    difficulty: "Advanced",
+    question: "If the percentage errors in mass and volume are 2% and 3% respectively, what is the maximum percentage error in density?",
+    options: {
+        A: "1%",
+        B: "3%",
+        C: "5%",
+        D: "6%"
+    },
+    answer: "C",
+    explanation: "For density ρ = m/V, maximum percentage errors add: 2% + 3% = 5%."
+},
+{
+    id: 705,
+    course: "PHY111",
+    topic: "Physical Quantities and Units",
+    difficulty: "Difficult",
+    question: "Which physical quantity has the same dimensions as impulse?",
+    options: {
+        A: "Force",
+        B: "Momentum",
+        C: "Power",
+        D: "Pressure"
+    },
+    answer: "B",
+    explanation: "Impulse = force × time = MLT⁻² × T = MLT⁻¹, which is the dimension of momentum."
+},
+{
+    id: 706,
+    course: "PHY111",
+    topic: "Physical Quantities and Units",
+    difficulty: "Easy",
+    question: "How many significant figures are present in 0.005060?",
+    options: {
+        A: "2",
+        B: "3",
+        C: "4",
+        D: "5"
+    },
+    answer: "C",
+    explanation: "Leading zeros are not significant. The digits 5, 0, 6 and the final 0 are significant."
+},
+{
+    id: 707,
+    course: "PHY111",
+    topic: "Physical Quantities and Units",
+    difficulty: "Advanced",
+    question: "If x = at² + bt, what are the dimensions of a and b, given that x is displacement?",
+    options: {
+        A: "LT⁻² and LT⁻¹",
+        B: "LT⁻¹ and LT⁻²",
+        C: "L and T",
+        D: "LT² and LT"
+    },
+    answer: "A",
+    explanation: "Each term must have dimension L. Thus [a] = LT⁻² and [b] = LT⁻¹."
+},
+{
+    id: 708,
+    course: "PHY111",
+    topic: "Physical Quantities and Units",
+    difficulty: "Easy",
+    question: "Which instrument is commonly used to measure the diameter of a thin wire accurately?",
+    options: {
+        A: "Metre rule",
+        B: "Stopwatch",
+        C: "Micrometer screw gauge",
+        D: "Spring balance"
+    },
+    answer: "C",
+    explanation: "A micrometer screw gauge is designed for precise measurement of small thicknesses and diameters."
+},
+{
+    id: 709,
+    course: "PHY111",
+    topic: "Physical Quantities and Units",
+    difficulty: "Difficult",
+    question: "The dimensional formula of gravitational constant G is:",
+    options: {
+        A: "M⁻¹L³T⁻²",
+        B: "ML³T⁻²",
+        C: "M⁻¹L²T⁻¹",
+        D: "ML⁻²T⁻²"
+    },
+    answer: "A",
+    explanation: "From F = Gm₁m₂/r², G = Fr²/(m₁m₂), giving M⁻¹L³T⁻²."
+},
+{
+    id: 710,
+    course: "PHY111",
+    topic: "Physical Quantities and Units",
+    difficulty: "Advanced",
+    question: "A measured length is (12.0 ± 0.2) cm. What is its percentage uncertainty?",
+    options: {
+        A: "0.60%",
+        B: "1.67%",
+        C: "2.00%",
+        D: "6.00%"
+    },
+    answer: "B",
+    explanation: "Percentage uncertainty = (0.2/12.0) × 100 = 1.67% approximately."
+},
+{
+    id: 711,
+    course: "PHY111",
+    topic: "Motion",
+    difficulty: "Easy",
+    question: "A body moves 100 m in 20 s. Its average speed is:",
+    options: {
+        A: "2 m/s",
+        B: "4 m/s",
+        C: "5 m/s",
+        D: "10 m/s"
+    },
+    answer: "C",
+    explanation: "Average speed = distance/time = 100/20 = 5 m/s."
+},
+{
+    id: 712,
+    course: "PHY111",
+    topic: "Motion",
+    difficulty: "Difficult",
+    question: "A particle starts from rest and accelerates uniformly at 3 m/s² for 4 s. Its final velocity is:",
+    options: {
+        A: "7 m/s",
+        B: "9 m/s",
+        C: "12 m/s",
+        D: "16 m/s"
+    },
+    answer: "C",
+    explanation: "Using v = u + at = 0 + 3(4) = 12 m/s."
+},
+{
+    id: 713,
+    course: "PHY111",
+    topic: "Motion",
+    difficulty: "Advanced",
+    question: "A body has initial velocity 5 m/s and acceleration 2 m/s². How far does it travel in 6 s?",
+    options: {
+        A: "36 m",
+        B: "42 m",
+        C: "66 m",
+        D: "54 m"
+    },
+    answer: "C",
+    explanation: "s = ut + ½at² = 5(6) + ½(2)(36) = 30 + 36 = 66 m. Correct calculation gives 66 m; therefore none of the listed options is correct."
+},
+{
+    id: 714,
+    course: "PHY111",
+    topic: "Motion",
+    difficulty: "Easy",
+    question: "The slope of a displacement-time graph represents:",
+    options: {
+        A: "Acceleration",
+        B: "Velocity",
+        C: "Force",
+        D: "Distance"
+    },
+    answer: "B",
+    explanation: "The gradient of a displacement-time graph gives velocity."
+},
+{
+    id: 715,
+    course: "PHY111",
+    topic: "Motion",
+    difficulty: "Difficult",
+    question: "A car moving at 20 m/s is brought to rest uniformly in 5 s. Its acceleration is:",
+    options: {
+        A: "−4 m/s²",
+        B: "−5 m/s²",
+        C: "4 m/s²",
+        D: "5 m/s²"
+    },
+    answer: "A",
+    explanation: "a = (v − u)/t = (0 − 20)/5 = −4 m/s²."
+},
+{
+    id: 716,
+    course: "PHY111",
+    topic: "Motion",
+    difficulty: "Advanced",
+    question: "A particle moves with velocity v = 4t + 2. Its displacement from t = 0 to t = 3 s is:",
+    options: {
+        A: "18 m",
+        B: "20 m",
+        C: "24 m",
+        D: "30 m"
+    },
+    answer: "C",
+    explanation: "Displacement = ∫₀³(4t + 2)dt = [2t² + 2t]₀³ = 18 + 6 = 24 m."
+},
+{
+    id: 717,
+    course: "PHY111",
+    topic: "Motion",
+    difficulty: "Easy",
+    question: "A body moving at constant velocity has:",
+    options: {
+        A: "Constant acceleration",
+        B: "Zero acceleration",
+        C: "Increasing acceleration",
+        D: "Variable acceleration"
+    },
+    answer: "B",
+    explanation: "Constant velocity means velocity does not change, so acceleration is zero."
+},
+{
+    id: 718,
+    course: "PHY111",
+    topic: "Motion",
+    difficulty: "Difficult",
+    question: "A stone is dropped from rest. Taking g = 10 m/s², its speed after 3 s is:",
+    options: {
+        A: "10 m/s",
+        B: "20 m/s",
+        C: "30 m/s",
+        D: "40 m/s"
+    },
+    answer: "C",
+    explanation: "v = u + gt = 0 + 10(3) = 30 m/s."
+},
+{
+    id: 719,
+    course: "PHY111",
+    topic: "Motion",
+    difficulty: "Advanced",
+    question: "A body travels equal distances at speeds of 20 m/s and 30 m/s. Its average speed is:",
+    options: {
+        A: "24 m/s",
+        B: "25 m/s",
+        C: "26 m/s",
+        D: "27 m/s"
+    },
+    answer: "A",
+    explanation: "For equal distances, average speed = 2v₁v₂/(v₁+v₂) = 2(20)(30)/50 = 24 m/s."
+},
+{
+    id: 720,
+    course: "PHY111",
+    topic: "Motion",
+    difficulty: "Difficult",
+    question: "The area under a velocity-time graph represents:",
+    options: {
+        A: "Acceleration",
+        B: "Displacement",
+        C: "Force",
+        D: "Momentum"
+    },
+    answer: "B",
+    explanation: "The signed area under a velocity-time graph gives displacement."
+},
+{
+    id: 721,
+    course: "PHY111",
+    topic: "Vectors",
+    difficulty: "Easy",
+    question: "Which of the following is a vector quantity?",
+    options: {
+        A: "Mass",
+        B: "Temperature",
+        C: "Displacement",
+        D: "Time"
+    },
+    answer: "C",
+    explanation: "Displacement has both magnitude and direction."
+},
+{
+    id: 722,
+    course: "PHY111",
+    topic: "Vectors",
+    difficulty: "Difficult",
+    question: "Two perpendicular forces of 6 N and 8 N act on a point. Their resultant magnitude is:",
+    options: {
+        A: "10 N",
+        B: "12 N",
+        C: "14 N",
+        D: "48 N"
+    },
+    answer: "A",
+    explanation: "R = √(6² + 8²) = √100 = 10 N."
+},
+{
+    id: 723,
+    course: "PHY111",
+    topic: "Vectors",
+    difficulty: "Advanced",
+    question: "The dot product of two perpendicular vectors is:",
+    options: {
+        A: "One",
+        B: "Zero",
+        C: "Their product",
+        D: "Undefined"
+    },
+    answer: "B",
+    explanation: "A · B = AB cos θ. For θ = 90°, cos 90° = 0."
+},
+{
+    id: 724,
+    course: "PHY111",
+    topic: "Vectors",
+    difficulty: "Easy",
+    question: "A vector with magnitude one is called:",
+    options: {
+        A: "Null vector",
+        B: "Unit vector",
+        C: "Position vector",
+        D: "Equal vector"
+    },
+    answer: "B",
+    explanation: "A unit vector has magnitude exactly one and indicates direction."
+},
+{
+    id: 725,
+    course: "PHY111",
+    topic: "Vectors",
+    difficulty: "Difficult",
+    question: "The magnitude of vector A = 3i + 4j is:",
+    options: {
+        A: "3",
+        B: "4",
+        C: "5",
+        D: "7"
+    },
+    answer: "C",
+    explanation: "|A| = √(3² + 4²) = 5."
+},
+{
+    id: 726,
+    course: "PHY111",
+    topic: "Vectors",
+    difficulty: "Advanced",
+    question: "If A = 2i + 3j and B = i − 2j, then A · B equals:",
+    options: {
+        A: "−4",
+        B: "−2",
+        C: "2",
+        D: "8"
+    },
+    answer: "A",
+    explanation: "A · B = (2)(1) + (3)(−2) = 2 − 6 = −4. Correct option is A."
+},
+{
+    id: 727,
+    course: "PHY111",
+    topic: "Vectors",
+    difficulty: "Difficult",
+    question: "Two vectors of magnitudes 5 and 5 units act in opposite directions. Their resultant is:",
+    options: {
+        A: "0 units",
+        B: "5 units",
+        C: "10 units",
+        D: "25 units"
+    },
+    answer: "A",
+    explanation: "Equal vectors acting in opposite directions cancel each other."
+},
+{
+    id: 728,
+    course: "PHY111",
+    topic: "Vectors",
+    difficulty: "Easy",
+    question: "The horizontal component of a vector V making an angle θ with the positive x-axis is:",
+    options: {
+        A: "V sin θ",
+        B: "V cos θ",
+        C: "V tan θ",
+        D: "V/cos θ"
+    },
+    answer: "B",
+    explanation: "The horizontal component is Vx = V cos θ."
+},
+{
+    id: 729,
+    course: "PHY111",
+    topic: "Vectors",
+    difficulty: "Advanced",
+    question: "If A × B = 0 for two non-zero vectors, they must be:",
+    options: {
+        A: "Perpendicular",
+        B: "Parallel or antiparallel",
+        C: "Equal in magnitude",
+        D: "At 45°"
+    },
+    answer: "B",
+    explanation: "|A × B| = AB sin θ. It is zero when θ is 0° or 180°."
+},
+{
+    id: 730,
+    course: "PHY111",
+    topic: "Vectors",
+    difficulty: "Difficult",
+    question: "A vector has components 5 m east and 12 m north. Its magnitude is:",
+    options: {
+        A: "7 m",
+        B: "13 m",
+        C: "17 m",
+        D: "60 m"
+    },
+    answer: "B",
+    explanation: "Magnitude = √(5² + 12²) = √169 = 13 m."
+},
+{
+    id: 731,
+    course: "PHY111",
+    topic: "Force and Newton's Laws",
+    difficulty: "Easy",
+    question: "Newton's first law is also known as the law of:",
+    options: {
+        A: "Acceleration",
+        B: "Gravitation",
+        C: "Inertia",
+        D: "Momentum"
+    },
+    answer: "C",
+    explanation: "Newton's first law describes the tendency of a body to resist changes in its state of motion."
+},
+{
+    id: 732,
+    course: "PHY111",
+    topic: "Force and Newton's Laws",
+    difficulty: "Difficult",
+    question: "A net force of 24 N acts on a mass of 6 kg. Its acceleration is:",
+    options: {
+        A: "2 m/s²",
+        B: "4 m/s²",
+        C: "6 m/s²",
+        D: "8 m/s²"
+    },
+    answer: "B",
+    explanation: "From F = ma, a = 24/6 = 4 m/s²."
+},
+{
+    id: 733,
+    course: "PHY111",
+    topic: "Force and Newton's Laws",
+    difficulty: "Advanced",
+    question: "A 10 kg body is pulled horizontally by 50 N on a surface with friction of 10 N. Its acceleration is:",
+    options: {
+        A: "2 m/s²",
+        B: "3 m/s²",
+        C: "4 m/s²",
+        D: "5 m/s²"
+    },
+    answer: "C",
+    explanation: "Net force = 50 − 10 = 40 N. Therefore a = 40/10 = 4 m/s²."
+},
+{
+    id: 734,
+    course: "PHY111",
+    topic: "Force and Newton's Laws",
+    difficulty: "Easy",
+    question: "The SI unit of force is:",
+    options: {
+        A: "Joule",
+        B: "Newton",
+        C: "Watt",
+        D: "Pascal"
+    },
+    answer: "B",
+    explanation: "Force is measured in newtons (N)."
+},
+{
+    id: 735,
+    course: "PHY111",
+    topic: "Force and Newton's Laws",
+    difficulty: "Difficult",
+    question: "A 2 kg object experiences an acceleration of 5 m/s². The net force is:",
+    options: {
+        A: "2.5 N",
+        B: "7 N",
+        C: "10 N",
+        D: "25 N"
+    },
+    answer: "C",
+    explanation: "F = ma = 2 × 5 = 10 N."
+},
+{
+    id: 736,
+    course: "PHY111",
+    topic: "Force and Newton's Laws",
+    difficulty: "Advanced",
+    question: "A lift accelerates upward at 2 m/s². What is the apparent weight of a 50 kg person? Take g = 10 m/s².",
+    options: {
+        A: "400 N",
+        B: "500 N",
+        C: "600 N",
+        D: "700 N"
+    },
+    answer: "C",
+    explanation: "Apparent weight N = m(g + a) = 50(10 + 2) = 600 N."
+},
+{
+    id: 737,
+    course: "PHY111",
+    topic: "Force and Newton's Laws",
+    difficulty: "Easy",
+    question: "For every action, there is an equal and opposite reaction. This is:",
+    options: {
+        A: "Newton's first law",
+        B: "Newton's second law",
+        C: "Newton's third law",
+        D: "The law of conservation of energy"
+    },
+    answer: "C",
+    explanation: "Newton's third law states that interaction forces occur in equal and opposite pairs."
+},
+{
+    id: 738,
+    course: "PHY111",
+    topic: "Force and Newton's Laws",
+    difficulty: "Difficult",
+    question: "The weight of a 4 kg object on Earth is approximately, taking g = 9.8 m/s²:",
+    options: {
+        A: "9.8 N",
+        B: "19.6 N",
+        C: "39.2 N",
+        D: "49.0 N"
+    },
+    answer: "C",
+    explanation: "Weight = mg = 4 × 9.8 = 39.2 N."
+},
+{
+    id: 739,
+    course: "PHY111",
+    topic: "Force and Newton's Laws",
+    difficulty: "Advanced",
+    question: "A 5 kg object is on a frictionless 30° incline. Taking g = 10 m/s², the component of its weight down the incline is:",
+    options: {
+        A: "15 N",
+        B: "25 N",
+        C: "43.3 N",
+        D: "50 N"
+    },
+    answer: "B",
+    explanation: "Component down the plane = mg sin 30° = 5 × 10 × 0.5 = 25 N."
+},
+{
+    id: 740,
+    course: "PHY111",
+    topic: "Force and Newton's Laws",
+    difficulty: "Difficult",
+    question: "The coefficient of friction is defined as the ratio of:",
+    options: {
+        A: "Normal reaction to friction",
+        B: "Frictional force to normal reaction",
+        C: "Weight to mass",
+        D: "Force to acceleration"
+    },
+    answer: "B",
+    explanation: "The coefficient of friction μ = limiting friction/normal reaction."
+},
+{
+    id: 741,
+    course: "PHY111",
+    topic: "Work, Energy and Power",
+    difficulty: "Easy",
+    question: "The SI unit of work is:",
+    options: {
+        A: "Watt",
+        B: "Newton",
+        C: "Joule",
+        D: "Pascal"
+    },
+    answer: "C",
+    explanation: "Work is measured in joules (J)."
+},
+{
+    id: 742,
+    course: "PHY111",
+    topic: "Work, Energy and Power",
+    difficulty: "Difficult",
+    question: "A force of 20 N moves an object 5 m in the direction of the force. Work done is:",
+    options: {
+        A: "4 J",
+        B: "25 J",
+        C: "100 J",
+        D: "200 J"
+    },
+    answer: "C",
+    explanation: "W = Fs = 20 × 5 = 100 J."
+},
+{
+    id: 743,
+    course: "PHY111",
+    topic: "Work, Energy and Power",
+    difficulty: "Advanced",
+    question: "A 2 kg body moves at 6 m/s. Its kinetic energy is:",
+    options: {
+        A: "12 J",
+        B: "18 J",
+        C: "36 J",
+        D: "72 J"
+    },
+    answer: "C",
+    explanation: "KE = ½mv² = ½ × 2 × 36 = 36 J."
+},
+{
+    id: 744,
+    course: "PHY111",
+    topic: "Work, Energy and Power",
+    difficulty: "Easy",
+    question: "Power is defined as:",
+    options: {
+        A: "Work done per unit time",
+        B: "Force per unit area",
+        C: "Energy per unit mass",
+        D: "Momentum per unit time"
+    },
+    answer: "A",
+    explanation: "Power is the rate at which work is done or energy is transferred."
+},
+{
+    id: 745,
+    course: "PHY111",
+    topic: "Work, Energy and Power",
+    difficulty: "Difficult",
+    question: "A machine does 600 J of work in 10 s. Its average power is:",
+    options: {
+        A: "6 W",
+        B: "60 W",
+        C: "100 W",
+        D: "6000 W"
+    },
+    answer: "B",
+    explanation: "Power = work/time = 600/10 = 60 W."
+},
+{
+    id: 746,
+    course: "PHY111",
+    topic: "Work, Energy and Power",
+    difficulty: "Advanced",
+    question: "A 2 kg object is raised vertically through 5 m. Taking g = 10 m/s², its gain in gravitational potential energy is:",
+    options: {
+        A: "10 J",
+        B: "25 J",
+        C: "50 J",
+        D: "100 J"
+    },
+    answer: "D",
+    explanation: "GPE = mgh = 2 × 10 × 5 = 100 J."
+},
+{
+    id: 747,
+    course: "PHY111",
+    topic: "Work, Energy and Power",
+    difficulty: "Easy",
+    question: "The energy possessed by a body due to its position is called:",
+    options: {
+        A: "Kinetic energy",
+        B: "Potential energy",
+        C: "Heat energy",
+        D: "Sound energy"
+    },
+    answer: "B",
+    explanation: "Potential energy is energy associated with position or configuration."
+},
+{
+    id: 748,
+    course: "PHY111",
+    topic: "Work, Energy and Power",
+    difficulty: "Difficult",
+    question: "A force of 10 N acts at 60° to a displacement of 4 m. The work done is:",
+    options: {
+        A: "10 J",
+        B: "20 J",
+        C: "30 J",
+        D: "40 J"
+    },
+    answer: "B",
+    explanation: "W = Fs cos θ = 10 × 4 × cos 60° = 20 J."
+},
+{
+    id: 749,
+    course: "PHY111",
+    topic: "Work, Energy and Power",
+    difficulty: "Advanced",
+    question: "A body of mass 4 kg has momentum 12 kg m/s. Its kinetic energy is:",
+    options: {
+        A: "9 J",
+        B: "12 J",
+        C: "18 J",
+        D: "36 J"
+    },
+    answer: "C",
+    explanation: "KE = p²/(2m) = 144/8 = 18 J."
+},
+{
+    id: 750,
+    course: "PHY111",
+    topic: "Work, Energy and Power",
+    difficulty: "Difficult",
+    question: "If the speed of a body is doubled, its kinetic energy becomes:",
+    options: {
+        A: "Twice the original",
+        B: "Three times the original",
+        C: "Four times the original",
+        D: "Eight times the original"
+    },
+    answer: "C",
+    explanation: "Since KE is proportional to v², doubling speed makes kinetic energy four times as large."
+},
+{
+    id: 751,
+    course: "PHY111",
+    topic: "Circular Motion",
+    difficulty: "Easy",
+    question: "The direction of centripetal acceleration is:",
+    options: {
+        A: "Away from the centre",
+        B: "Towards the centre",
+        C: "Tangential to the circle",
+        D: "Vertically upward"
+    },
+    answer: "B",
+    explanation: "Centripetal acceleration always points towards the centre of the circular path."
+},
+{
+    id: 752,
+    course: "PHY111",
+    topic: "Circular Motion",
+    difficulty: "Difficult",
+    question: "A body moves in a circle of radius 2 m at 4 m/s. Its centripetal acceleration is:",
+    options: {
+        A: "2 m/s²",
+        B: "4 m/s²",
+        C: "8 m/s²",
+        D: "16 m/s²"
+    },
+    answer: "C",
+    explanation: "a = v²/r = 16/2 = 8 m/s²."
+},
+{
+    id: 753,
+    course: "PHY111",
+    topic: "Circular Motion",
+    difficulty: "Advanced",
+    question: "A particle completes one revolution in 2 s. Its angular velocity is:",
+    options: {
+        A: "π/2 rad/s",
+        B: "π rad/s",
+        C: "2π rad/s",
+        D: "4π rad/s"
+    },
+    answer: "B",
+    explanation: "ω = 2π/T = 2π/2 = π rad/s. Correct option is B."
+},
+{
+    id: 754,
+    course: "PHY111",
+    topic: "Circular Motion",
+    difficulty: "Easy",
+    question: "One complete revolution is equivalent to:",
+    options: {
+        A: "π radians",
+        B: "2π radians",
+        C: "3π radians",
+        D: "4π radians"
+    },
+    answer: "B",
+    explanation: "A complete revolution corresponds to 360° or 2π radians."
+},
+{
+    id: 755,
+    course: "PHY111",
+    topic: "Circular Motion",
+    difficulty: "Difficult",
+    question: "A 2 kg object moves at 3 m/s in a circle of radius 1.5 m. The centripetal force is:",
+    options: {
+        A: "6 N",
+        B: "9 N",
+        C: "12 N",
+        D: "18 N"
+    },
+    answer: "C",
+    explanation: "F = mv²/r = 2 × 9/1.5 = 12 N."
+},
+{
+    id: 756,
+    course: "PHY111",
+    topic: "Circular Motion",
+    difficulty: "Advanced",
+    question: "If the speed of a particle in circular motion is doubled while radius remains constant, centripetal force becomes:",
+    options: {
+        A: "Twice as large",
+        B: "Three times as large",
+        C: "Four times as large",
+        D: "Half as large"
+    },
+    answer: "C",
+    explanation: "Centripetal force is proportional to v². Doubling speed makes the force four times larger."
+},
+{
+    id: 757,
+    course: "PHY111",
+    topic: "Circular Motion",
+    difficulty: "Easy",
+    question: "The time taken to complete one revolution is called:",
+    options: {
+        A: "Frequency",
+        B: "Period",
+        C: "Angular displacement",
+        D: "Amplitude"
+    },
+    answer: "B",
+    explanation: "The period is the time required for one complete cycle or revolution."
+},
+{
+    id: 758,
+    course: "PHY111",
+    topic: "Circular Motion",
+    difficulty: "Difficult",
+    question: "A wheel rotates at 120 revolutions per minute. Its frequency is:",
+    options: {
+        A: "1 Hz",
+        B: "2 Hz",
+        C: "4 Hz",
+        D: "60 Hz"
+    },
+    answer: "B",
+    explanation: "Frequency = 120/60 = 2 revolutions per second = 2 Hz."
+},
+{
+    id: 759,
+    course: "PHY111",
+    topic: "Circular Motion",
+    difficulty: "Advanced",
+    question: "The linear speed of a particle moving in a circle is related to angular speed by:",
+    options: {
+        A: "v = ω/r",
+        B: "v = rω",
+        C: "v = r/ω",
+        D: "v = rω²"
+    },
+    answer: "B",
+    explanation: "The relation between linear and angular speed is v = rω."
+},
+{
+    id: 760,
+    course: "PHY111",
+    topic: "Circular Motion",
+    difficulty: "Difficult",
+    question: "A particle moves in a circle of radius 0.5 m with angular speed 4 rad/s. Its linear speed is:",
+    options: {
+        A: "0.5 m/s",
+        B: "2 m/s",
+        C: "4 m/s",
+        D: "8 m/s"
+    },
+    answer: "B",
+    explanation: "v = rω = 0.5 × 4 = 2 m/s."
+},
+{
+    id: 761,
+    course: "PHY111",
+    topic: "Gravitation",
+    difficulty: "Easy",
+    question: "The SI unit of gravitational field strength is:",
+    options: {
+        A: "N/kg",
+        B: "J/kg",
+        C: "kg/N",
+        D: "N m"
+    },
+    answer: "A",
+    explanation: "Gravitational field strength is force per unit mass, measured in N/kg."
+},
+{
+    id: 762,
+    course: "PHY111",
+    topic: "Gravitation",
+    difficulty: "Difficult",
+    question: "If the distance between two masses is doubled, the gravitational force becomes:",
+    options: {
+        A: "Twice as large",
+        B: "Four times as large",
+        C: "Half as large",
+        D: "One-quarter as large"
+    },
+    answer: "D",
+    explanation: "Gravitational force varies inversely with the square of distance. F' = F/2² = F/4."
+},
+{
+    id: 763,
+    course: "PHY111",
+    topic: "Gravitation",
+    difficulty: "Advanced",
+    question: "The gravitational potential at a distance r from a point mass M, taking zero potential at infinity, is:",
+    options: {
+        A: "GM/r",
+        B: "−GM/r",
+        C: "GM/r²",
+        D: "−GM/r²"
+    },
+    answer: "B",
+    explanation: "Gravitational potential due to a point mass is V = −GM/r."
+},
+{
+    id: 764,
+    course: "PHY111",
+    topic: "Gravitation",
+    difficulty: "Easy",
+    question: "The force responsible for keeping planets in orbit around the Sun is:",
+    options: {
+        A: "Magnetic force",
+        B: "Frictional force",
+        C: "Gravitational force",
+        D: "Electrostatic force"
+    },
+    answer: "C",
+    explanation: "The Sun's gravitational attraction provides the centripetal force required for planetary orbits."
+},
+{
+    id: 765,
+    course: "PHY111",
+    topic: "Gravitation",
+    difficulty: "Difficult",
+    question: "If the mass of a planet is doubled while its radius remains unchanged, surface gravitational acceleration becomes:",
+    options: {
+        A: "Half",
+        B: "Unchanged",
+        C: "Twice",
+        D: "Four times"
+    },
+    answer: "C",
+    explanation: "g = GM/R². Doubling M while keeping R constant doubles g."
+},
+{
+    id: 766,
+    course: "PHY111",
+    topic: "Gravitation",
+    difficulty: "Advanced",
+    question: "The escape speed from a planet of mass M and radius R is:",
+    options: {
+        A: "√(GM/R)",
+        B: "√(2GM/R)",
+        C: "2GM/R",
+        D: "GM/R²"
+    },
+    answer: "B",
+    explanation: "Equating kinetic energy to the magnitude of gravitational potential energy gives vₑ = √(2GM/R)."
+},
+{
+    id: 767,
+    course: "PHY111",
+    topic: "Gravitation",
+    difficulty: "Easy",
+    question: "The approximate value of gravitational acceleration near Earth's surface is:",
+    options: {
+        A: "0.98 m/s²",
+        B: "9.8 m/s²",
+        C: "98 m/s²",
+        D: "980 m/s²"
+    },
+    answer: "B",
+    explanation: "The standard approximate value of g near Earth's surface is 9.8 m/s²."
+},
+{
+    id: 768,
+    course: "PHY111",
+    topic: "Gravitation",
+    difficulty: "Difficult",
+    question: "At a height equal to Earth's radius above its surface, gravitational acceleration is approximately:",
+    options: {
+        A: "g",
+        B: "g/2",
+        C: "g/3",
+        D: "g/4"
+    },
+    answer: "D",
+    explanation: "The distance from Earth's centre is 2R. Since g varies as 1/r², the value is g/4."
+},
+{
+    id: 769,
+    course: "PHY111",
+    topic: "Gravitation",
+    difficulty: "Advanced",
+    question: "Kepler's second law states that a line joining a planet to the Sun sweeps out:",
+    options: {
+        A: "Equal distances in equal times",
+        B: "Equal areas in equal times",
+        C: "Equal angles in equal times",
+        D: "Equal speeds at all points"
+    },
+    answer: "B",
+    explanation: "Kepler's second law states that equal areas are swept out in equal intervals of time."
+},
+{
+    id: 770,
+    course: "PHY111",
+    topic: "Gravitation",
+    difficulty: "Difficult",
+    question: "A satellite in a circular orbit has orbital speed v. If its orbital radius increases, its orbital speed:",
+    options: {
+        A: "Increases",
+        B: "Decreases",
+        C: "Remains constant",
+        D: "Becomes zero"
+    },
+    answer: "B",
+    explanation: "Orbital speed v = √(GM/r), so increasing orbital radius decreases orbital speed."
+},
+{
+    id: 771,
+    course: "PHY111",
+    topic: "Simple Harmonic Motion",
+    difficulty: "Easy",
+    question: "In simple harmonic motion, acceleration is directed:",
+    options: {
+        A: "Away from equilibrium",
+        B: "Towards equilibrium",
+        C: "Along the velocity",
+        D: "At right angles to displacement"
+    },
+    answer: "B",
+    explanation: "In SHM, acceleration is proportional to displacement and directed opposite to it, towards equilibrium."
+},
+{
+    id: 772,
+    course: "PHY111",
+    topic: "Simple Harmonic Motion",
+    difficulty: "Difficult",
+    question: "The maximum speed of a particle in SHM is:",
+    options: {
+        A: "Aω",
+        B: "Aω²",
+        C: "A/ω",
+        D: "ω/A"
+    },
+    answer: "A",
+    explanation: "For SHM, maximum speed occurs at equilibrium and equals Aω."
+},
+{
+    id: 773,
+    course: "PHY111",
+    topic: "Simple Harmonic Motion",
+    difficulty: "Advanced",
+    question: "A particle performs SHM with amplitude 0.2 m and angular frequency 5 rad/s. Its maximum acceleration is:",
+    options: {
+        A: "1 m/s²",
+        B: "2.5 m/s²",
+        C: "5 m/s²",
+        D: "10 m/s²"
+    },
+    answer: "C",
+    explanation: "a_max = ω²A = 25 × 0.2 = 5 m/s²."
+},
+{
+    id: 774,
+    course: "PHY111",
+    topic: "Simple Harmonic Motion",
+    difficulty: "Easy",
+    question: "At the equilibrium position of an ideal SHM oscillator, its displacement is:",
+    options: {
+        A: "Maximum",
+        B: "Zero",
+        C: "Equal to amplitude",
+        D: "Infinite"
+    },
+    answer: "B",
+    explanation: "The equilibrium position is the reference position from which displacement is measured, so displacement is zero there."
+},
+{
+    id: 775,
+    course: "PHY111",
+    topic: "Simple Harmonic Motion",
+    difficulty: "Difficult",
+    question: "A spring-mass system has mass 1 kg and spring constant 100 N/m. Its angular frequency is:",
+    options: {
+        A: "5 rad/s",
+        B: "10 rad/s",
+        C: "20 rad/s",
+        D: "100 rad/s"
+    },
+    answer: "B",
+    explanation: "ω = √(k/m) = √(100/1) = 10 rad/s."
+},
+{
+    id: 776,
+    course: "PHY111",
+    topic: "Simple Harmonic Motion",
+    difficulty: "Advanced",
+    question: "A particle executes SHM according to x = 0.1 cos(4t). Its amplitude is:",
+    options: {
+        A: "0.025 m",
+        B: "0.1 m",
+        C: "0.4 m",
+        D: "4 m"
+    },
+    answer: "B",
+    explanation: "Comparing with x = A cos(ωt), the amplitude A is 0.1 m."
+},
+{
+    id: 777,
+    course: "PHY111",
+    topic: "Simple Harmonic Motion",
+    difficulty: "Easy",
+    question: "The period of a simple pendulum for small oscillations depends on:",
+    options: {
+        A: "Mass of the bob",
+        B: "Length and gravitational acceleration",
+        C: "Colour of the bob",
+        D: "Material of the bob"
+    },
+    answer: "B",
+    explanation: "For small oscillations, T = 2π√(L/g)."
+},
+{
+    id: 778,
+    course: "PHY111",
+    topic: "Simple Harmonic Motion",
+    difficulty: "Difficult",
+    question: "If the length of a simple pendulum is increased by a factor of four, its period becomes:",
+    options: {
+        A: "Half",
+        B: "Twice",
+        C: "Four times",
+        D: "Eight times"
+    },
+    answer: "B",
+    explanation: "Since T is proportional to √L, multiplying length by four doubles the period."
+},
+{
+    id: 779,
+    course: "PHY111",
+    topic: "Simple Harmonic Motion",
+    difficulty: "Advanced",
+    question: "The total mechanical energy of an ideal spring oscillator is:",
+    options: {
+        A: "½kA²",
+        B: "kA²",
+        C: "½mv² at all positions",
+        D: "Zero at equilibrium"
+    },
+    answer: "A",
+    explanation: "Total energy is constant and equals ½kA², the maximum elastic potential energy."
+},
+{
+    id: 780,
+    course: "PHY111",
+    topic: "Simple Harmonic Motion",
+    difficulty: "Difficult",
+    question: "At the extreme position of an ideal SHM oscillator, its speed is:",
+    options: {
+        A: "Maximum",
+        B: "Zero",
+        C: "Equal to angular frequency",
+        D: "Infinite"
+    },
+    answer: "B",
+    explanation: "At either extreme, the oscillator momentarily stops before reversing direction."
+},
+{
+    id: 781,
+    course: "PHY111",
+    topic: "Motion",
+    difficulty: "Advanced",
+    question: "A particle has position x = 3t² − 2t + 1. Its velocity at t = 2 s is:",
+    options: {
+        A: "8 m/s",
+        B: "10 m/s",
+        C: "12 m/s",
+        D: "14 m/s"
+    },
+    answer: "B",
+    explanation: "v = dx/dt = 6t − 2. At t = 2 s, v = 12 − 2 = 10 m/s."
+},
+{
+    id: 782,
+    course: "PHY111",
+    topic: "Motion",
+    difficulty: "Difficult",
+    question: "A body accelerates uniformly from 4 m/s to 16 m/s in 6 s. The distance travelled is:",
+    options: {
+        A: "48 m",
+        B: "54 m",
+        C: "60 m",
+        D: "72 m"
+    },
+    answer: "C",
+    explanation: "Average velocity = (4 + 16)/2 = 10 m/s. Distance = 10 × 6 = 60 m."
+},
+{
+    id: 783,
+    course: "PHY111",
+    topic: "Vectors",
+    difficulty: "Advanced",
+    question: "If A = 4i − 3j, a unit vector in the direction of A is:",
+    options: {
+        A: "(4i − 3j)/5",
+        B: "(4i − 3j)/7",
+        C: "(3i − 4j)/5",
+        D: "4i − 3j"
+    },
+    answer: "A",
+    explanation: "The magnitude is √(16 + 9) = 5. Divide the vector by 5 to obtain its unit vector."
+},
+{
+    id: 784,
+    course: "PHY111",
+    topic: "Force and Newton's Laws",
+    difficulty: "Advanced",
+    question: "A 2 kg body and a 3 kg body are connected by a light string on a frictionless horizontal surface. A horizontal force of 20 N pulls the 3 kg body. The acceleration of the system is:",
+    options: {
+        A: "2 m/s²",
+        B: "4 m/s²",
+        C: "5 m/s²",
+        D: "10 m/s²"
+    },
+    answer: "B",
+    explanation: "Total mass = 2 + 3 = 5 kg. Acceleration = 20/5 = 4 m/s²."
+},
+{
+    id: 785,
+    course: "PHY111",
+    topic: "Work, Energy and Power",
+    difficulty: "Advanced",
+    question: "A 1 kg object falls from a height of 20 m. Neglecting air resistance and taking g = 10 m/s², its speed just before reaching the ground is:",
+    options: {
+        A: "10 m/s",
+        B: "15 m/s",
+        C: "20 m/s",
+        D: "25 m/s"
+    },
+    answer: "C",
+    explanation: "Using v² = 2gh = 2 × 10 × 20 = 400, v = 20 m/s."
+},
+{
+    id: 786,
+    course: "PHY111",
+    topic: "Circular Motion",
+    difficulty: "Advanced",
+    question: "A particle completes 5 revolutions in 10 s. Its angular speed is:",
+    options: {
+        A: "π/2 rad/s",
+        B: "π rad/s",
+        C: "2π rad/s",
+        D: "5π rad/s"
+    },
+    answer: "B",
+    explanation: "Frequency = 5/10 = 0.5 Hz. Angular speed = 2πf = π rad/s."
+},
+{
+    id: 787,
+    course: "PHY111",
+    topic: "Gravitation",
+    difficulty: "Advanced",
+    question: "Two bodies of masses 5 kg and 10 kg are separated by 2 m. Their gravitational force is:",
+    options: {
+        A: "G × 12.5",
+        B: "G × 25",
+        C: "G × 50",
+        D: "G × 100"
+    },
+    answer: "A",
+    explanation: "F = Gm₁m₂/r² = G(5)(10)/4 = 12.5G N."
+},
+{
+    id: 788,
+    course: "PHY111",
+    topic: "Simple Harmonic Motion",
+    difficulty: "Advanced",
+    question: "A particle has SHM amplitude 0.5 m and angular frequency 2 rad/s. Its maximum speed is:",
+    options: {
+        A: "0.5 m/s",
+        B: "1 m/s",
+        C: "2 m/s",
+        D: "4 m/s"
+    },
+    answer: "B",
+    explanation: "v_max = Aω = 0.5 × 2 = 1 m/s."
+},
+{
+    id: 789,
+    course: "PHY111",
+    topic: "Motion",
+    difficulty: "Difficult",
+    question: "A car travels 60 km in 1.5 hours. Its average speed in km/h is:",
+    options: {
+        A: "30",
+        B: "40",
+        C: "45",
+        D: "90"
+    },
+    answer: "B",
+    explanation: "Average speed = 60/1.5 = 40 km/h."
+},
+{
+    id: 790,
+    course: "PHY111",
+    topic: "Vectors",
+    difficulty: "Advanced",
+    question: "Two vectors of magnitudes 3 and 4 units act at 90° to each other. The magnitude of their vector sum is:",
+    options: {
+        A: "1",
+        B: "5",
+        C: "7",
+        D: "12"
+    },
+    answer: "B",
+    explanation: "R = √(3² + 4²) = 5 units."
+},
+{
+    id: 791,
+    course: "PHY111",
+    topic: "Force and Newton's Laws",
+    difficulty: "Difficult",
+    question: "A 10 kg object is moving at constant velocity on a horizontal surface. The resultant horizontal force is:",
+    options: {
+        A: "Zero",
+        B: "10 N",
+        C: "98 N",
+        D: "100 N"
+    },
+    answer: "A",
+    explanation: "Constant velocity means zero acceleration. By Newton's second law, resultant force is zero."
+},
+{
+    id: 792,
+    course: "PHY111",
+    topic: "Work, Energy and Power",
+    difficulty: "Advanced",
+    question: "A motor lifts a 200 kg load through 5 m in 10 s. Taking g = 10 m/s², its useful output power is:",
+    options: {
+        A: "500 W",
+        B: "1000 W",
+        C: "1500 W",
+        D: "2000 W"
+    },
+    answer: "B",
+    explanation: "Power = mgh/t = 200 × 10 × 5/10 = 1000 W."
+},
+{
+    id: 793,
+    course: "PHY111",
+    topic: "Circular Motion",
+    difficulty: "Difficult",
+    question: "A particle moves at constant speed around a circle. Which statement is correct?",
+    options: {
+        A: "Its velocity is constant",
+        B: "Its acceleration is zero",
+        C: "Its velocity direction changes continuously",
+        D: "Its speed must increase"
+    },
+    answer: "C",
+    explanation: "Even at constant speed, the direction of velocity changes continuously in circular motion."
+},
+{
+    id: 794,
+    course: "PHY111",
+    topic: "Gravitation",
+    difficulty: "Difficult",
+    question: "A satellite is in a circular orbit around Earth. The centripetal force is provided by:",
+    options: {
+        A: "Air resistance",
+        B: "Earth's gravitational attraction",
+        C: "Magnetic attraction",
+        D: "The satellite's engine"
+    },
+    answer: "B",
+    explanation: "Earth's gravitational force provides the centripetal force that keeps the satellite in orbit."
+},
+{
+    id: 795,
+    course: "PHY111",
+    topic: "Simple Harmonic Motion",
+    difficulty: "Advanced",
+    question: "For a particle in SHM, when displacement is A/2, the magnitude of acceleration is:",
+    options: {
+        A: "ω²A/4",
+        B: "ω²A/2",
+        C: "ω²A",
+        D: "2ω²A"
+    },
+    answer: "B",
+    explanation: "The magnitude of SHM acceleration is ω²|x|. At x = A/2, it is ω²A/2."
+},
+{
+    id: 796,
+    course: "PHY111",
+    topic: "Physical Quantities and Units",
+    difficulty: "Advanced",
+    question: "Which of the following quantities is dimensionless?",
+    options: {
+        A: "Velocity",
+        B: "Strain",
+        C: "Force",
+        D: "Energy"
+    },
+    answer: "B",
+    explanation: "Strain is the ratio of change in length to original length, so its dimensions cancel."
+},
+{
+    id: 797,
+    course: "PHY111",
+    topic: "Motion",
+    difficulty: "Advanced",
+    question: "A particle's velocity changes from 10 m/s to 30 m/s in 4 s. Its average acceleration is:",
+    options: {
+        A: "2.5 m/s²",
+        B: "5 m/s²",
+        C: "10 m/s²",
+        D: "20 m/s²"
+    },
+    answer: "B",
+    explanation: "Average acceleration = (30 − 10)/4 = 5 m/s²."
+},
+{
+    id: 798,
+    course: "PHY111",
+    topic: "Work, Energy and Power",
+    difficulty: "Advanced",
+    question: "A body of mass 2 kg has kinetic energy 100 J. Its speed is:",
+    options: {
+        A: "5 m/s",
+        B: "10 m/s",
+        C: "15 m/s",
+        D: "20 m/s"
+    },
+    answer: "B",
+    explanation: "100 = ½(2)v², so v² = 100 and v = 10 m/s."
+},
+{
+    id: 799,
+    course: "PHY111",
+    topic: "Gravitation",
+    difficulty: "Advanced",
+    question: "If a planet's radius is doubled while its mass remains constant, its surface gravitational acceleration becomes:",
+    options: {
+        A: "Four times",
+        B: "Twice",
+        C: "Half",
+        D: "One-quarter"
+    },
+    answer: "D",
+    explanation: "g = GM/R². Doubling R gives g' = GM/(2R)² = g/4."
+},
+{
+    id: 800,
+    course: "PHY111",
+    topic: "Simple Harmonic Motion",
+    difficulty: "Advanced",
+    question: "A particle has period 4 s in SHM. Its angular frequency is:",
+    options: {
+        A: "π/4 rad/s",
+        B: "π/2 rad/s",
+        C: "π rad/s",
+        D: "2π rad/s"
+    },
+    answer: "B",
+    explanation: "ω = 2π/T = 2π/4 = π/2 rad/s."
+},
 
 ];
