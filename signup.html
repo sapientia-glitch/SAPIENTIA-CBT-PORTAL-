@@ -1,6 +1,6 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,13 +10,12 @@
 
 <body>
 
-    <header>
-        <h1>SAPIENTIA</h1>
-        <p>LEARN • PRACTISE • EXCEL</p>
-    </header>
+<header>
+    <h1>SAPIENTIA</h1>
+    <p>LEARN • PRACTISE • EXCEL</p>
+</header>
 
 <nav class="main-navigation">
-
     <a href="index.html">Home</a>
     <a href="dashboard.html">Dashboard</a>
     <a href="courses.html">Courses</a>
@@ -25,51 +24,146 @@
     <a href="results.html">Results</a>
     <a href="leaderboard.html">Leaderboard</a>
     <a href="profile.html">Profile</a>
-
 </nav>
 
-    <main>
+<main>
 
-        <h2>Create Your Account</h2>
+    <h2>Create Your Account</h2>
 
-        <p>Join SAPIENTIA and begin your learning journey.</p>
+    <p>Join SAPIENTIA and begin your learning journey.</p>
 
-        <form>
+    <form id="signupForm">
 
-            <input
-                type="text"
-                placeholder="Full name"
-                required
-            >
+        <input
+            type="text"
+            id="fullName"
+            placeholder="Full name"
+            autocomplete="name"
+            required
+        >
 
-            <input
-                type="email"
-                placeholder="Email address"
-                required
-            >
+        <br><br>
 
-            <input
-                type="password"
-                placeholder="Create password"
-                required
-            >
+        <input
+            type="email"
+            id="email"
+            placeholder="Email address"
+            autocomplete="email"
+            required
+        >
 
-            <input
-                type="password"
-                placeholder="Confirm password"
-                required
-            >
+        <br><br>
 
-            <button type="submit">CREATE ACCOUNT</button>
+        <input
+            type="password"
+            id="password"
+            placeholder="Create password"
+            autocomplete="new-password"
+            minlength="8"
+            required
+        >
 
-        </form>
+        <br><br>
 
-        <p>
-            Already have an account?
-            <a href="login.html">Student Login</a>
-        </p>
+        <input
+            type="password"
+            id="confirmPassword"
+            placeholder="Confirm password"
+            autocomplete="new-password"
+            minlength="8"
+            required
+        >
 
-    </main>
+        <br><br>
+
+        <button type="submit" id="signupButton">
+            CREATE ACCOUNT
+        </button>
+
+    </form>
+
+    <p id="message" role="status"></p>
+
+    <p>
+        Already have an account?
+        <a href="login.html">Student Login</a>
+    </p>
+
+</main>
+
+<script type="module">
+
+import { auth } from "./firebase.js";
+
+import {
+    createUserWithEmailAndPassword,
+    updateProfile
+} from "https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js";
+
+const form = document.getElementById("signupForm");
+const message = document.getElementById("message");
+const button = document.getElementById("signupButton");
+
+form.addEventListener("submit", async function(event) {
+
+    event.preventDefault();
+
+    const fullName = document.getElementById("fullName").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const password = document.getElementById("password").value;
+    const confirmPassword = document.getElementById("confirmPassword").value;
+
+    if (password !== confirmPassword) {
+        message.textContent = "Passwords do not match.";
+        return;
+    }
+
+    if (password.length < 8) {
+        message.textContent = "Password must contain at least 8 characters.";
+        return;
+    }
+
+    button.disabled = true;
+    button.textContent = "CREATING ACCOUNT...";
+    message.textContent = "";
+
+    try {
+
+        const userCredential = await createUserWithEmailAndPassword(
+            auth,
+            email,
+            password
+        );
+
+        await updateProfile(userCredential.user, {
+            displayName: fullName
+        });
+
+        message.textContent = "Account created successfully!";
+
+        window.location.href = "dashboard.html";
+
+    } catch (error) {
+
+        console.error(error);
+
+        if (error.code === "auth/email-already-in-use") {
+            message.textContent = "This email already has an account.";
+        } else if (error.code === "auth/invalid-email") {
+            message.textContent = "Please enter a valid email address.";
+        } else if (error.code === "auth/weak-password") {
+            message.textContent = "Please choose a stronger password.";
+        } else {
+            message.textContent = "Account creation failed. Please try again.";
+        }
+
+        button.disabled = false;
+        button.textContent = "CREATE ACCOUNT";
+    }
+
+});
+
+</script>
 
 </body>
 </html>
