@@ -27683,5 +27683,5916 @@ explanation: "The constant term occurs when two factors contribute 2/x and one c
     options: { A: "y = x⁴ + 1", B: "y = x⁴ + 2", C: "y = 4x⁴ + 2", D: "y = x³ + 1" },
     answer: "A",
     explanation: "Integrating gives y = x⁴ + C. Using y(1) = 2 gives C = 1."
-},   
+},
+
+,
+{
+    id: 2001,
+    course: "COS111",
+    topic: "Introduction to Computer Science",
+    difficulty: "Easy",
+    question: "What is the primary purpose of a computer?",
+    options: {
+        A: "To process data into useful information",
+        B: "To generate electricity",
+        C: "To manufacture hardware automatically",
+        D: "To replace all human activities"
+    },
+    answer: "A",
+    explanation: "A computer processes data according to instructions to produce useful information."
+},
+{
+    id: 2002,
+    course: "COS111",
+    topic: "Introduction to Computer Science",
+    difficulty: "Easy",
+    question: "Which of the following best describes data?",
+    options: {
+        A: "Processed facts only",
+        B: "Raw facts and figures",
+        C: "A computer program",
+        D: "An operating system"
+    },
+    answer: "B",
+    explanation: "Data consists of raw facts and figures that can be processed into information."
+},
+{
+    id: 2003,
+    course: "COS111",
+    topic: "History and Evolution of Computers",
+    difficulty: "Easy",
+    question: "Which ancient device is commonly regarded as an early calculating tool?",
+    options: {
+        A: "Microprocessor",
+        B: "Mainframe",
+        C: "Abacus",
+        D: "Laptop"
+    },
+    answer: "C",
+    explanation: "The abacus was used for arithmetic calculations long before electronic computers."
+},
+{
+    id: 2004,
+    course: "COS111",
+    topic: "History and Evolution of Computers",
+    difficulty: "Easy",
+    question: "Who is widely known as the father of the computer?",
+    options: {
+        A: "Alan Turing",
+        B: "John von Neumann",
+        C: "Bill Gates",
+        D: "Charles Babbage"
+    },
+    answer: "D",
+    explanation: "Charles Babbage designed the Analytical Engine, an important foundation of modern computing."
+},
+{
+    id: 2005,
+    course: "COS111",
+    topic: "Generations of Computers",
+    difficulty: "Easy",
+    question: "Which technology characterized first-generation computers?",
+    options: {
+        A: "Vacuum tubes",
+        B: "Transistors",
+        C: "Integrated circuits",
+        D: "Microprocessors"
+    },
+    answer: "A",
+    explanation: "First-generation computers used vacuum tubes for electronic circuitry."
+},
+{
+    id: 2006,
+    course: "COS111",
+    topic: "Generations of Computers",
+    difficulty: "Easy",
+    question: "Second-generation computers primarily used which technology?",
+    options: {
+        A: "Vacuum tubes",
+        B: "Transistors",
+        C: "Artificial intelligence",
+        D: "Microprocessors"
+    },
+    answer: "B",
+    explanation: "Transistors replaced vacuum tubes and made second-generation computers smaller and more reliable."
+},
+{
+    id: 2007,
+    course: "COS111",
+    topic: "Classification of Computers",
+    difficulty: "Easy",
+    question: "A computer designed to handle continuous physical values is called a:",
+    options: {
+        A: "Digital computer",
+        B: "Hybrid computer",
+        C: "Analog computer",
+        D: "Mainframe computer"
+    },
+    answer: "C",
+    explanation: "Analog computers process continuously varying quantities such as temperature and pressure."
+},
+{
+    id: 2008,
+    course: "COS111",
+    topic: "Classification of Computers",
+    difficulty: "Easy",
+    question: "Which computer is commonly used for large-scale scientific simulations?",
+    options: {
+        A: "Desktop computer",
+        B: "Tablet",
+        C: "Smartphone",
+        D: "Supercomputer"
+    },
+    answer: "D",
+    explanation: "Supercomputers provide extremely high processing performance for complex computational tasks."
+},
+{
+    id: 2009,
+    course: "COS111",
+    topic: "Computer Hardware",
+    difficulty: "Easy",
+    question: "Which of the following is an example of computer hardware?",
+    options: {
+        A: "Keyboard",
+        B: "Operating system",
+        C: "Spreadsheet application",
+        D: "Web browser"
+    },
+    answer: "A",
+    explanation: "A keyboard is a physical component used to enter data into a computer."
+},
+{
+    id: 2010,
+    course: "COS111",
+    topic: "Computer Software",
+    difficulty: "Easy",
+    question: "Computer software refers to:",
+    options: {
+        A: "The physical parts of a computer",
+        B: "Programs and instructions executed by a computer",
+        C: "Only external storage devices",
+        D: "Electrical cables"
+    },
+    answer: "B",
+    explanation: "Software consists of programs and instructions that direct computer operations."
+},
+{
+    id: 2011,
+    course: "COS111",
+    topic: "Input and Output Devices",
+    difficulty: "Easy",
+    question: "Which device is primarily used to enter text into a computer?",
+    options: {
+        A: "Monitor",
+        B: "Printer",
+        C: "Keyboard",
+        D: "Speaker"
+    },
+    answer: "C",
+    explanation: "A keyboard is an input device used to enter text and commands."
+},
+{
+    id: 2012,
+    course: "COS111",
+    topic: "Input and Output Devices",
+    difficulty: "Easy",
+    question: "Which of the following is an output device?",
+    options: {
+        A: "Mouse",
+        B: "Scanner",
+        C: "Microphone",
+        D: "Monitor"
+    },
+    answer: "D",
+    explanation: "A monitor displays processed information to the user."
+},
+{
+    id: 2013,
+    course: "COS111",
+    topic: "Computer Memory",
+    difficulty: "Easy",
+    question: "Which memory temporarily stores data currently being used by the CPU?",
+    options: {
+        A: "RAM",
+        B: "DVD",
+        C: "ROM",
+        D: "Flash drive"
+    },
+    answer: "A",
+    explanation: "RAM temporarily holds programs and data that are actively being used."
+},
+{
+    id: 2014,
+    course: "COS111",
+    topic: "Computer Memory",
+    difficulty: "Easy",
+    question: "Which memory normally retains its contents when power is switched off?",
+    options: {
+        A: "Cache",
+        B: "ROM",
+        C: "RAM",
+        D: "CPU register"
+    },
+    answer: "B",
+    explanation: "ROM is non-volatile memory and retains stored contents without power."
+},
+{
+    id: 2015,
+    course: "COS111",
+    topic: "Data Storage Devices",
+    difficulty: "Easy",
+    question: "Which storage device uses flash memory?",
+    options: {
+        A: "Magnetic tape",
+        B: "Floppy disk",
+        C: "USB flash drive",
+        D: "Optical disc"
+    },
+    answer: "C",
+    explanation: "USB flash drives use non-volatile flash memory to store data."
+},
+{
+    id: 2016,
+    course: "COS111",
+    topic: "Data Storage Devices",
+    difficulty: "Easy",
+    question: "Which of these is an optical storage medium?",
+    options: {
+        A: "RAM",
+        B: "SSD",
+        C: "Magnetic tape",
+        D: "DVD"
+    },
+    answer: "D",
+    explanation: "A DVD stores information using optical technology and laser reading."
+},
+{
+    id: 2017,
+    course: "COS111",
+    topic: "Central Processing Unit (CPU)",
+    difficulty: "Easy",
+    question: "What does CPU stand for?",
+    options: {
+        A: "Central Processing Unit",
+        B: "Computer Processing Utility",
+        C: "Central Program Utility",
+        D: "Computer Power Unit"
+    },
+    answer: "A",
+    explanation: "CPU stands for Central Processing Unit, the main processor of a computer."
+},
+{
+    id: 2018,
+    course: "COS111",
+    topic: "Central Processing Unit (CPU)",
+    difficulty: "Easy",
+    question: "Which CPU component performs arithmetic and logical operations?",
+    options: {
+        A: "Control unit",
+        B: "Arithmetic Logic Unit",
+        C: "Power supply",
+        D: "Memory controller"
+    },
+    answer: "B",
+    explanation: "The ALU performs arithmetic calculations and logical comparisons."
+},
+{
+    id: 2019,
+    course: "COS111",
+    topic: "Number Systems",
+    difficulty: "Easy",
+    question: "What is the base of the binary number system?",
+    options: {
+        A: "Eight",
+        B: "Ten",
+        C: "Two",
+        D: "Sixteen"
+    },
+    answer: "C",
+    explanation: "Binary uses two digits: 0 and 1."
+},
+{
+    id: 2020,
+    course: "COS111",
+    topic: "Number Systems",
+    difficulty: "Easy",
+    question: "What is the decimal equivalent of binary 1010?",
+    options: {
+        A: "8",
+        B: "12",
+        C: "14",
+        D: "10"
+    },
+    answer: "D",
+    explanation: "1010₂ = 1(8) + 0(4) + 1(2) + 0(1) = 10₁₀."
+},
+{
+    id: 2021,
+    course: "COS111",
+    topic: "Data Representation and Coding",
+    difficulty: "Easy",
+    question: "What is the smallest unit of digital data?",
+    options: {
+        A: "Bit",
+        B: "Byte",
+        C: "Kilobyte",
+        D: "Megabyte"
+    },
+    answer: "A",
+    explanation: "A bit is a binary digit and represents either 0 or 1."
+},
+{
+    id: 2022,
+    course: "COS111",
+    topic: "Data Representation and Coding",
+    difficulty: "Easy",
+    question: "How many bits make up one byte?",
+    options: {
+        A: "4",
+        B: "8",
+        C: "16",
+        D: "32"
+    },
+    answer: "B",
+    explanation: "A standard byte consists of eight bits."
+},
+{
+    id: 2023,
+    course: "COS111",
+    topic: "Computer Architecture",
+    difficulty: "Easy",
+    question: "Which architecture stores program instructions and data in the same memory?",
+    options: {
+        A: "Harvard architecture",
+        B: "Distributed architecture",
+        C: "Von Neumann architecture",
+        D: "Parallel architecture"
+    },
+    answer: "C",
+    explanation: "Von Neumann architecture uses a shared memory space for instructions and data."
+},
+{
+    id: 2024,
+    course: "COS111",
+    topic: "Operating Systems",
+    difficulty: "Easy",
+    question: "Which of the following is an operating system?",
+    options: {
+        A: "Microsoft Word",
+        B: "Google Chrome",
+        C: "Adobe Photoshop",
+        D: "Linux"
+    },
+    answer: "D",
+    explanation: "Linux is an operating system that manages hardware and software resources."
+},
+{
+    id: 2025,
+    course: "COS111",
+    topic: "System Software and Application Software",
+    difficulty: "Easy",
+    question: "Which software is primarily designed to help users perform specific tasks?",
+    options: {
+        A: "Application software",
+        B: "Firmware only",
+        C: "Bootloader",
+        D: "Device driver"
+    },
+    answer: "A",
+    explanation: "Application software helps users perform tasks such as writing, calculations and presentations."
+},
+{
+    id: 2026,
+    course: "COS111",
+    topic: "Computer Networks",
+    difficulty: "Easy",
+    question: "What does LAN stand for?",
+    options: {
+        A: "Large Access Network",
+        B: "Local Area Network",
+        C: "Linked Application Node",
+        D: "Long Area Network"
+    },
+    answer: "B",
+    explanation: "A LAN connects devices within a limited geographical area."
+},
+{
+    id: 2027,
+    course: "COS111",
+    topic: "Internet and World Wide Web",
+    difficulty: "Easy",
+    question: "What is the World Wide Web?",
+    options: {
+        A: "A computer operating system",
+        B: "A physical computer network cable",
+        C: "A system of interlinked web resources accessed over the Internet",
+        D: "A type of computer processor"
+    },
+    answer: "C",
+    explanation: "The Web is a collection of interlinked resources accessed through the Internet."
+},
+{
+    id: 2028,
+    course: "COS111",
+    topic: "Database Fundamentals",
+    difficulty: "Easy",
+    question: "A database is best described as:",
+    options: {
+        A: "A computer virus",
+        B: "A programming language",
+        C: "A computer monitor",
+        D: "An organized collection of related data"
+    },
+    answer: "D",
+    explanation: "A database organizes related data for efficient storage, retrieval and management."
+},
+{
+    id: 2029,
+    course: "COS111",
+    topic: "Algorithms and Problem Solving",
+    difficulty: "Easy",
+    question: "An algorithm is:",
+    options: {
+        A: "A finite sequence of steps for solving a problem",
+        B: "A physical storage device",
+        C: "A computer network",
+        D: "A type of operating system"
+    },
+    answer: "A",
+    explanation: "An algorithm provides an ordered procedure for solving a problem."
+},
+{
+    id: 2030,
+    course: "COS111",
+    topic: "Flowcharts and Pseudocode",
+    difficulty: "Easy",
+    question: "Which flowchart symbol represents a decision?",
+    options: {
+        A: "Rectangle",
+        B: "Diamond",
+        C: "Oval",
+        D: "Parallelogram"
+    },
+    answer: "B",
+    explanation: "A diamond represents a decision or condition with alternative paths."
+},
+{
+    id: 2031,
+    course: "COS111",
+    topic: "Introduction to Programming",
+    difficulty: "Difficult",
+    question: "Which statement best distinguishes a compiler from an interpreter?",
+    options: {
+        A: "A compiler only executes machine code manually",
+        B: "An interpreter always creates an executable file first",
+        C: "A compiler translates source code into another form, often before execution, while an interpreter executes instructions through an interpretation process",
+        D: "There is no functional difference"
+    },
+    answer: "C",
+    explanation: "Compilers commonly translate programs before execution, whereas interpreters process program instructions during execution."
+},
+{
+    id: 2032,
+    course: "COS111",
+    topic: "Programming Languages",
+    difficulty: "Difficult",
+    question: "Which language is generally classified as a high-level programming language?",
+    options: {
+        A: "Machine code",
+        B: "Binary instruction code",
+        C: "Microcode",
+        D: "Python"
+    },
+    answer: "D",
+    explanation: "Python uses human-readable syntax and is classified as a high-level programming language."
+},
+{
+    id: 2033,
+    course: "COS111",
+    topic: "Variables and Data Types",
+    difficulty: "Difficult",
+    question: "In programming, what is the main purpose of declaring a variable's data type?",
+    options: {
+        A: "To specify the kind of value the variable can represent",
+        B: "To determine the computer's screen resolution",
+        C: "To increase internet speed",
+        D: "To eliminate all program errors"
+    },
+    answer: "A",
+    explanation: "A data type defines the nature of values a variable can store and the operations applicable to them."
+},
+{
+    id: 2034,
+    course: "COS111",
+    topic: "Operators and Expressions",
+    difficulty: "Difficult",
+    question: "Using standard arithmetic precedence, evaluate 8 + 3 × 4.",
+    options: {
+        A: "44",
+        B: "20",
+        C: "32",
+        D: "23"
+    },
+    answer: "B",
+    explanation: "Multiplication comes first: 3 × 4 = 12; then 8 + 12 = 20."
+},
+{
+    id: 2035,
+    course: "COS111",
+    topic: "Control Structures",
+    difficulty: "Difficult",
+    question: "Which control structure is most appropriate when a block of code must execute repeatedly while a condition remains true?",
+    options: {
+        A: "Sequence",
+        B: "Selection",
+        C: "Iteration",
+        D: "Declaration"
+    },
+    answer: "C",
+    explanation: "Iteration repeats a block of instructions while a specified condition is satisfied."
+},
+{
+    id: 2036,
+    course: "COS111",
+    topic: "Arrays and Data Structures",
+    difficulty: "Difficult",
+    question: "In most zero-indexed programming languages, what is the index of the first element in an array?",
+    options: {
+        A: "1",
+        B: "-1",
+        C: "The array length",
+        D: "0"
+    },
+    answer: "D",
+    explanation: "Zero-indexed arrays begin at index 0."
+},
+{
+    id: 2037,
+    course: "COS111",
+    topic: "Introduction to Object-Oriented Programming",
+    difficulty: "Difficult",
+    question: "Which OOP concept allows one class to acquire properties and methods from another class?",
+    options: {
+        A: "Inheritance",
+        B: "Encapsulation",
+        C: "Abstraction",
+        D: "Compilation"
+    },
+    answer: "A",
+    explanation: "Inheritance allows a derived class to reuse or extend the features of a base class."
+},
+{
+    id: 2038,
+    course: "COS111",
+    topic: "Computer Security and Cybersecurity",
+    difficulty: "Difficult",
+    question: "Which security principle ensures that information is accessible only to authorized individuals?",
+    options: {
+        A: "Availability",
+        B: "Confidentiality",
+        C: "Redundancy",
+        D: "Portability"
+    },
+    answer: "B",
+    explanation: "Confidentiality protects information from unauthorized disclosure."
+},
+{
+    id: 2039,
+    course: "COS111",
+    topic: "Computer Ethics and Professionalism",
+    difficulty: "Difficult",
+    question: "Using another person's software without permission or an appropriate licence may constitute:",
+    options: {
+        A: "Data compression",
+        B: "System optimization",
+        C: "Software piracy",
+        D: "Database normalization"
+    },
+    answer: "C",
+    explanation: "Unauthorized copying or use of copyrighted software can constitute software piracy."
+},
+{
+    id: 2040,
+    course: "COS111",
+    topic: "Information and Communication Technology (ICT)",
+    difficulty: "Difficult",
+    question: "Which technology enables two distant users to communicate through real-time audio and video?",
+    options: {
+        A: "Disk formatting",
+        B: "Defragmentation",
+        C: "File compression",
+        D: "Video conferencing"
+    },
+    answer: "D",
+    explanation: "Video conferencing supports real-time communication using audio and video."
+},
+{
+    id: 2041,
+    course: "COS111",
+    topic: "Number Systems",
+    difficulty: "Difficult",
+    question: "Convert decimal 25 to binary.",
+    options: {
+        A: "11001",
+        B: "10101",
+        C: "11100",
+        D: "10011"
+    },
+    answer: "A",
+    explanation: "25 = 16 + 8 + 1, giving binary 11001."
+},
+{
+    id: 2042,
+    course: "COS111",
+    topic: "Number Systems",
+    difficulty: "Difficult",
+    question: "What is the decimal equivalent of hexadecimal 2F?",
+    options: {
+        A: "45",
+        B: "47",
+        C: "42",
+        D: "49"
+    },
+    answer: "B",
+    explanation: "2F₁₆ = 2 × 16 + 15 = 47₁₀."
+},
+{
+    id: 2043,
+    course: "COS111",
+    topic: "Number Systems",
+    difficulty: "Difficult",
+    question: "What is the binary result of 1011₂ + 0101₂?",
+    options: {
+        A: "1110",
+        B: "10000",
+        C: "10000",
+        D: "11000"
+    },
+    answer: "C",
+    explanation: "1011₂ is 11 and 0101₂ is 5. Their sum is 16, represented as 10000₂."
+},
+{
+    id: 2044,
+    course: "COS111",
+    topic: "Data Representation and Coding",
+    difficulty: "Difficult",
+    question: "What is the main purpose of ASCII?",
+    options: {
+        A: "To compress video files",
+        B: "To manage computer memory",
+        C: "To encrypt network traffic",
+        D: "To represent text characters using numerical codes"
+    },
+    answer: "D",
+    explanation: "ASCII assigns numerical codes to letters, digits and control characters."
+},
+{
+    id: 2045,
+    course: "COS111",
+    topic: "Data Representation and Coding",
+    difficulty: "Difficult",
+    question: "How many distinct values can an unsigned 8-bit binary number represent?",
+    options: {
+        A: "256",
+        B: "128",
+        C: "512",
+        D: "64"
+    },
+    answer: "A",
+    explanation: "An 8-bit number has 2⁸ = 256 possible patterns, representing values from 0 to 255."
+},
+{
+    id: 2046,
+    course: "COS111",
+    topic: "Computer Architecture",
+    difficulty: "Difficult",
+    question: "What is the primary function of the control unit?",
+    options: {
+        A: "To permanently store files",
+        B: "To coordinate and direct CPU operations",
+        C: "To display images",
+        D: "To provide internet access"
+    },
+    answer: "B",
+    explanation: "The control unit directs instruction execution and coordinates other CPU components."
+},
+{
+    id: 2047,
+    course: "COS111",
+    topic: "Computer Architecture",
+    difficulty: "Difficult",
+    question: "Which register temporarily holds the address of the next instruction to be executed?",
+    options: {
+        A: "Accumulator",
+        B: "Memory data register",
+        C: "Program counter",
+        D: "Instruction register"
+    },
+    answer: "C",
+    explanation: "The program counter stores the address of the next instruction to be fetched."
+},
+{
+    id: 2048,
+    course: "COS111",
+    topic: "Operating Systems",
+    difficulty: "Difficult",
+    question: "Which operating-system function is responsible for allocating CPU time among processes?",
+    options: {
+        A: "File compression",
+        B: "Disk formatting",
+        C: "Character encoding",
+        D: "Process scheduling"
+    },
+    answer: "D",
+    explanation: "Process scheduling determines which process receives CPU time and when."
+},
+{
+    id: 2049,
+    course: "COS111",
+    topic: "Operating Systems",
+    difficulty: "Difficult",
+    question: "A deadlock occurs when:",
+    options: {
+        A: "Processes wait indefinitely for resources held by one another",
+        B: "A computer completes all scheduled tasks",
+        C: "A file is successfully copied",
+        D: "The CPU operates at maximum speed"
+    },
+    answer: "A",
+    explanation: "Deadlock can occur when processes hold resources while waiting for resources held by other processes."
+},
+{
+    id: 2050,
+    course: "COS111",
+    topic: "System Software and Application Software",
+    difficulty: "Difficult",
+    question: "A device driver is best classified as:",
+    options: {
+        A: "A presentation application",
+        B: "System software",
+        C: "A database record",
+        D: "A web page"
+    },
+    answer: "B",
+    explanation: "Device drivers allow the operating system to communicate with hardware devices."
+},
+{
+    id: 2051,
+    course: "COS111",
+    topic: "Computer Networks",
+    difficulty: "Difficult",
+    question: "Which network topology connects every device to a central device?",
+    options: {
+        A: "Ring",
+        B: "Bus",
+        C: "Star",
+        D: "Mesh"
+    },
+    answer: "C",
+    explanation: "In a star topology, devices connect through a central hub or switch."
+},
+{
+    id: 2052,
+    course: "COS111",
+    topic: "Computer Networks",
+    difficulty: "Difficult",
+    question: "Which protocol is primarily responsible for reliable, ordered delivery of data between applications?",
+    options: {
+        A: "ARP",
+        B: "ICMP",
+        C: "DNS",
+        D: "TCP"
+    },
+    answer: "D",
+    explanation: "TCP provides connection-oriented communication with sequencing, acknowledgements and retransmission."
+},
+{
+    id: 2053,
+    course: "COS111",
+    topic: "Internet and World Wide Web",
+    difficulty: "Difficult",
+    question: "What is the primary function of DNS?",
+    options: {
+        A: "To translate domain names into IP addresses",
+        B: "To encrypt every file on a computer",
+        C: "To create database tables",
+        D: "To control CPU temperature"
+    },
+    answer: "A",
+    explanation: "The Domain Name System resolves human-readable domain names to network addresses."
+},
+{
+    id: 2054,
+    course: "COS111",
+    topic: "Internet and World Wide Web",
+    difficulty: "Difficult",
+    question: "Which HTTP method is commonly used to retrieve a resource from a server?",
+    options: {
+        A: "POST",
+        B: "GET",
+        C: "DELETE",
+        D: "PATCH"
+    },
+    answer: "B",
+    explanation: "GET requests representation of a specified resource from a server."
+},
+{
+    id: 2055,
+    course: "COS111",
+    topic: "Database Fundamentals",
+    difficulty: "Difficult",
+    question: "In a relational database, a primary key is used to:",
+    options: {
+        A: "Encrypt all records",
+        B: "Duplicate every row",
+        C: "Uniquely identify each record in a table",
+        D: "Delete all foreign keys"
+    },
+    answer: "C",
+    explanation: "A primary key uniquely identifies each row in a relational table."
+},
+{
+    id: 2056,
+    course: "COS111",
+    topic: "Database Fundamentals",
+    difficulty: "Difficult",
+    question: "Which SQL command is used to retrieve records from a table?",
+    options: {
+        A: "UPDATE",
+        B: "DELETE",
+        C: "INSERT",
+        D: "SELECT"
+    },
+    answer: "D",
+    explanation: "SELECT retrieves data from one or more database tables."
+},
+{
+    id: 2057,
+    course: "COS111",
+    topic: "Algorithms and Problem Solving",
+    difficulty: "Difficult",
+    question: "What is the time complexity of linear search in the worst case for an array of n elements?",
+    options: {
+        A: "O(n)",
+        B: "O(1)",
+        C: "O(log n)",
+        D: "O(n²)"
+    },
+    answer: "A",
+    explanation: "Linear search may inspect all n elements before finding the target or determining that it is absent."
+},
+{
+    id: 2058,
+    course: "COS111",
+    topic: "Algorithms and Problem Solving",
+    difficulty: "Difficult",
+    question: "Binary search requires the input collection to be:",
+    options: {
+        A: "Stored only on a hard disk",
+        B: "Sorted according to the search key",
+        C: "Made up of strings only",
+        D: "Limited to ten elements"
+    },
+    answer: "B",
+    explanation: "Binary search repeatedly halves the search interval, which requires sorted data."
+},
+{
+    id: 2059,
+    course: "COS111",
+    topic: "Flowcharts and Pseudocode",
+    difficulty: "Difficult",
+    question: "Which flowchart symbol normally represents input or output operations?",
+    options: {
+        A: "Diamond",
+        B: "Oval",
+        C: "Parallelogram",
+        D: "Circle"
+    },
+    answer: "C",
+    explanation: "A parallelogram is the conventional flowchart symbol for input and output."
+},
+{
+    id: 2060,
+    course: "COS111",
+    topic: "Flowcharts and Pseudocode",
+    difficulty: "Difficult",
+    question: "In pseudocode, what does the instruction COUNT ← COUNT + 1 generally mean?",
+    options: {
+        A: "Set COUNT to zero",
+        B: "Multiply COUNT by one",
+        C: "Subtract one from COUNT",
+        D: "Increase COUNT by one"
+    },
+    answer: "D",
+    explanation: "The assignment adds one to the current value of COUNT and stores the result."
+},
+{
+    id: 2061,
+    course: "COS111",
+    topic: "Introduction to Programming",
+    difficulty: "Difficult",
+    question: "What is debugging?",
+    options: {
+        A: "Finding and correcting errors in a program",
+        B: "Installing additional RAM",
+        C: "Converting a monitor into an input device",
+        D: "Creating a network cable"
+    },
+    answer: "A",
+    explanation: "Debugging is the process of identifying, analysing and correcting program defects."
+},
+{
+    id: 2062,
+    course: "COS111",
+    topic: "Programming Languages",
+    difficulty: "Difficult",
+    question: "Which language is traditionally associated with structured, procedural programming and scientific computation?",
+    options: {
+        A: "HTML",
+        B: "FORTRAN",
+        C: "CSS",
+        D: "SQL"
+    },
+    answer: "B",
+    explanation: "FORTRAN was developed for scientific and numerical computing and supports procedural programming."
+},
+{
+    id: 2063,
+    course: "COS111",
+    topic: "Variables and Data Types",
+    difficulty: "Difficult",
+    question: "Which data type is most suitable for storing a value such as 3.75?",
+    options: {
+        A: "Boolean",
+        B: "Character",
+        C: "Floating-point",
+        D: "Integer"
+    },
+    answer: "C",
+    explanation: "Floating-point types represent numbers with fractional components."
+},
+{
+    id: 2064,
+    course: "COS111",
+    topic: "Variables and Data Types",
+    difficulty: "Difficult",
+    question: "Which of the following is a Boolean value?",
+    options: {
+        A: "12.5",
+        B: "'A'",
+        C: "Computer",
+        D: "True"
+    },
+    answer: "D",
+    explanation: "Boolean data represents logical truth values, commonly True and False."
+},
+{
+    id: 2065,
+    course: "COS111",
+    topic: "Operators and Expressions",
+    difficulty: "Difficult",
+    question: "In many programming languages, what is the result of 17 MOD 5?",
+    options: {
+        A: "2",
+        B: "3",
+        C: "5",
+        D: "12"
+    },
+    answer: "A",
+    explanation: "17 divided by 5 gives a remainder of 2."
+},
+{
+    id: 2066,
+    course: "COS111",
+    topic: "Operators and Expressions",
+    difficulty: "Difficult",
+    question: "If x = 4, what is the value of x² + 3x?",
+    options: {
+        A: "20",
+        B: "28",
+        C: "24",
+        D: "32"
+    },
+    answer: "B",
+    explanation: "4² + 3(4) = 16 + 12 = 28."
+},
+{
+    id: 2067,
+    course: "COS111",
+    topic: "Control Structures",
+    difficulty: "Difficult",
+    question: "Which structure is best suited to selecting one of several alternatives based on the value of an expression?",
+    options: {
+        A: "A simple sequence",
+        B: "A file operation",
+        C: "A switch or case structure",
+        D: "A memory allocation"
+    },
+    answer: "C",
+    explanation: "A switch or case structure selects an execution path from multiple alternatives."
+},
+{
+    id: 2068,
+    course: "COS111",
+    topic: "Control Structures",
+    difficulty: "Difficult",
+    question: "What is an infinite loop?",
+    options: {
+        A: "A loop that executes exactly once",
+        B: "A loop with no body",
+        C: "A loop that always executes twice",
+        D: "A loop whose termination condition is never reached"
+    },
+    answer: "D",
+    explanation: "An infinite loop continues indefinitely because its stopping condition is not satisfied."
+},
+{
+    id: 2069,
+    course: "COS111",
+    topic: "Arrays and Data Structures",
+    difficulty: "Difficult",
+    question: "Which data structure follows the Last-In, First-Out principle?",
+    options: {
+        A: "Stack",
+        B: "Queue",
+        C: "Linked list",
+        D: "Tree"
+    },
+    answer: "A",
+    explanation: "A stack removes the most recently inserted element first."
+},
+{
+    id: 2070,
+    course: "COS111",
+    topic: "Arrays and Data Structures",
+    difficulty: "Difficult",
+    question: "Which data structure normally follows the First-In, First-Out principle?",
+    options: {
+        A: "Stack",
+        B: "Queue",
+        C: "Binary search tree",
+        D: "Heap"
+    },
+    answer: "B",
+    explanation: "A queue removes elements in the same order in which they were inserted."
+},
+{
+    id: 2071,
+    course: "COS111",
+    topic: "Introduction to Object-Oriented Programming",
+    difficulty: "Difficult",
+    question: "Which OOP principle combines data and the methods that operate on it within a single unit?",
+    options: {
+        A: "Iteration",
+        B: "Recursion",
+        C: "Encapsulation",
+        D: "Compilation"
+    },
+    answer: "C",
+    explanation: "Encapsulation bundles data and related methods while controlling access to internal state."
+},
+{
+    id: 2072,
+    course: "COS111",
+    topic: "Introduction to Object-Oriented Programming",
+    difficulty: "Difficult",
+    question: "In object-oriented programming, an object is generally:",
+    options: {
+        A: "A type of network cable",
+        B: "A database query only",
+        C: "A programming error",
+        D: "An instance of a class"
+    },
+    answer: "D",
+    explanation: "An object is an instance created from a class and may contain state and behaviour."
+},
+{
+    id: 2073,
+    course: "COS111",
+    topic: "Computer Security and Cybersecurity",
+    difficulty: "Difficult",
+    question: "What is phishing?",
+    options: {
+        A: "A deceptive attempt to obtain sensitive information",
+        B: "A method of increasing processor speed",
+        C: "A database indexing technique",
+        D: "A form of data compression"
+    },
+    answer: "A",
+    explanation: "Phishing uses deceptive communications or websites to trick people into revealing sensitive information."
+},
+{
+    id: 2074,
+    course: "COS111",
+    topic: "Computer Security and Cybersecurity",
+    difficulty: "Difficult",
+    question: "Which security measure helps verify that a user is who they claim to be?",
+    options: {
+        A: "Defragmentation",
+        B: "Authentication",
+        C: "Data sorting",
+        D: "File compression"
+    },
+    answer: "B",
+    explanation: "Authentication verifies a user's claimed identity before access is granted."
+},
+{
+    id: 2075,
+    course: "COS111",
+    topic: "Computer Ethics and Professionalism",
+    difficulty: "Difficult",
+    question: "Which practice best demonstrates responsible handling of confidential computer records?",
+    options: {
+        A: "Sharing passwords publicly",
+        B: "Copying records to unauthorized devices",
+        C: "Restricting access to authorized persons",
+        D: "Publishing private information without consent"
+    },
+    answer: "C",
+    explanation: "Access controls protect confidential records from unauthorized use or disclosure."
+},
+{
+    id: 2076,
+    course: "COS111",
+    topic: "Information and Communication Technology (ICT)",
+    difficulty: "Difficult",
+    question: "Which of the following is an example of e-learning?",
+    options: {
+        A: "Manual typewriting",
+        B: "Traditional filing only",
+        C: "Offline paper indexing",
+        D: "Using digital platforms to deliver educational content"
+    },
+    answer: "D",
+    explanation: "E-learning uses electronic technologies and digital platforms to support education."
+},
+{
+    id: 2077,
+    course: "COS111",
+    topic: "Computer Hardware",
+    difficulty: "Advanced",
+    question: "A processor operates at 3 GHz. Approximately how many clock cycles occur in one second?",
+    options: {
+        A: "3 × 10⁹",
+        B: "3 × 10⁶",
+        C: "3 × 10³",
+        D: "3 × 10¹²"
+    },
+    answer: "A",
+    explanation: "One gigahertz equals 10⁹ cycles per second; therefore 3 GHz is 3 × 10⁹ cycles per second."
+},
+{
+    id: 2078,
+    course: "COS111",
+    topic: "Computer Memory",
+    difficulty: "Advanced",
+    question: "A computer has 16 GiB of RAM. Using 1 GiB = 2³⁰ bytes, how many bytes of RAM does it have?",
+    options: {
+        A: "2³⁰ bytes",
+        B: "2³⁴ bytes",
+        C: "2¹⁶ bytes",
+        D: "2⁴⁰ bytes"
+    },
+    answer: "B",
+    explanation: "16 GiB = 2⁴ × 2³⁰ = 2³⁴ bytes."
+},
+{
+    id: 2079,
+    course: "COS111",
+    topic: "Number Systems",
+    difficulty: "Advanced",
+    question: "What is the 8-bit two's complement representation of decimal -5?",
+    options: {
+        A: "00000101",
+        B: "11111010",
+        C: "11111011",
+        D: "10000101"
+    },
+    answer: "C",
+    explanation: "Positive 5 is 00000101. Invert the bits to get 11111010 and add 1 to obtain 11111011."
+},
+{
+    id: 2080,
+    course: "COS111",
+    topic: "Number Systems",
+    difficulty: "Advanced",
+    question: "What is the result of adding 1111₂ and 0001₂?",
+    options: {
+        A: "1111₂",
+        B: "1010₂",
+        C: "11110₂",
+        D: "10000₂"
+    },
+    answer: "D",
+    explanation: "1111₂ represents 15 and 0001₂ represents 1. Their sum is 16, or 10000₂."
+},
+{
+    id: 2081,
+    course: "COS111",
+    topic: "Data Representation and Coding",
+    difficulty: "Advanced",
+    question: "How many bits are required to uniquely represent 500 different symbols using fixed-length binary codes?",
+    options: {
+        A: "9 bits",
+        B: "8 bits",
+        C: "10 bits",
+        D: "7 bits"
+    },
+    answer: "A",
+    explanation: "2⁸ = 256 is insufficient, while 2⁹ = 512 can represent at least 500 symbols."
+},
+{
+    id: 2082,
+    course: "COS111",
+    topic: "Data Representation and Coding",
+    difficulty: "Advanced",
+    question: "Which statement about Unicode is correct?",
+    options: {
+        A: "It supports only English letters",
+        B: "It provides a universal character repertoire for many writing systems",
+        C: "It is exclusively an image format",
+        D: "It is a CPU scheduling algorithm"
+    },
+    answer: "B",
+    explanation: "Unicode assigns code points to characters used across many languages and symbol systems."
+},
+{
+    id: 2083,
+    course: "COS111",
+    topic: "Computer Architecture",
+    difficulty: "Advanced",
+    question: "A CPU has a clock frequency of 2 GHz and an average CPI of 2. What is its approximate instruction execution rate?",
+    options: {
+        A: "0.5 billion instructions per second",
+        B: "4 billion instructions per second",
+        C: "1 billion instructions per second",
+        D: "2 billion instructions per second"
+    },
+    answer: "C",
+    explanation: "Instruction rate = clock frequency / CPI = 2 × 10⁹ / 2 = 1 × 10⁹ instructions per second."
+},
+{
+    id: 2084,
+    course: "COS111",
+    topic: "Computer Architecture",
+    difficulty: "Advanced",
+    question: "Which memory hierarchy arrangement generally provides the fastest access?",
+    options: {
+        A: "Hard disk before RAM",
+        B: "Optical disc before cache",
+        C: "RAM before CPU registers",
+        D: "CPU registers before cache memory"
+    },
+    answer: "D",
+    explanation: "CPU registers are generally faster to access than cache, RAM and secondary storage."
+},
+{
+    id: 2085,
+    course: "COS111",
+    topic: "Operating Systems",
+    difficulty: "Advanced",
+    question: "In virtual memory management, a page fault occurs when:",
+    options: {
+        A: "A required page is not currently available in physical memory",
+        B: "The monitor loses its display signal",
+        C: "The CPU clock stops permanently",
+        D: "A keyboard key is pressed twice"
+    },
+    answer: "A",
+    explanation: "A page fault occurs when a process references a virtual-memory page that must be brought into physical memory."
+},
+{
+    id: 2086,
+    course: "COS111",
+    topic: "Operating Systems",
+    difficulty: "Advanced",
+    question: "Which scheduling algorithm assigns each ready process a fixed time slice in turn?",
+    options: {
+        A: "Shortest job first",
+        B: "Round Robin",
+        C: "First come, first served",
+        D: "Non-preemptive priority scheduling"
+    },
+    answer: "B",
+    explanation: "Round Robin allocates a time quantum to each ready process in cyclic order."
+},
+{
+    id: 2087,
+    course: "COS111",
+    topic: "Computer Networks",
+    difficulty: "Advanced",
+    question: "How many usable host addresses are normally available in an IPv4 /26 subnet?",
+    options: {
+        A: "64",
+        B: "32",
+        C: "62",
+        D: "126"
+    },
+    answer: "C",
+    explanation: "A /26 subnet has 6 host bits, giving 2⁶ = 64 addresses. Subtract the network and broadcast addresses to get 62 usable hosts."
+},
+{
+    id: 2088,
+    course: "COS111",
+    topic: "Computer Networks",
+    difficulty: "Advanced",
+    question: "Which OSI model layer is primarily responsible for end-to-end transport services?",
+    options: {
+        A: "Physical layer",
+        B: "Data link layer",
+        C: "Network layer",
+        D: "Transport layer"
+    },
+    answer: "D",
+    explanation: "The transport layer provides end-to-end communication services, including segmentation and reliability where supported."
+},
+{
+    id: 2089,
+    course: "COS111",
+    topic: "Internet and World Wide Web",
+    difficulty: "Advanced",
+    question: "What is the principal purpose of TLS in HTTPS communication?",
+    options: {
+        A: "To provide encryption and authentication for communication",
+        B: "To increase monitor resolution",
+        C: "To replace the IP addressing system",
+        D: "To compress every webpage into binary"
+    },
+    answer: "A",
+    explanation: "TLS protects communication through encryption, integrity checks and authentication."
+},
+{
+    id: 2090,
+    course: "COS111",
+    topic: "Database Fundamentals",
+    difficulty: "Advanced",
+    question: "A relation is in First Normal Form (1NF) when:",
+    options: {
+        A: "Every table must contain exactly two columns",
+        B: "Each field contains an atomic value and repeating groups are eliminated",
+        C: "All tables have identical primary keys",
+        D: "Every column contains only numerical data"
+    },
+    answer: "B",
+    explanation: "First Normal Form requires atomic field values and the absence of repeating groups."
+},
+{
+    id: 2091,
+    course: "COS111",
+    topic: "Database Fundamentals",
+    difficulty: "Advanced",
+    question: "Which SQL clause is used to filter grouped records based on an aggregate condition?",
+    options: {
+        A: "ORDER BY",
+        B: "WHERE",
+        C: "HAVING",
+        D: "DISTINCT"
+    },
+    answer: "C",
+    explanation: "HAVING filters groups after GROUP BY, often using aggregate functions."
+},
+{
+    id: 2092,
+    course: "COS111",
+    topic: "Algorithms and Problem Solving",
+    difficulty: "Advanced",
+    question: "What is the time complexity of binary search on a sorted array containing n elements?",
+    options: {
+        A: "O(n²)",
+        B: "O(n)",
+        C: "O(1) in every case",
+        D: "O(log n)"
+    },
+    answer: "D",
+    explanation: "Each binary search step halves the remaining search interval, resulting in logarithmic time complexity."
+},
+{
+    id: 2093,
+    course: "COS111",
+    topic: "Algorithms and Problem Solving",
+    difficulty: "Advanced",
+    question: "Which algorithm design technique solves a problem by dividing it into smaller subproblems and combining their results?",
+    options: {
+        A: "Divide and conquer",
+        B: "Linear scanning",
+        C: "Random guessing",
+        D: "Sequential storage"
+    },
+    answer: "A",
+    explanation: "Divide and conquer divides a problem into smaller instances, solves them and combines their results."
+},
+{
+    id: 2094,
+    course: "COS111",
+    topic: "Flowcharts and Pseudocode",
+    difficulty: "Advanced",
+    question: "Consider the pseudocode: SET X = 2; REPEAT 3 TIMES: X = X * 2. What is the final value of X?",
+    options: {
+        A: "8",
+        B: "16",
+        C: "12",
+        D: "6"
+    },
+    answer: "B",
+    explanation: "Starting at 2: after three multiplications, X becomes 4, then 8, then 16."
+},
+{
+    id: 2095,
+    course: "COS111",
+    topic: "Introduction to Programming",
+    difficulty: "Advanced",
+    question: "What is recursion in programming?",
+    options: {
+        A: "Executing every statement twice",
+        B: "Sorting data alphabetically",
+        C: "A function calling itself directly or indirectly",
+        D: "Converting source code into a database"
+    },
+    answer: "C",
+    explanation: "Recursion occurs when a function invokes itself, usually with a base case to stop further calls."
+},
+{
+    id: 2096,
+    course: "COS111",
+    topic: "Programming Languages",
+    difficulty: "Advanced",
+    question: "Which of the following best describes lexical analysis in a compiler?",
+    options: {
+        A: "Generating the final machine code",
+        B: "Executing the program on the CPU",
+        C: "Allocating physical memory to processes",
+        D: "Converting character sequences into tokens"
+    },
+    answer: "D",
+    explanation: "Lexical analysis scans source text and groups characters into tokens such as identifiers and operators."
+},
+{
+    id: 2097,
+    course: "COS111",
+    topic: "Variables and Data Types",
+    difficulty: "Advanced",
+    question: "What is the result of integer division 17 / 4 in a language where integer division discards the fractional part?",
+    options: {
+        A: "4",
+        B: "4.25",
+        C: "5",
+        D: "3"
+    },
+    answer: "A",
+    explanation: "Integer division discards the fractional part, so 17 / 4 gives 4."
+},
+{
+    id: 2098,
+    course: "COS111",
+    topic: "Operators and Expressions",
+    difficulty: "Advanced",
+    question: "Given A = 1 and B = 0, what is the result of A AND NOT B in Boolean logic?",
+    options: {
+        A: "0",
+        B: "1",
+        C: "Undefined",
+        D: "2"
+    },
+    answer: "B",
+    explanation: "NOT 0 = 1, and 1 AND 1 = 1."
+},
+{
+    id: 2099,
+    course: "COS111",
+    topic: "Control Structures",
+    difficulty: "Advanced",
+    question: "A loop executes for i = 1 to 5 inclusive. If each iteration adds i to SUM, initially zero, what is the final SUM?",
+    options: {
+        A: "10",
+        B: "20",
+        C: "15",
+        D: "25"
+    },
+    answer: "C",
+    explanation: "SUM = 1 + 2 + 3 + 4 + 5 = 15."
+},
+{
+    id: 2100,
+    course: "COS111",
+    topic: "Arrays and Data Structures",
+    difficulty: "Advanced",
+    question: "A zero-indexed array contains 12 elements. What is the index of its final element?",
+    options: {
+        A: "12",
+        B: "11",
+        C: "10",
+        D: "13"
+    },
+    answer: "B",
+    explanation: "A zero-indexed array of 12 elements has indices from 0 through 11."
+}
+
+
+,
+{
+    id: 2101,
+    course: "COS111",
+    topic: "Introduction to Computer Science",
+    difficulty: "Easy",
+    question: "Which characteristic allows a computer to perform repetitive tasks without becoming tired?",
+    options: {
+        A: "Versatility",
+        B: "Diligence",
+        C: "Intelligence",
+        D: "Emotion"
+    },
+    answer: "B",
+    explanation: "Diligence refers to a computer's ability to perform repetitive operations consistently without fatigue."
+},
+{
+    id: 2102,
+    course: "COS111",
+    topic: "Introduction to Computer Science",
+    difficulty: "Easy",
+    question: "Which stage of the information processing cycle involves entering raw facts into a computer?",
+    options: {
+        A: "Output",
+        B: "Storage",
+        C: "Processing",
+        D: "Input"
+    },
+    answer: "D",
+    explanation: "Input is the stage where raw data and instructions enter the computer."
+},
+{
+    id: 2103,
+    course: "COS111",
+    topic: "History and Evolution of Computers",
+    difficulty: "Easy",
+    question: "Who developed the concept of the Analytical Engine?",
+    options: {
+        A: "Charles Babbage",
+        B: "Tim Berners-Lee",
+        C: "John Napier",
+        D: "Blaise Pascal"
+    },
+    answer: "A",
+    explanation: "Charles Babbage designed the Analytical Engine, an early concept of a programmable general-purpose computer."
+},
+{
+    id: 2104,
+    course: "COS111",
+    topic: "History and Evolution of Computers",
+    difficulty: "Easy",
+    question: "Which device was invented by Blaise Pascal to perform arithmetic calculations?",
+    options: {
+        A: "Abacus",
+        B: "Difference Engine",
+        C: "Pascaline",
+        D: "Analytical Engine"
+    },
+    answer: "C",
+    explanation: "The Pascaline was a mechanical calculator developed by Blaise Pascal."
+},
+{
+    id: 2105,
+    course: "COS111",
+    topic: "Generations of Computers",
+    difficulty: "Easy",
+    question: "Integrated circuits were the major technology of which computer generation?",
+    options: {
+        A: "First",
+        B: "Third",
+        C: "Second",
+        D: "Fourth"
+    },
+    answer: "B",
+    explanation: "Third-generation computers used integrated circuits instead of individual transistors."
+},
+{
+    id: 2106,
+    course: "COS111",
+    topic: "Generations of Computers",
+    difficulty: "Easy",
+    question: "Microprocessors became a defining feature of which computer generation?",
+    options: {
+        A: "First",
+        B: "Second",
+        C: "Third",
+        D: "Fourth"
+    },
+    answer: "D",
+    explanation: "Fourth-generation computers were characterized by microprocessor technology."
+},
+{
+    id: 2107,
+    course: "COS111",
+    topic: "Classification of Computers",
+    difficulty: "Easy",
+    question: "Which type of computer combines features of analog and digital computers?",
+    options: {
+        A: "Hybrid computer",
+        B: "Mainframe computer",
+        C: "Supercomputer",
+        D: "Microcomputer"
+    },
+    answer: "A",
+    explanation: "Hybrid computers combine analog measurement capabilities with digital processing."
+},
+{
+    id: 2108,
+    course: "COS111",
+    topic: "Classification of Computers",
+    difficulty: "Easy",
+    question: "A desktop personal computer is generally classified as a:",
+    options: {
+        A: "Supercomputer",
+        B: "Mainframe",
+        C: "Microcomputer",
+        D: "Analog computer"
+    },
+    answer: "C",
+    explanation: "A desktop PC is a microcomputer designed primarily for individual use."
+},
+{
+    id: 2109,
+    course: "COS111",
+    topic: "Computer Hardware",
+    difficulty: "Easy",
+    question: "Which hardware component supplies electrical power to a desktop computer?",
+    options: {
+        A: "RAM",
+        B: "Power supply unit",
+        C: "Motherboard battery only",
+        D: "Graphics card"
+    },
+    answer: "B",
+    explanation: "The power supply unit converts electrical power into suitable voltages for computer components."
+},
+{
+    id: 2110,
+    course: "COS111",
+    topic: "Computer Hardware",
+    difficulty: "Easy",
+    question: "Which component connects major hardware components of a computer?",
+    options: {
+        A: "Mouse",
+        B: "Monitor",
+        C: "Speaker",
+        D: "Motherboard"
+    },
+    answer: "D",
+    explanation: "The motherboard provides the main circuit board and connections for computer components."
+},
+{
+    id: 2111,
+    course: "COS111",
+    topic: "Input and Output Devices",
+    difficulty: "Easy",
+    question: "Which device converts printed documents into digital images?",
+    options: {
+        A: "Scanner",
+        B: "Projector",
+        C: "Plotter",
+        D: "Speaker"
+    },
+    answer: "A",
+    explanation: "A scanner captures information from physical documents and converts it into digital form."
+},
+{
+    id: 2112,
+    course: "COS111",
+    topic: "Input and Output Devices",
+    difficulty: "Easy",
+    question: "Which device produces hard copies of computer documents?",
+    options: {
+        A: "Joystick",
+        B: "Microphone",
+        C: "Printer",
+        D: "Webcam"
+    },
+    answer: "C",
+    explanation: "A printer produces physical copies of digital documents."
+},
+{
+    id: 2113,
+    course: "COS111",
+    topic: "Computer Memory",
+    difficulty: "Easy",
+    question: "Which type of memory is commonly used to store frequently accessed instructions close to the CPU?",
+    options: {
+        A: "DVD",
+        B: "Cache memory",
+        C: "Magnetic tape",
+        D: "Optical storage"
+    },
+    answer: "B",
+    explanation: "Cache memory stores frequently needed data and instructions to reduce access time."
+},
+{
+    id: 2114,
+    course: "COS111",
+    topic: "Computer Memory",
+    difficulty: "Easy",
+    question: "Which memory is volatile?",
+    options: {
+        A: "ROM",
+        B: "Flash memory",
+        C: "SSD",
+        D: "RAM"
+    },
+    answer: "D",
+    explanation: "RAM is volatile because its contents are normally lost when power is removed."
+},
+{
+    id: 2115,
+    course: "COS111",
+    topic: "Data Storage Devices",
+    difficulty: "Easy",
+    question: "Which storage device generally has no moving mechanical parts?",
+    options: {
+        A: "Solid-state drive",
+        B: "Traditional hard disk drive",
+        C: "Magnetic tape drive",
+        D: "Floppy disk drive"
+    },
+    answer: "A",
+    explanation: "SSDs use flash memory and have no moving mechanical storage components."
+},
+{
+    id: 2116,
+    course: "COS111",
+    topic: "Data Storage Devices",
+    difficulty: "Easy",
+    question: "Which storage medium uses magnetic recording?",
+    options: {
+        A: "DVD",
+        B: "Blu-ray disc",
+        C: "Hard disk drive",
+        D: "CD-ROM"
+    },
+    answer: "C",
+    explanation: "Traditional hard disk drives store data magnetically on rotating platters."
+},
+{
+    id: 2117,
+    course: "COS111",
+    topic: "Central Processing Unit (CPU)",
+    difficulty: "Easy",
+    question: "Which CPU register holds the instruction currently being decoded or executed?",
+    options: {
+        A: "Program counter",
+        B: "Instruction register",
+        C: "Stack pointer",
+        D: "Memory address register"
+    },
+    answer: "B",
+    explanation: "The instruction register holds the current instruction being processed by the CPU."
+},
+{
+    id: 2118,
+    course: "COS111",
+    topic: "Central Processing Unit (CPU)",
+    difficulty: "Easy",
+    question: "What is the primary function of CPU registers?",
+    options: {
+        A: "To provide permanent file storage",
+        B: "To display graphical output",
+        C: "To connect computers to the Internet",
+        D: "To hold data and instructions temporarily for processing"
+    },
+    answer: "D",
+    explanation: "Registers are small, fast storage locations inside the CPU."
+},
+{
+    id: 2119,
+    course: "COS111",
+    topic: "Number Systems",
+    difficulty: "Easy",
+    question: "What is the base of the hexadecimal number system?",
+    options: {
+        A: "16",
+        B: "8",
+        C: "2",
+        D: "10"
+    },
+    answer: "A",
+    explanation: "Hexadecimal uses sixteen symbols: 0–9 and A–F."
+},
+{
+    id: 2120,
+    course: "COS111",
+    topic: "Number Systems",
+    difficulty: "Easy",
+    question: "What is the decimal equivalent of binary 111?",
+    options: {
+        A: "5",
+        B: "6",
+        C: "7",
+        D: "8"
+    },
+    answer: "C",
+    explanation: "111₂ = 4 + 2 + 1 = 7₁₀."
+},
+{
+    id: 2121,
+    course: "COS111",
+    topic: "Data Representation and Coding",
+    difficulty: "Easy",
+    question: "Which coding system is designed to represent characters from many world languages?",
+    options: {
+        A: "BCD",
+        B: "Unicode",
+        C: "ASCII only",
+        D: "EBCDIC only"
+    },
+    answer: "B",
+    explanation: "Unicode supports characters from a wide range of writing systems."
+},
+{
+    id: 2122,
+    course: "COS111",
+    topic: "Data Representation and Coding",
+    difficulty: "Easy",
+    question: "What does BCD stand for?",
+    options: {
+        A: "Binary Computer Data",
+        B: "Basic Code Design",
+        C: "Byte Conversion Digit",
+        D: "Binary-Coded Decimal"
+    },
+    answer: "D",
+    explanation: "BCD represents each decimal digit using a four-bit binary code."
+},
+{
+    id: 2123,
+    course: "COS111",
+    topic: "Computer Architecture",
+    difficulty: "Easy",
+    question: "What is a bus in computer architecture?",
+    options: {
+        A: "A communication pathway that transfers data between components",
+        B: "A computer's external casing",
+        C: "A type of programming language",
+        D: "A storage application"
+    },
+    answer: "A",
+    explanation: "A bus provides communication pathways for transferring data, addresses or control signals."
+},
+{
+    id: 2124,
+    course: "COS111",
+    topic: "Operating Systems",
+    difficulty: "Easy",
+    question: "Which of these is an example of a mobile operating system?",
+    options: {
+        A: "MySQL",
+        B: "Microsoft Excel",
+        C: "Android",
+        D: "Adobe Illustrator"
+    },
+    answer: "C",
+    explanation: "Android is an operating system widely used on mobile devices."
+},
+{
+    id: 2125,
+    course: "COS111",
+    topic: "System Software and Application Software",
+    difficulty: "Easy",
+    question: "Which of the following is a word-processing application?",
+    options: {
+        A: "BIOS",
+        B: "Microsoft Word",
+        C: "Device driver",
+        D: "Linux kernel"
+    },
+    answer: "B",
+    explanation: "Microsoft Word is application software used to create and edit documents."
+},
+{
+    id: 2126,
+    course: "COS111",
+    topic: "Computer Networks",
+    difficulty: "Easy",
+    question: "Which network covers a relatively large geographical area, such as countries or continents?",
+    options: {
+        A: "PAN",
+        B: "LAN",
+        C: "CAN",
+        D: "WAN"
+    },
+    answer: "D",
+    explanation: "A Wide Area Network connects devices and networks over large geographical distances."
+},
+{
+    id: 2127,
+    course: "COS111",
+    topic: "Internet and World Wide Web",
+    difficulty: "Easy",
+    question: "Which software is commonly used to access websites?",
+    options: {
+        A: "Web browser",
+        B: "Compiler",
+        C: "Device driver",
+        D: "Disk formatter"
+    },
+    answer: "A",
+    explanation: "A web browser retrieves and displays web pages and other online resources."
+},
+{
+    id: 2128,
+    course: "COS111",
+    topic: "Database Fundamentals",
+    difficulty: "Easy",
+    question: "In a relational database, a row is also called a:",
+    options: {
+        A: "Field",
+        B: "Column",
+        C: "Record",
+        D: "Query"
+    },
+    answer: "C",
+    explanation: "A row represents a record containing related field values."
+},
+{
+    id: 2129,
+    course: "COS111",
+    topic: "Algorithms and Problem Solving",
+    difficulty: "Easy",
+    question: "Which property requires an algorithm to eventually terminate?",
+    options: {
+        A: "Ambiguity",
+        B: "Finiteness",
+        C: "Randomness",
+        D: "Redundancy"
+    },
+    answer: "B",
+    explanation: "Finiteness means an algorithm must terminate after a finite number of steps."
+},
+{
+    id: 2130,
+    course: "COS111",
+    topic: "Flowcharts and Pseudocode",
+    difficulty: "Easy",
+    question: "Which flowchart symbol represents the beginning or end of a process?",
+    options: {
+        A: "Diamond",
+        B: "Rectangle",
+        C: "Parallelogram",
+        D: "Oval"
+    },
+    answer: "D",
+    explanation: "The oval, also called a terminator symbol, represents the start or end of a flowchart."
+},
+{
+    id: 2131,
+    course: "COS111",
+    topic: "Introduction to Programming",
+    difficulty: "Difficult",
+    question: "Which error occurs when a program violates the grammatical rules of its programming language?",
+    options: {
+        A: "Syntax error",
+        B: "Logical error",
+        C: "Hardware error",
+        D: "Network error"
+    },
+    answer: "A",
+    explanation: "A syntax error occurs when code does not follow the language's grammatical rules."
+},
+{
+    id: 2132,
+    course: "COS111",
+    topic: "Introduction to Programming",
+    difficulty: "Difficult",
+    question: "A program executes successfully but produces an incorrect result because its formula is wrong. This is primarily a:",
+    options: {
+        A: "Syntax error",
+        B: "Logical error",
+        C: "Linker error",
+        D: "Hardware failure"
+    },
+    answer: "B",
+    explanation: "A logical error occurs when a program runs but its algorithm or reasoning produces an incorrect result."
+},
+{
+    id: 2133,
+    course: "COS111",
+    topic: "Programming Languages",
+    difficulty: "Difficult",
+    question: "Which language is commonly used to describe the structure of web pages?",
+    options: {
+        A: "SQL",
+        B: "C",
+        C: "HTML",
+        D: "Assembly"
+    },
+    answer: "C",
+    explanation: "HTML is a markup language used to structure content on web pages."
+},
+{
+    id: 2134,
+    course: "COS111",
+    topic: "Programming Languages",
+    difficulty: "Difficult",
+    question: "Which language is primarily used to style the appearance of web pages?",
+    options: {
+        A: "Python",
+        B: "SQL",
+        C: "C++",
+        D: "CSS"
+    },
+    answer: "D",
+    explanation: "CSS controls presentation, layout and visual styling of web documents."
+},
+{
+    id: 2135,
+    course: "COS111",
+    topic: "Variables and Data Types",
+    difficulty: "Difficult",
+    question: "Which data type is most appropriate for storing a person's age as a whole number?",
+    options: {
+        A: "Integer",
+        B: "Boolean",
+        C: "String",
+        D: "Floating-point"
+    },
+    answer: "A",
+    explanation: "An integer stores whole-number values without a fractional component."
+},
+{
+    id: 2136,
+    course: "COS111",
+    topic: "Variables and Data Types",
+    difficulty: "Difficult",
+    question: "What is type conversion in programming?",
+    options: {
+        A: "Changing the physical size of a computer",
+        B: "Changing a value from one data type to another",
+        C: "Deleting all variables",
+        D: "Moving data to a printer"
+    },
+    answer: "B",
+    explanation: "Type conversion changes a value's representation from one data type to another."
+},
+{
+    id: 2137,
+    course: "COS111",
+    topic: "Operators and Expressions",
+    difficulty: "Difficult",
+    question: "Evaluate the expression (18 - 6) / 3 + 2.",
+    options: {
+        A: "4",
+        B: "5",
+        C: "6",
+        D: "8"
+    },
+    answer: "C",
+    explanation: "(18 - 6) / 3 + 2 = 12 / 3 + 2 = 4 + 2 = 6."
+},
+{
+    id: 2138,
+    course: "COS111",
+    topic: "Operators and Expressions",
+    difficulty: "Difficult",
+    question: "Which operator is commonly used to test whether two values are equal?",
+    options: {
+        A: "Assignment operator (=)",
+        B: "<>",
+        C: ">",
+        D: "=="
+    },
+    answer: "D",
+    explanation: "In many programming languages, == is the equality comparison operator. A single = commonly performs assignment."
+},
+{
+    id: 2139,
+    course: "COS111",
+    topic: "Control Structures",
+    difficulty: "Difficult",
+    question: "Which structure executes one block when a condition is true and another when it is false?",
+    options: {
+        A: "If-else statement",
+        B: "For loop",
+        C: "Function declaration",
+        D: "Array declaration"
+    },
+    answer: "A",
+    explanation: "An if-else statement selects between two execution paths based on a condition."
+},
+{
+    id: 2140,
+    course: "COS111",
+    topic: "Control Structures",
+    difficulty: "Difficult",
+    question: "Which loop is generally suitable when the number of iterations is known beforehand?",
+    options: {
+        A: "Infinite loop",
+        B: "For loop",
+        C: "Unconditional jump",
+        D: "Recursive call only"
+    },
+    answer: "B",
+    explanation: "A for loop is commonly used when the iteration count or range is known."
+},
+{
+    id: 2141,
+    course: "COS111",
+    topic: "Arrays and Data Structures",
+    difficulty: "Difficult",
+    question: "What is the main difference between an array and a linked list?",
+    options: {
+        A: "Arrays cannot store numbers",
+        B: "Linked lists cannot contain text",
+        C: "Arrays commonly use contiguous storage, while linked-list nodes are connected through references",
+        D: "Linked lists always have a fixed size"
+    },
+    answer: "C",
+    explanation: "Arrays commonly store elements in contiguous memory, whereas linked lists connect nodes using references or pointers."
+},
+{
+    id: 2142,
+    course: "COS111",
+    topic: "Arrays and Data Structures",
+    difficulty: "Difficult",
+    question: "Which operation removes the top element from a stack?",
+    options: {
+        A: "Enqueue",
+        B: "Insert",
+        C: "Peek",
+        D: "Pop"
+    },
+    answer: "D",
+    explanation: "Pop removes the top element from a stack. Peek examines it without removing it."
+},
+{
+    id: 2143,
+    course: "COS111",
+    topic: "Introduction to Object-Oriented Programming",
+    difficulty: "Difficult",
+    question: "Which concept allows different objects to respond to the same operation in different ways?",
+    options: {
+        A: "Polymorphism",
+        B: "Compilation",
+        C: "Iteration",
+        D: "Normalization"
+    },
+    answer: "A",
+    explanation: "Polymorphism allows the same interface or operation to have different implementations."
+},
+{
+    id: 2144,
+    course: "COS111",
+    topic: "Introduction to Object-Oriented Programming",
+    difficulty: "Difficult",
+    question: "What is a constructor commonly used for in a class?",
+    options: {
+        A: "Deleting the operating system",
+        B: "Initializing a newly created object",
+        C: "Connecting a computer to Wi-Fi",
+        D: "Sorting every database table"
+    },
+    answer: "B",
+    explanation: "A constructor initializes an object's state when an instance is created."
+},
+{
+    id: 2145,
+    course: "COS111",
+    topic: "Computer Security and Cybersecurity",
+    difficulty: "Difficult",
+    question: "Which security principle ensures that information remains accurate and has not been improperly altered?",
+    options: {
+        A: "Availability",
+        B: "Confidentiality",
+        C: "Integrity",
+        D: "Portability"
+    },
+    answer: "C",
+    explanation: "Integrity protects information from unauthorized or improper modification."
+},
+{
+    id: 2146,
+    course: "COS111",
+    topic: "Computer Security and Cybersecurity",
+    difficulty: "Difficult",
+    question: "What is the primary purpose of a firewall?",
+    options: {
+        A: "To increase screen brightness",
+        B: "To repair damaged processors",
+        C: "To format storage devices",
+        D: "To monitor and control network traffic according to security rules"
+    },
+    answer: "D",
+    explanation: "A firewall filters network traffic based on defined security policies."
+},
+{
+    id: 2147,
+    course: "COS111",
+    topic: "Computer Ethics and Professionalism",
+    difficulty: "Difficult",
+    question: "Which action is an example of plagiarism in computing?",
+    options: {
+        A: "Presenting another programmer's work as one's own without proper acknowledgement",
+        B: "Writing original source code",
+        C: "Testing a program",
+        D: "Documenting an algorithm"
+    },
+    answer: "A",
+    explanation: "Plagiarism involves presenting another person's work or ideas as one's own without proper acknowledgement."
+},
+{
+    id: 2148,
+    course: "COS111",
+    topic: "Computer Ethics and Professionalism",
+    difficulty: "Difficult",
+    question: "Why should software developers respect software licences?",
+    options: {
+        A: "To eliminate the need for testing",
+        B: "To comply with the legal conditions governing software use and distribution",
+        C: "To make every program open source",
+        D: "To prevent all software updates"
+    },
+    answer: "B",
+    explanation: "Software licences specify the permissions and restrictions governing use, modification and distribution."
+},
+{
+    id: 2149,
+    course: "COS111",
+    topic: "Information and Communication Technology (ICT)",
+    difficulty: "Difficult",
+    question: "Which term describes the ability to use digital technologies effectively and responsibly?",
+    options: {
+        A: "Data redundancy",
+        B: "Computer architecture",
+        C: "Digital literacy",
+        D: "Machine language"
+    },
+    answer: "C",
+    explanation: "Digital literacy involves using digital technologies effectively, critically and responsibly."
+},
+{
+    id: 2150,
+    course: "COS111",
+    topic: "Information and Communication Technology (ICT)",
+    difficulty: "Difficult",
+    question: "Which technology enables electronic financial transactions between institutions?",
+    options: {
+        A: "Word processing",
+        B: "Desktop publishing",
+        C: "Disk defragmentation",
+        D: "Electronic funds transfer"
+    },
+    answer: "D",
+    explanation: "Electronic funds transfer moves money electronically between accounts or financial institutions."
+},
+{
+    id: 2151,
+    course: "COS111",
+    topic: "Number Systems",
+    difficulty: "Difficult",
+    question: "Convert decimal 45 into binary.",
+    options: {
+        A: "101101",
+        B: "110101",
+        C: "101011",
+        D: "111001"
+    },
+    answer: "A",
+    explanation: "45 = 32 + 8 + 4 + 1, giving 101101₂."
+},
+{
+    id: 2152,
+    course: "COS111",
+    topic: "Number Systems",
+    difficulty: "Difficult",
+    question: "What is the decimal equivalent of octal 57?",
+    options: {
+        A: "45",
+        B: "47",
+        C: "49",
+        D: "57"
+    },
+    answer: "B",
+    explanation: "57₈ = 5 × 8 + 7 = 47₁₀."
+},
+{
+    id: 2153,
+    course: "COS111",
+    topic: "Number Systems",
+    difficulty: "Difficult",
+    question: "What is the hexadecimal equivalent of decimal 255?",
+    options: {
+        A: "EE",
+        B: "F0",
+        C: "FF",
+        D: "FE"
+    },
+    answer: "C",
+    explanation: "255 divided by 16 gives quotient 15 and remainder 15, represented by FF₁₆."
+},
+{
+    id: 2154,
+    course: "COS111",
+    topic: "Data Representation and Coding",
+    difficulty: "Difficult",
+    question: "What is the main purpose of parity bits?",
+    options: {
+        A: "To increase storage capacity",
+        B: "To compress text",
+        C: "To identify programming languages",
+        D: "To provide a simple method of detecting transmission errors"
+    },
+    answer: "D",
+    explanation: "Parity bits help detect certain errors by checking whether the number of 1 bits follows an agreed parity rule."
+},
+{
+    id: 2155,
+    course: "COS111",
+    topic: "Data Representation and Coding",
+    difficulty: "Difficult",
+    question: "In an 8-bit unsigned representation, what is the largest decimal value that can be stored?",
+    options: {
+        A: "255",
+        B: "256",
+        C: "128",
+        D: "511"
+    },
+    answer: "A",
+    explanation: "The maximum is 2⁸ - 1 = 255."
+},
+{
+    id: 2156,
+    course: "COS111",
+    topic: "Computer Architecture",
+    difficulty: "Difficult",
+    question: "Which bus carries the location of the memory position that the CPU wants to access?",
+    options: {
+        A: "Data bus",
+        B: "Address bus",
+        C: "Control bus",
+        D: "Expansion bus only"
+    },
+    answer: "B",
+    explanation: "The address bus carries addresses identifying memory or input/output locations."
+},
+{
+    id: 2157,
+    course: "COS111",
+    topic: "Computer Architecture",
+    difficulty: "Difficult",
+    question: "What is the main purpose of the instruction cycle?",
+    options: {
+        A: "To install application software",
+        B: "To format the hard drive",
+        C: "To fetch, decode and execute instructions",
+        D: "To establish wireless connections"
+    },
+    answer: "C",
+    explanation: "The instruction cycle describes how the CPU fetches, decodes and executes instructions."
+},
+{
+    id: 2158,
+    course: "COS111",
+    topic: "Operating Systems",
+    difficulty: "Difficult",
+    question: "What is multitasking in an operating system?",
+    options: {
+        A: "Using several keyboards simultaneously",
+        B: "Running only one program permanently",
+        C: "Storing all programs in ROM",
+        D: "Managing multiple tasks so they make progress during the same period"
+    },
+    answer: "D",
+    explanation: "Multitasking allows an operating system to manage multiple executing tasks, often by sharing processor time."
+},
+{
+    id: 2159,
+    course: "COS111",
+    topic: "Operating Systems",
+    difficulty: "Difficult",
+    question: "Which operating-system component manages the allocation and release of main memory?",
+    options: {
+        A: "Memory manager",
+        B: "Text editor",
+        C: "Web browser",
+        D: "Spreadsheet engine"
+    },
+    answer: "A",
+    explanation: "The memory manager tracks memory use and allocates or releases memory for processes."
+},
+{
+    id: 2160,
+    course: "COS111",
+    topic: "System Software and Application Software",
+    difficulty: "Difficult",
+    question: "What is firmware?",
+    options: {
+        A: "A type of spreadsheet",
+        B: "Software stored in non-volatile memory to control hardware functions",
+        C: "A computer network topology",
+        D: "A type of database query"
+    },
+    answer: "B",
+    explanation: "Firmware provides low-level instructions stored in non-volatile memory to operate hardware."
+},
+{
+    id: 2161,
+    course: "COS111",
+    topic: "Computer Networks",
+    difficulty: "Difficult",
+    question: "Which device forwards packets between different IP networks?",
+    options: {
+        A: "Repeater",
+        B: "Hub",
+        C: "Router",
+        D: "Keyboard"
+    },
+    answer: "C",
+    explanation: "A router forwards packets between networks using network-layer addressing."
+},
+{
+    id: 2162,
+    course: "COS111",
+    topic: "Computer Networks",
+    difficulty: "Difficult",
+    question: "What is the primary function of a MAC address?",
+    options: {
+        A: "To identify a website's domain name",
+        B: "To encrypt a database",
+        C: "To specify a computer's screen resolution",
+        D: "To identify a network interface at the data-link layer"
+    },
+    answer: "D",
+    explanation: "A MAC address identifies a network interface for communication on a local network."
+},
+{
+    id: 2163,
+    course: "COS111",
+    topic: "Internet and World Wide Web",
+    difficulty: "Difficult",
+    question: "Which protocol is commonly used to send email between mail servers?",
+    options: {
+        A: "SMTP",
+        B: "FTP",
+        C: "DHCP",
+        D: "SSH"
+    },
+    answer: "A",
+    explanation: "SMTP is commonly used for sending and relaying electronic mail."
+},
+{
+    id: 2164,
+    course: "COS111",
+    topic: "Internet and World Wide Web",
+    difficulty: "Difficult",
+    question: "What does URL stand for?",
+    options: {
+        A: "Universal Routing Language",
+        B: "Uniform Resource Locator",
+        C: "Unified Record Link",
+        D: "User Reference Location"
+    },
+    answer: "B",
+    explanation: "A URL identifies the location of a resource on a network."
+},
+{
+    id: 2165,
+    course: "COS111",
+    topic: "Database Fundamentals",
+    difficulty: "Difficult",
+    question: "What is a foreign key used for in a relational database?",
+    options: {
+        A: "To encrypt a table",
+        B: "To remove duplicate columns",
+        C: "To establish a relationship with a key in another or the same table",
+        D: "To replace every database record"
+    },
+    answer: "C",
+    explanation: "A foreign key references a candidate or primary key and helps maintain referential integrity."
+},
+{
+    id: 2166,
+    course: "COS111",
+    topic: "Database Fundamentals",
+    difficulty: "Difficult",
+    question: "Which SQL command changes existing records in a table?",
+    options: {
+        A: "CREATE",
+        B: "SELECT",
+        C: "INSERT",
+        D: "UPDATE"
+    },
+    answer: "D",
+    explanation: "UPDATE modifies existing records in a database table."
+},
+{
+    id: 2167,
+    course: "COS111",
+    topic: "Algorithms and Problem Solving",
+    difficulty: "Difficult",
+    question: "What is the worst-case time complexity of bubble sort?",
+    options: {
+        A: "O(n²)",
+        B: "O(log n)",
+        C: "O(1)",
+        D: "O(n)"
+    },
+    answer: "A",
+    explanation: "Standard bubble sort performs a quadratic number of comparisons in the worst case."
+},
+{
+    id: 2168,
+    course: "COS111",
+    topic: "Algorithms and Problem Solving",
+    difficulty: "Difficult",
+    question: "Which algorithm is commonly used to find the shortest paths from a source vertex in a graph with non-negative edge weights?",
+    options: {
+        A: "Bubble sort",
+        B: "Dijkstra's algorithm",
+        C: "Binary search",
+        D: "Insertion sort"
+    },
+    answer: "B",
+    explanation: "Dijkstra's algorithm computes shortest paths from a source when edge weights are non-negative."
+},
+{
+    id: 2169,
+    course: "COS111",
+    topic: "Flowcharts and Pseudocode",
+    difficulty: "Difficult",
+    question: "What does the connector symbol in a flowchart help to indicate?",
+    options: {
+        A: "The exact value of a variable",
+        B: "A database relationship",
+        C: "A continuation point connecting separated flowchart sections",
+        D: "The amount of computer memory"
+    },
+    answer: "C",
+    explanation: "Connectors link different sections of a flowchart and help avoid excessive crossing lines."
+},
+{
+    id: 2170,
+    course: "COS111",
+    topic: "Flowcharts and Pseudocode",
+    difficulty: "Difficult",
+    question: "A pseudocode algorithm sets X = 5 and then executes X = X + 3 twice. What is the final value?",
+    options: {
+        A: "8",
+        B: "10",
+        C: "13",
+        D: "11"
+    },
+    answer: "D",
+    explanation: "Starting at 5, adding 3 twice gives 5 + 3 + 3 = 11."
+},
+{
+    id: 2171,
+    course: "COS111",
+    topic: "Introduction to Programming",
+    difficulty: "Advanced",
+    question: "A recursive function has a base case that is never reached. What is the most likely consequence?",
+    options: {
+        A: "The recursion may continue until stack resources are exhausted",
+        B: "The function automatically becomes iterative",
+        C: "The program always returns zero",
+        D: "The compiler removes all recursive calls"
+    },
+    answer: "A",
+    explanation: "Without a reachable base case, recursive calls may continue until a stack overflow or another resource limit occurs."
+},
+{
+    id: 2172,
+    course: "COS111",
+    topic: "Introduction to Programming",
+    difficulty: "Advanced",
+    question: "Which testing approach examines a program's internal code structure and execution paths?",
+    options: {
+        A: "Black-box testing",
+        B: "White-box testing",
+        C: "Acceptance testing only",
+        D: "Usability testing only"
+    },
+    answer: "B",
+    explanation: "White-box testing uses knowledge of internal code, logic and execution paths."
+},
+{
+    id: 2173,
+    course: "COS111",
+    topic: "Programming Languages",
+    difficulty: "Advanced",
+    question: "What is the main role of a linker in a compiled programming environment?",
+    options: {
+        A: "To design the user interface",
+        B: "To allocate CPU clock cycles",
+        C: "To combine object files and resolve external references",
+        D: "To convert binary numbers into decimal"
+    },
+    answer: "C",
+    explanation: "A linker combines compiled object files and libraries and resolves references between them."
+},
+{
+    id: 2174,
+    course: "COS111",
+    topic: "Programming Languages",
+    difficulty: "Advanced",
+    question: "Which compiler phase checks whether tokens follow the grammatical structure of a programming language?",
+    options: {
+        A: "Code generation",
+        B: "Linking",
+        C: "Lexical analysis",
+        D: "Syntax analysis"
+    },
+    answer: "D",
+    explanation: "Syntax analysis, or parsing, checks whether the token sequence follows the language grammar."
+},
+{
+    id: 2175,
+    course: "COS111",
+    topic: "Variables and Data Types",
+    difficulty: "Advanced",
+    question: "A signed 8-bit two's complement integer has which range?",
+    options: {
+        A: "-128 to 127",
+        B: "-127 to 128",
+        C: "0 to 255",
+        D: "-255 to 255"
+    },
+    answer: "A",
+    explanation: "An n-bit two's complement integer ranges from -2^(n-1) to 2^(n-1)-1. For 8 bits, this is -128 to 127."
+},
+{
+    id: 2176,
+    course: "COS111",
+    topic: "Variables and Data Types",
+    difficulty: "Advanced",
+    question: "What is integer overflow?",
+    options: {
+        A: "A variable changing its name",
+        B: "A calculation producing a value outside the representable range of its integer type",
+        C: "A program running without variables",
+        D: "A database containing duplicate records"
+    },
+    answer: "B",
+    explanation: "Integer overflow occurs when an arithmetic result exceeds the range representable by the chosen integer type."
+},
+{
+    id: 2177,
+    course: "COS111",
+    topic: "Operators and Expressions",
+    difficulty: "Advanced",
+    question: "Given A = 1, B = 0 and C = 1, evaluate (A OR B) AND NOT C.",
+    options: {
+        A: "1",
+        B: "2",
+        C: "0",
+        D: "Undefined"
+    },
+    answer: "C",
+    explanation: "A OR B = 1. NOT C = 0. Therefore 1 AND 0 = 0."
+},
+{
+    id: 2178,
+    course: "COS111",
+    topic: "Operators and Expressions",
+    difficulty: "Advanced",
+    question: "If x = 3 and y = 2, evaluate x³ - 2y² + 1.",
+    options: {
+        A: "18",
+        B: "20",
+        C: "22",
+        D: "24"
+    },
+    answer: "B",
+    explanation: "3³ - 2(2²) + 1 = 27 - 8 + 1 = 20."
+},
+{
+    id: 2179,
+    course: "COS111",
+    topic: "Control Structures",
+    difficulty: "Advanced",
+    question: "A nested loop has an outer loop that executes n times and an inner loop that executes n times for every outer iteration. What is the time complexity?",
+    options: {
+        A: "O(n)",
+        B: "O(log n)",
+        C: "O(n²)",
+        D: "O(1)"
+    },
+    answer: "C",
+    explanation: "The total number of inner operations is n × n = n²."
+},
+{
+    id: 2180,
+    course: "COS111",
+    topic: "Control Structures",
+    difficulty: "Advanced",
+    question: "Which loop structure checks its condition after executing the loop body?",
+    options: {
+        A: "While loop",
+        B: "For loop",
+        C: "Pre-test loop",
+        D: "Do-while loop"
+    },
+    answer: "D",
+    explanation: "A do-while loop is a post-test loop because it evaluates the condition after the body executes."
+},
+{
+    id: 2181,
+    course: "COS111",
+    topic: "Arrays and Data Structures",
+    difficulty: "Advanced",
+    question: "What is the worst-case time complexity of searching for an element in an unsorted singly linked list?",
+    options: {
+        A: "O(n)",
+        B: "O(log n)",
+        C: "O(1)",
+        D: "O(n log n)"
+    },
+    answer: "A",
+    explanation: "In the worst case, every node must be examined, giving linear time complexity."
+},
+{
+    id: 2182,
+    course: "COS111",
+    topic: "Arrays and Data Structures",
+    difficulty: "Advanced",
+    question: "Which traversal of a binary search tree visits keys in ascending order?",
+    options: {
+        A: "Preorder",
+        B: "Inorder",
+        C: "Postorder",
+        D: "Level-order"
+    },
+    answer: "B",
+    explanation: "Inorder traversal visits the left subtree, node and right subtree, producing sorted order in a binary search tree."
+},
+{
+    id: 2183,
+    course: "COS111",
+    topic: "Introduction to Object-Oriented Programming",
+    difficulty: "Advanced",
+    question: "Which concept allows a subclass to provide its own implementation of a method defined in a superclass?",
+    options: {
+        A: "Method overloading only",
+        B: "Data normalization",
+        C: "Method overriding",
+        D: "Memory allocation"
+    },
+    answer: "C",
+    explanation: "Method overriding allows a subclass to redefine an inherited method's behaviour."
+},
+{
+    id: 2184,
+    course: "COS111",
+    topic: "Introduction to Object-Oriented Programming",
+    difficulty: "Advanced",
+    question: "Which OOP concept focuses on exposing essential features while hiding unnecessary implementation details?",
+    options: {
+        A: "Inheritance",
+        B: "Polymorphism",
+        C: "Instantiation",
+        D: "Abstraction"
+    },
+    answer: "D",
+    explanation: "Abstraction presents essential functionality while hiding implementation complexity."
+},
+{
+    id: 2185,
+    course: "COS111",
+    topic: "Computer Security and Cybersecurity",
+    difficulty: "Advanced",
+    question: "Which cryptographic approach uses a public key for encryption and a corresponding private key for decryption?",
+    options: {
+        A: "Asymmetric cryptography",
+        B: "Symmetric cryptography",
+        C: "Hashing only",
+        D: "Parity checking"
+    },
+    answer: "A",
+    explanation: "Asymmetric cryptography uses a mathematically related public and private key pair."
+},
+{
+    id: 2186,
+    course: "COS111",
+    topic: "Computer Security and Cybersecurity",
+    difficulty: "Advanced",
+    question: "What is the primary purpose of a cryptographic hash function?",
+    options: {
+        A: "To recover the original plaintext from a digest",
+        B: "To produce a fixed-length digest from input data",
+        C: "To increase processor frequency",
+        D: "To replace network routing"
+    },
+    answer: "B",
+    explanation: "A cryptographic hash function produces a fixed-length digest and is designed to make reversing the process computationally infeasible."
+},
+{
+    id: 2187,
+    course: "COS111",
+    topic: "Computer Ethics and Professionalism",
+    difficulty: "Advanced",
+    question: "Which ethical principle is most directly concerned with collecting only personal data necessary for a stated purpose?",
+    options: {
+        A: "Unlimited data retention",
+        B: "Public disclosure",
+        C: "Data minimization",
+        D: "Unrestricted access"
+    },
+    answer: "C",
+    explanation: "Data minimization limits personal-data collection to what is necessary for a legitimate purpose."
+},
+{
+    id: 2188,
+    course: "COS111",
+    topic: "Computer Ethics and Professionalism",
+    difficulty: "Advanced",
+    question: "A software developer discovers a serious vulnerability in a system. Which response best reflects professional responsibility?",
+    options: {
+        A: "Publish confidential user records",
+        B: "Ignore the vulnerability",
+        C: "Exploit the vulnerability for personal gain",
+        D: "Report it through an appropriate responsible disclosure process"
+    },
+    answer: "D",
+    explanation: "Responsible disclosure allows vulnerabilities to be reported and addressed while reducing unnecessary risk."
+},
+{
+    id: 2189,
+    course: "COS111",
+    topic: "Information and Communication Technology (ICT)",
+    difficulty: "Advanced",
+    question: "Which term describes the use of computing resources delivered over a network as on-demand services?",
+    options: {
+        A: "Cloud computing",
+        B: "Desktop publishing",
+        C: "Local formatting",
+        D: "Manual data entry"
+    },
+    answer: "A",
+    explanation: "Cloud computing provides on-demand access to computing resources such as storage, processing and applications."
+},
+{
+    id: 2190,
+    course: "COS111",
+    topic: "Information and Communication Technology (ICT)",
+    difficulty: "Advanced",
+    question: "Which characteristic distinguishes a real-time information system?",
+    options: {
+        A: "It never processes input",
+        B: "It responds to events within specified timing constraints",
+        C: "It stores data only on paper",
+        D: "It does not require software"
+    },
+    answer: "B",
+    explanation: "Real-time systems must produce responses within defined time constraints."
+},
+{
+    id: 2191,
+    course: "COS111",
+    topic: "Number Systems",
+    difficulty: "Advanced",
+    question: "Convert hexadecimal 3A into decimal.",
+    options: {
+        A: "48",
+        B: "52",
+        C: "58",
+        D: "62"
+    },
+    answer: "C",
+    explanation: "3A₁₆ = 3 × 16 + 10 = 58₁₀."
+},
+{
+    id: 2192,
+    course: "COS111",
+    topic: "Number Systems",
+    difficulty: "Advanced",
+    question: "What is the binary result of 11010₂ - 00101₂?",
+    options: {
+        A: "10100",
+        B: "10110",
+        C: "11101",
+        D: "10101"
+    },
+    answer: "D",
+    explanation: "11010₂ = 26 and 00101₂ = 5. Their difference is 21, represented as 10101₂."
+},
+{
+    id: 2193,
+    course: "COS111",
+    topic: "Data Representation and Coding",
+    difficulty: "Advanced",
+    question: "How many bits are required to represent 1,000 distinct symbols using fixed-length binary codes?",
+    options: {
+        A: "10 bits",
+        B: "9 bits",
+        C: "8 bits",
+        D: "11 bits"
+    },
+    answer: "A",
+    explanation: "2⁹ = 512 is insufficient, while 2¹⁰ = 1024 can represent 1,000 symbols."
+},
+{
+    id: 2194,
+    course: "COS111",
+    topic: "Data Representation and Coding",
+    difficulty: "Advanced",
+    question: "Which statement about floating-point representation is correct?",
+    options: {
+        A: "It represents only whole numbers",
+        B: "It uses a sign, exponent and significand in common formats",
+        C: "It cannot represent negative numbers",
+        D: "It always stores every decimal fraction exactly"
+    },
+    answer: "B",
+    explanation: "Common floating-point formats use a sign bit, exponent and significand. Many decimal fractions cannot be represented exactly in binary floating point."
+},
+{
+    id: 2195,
+    course: "COS111",
+    topic: "Computer Architecture",
+    difficulty: "Advanced",
+    question: "A CPU executes 600 million instructions in 0.3 seconds. What is its average instruction execution rate?",
+    options: {
+        A: "1 billion instructions per second",
+        B: "1.5 billion instructions per second",
+        C: "2 billion instructions per second",
+        D: "3 billion instructions per second"
+    },
+    answer: "C",
+    explanation: "Instruction rate = 600 million / 0.3 = 2 billion instructions per second."
+},
+{
+    id: 2196,
+    course: "COS111",
+    topic: "Operating Systems",
+    difficulty: "Advanced",
+    question: "Which condition is one of the necessary conditions for deadlock?",
+    options: {
+        A: "Unlimited resource availability",
+        B: "Automatic release of every resource",
+        C: "No process waiting",
+        D: "Circular wait"
+    },
+    answer: "D",
+    explanation: "Circular wait is one of the four Coffman conditions necessary for deadlock."
+},
+{
+    id: 2197,
+    course: "COS111",
+    topic: "Computer Networks",
+    difficulty: "Advanced",
+    question: "A subnet uses the IPv4 prefix /27. How many total addresses are in the subnet?",
+    options: {
+        A: "32",
+        B: "64",
+        C: "16",
+        D: "30"
+    },
+    answer: "A",
+    explanation: "A /27 prefix leaves 5 host bits. Therefore, 2⁵ = 32 total addresses."
+},
+{
+    id: 2198,
+    course: "COS111",
+    topic: "Database Fundamentals",
+    difficulty: "Advanced",
+    question: "Which ACID property ensures that a database transaction is treated as an indivisible unit?",
+    options: {
+        A: "Consistency",
+        B: "Atomicity",
+        C: "Isolation",
+        D: "Durability"
+    },
+    answer: "B",
+    explanation: "Atomicity means a transaction either completes entirely or has no effect."
+},
+{
+    id: 2199,
+    course: "COS111",
+    topic: "Algorithms and Problem Solving",
+    difficulty: "Advanced",
+    question: "What is the worst-case time complexity of merge sort?",
+    options: {
+        A: "O(n²)",
+        B: "O(log n)",
+        C: "O(n log n)",
+        D: "O(1)"
+    },
+    answer: "C",
+    explanation: "Merge sort divides the input into logarithmically many levels and performs linear merging work at each level."
+},
+{
+    id: 2200,
+    course: "COS111",
+    topic: "Arrays and Data Structures",
+    difficulty: "Advanced",
+    question: "A stack receives the values 4, 7 and 9 in that order. If one POP operation is performed, which value is removed?",
+    options: {
+        A: "4",
+        B: "7",
+        C: "All three values",
+        D: "9"
+    },
+    answer: "D",
+    explanation: "A stack follows Last-In, First-Out. The last inserted value, 9, is removed first."
+},
+
+{
+    id: 2201, course: "COS111", topic: "Introduction to Computer Science", difficulty: "Easy",
+    question: "Which statement best defines computer science?",
+    options: { A: "The study of computers and computational systems", B: "The study of human anatomy", C: "The study of weather", D: "The study of chemical reactions" },
+    answer: "A",
+    explanation: "Computer science studies computation, algorithms, software and computer systems."
+},
+{
+    id: 2202, course: "COS111", topic: "History and Evolution of Computers", difficulty: "Easy",
+    question: "Who is widely regarded as the father of the computer?",
+    options: { A: "Alan Turing", B: "Charles Babbage", C: "Bill Gates", D: "Tim Berners-Lee" },
+    answer: "B",
+    explanation: "Charles Babbage designed the Analytical Engine, an important early concept of a programmable computer."
+},
+{
+    id: 2203, course: "COS111", topic: "Generations of Computers", difficulty: "Easy",
+    question: "Which technology characterized first-generation computers?",
+    options: { A: "Microprocessors", B: "Integrated circuits", C: "Vacuum tubes", D: "Transistors" },
+    answer: "C",
+    explanation: "First-generation computers used vacuum tubes for electronic switching."
+},
+{
+    id: 2204, course: "COS111", topic: "Classification of Computers", difficulty: "Easy",
+    question: "Which type of computer is designed to process continuous data?",
+    options: { A: "Digital computer", B: "Analog computer", C: "Microcomputer", D: "Mainframe computer" },
+    answer: "B",
+    explanation: "Analog computers process continuously varying physical quantities."
+},
+{
+    id: 2205, course: "COS111", topic: "Computer Hardware", difficulty: "Easy",
+    question: "Which of the following is a hardware component?",
+    options: { A: "Operating system", B: "Spreadsheet", C: "Keyboard", D: "Web browser" },
+    answer: "C",
+    explanation: "A keyboard is a physical input device."
+},
+{
+    id: 2206, course: "COS111", topic: "Computer Software", difficulty: "Easy",
+    question: "Which of these is an example of application software?",
+    options: { A: "Microsoft Word", B: "BIOS", C: "Device firmware", D: "Operating system kernel" },
+    answer: "A",
+    explanation: "Microsoft Word is application software used to create documents."
+},
+{
+    id: 2207, course: "COS111", topic: "Input and Output Devices", difficulty: "Easy",
+    question: "Which device is primarily used to produce a hard copy?",
+    options: { A: "Mouse", B: "Scanner", C: "Microphone", D: "Printer" },
+    answer: "D",
+    explanation: "A printer produces information on paper."
+},
+{
+    id: 2208, course: "COS111", topic: "Computer Memory", difficulty: "Easy",
+    question: "Which memory is volatile?",
+    options: { A: "ROM", B: "RAM", C: "DVD", D: "Flash drive" },
+    answer: "B",
+    explanation: "RAM normally loses its stored contents when power is removed."
+},
+{
+    id: 2209, course: "COS111", topic: "Data Storage Devices", difficulty: "Easy",
+    question: "Which device commonly uses flash memory?",
+    options: { A: "Magnetic tape", B: "Floppy disk", C: "USB flash drive", D: "Optical mouse" },
+    answer: "C",
+    explanation: "USB flash drives store data using non-volatile flash memory."
+},
+{
+    id: 2210, course: "COS111", topic: "Central Processing Unit (CPU)", difficulty: "Easy",
+    question: "What is the main function of the CPU?",
+    options: { A: "To execute instructions", B: "To print documents", C: "To display images only", D: "To supply electricity" },
+    answer: "A",
+    explanation: "The CPU executes program instructions and coordinates processing."
+},
+{
+    id: 2211, course: "COS111", topic: "Number Systems", difficulty: "Easy",
+    question: "What is the base of the binary number system?",
+    options: { A: "8", B: "10", C: "16", D: "2" },
+    answer: "D",
+    explanation: "Binary uses two digits, 0 and 1."
+},
+{
+    id: 2212, course: "COS111", topic: "Data Representation and Coding", difficulty: "Easy",
+    question: "What is the smallest unit of digital data?",
+    options: { A: "Byte", B: "Bit", C: "Kilobyte", D: "Word" },
+    answer: "B",
+    explanation: "A bit is a binary digit that can represent 0 or 1."
+},
+{
+    id: 2213, course: "COS111", topic: "Computer Architecture", difficulty: "Easy",
+    question: "Which architecture stores instructions and data in the same memory?",
+    options: { A: "Harvard architecture", B: "Parallel architecture", C: "Von Neumann architecture", D: "Distributed architecture" },
+    answer: "C",
+    explanation: "Von Neumann architecture uses shared memory for instructions and data."
+},
+{
+    id: 2214, course: "COS111", topic: "Operating Systems", difficulty: "Easy",
+    question: "Which of the following is an operating system?",
+    options: { A: "Linux", B: "PowerPoint", C: "Photoshop", D: "Google Chrome" },
+    answer: "A",
+    explanation: "Linux is an operating system that manages hardware and software resources."
+},
+{
+    id: 2215, course: "COS111", topic: "System Software and Application Software", difficulty: "Easy",
+    question: "Which software manages computer hardware resources?",
+    options: { A: "Presentation software", B: "Game software", C: "Word processor", D: "System software" },
+    answer: "D",
+    explanation: "System software manages hardware and provides services for applications."
+},
+{
+    id: 2216, course: "COS111", topic: "Computer Networks", difficulty: "Easy",
+    question: "What does LAN stand for?",
+    options: { A: "Large Access Network", B: "Local Area Network", C: "Linked Analog Node", D: "Long Area Network" },
+    answer: "B",
+    explanation: "A LAN connects devices within a relatively limited geographical area."
+},
+{
+    id: 2217, course: "COS111", topic: "Internet and World Wide Web", difficulty: "Easy",
+    question: "What is the World Wide Web primarily made up of?",
+    options: { A: "Only email servers", B: "Computer processors", C: "Interlinked web resources", D: "Local printers" },
+    answer: "C",
+    explanation: "The Web is a system of interlinked pages and resources accessed over the Internet."
+},
+{
+    id: 2218, course: "COS111", topic: "Database Fundamentals", difficulty: "Easy",
+    question: "What is a database?",
+    options: { A: "An organized collection of related data", B: "A computer monitor", C: "A programming cable", D: "A type of keyboard" },
+    answer: "A",
+    explanation: "A database stores organized data for efficient access and management."
+},
+{
+    id: 2219, course: "COS111", topic: "Algorithms and Problem Solving", difficulty: "Easy",
+    question: "An algorithm is best described as:",
+    options: { A: "A computer brand", B: "A storage device", C: "A programming error", D: "A finite sequence of steps for solving a problem" },
+    answer: "D",
+    explanation: "An algorithm specifies an ordered procedure for solving a problem."
+},
+{
+    id: 2220, course: "COS111", topic: "Flowcharts and Pseudocode", difficulty: "Easy",
+    question: "Which flowchart symbol represents a decision?",
+    options: { A: "Rectangle", B: "Diamond", C: "Oval", D: "Parallelogram" },
+    answer: "B",
+    explanation: "A diamond represents a decision or conditional branch."
+},
+{
+    id: 2221, course: "COS111", topic: "Introduction to Programming", difficulty: "Easy",
+    question: "What is a computer program?",
+    options: { A: "A physical circuit", B: "A storage medium", C: "A set of instructions for a computer", D: "A network cable" },
+    answer: "C",
+    explanation: "A program is a set of instructions that directs a computer to perform tasks."
+},
+{
+    id: 2222, course: "COS111", topic: "Programming Languages", difficulty: "Easy",
+    question: "Which language is commonly classified as a high-level programming language?",
+    options: { A: "Python", B: "Machine code", C: "Binary code", D: "Microcode" },
+    answer: "A",
+    explanation: "Python uses human-readable syntax and is a high-level language."
+},
+{
+    id: 2223, course: "COS111", topic: "Variables and Data Types", difficulty: "Easy",
+    question: "A variable is used to:",
+    options: { A: "Cool the processor", B: "Connect a printer", C: "Format a disk", D: "Store a value that may change" },
+    answer: "D",
+    explanation: "A variable is a named storage location whose value can be changed."
+},
+{
+    id: 2224, course: "COS111", topic: "Operators and Expressions", difficulty: "Easy",
+    question: "Which symbol commonly represents multiplication in programming?",
+    options: { A: "÷", B: "*", C: "%", D: "==" },
+    answer: "B",
+    explanation: "The asterisk (*) is commonly used as the multiplication operator."
+},
+{
+    id: 2225, course: "COS111", topic: "Control Structures", difficulty: "Easy",
+    question: "Which structure is used to make a decision in a program?",
+    options: { A: "Sequence only", B: "Comment", C: "if statement", D: "Variable declaration" },
+    answer: "C",
+    explanation: "An if statement selects a path based on whether a condition is true."
+},
+{
+    id: 2226, course: "COS111", topic: "Arrays and Data Structures", difficulty: "Easy",
+    question: "An array normally stores:",
+    options: { A: "A collection of elements under one name", B: "Only one character", C: "Only machine instructions", D: "Network addresses only" },
+    answer: "A",
+    explanation: "An array groups multiple elements, usually accessed by index."
+},
+{
+    id: 2227, course: "COS111", topic: "Introduction to Object-Oriented Programming", difficulty: "Easy",
+    question: "In object-oriented programming, a class is:",
+    options: { A: "A network protocol", B: "A type of printer", C: "A memory chip", D: "A blueprint for creating objects" },
+    answer: "D",
+    explanation: "A class defines the attributes and behaviours that its objects can have."
+},
+{
+    id: 2228, course: "COS111", topic: "Computer Security and Cybersecurity", difficulty: "Easy",
+    question: "Which practice helps protect an online account?",
+    options: { A: "Sharing passwords", B: "Using a strong unique password", C: "Disabling all updates", D: "Opening every attachment" },
+    answer: "B",
+    explanation: "A strong, unique password reduces the risk of unauthorized account access."
+},
+{
+    id: 2229, course: "COS111", topic: "Computer Ethics and Professionalism", difficulty: "Easy",
+    question: "Which action is an example of responsible computer use?",
+    options: { A: "Copying paid software illegally", B: "Accessing private files without permission", C: "Respecting other people's data privacy", D: "Distributing malicious software" },
+    answer: "C",
+    explanation: "Respecting privacy is an important principle of computer ethics."
+},
+{
+    id: 2230, course: "COS111", topic: "Information and Communication Technology (ICT)", difficulty: "Easy",
+    question: "ICT refers to technologies used to:",
+    options: { A: "Handle and communicate information", B: "Produce food", C: "Generate rainfall", D: "Replace all human decisions" },
+    answer: "A",
+    explanation: "ICT includes technologies for collecting, processing, storing and communicating information."
+},
+{
+    id: 2231, course: "COS111", topic: "Computer Hardware", difficulty: "Easy",
+    question: "Which component is commonly called the main circuit board?",
+    options: { A: "Monitor", B: "Motherboard", C: "Keyboard", D: "Power cable" },
+    answer: "B",
+    explanation: "The motherboard connects major components and provides communication pathways."
+},
+{
+    id: 2232, course: "COS111", topic: "Computer Memory", difficulty: "Easy",
+    question: "Which memory usually stores firmware instructions?",
+    options: { A: "Cache", B: "RAM", C: "Register", D: "ROM" },
+    answer: "D",
+    explanation: "ROM is non-volatile memory commonly used to store firmware."
+},
+{
+    id: 2233, course: "COS111", topic: "Number Systems", difficulty: "Easy",
+    question: "What is the decimal equivalent of binary 101?",
+    options: { A: "5", B: "4", C: "6", D: "7" },
+    answer: "A",
+    explanation: "101₂ = 1(4) + 0(2) + 1(1) = 5₁₀."
+},
+{
+    id: 2234, course: "COS111", topic: "Number Systems", difficulty: "Easy",
+    question: "How many symbols are used in the hexadecimal number system?",
+    options: { A: "2", B: "8", C: "16", D: "10" },
+    answer: "C",
+    explanation: "Hexadecimal uses 0–9 and A–F, giving 16 symbols."
+},
+{
+    id: 2235, course: "COS111", topic: "Data Representation and Coding", difficulty: "Easy",
+    question: "How many bits are in one byte?",
+    options: { A: "4", B: "8", C: "16", D: "32" },
+    answer: "B",
+    explanation: "A byte consists of eight bits."
+},
+{
+    id: 2236, course: "COS111", topic: "Input and Output Devices", difficulty: "Easy",
+    question: "Which device converts printed text into digital data?",
+    options: { A: "Speaker", B: "Projector", C: "Plotter", D: "Scanner" },
+    answer: "D",
+    explanation: "A scanner captures printed material as digital image data."
+},
+{
+    id: 2237, course: "COS111", topic: "Central Processing Unit (CPU)", difficulty: "Easy",
+    question: "Which CPU unit performs arithmetic and logical operations?",
+    options: { A: "ALU", B: "Control unit", C: "Power supply", D: "Input unit" },
+    answer: "A",
+    explanation: "The Arithmetic Logic Unit performs arithmetic calculations and logical comparisons."
+},
+{
+    id: 2238, course: "COS111", topic: "Operating Systems", difficulty: "Easy",
+    question: "Which task is commonly performed by an operating system?",
+    options: { A: "Manufacturing processors", B: "Writing every application", C: "Managing files and processes", D: "Repairing damaged hardware" },
+    answer: "C",
+    explanation: "Operating systems manage files, processes, memory and other resources."
+},
+{
+    id: 2239, course: "COS111", topic: "Computer Networks", difficulty: "Easy",
+    question: "Which device forwards data between different networks?",
+    options: { A: "Keyboard", B: "Router", C: "Scanner", D: "Monitor" },
+    answer: "B",
+    explanation: "A router forwards packets between networks using network-layer information."
+},
+{
+    id: 2240, course: "COS111", topic: "Internet and World Wide Web", difficulty: "Easy",
+    question: "What does URL identify?",
+    options: { A: "A processor speed", B: "A computer's memory size", C: "A file's physical weight", D: "The location of a resource on a network" },
+    answer: "D",
+    explanation: "A URL specifies the address used to locate a resource."
+},
+{
+    id: 2241, course: "COS111", topic: "Database Fundamentals", difficulty: "Easy",
+    question: "In a relational database, a row is commonly called a:",
+    options: { A: "Record", B: "Field", C: "Query language", D: "Database engine" },
+    answer: "A",
+    explanation: "A row represents a record containing related field values."
+},
+{
+    id: 2242, course: "COS111", topic: "Algorithms and Problem Solving", difficulty: "Easy",
+    question: "Which property requires an algorithm to eventually stop?",
+    options: { A: "Ambiguity", B: "Iteration", C: "Finiteness", D: "Complexity" },
+    answer: "C",
+    explanation: "Finiteness means an algorithm terminates after a finite number of steps."
+},
+{
+    id: 2243, course: "COS111", topic: "Flowcharts and Pseudocode", difficulty: "Easy",
+    question: "Which flowchart symbol represents the beginning or end?",
+    options: { A: "Diamond", B: "Oval", C: "Rectangle", D: "Arrow" },
+    answer: "B",
+    explanation: "The oval or terminator symbol marks the start or end of a flowchart."
+},
+{
+    id: 2244, course: "COS111", topic: "Programming Languages", difficulty: "Easy",
+    question: "Which translator converts an entire high-level program into machine code before execution?",
+    options: { A: "Editor", B: "Debugger", C: "Loader", D: "Compiler" },
+    answer: "D",
+    explanation: "A compiler translates source code into another form, commonly machine code, before execution."
+},
+{
+    id: 2245, course: "COS111", topic: "Variables and Data Types", difficulty: "Easy",
+    question: "Which data type is most suitable for storing TRUE or FALSE?",
+    options: { A: "Boolean", B: "String", C: "Integer", D: "Character" },
+    answer: "A",
+    explanation: "A Boolean type represents logical values such as true and false."
+},
+{
+    id: 2246, course: "COS111", topic: "Operators and Expressions", difficulty: "Easy",
+    question: "What is the result of 17 % 5 in languages where % is the remainder operator?",
+    options: { A: "2", B: "3", C: "5", D: "12" },
+    answer: "A",
+    explanation: "17 divided by 5 leaves a remainder of 2."
+},
+{
+    id: 2247, course: "COS111", topic: "Control Structures", difficulty: "Easy",
+    question: "Which structure repeats a block of instructions?",
+    options: { A: "Declaration", B: "Comment", C: "Loop", D: "Assignment" },
+    answer: "C",
+    explanation: "A loop repeatedly executes a block while its control condition permits."
+},
+{
+    id: 2248, course: "COS111", topic: "Arrays and Data Structures", difficulty: "Easy",
+    question: "Which data structure follows the Last-In, First-Out principle?",
+    options: { A: "Queue", B: "Stack", C: "Tree", D: "Graph" },
+    answer: "B",
+    explanation: "A stack removes the most recently inserted element first."
+},
+{
+    id: 2249, course: "COS111", topic: "Arrays and Data Structures", difficulty: "Easy",
+    question: "Which data structure follows the First-In, First-Out principle?",
+    options: { A: "Stack", B: "Tree", C: "Graph", D: "Queue" },
+    answer: "D",
+    explanation: "A queue removes elements in the order they were inserted."
+},
+{
+    id: 2250, course: "COS111", topic: "Introduction to Object-Oriented Programming", difficulty: "Easy",
+    question: "An object is an instance of a:",
+    options: { A: "Class", B: "Compiler", C: "Loop", D: "Database query" },
+    answer: "A",
+    explanation: "An object is created from a class definition."
+},
+{
+    id: 2251, course: "COS111", topic: "Computer Security and Cybersecurity", difficulty: "Easy",
+    question: "What is phishing?",
+    options: { A: "A method of compressing files", B: "A type of computer memory", C: "A deceptive attempt to obtain sensitive information", D: "A network speed test" },
+    answer: "C",
+    explanation: "Phishing uses deceptive messages or websites to trick people into revealing information."
+},
+{
+    id: 2252, course: "COS111", topic: "Computer Ethics and Professionalism", difficulty: "Easy",
+    question: "Using another person's work without proper acknowledgment is:",
+    options: { A: "Encryption", B: "Plagiarism", C: "Debugging", D: "Compilation" },
+    answer: "B",
+    explanation: "Plagiarism involves presenting another person's work or ideas as one's own."
+},
+{
+    id: 2253, course: "COS111", topic: "Information and Communication Technology (ICT)", difficulty: "Easy",
+    question: "Which is an example of synchronous communication?",
+    options: { A: "A stored document", B: "A printed letter", C: "An offline database", D: "A live video conference" },
+    answer: "D",
+    explanation: "A live video conference allows participants to communicate at the same time."
+},
+{
+    id: 2254, course: "COS111", topic: "History and Evolution of Computers", difficulty: "Easy",
+    question: "Which device was an early mechanical calculating aid?",
+    options: { A: "Abacus", B: "Microprocessor", C: "Laser printer", D: "Solid-state drive" },
+    answer: "A",
+    explanation: "The abacus is an ancient device used for arithmetic calculations."
+},
+{
+    id: 2255, course: "COS111", topic: "Generations of Computers", difficulty: "Easy",
+    question: "Transistors are most strongly associated with which computer generation?",
+    options: { A: "First", B: "Third", C: "Second", D: "Fourth" },
+    answer: "C",
+    explanation: "Second-generation computers replaced vacuum tubes with transistors."
+},
+{
+    id: 2256, course: "COS111", topic: "Classification of Computers", difficulty: "Easy",
+    question: "A powerful computer used for complex scientific calculations is commonly called a:",
+    options: { A: "Calculator", B: "Supercomputer", C: "Word processor", D: "Thin client" },
+    answer: "B",
+    explanation: "Supercomputers perform extremely demanding computational tasks."
+},
+{
+    id: 2257, course: "COS111", topic: "Data Storage Devices", difficulty: "Easy",
+    question: "Which storage medium is read using a laser?",
+    options: { A: "RAM", B: "Magnetic tape", C: "Register", D: "Optical disc" },
+    answer: "D",
+    explanation: "Optical discs are read using laser technology."
+},
+{
+    id: 2258, course: "COS111", topic: "Computer Architecture", difficulty: "Easy",
+    question: "Which component temporarily holds data currently being processed?",
+    options: { A: "Main memory", B: "Printer", C: "Speaker", D: "Scanner" },
+    answer: "A",
+    explanation: "Main memory holds active instructions and data for processor access."
+},
+{
+    id: 2259, course: "COS111", topic: "Internet and World Wide Web", difficulty: "Easy",
+    question: "Which protocol is commonly used to transfer web pages?",
+    options: { A: "FTP only", B: "SMTP", C: "HTTP", D: "DHCP" },
+    answer: "C",
+    explanation: "HTTP is an application-layer protocol used for transferring web resources."
+},
+{
+    id: 2260, course: "COS111", topic: "Database Fundamentals", difficulty: "Easy",
+    question: "Which language is commonly used to query relational databases?",
+    options: { A: "HTML", B: "SQL", C: "CSS", D: "HTTP" },
+    answer: "B",
+    explanation: "SQL is used to define, manipulate and query relational database data."
+},
+
+{
+    id: 2261, course: "COS111", topic: "Number Systems", difficulty: "Difficult",
+    question: "Convert decimal 45 to binary.",
+    options: { A: "101011", B: "110101", C: "101101", D: "111001" },
+    answer: "C",
+    explanation: "45 = 32 + 8 + 4 + 1, giving 101101₂."
+},
+{
+    id: 2262, course: "COS111", topic: "Number Systems", difficulty: "Difficult",
+    question: "What is the hexadecimal equivalent of binary 1110 1011?",
+    options: { A: "EB", B: "BE", C: "E9", D: "DB" },
+    answer: "A",
+    explanation: "1110₂ = E and 1011₂ = B; therefore the result is EB₁₆."
+},
+{
+    id: 2263, course: "COS111", topic: "Number Systems", difficulty: "Difficult",
+    question: "What is the decimal value of hexadecimal 2F?",
+    options: { A: "37", B: "45", C: "46", D: "47" },
+    answer: "D",
+    explanation: "2F₁₆ = 2(16) + 15 = 47."
+},
+{
+    id: 2264, course: "COS111", topic: "Data Representation and Coding", difficulty: "Difficult",
+    question: "How many distinct values can be represented by an unsigned 6-bit number?",
+    options: { A: "32", B: "64", C: "63", D: "128" },
+    answer: "B",
+    explanation: "An n-bit unsigned number represents 2ⁿ values; 2⁶ = 64."
+},
+{
+    id: 2265, course: "COS111", topic: "Data Representation and Coding", difficulty: "Difficult",
+    question: "What is the range of an 8-bit signed two's-complement integer?",
+    options: { A: "−128 to 127", B: "−127 to 128", C: "0 to 255", D: "−255 to 255" },
+    answer: "A",
+    explanation: "The range is −2⁷ to 2⁷−1, which is −128 to 127."
+},
+{
+    id: 2266, course: "COS111", topic: "Computer Memory", difficulty: "Difficult",
+    question: "Which memory is generally fastest and located closest to the CPU execution units?",
+    options: { A: "Magnetic tape", B: "Hard disk", C: "CPU registers", D: "Optical disc" },
+    answer: "C",
+    explanation: "Registers provide the CPU with extremely fast access to operands and control information."
+},
+{
+    id: 2267, course: "COS111", topic: "Computer Memory", difficulty: "Difficult",
+    question: "What is the main purpose of cache memory?",
+    options: { A: "Permanent file storage", B: "Increasing monitor resolution", C: "Replacing the CPU", D: "Reducing average memory access time" },
+    answer: "D",
+    explanation: "Cache stores frequently or recently used data close to the CPU."
+},
+{
+    id: 2268, course: "COS111", topic: "Central Processing Unit (CPU)", difficulty: "Difficult",
+    question: "Which CPU component coordinates instruction execution?",
+    options: { A: "ALU", B: "Control unit", C: "Hard disk", D: "Output unit" },
+    answer: "B",
+    explanation: "The control unit directs the operations of the processor and other components."
+},
+{
+    id: 2269, course: "COS111", topic: "Central Processing Unit (CPU)", difficulty: "Difficult",
+    question: "What is the purpose of the program counter?",
+    options: { A: "To hold the address of the next instruction", B: "To count the number of users", C: "To store printed output", D: "To measure processor temperature" },
+    answer: "A",
+    explanation: "The program counter holds the address used to fetch the next instruction."
+},
+{
+    id: 2270, course: "COS111", topic: "Computer Architecture", difficulty: "Difficult",
+    question: "In the fetch-decode-execute cycle, what normally follows instruction fetching?",
+    options: { A: "Printing", B: "Formatting", C: "Decoding", D: "Shutdown" },
+    answer: "C",
+    explanation: "After fetching an instruction, the CPU decodes it to determine the required operation."
+},
+{
+    id: 2271, course: "COS111", topic: "Generations of Computers", difficulty: "Difficult",
+    question: "Integrated circuits are characteristic of which generation?",
+    options: { A: "First", B: "Second", C: "Fourth", D: "Third" },
+    answer: "D",
+    explanation: "Third-generation computers used integrated circuits instead of individual transistors."
+},
+{
+    id: 2272, course: "COS111", topic: "Classification of Computers", difficulty: "Difficult",
+    question: "A computer embedded in a washing machine is best classified as:",
+    options: { A: "A supercomputer", B: "An embedded computer", C: "A mainframe", D: "A general-purpose server" },
+    answer: "B",
+    explanation: "An embedded computer performs dedicated control functions within a larger device."
+},
+{
+    id: 2273, course: "COS111", topic: "Computer Hardware", difficulty: "Difficult",
+    question: "Which motherboard component provides a pathway for data transfer between components?",
+    options: { A: "System bus", B: "Heat sink", C: "Power button", D: "Fan blade" },
+    answer: "A",
+    explanation: "System buses carry data, addresses and control signals among computer components."
+},
+{
+    id: 2274, course: "COS111", topic: "Input and Output Devices", difficulty: "Difficult",
+    question: "Which device is both an input and an output device?",
+    options: { A: "Microphone", B: "Keyboard", C: "Touchscreen", D: "Plotter" },
+    answer: "C",
+    explanation: "A touchscreen displays output and detects user touch as input."
+},
+{
+    id: 2275, course: "COS111", topic: "Data Storage Devices", difficulty: "Difficult",
+    question: "Which feature distinguishes an SSD from a traditional magnetic hard disk?",
+    options: { A: "It requires spinning platters", B: "It uses flash memory and has no moving storage parts", C: "It cannot store files", D: "It is always volatile" },
+    answer: "B",
+    explanation: "An SSD stores data in flash memory rather than rotating magnetic platters."
+},
+{
+    id: 2276, course: "COS111", topic: "Operating Systems", difficulty: "Difficult",
+    question: "What is a process in an operating system?",
+    options: { A: "A physical memory chip", B: "A computer cable", C: "A stored text file only", D: "A program in execution" },
+    answer: "D",
+    explanation: "A process is an executing instance of a program with associated resources and state."
+},
+{
+    id: 2277, course: "COS111", topic: "Operating Systems", difficulty: "Difficult",
+    question: "Which scheduling algorithm gives each ready process a fixed time slice in turn?",
+    options: { A: "Round Robin", B: "First-Come, First-Served only", C: "Shortest Job First only", D: "Static linking" },
+    answer: "A",
+    explanation: "Round Robin scheduling cycles through ready processes using time quanta."
+},
+{
+    id: 2278, course: "COS111", topic: "Operating Systems", difficulty: "Difficult",
+    question: "What is virtual memory?",
+    options: { A: "A faster type of CPU", B: "A physical expansion card", C: "A technique that uses secondary storage to extend the apparent memory space", D: "A type of printer memory" },
+    answer: "C",
+    explanation: "Virtual memory allows processes to use an address space larger than available physical RAM."
+},
+{
+    id: 2279, course: "COS111", topic: "System Software and Application Software", difficulty: "Difficult",
+    question: "Which of the following is a utility program?",
+    options: { A: "A presentation slide", B: "A disk cleanup tool", C: "A computer game", D: "A web article" },
+    answer: "B",
+    explanation: "Disk cleanup utilities help maintain and manage storage."
+},
+{
+    id: 2280, course: "COS111", topic: "Programming Languages", difficulty: "Difficult",
+    question: "What is the primary function of an interpreter?",
+    options: { A: "To manufacture hardware", B: "To store files permanently", C: "To design network cables", D: "To execute or translate source instructions during program execution" },
+    answer: "D",
+    explanation: "An interpreter processes source code at runtime, commonly executing instructions directly."
+},
+{
+    id: 2281, course: "COS111", topic: "Programming Languages", difficulty: "Difficult",
+    question: "Which language is closest to the instruction set of a processor?",
+    options: { A: "Machine language", B: "SQL", C: "HTML", D: "Natural language" },
+    answer: "A",
+    explanation: "Machine language consists of instructions directly understood by the processor."
+},
+{
+    id: 2282, course: "COS111", topic: "Introduction to Programming", difficulty: "Difficult",
+    question: "What is debugging?",
+    options: { A: "Compressing source code", B: "Installing a printer", C: "Finding and correcting program defects", D: "Converting text to images" },
+    answer: "C",
+    explanation: "Debugging is the process of locating, analysing and fixing errors in a program."
+},
+{
+    id: 2283, course: "COS111", topic: "Variables and Data Types", difficulty: "Difficult",
+    question: "Which data type is generally appropriate for storing a person's name?",
+    options: { A: "Boolean", B: "String", C: "Integer", D: "Floating-point number" },
+    answer: "B",
+    explanation: "A string stores a sequence of characters."
+},
+{
+    id: 2284, course: "COS111", topic: "Operators and Expressions", difficulty: "Difficult",
+    question: "In most programming languages, which operator has higher precedence?",
+    options: { A: "Addition", B: "Assignment", C: "Logical OR", D: "Multiplication" },
+    answer: "D",
+    explanation: "Multiplication normally has higher precedence than addition and assignment."
+},
+{
+    id: 2285, course: "COS111", topic: "Operators and Expressions", difficulty: "Difficult",
+    question: "If x = 7, what is the value of x after the statement x += 3?",
+    options: { A: "10", B: "4", C: "21", D: "73" },
+    answer: "A",
+    explanation: "The compound assignment x += 3 adds 3 to the existing value: 7 + 3 = 10."
+},
+{
+    id: 2286, course: "COS111", topic: "Control Structures", difficulty: "Difficult",
+    question: "A loop that checks its condition after executing the body is:",
+    options: { A: "for loop only", B: "while loop", C: "do-while loop", D: "conditional declaration" },
+    answer: "C",
+    explanation: "A do-while loop tests its condition after the body, so it executes at least once."
+},
+{
+    id: 2287, course: "COS111", topic: "Control Structures", difficulty: "Difficult",
+    question: "What is an infinite loop?",
+    options: { A: "A loop that executes exactly once", B: "A loop whose termination condition is never satisfied", C: "A loop with no statements", D: "A loop that always runs twice" },
+    answer: "B",
+    explanation: "An infinite loop continues because its termination condition is never reached."
+},
+{
+    id: 2288, course: "COS111", topic: "Algorithms and Problem Solving", difficulty: "Difficult",
+    question: "What is the time complexity of linear search in the worst case?",
+    options: { A: "O(1)", B: "O(log n)", C: "O(n log n)", D: "O(n)" },
+    answer: "D",
+    explanation: "Linear search may inspect all n elements, giving O(n) worst-case time."
+},
+{
+    id: 2289, course: "COS111", topic: "Algorithms and Problem Solving", difficulty: "Difficult",
+    question: "Binary search requires the input data to be:",
+    options: { A: "Sorted", B: "Encrypted", C: "Duplicated", D: "Stored only on tape" },
+    answer: "A",
+    explanation: "Binary search repeatedly halves the search interval and therefore requires sorted data."
+},
+{
+    id: 2290, course: "COS111", topic: "Arrays and Data Structures", difficulty: "Difficult",
+    question: "In a zero-indexed array, what is the index of the fifth element?",
+    options: { A: "5", B: "4", C: "6", D: "0" },
+    answer: "B",
+    explanation: "Zero-based indexing begins at 0, so the fifth element has index 4."
+},
+{
+    id: 2291, course: "COS111", topic: "Arrays and Data Structures", difficulty: "Difficult",
+    question: "Which operation adds an item to the top of a stack?",
+    options: { A: "Dequeue", B: "Traverse", C: "Push", D: "Search" },
+    answer: "C",
+    explanation: "Push inserts an element at the top of a stack."
+},
+{
+    id: 2292, course: "COS111", topic: "Arrays and Data Structures", difficulty: "Difficult",
+    question: "Which operation removes the front element of a queue?",
+    options: { A: "Push", B: "Peek", C: "Enqueue", D: "Dequeue" },
+    answer: "D",
+    explanation: "Dequeue removes the element at the front of a queue."
+},
+{
+    id: 2293, course: "COS111", topic: "Arrays and Data Structures", difficulty: "Difficult",
+    question: "Which data structure is commonly used to represent hierarchical relationships?",
+    options: { A: "Tree", B: "Stack", C: "Queue", D: "Simple array" },
+    answer: "A",
+    explanation: "Trees represent hierarchical parent-child relationships."
+},
+{
+    id: 2294, course: "COS111", topic: "Introduction to Object-Oriented Programming", difficulty: "Difficult",
+    question: "Which OOP principle combines data and methods into a single unit?",
+    options: { A: "Iteration", B: "Encapsulation", C: "Compilation", D: "Recursion" },
+    answer: "B",
+    explanation: "Encapsulation bundles data and the methods that operate on it."
+},
+{
+    id: 2295, course: "COS111", topic: "Introduction to Object-Oriented Programming", difficulty: "Difficult",
+    question: "Inheritance allows a class to:",
+    options: { A: "Delete all objects", B: "Avoid having methods", C: "Acquire features from another class", D: "Convert itself into a database" },
+    answer: "C",
+    explanation: "Inheritance enables a derived class to reuse and extend features of a base class."
+},
+{
+    id: 2296, course: "COS111", topic: "Introduction to Object-Oriented Programming", difficulty: "Difficult",
+    question: "Polymorphism in OOP refers to:",
+    options: { A: "Storing only numbers", B: "Making all classes identical", C: "Removing inheritance", D: "One interface supporting different implementations" },
+    answer: "D",
+    explanation: "Polymorphism allows the same operation or interface to behave differently for different object types."
+},
+{
+    id: 2297, course: "COS111", topic: "Database Fundamentals", difficulty: "Difficult",
+    question: "Which key uniquely identifies each record in a relational table?",
+    options: { A: "Primary key", B: "Foreign key only", C: "Duplicate key", D: "Sort key only" },
+    answer: "A",
+    explanation: "A primary key uniquely identifies each row in a table."
+},
+{
+    id: 2298, course: "COS111", topic: "Database Fundamentals", difficulty: "Difficult",
+    question: "A foreign key is primarily used to:",
+    options: { A: "Encrypt every record", B: "Link related tables", C: "Increase screen brightness", D: "Replace all primary keys" },
+    answer: "B",
+    explanation: "A foreign key references a key in another or the same table to establish a relationship."
+},
+{
+    id: 2299, course: "COS111", topic: "Database Fundamentals", difficulty: "Difficult",
+    question: "Which SQL command retrieves records from a table?",
+    options: { A: "UPDATE", B: "DELETE", C: "SELECT", D: "DROP" },
+    answer: "C",
+    explanation: "SELECT retrieves data from one or more database tables."
+},
+{
+    id: 2300, course: "COS111", topic: "Database Fundamentals", difficulty: "Difficult",
+    question: "Which database property ensures that a transaction is treated as an indivisible unit?",
+    options: { A: "Durability", B: "Consistency", C: "Isolation", D: "Atomicity" },
+    answer: "D",
+    explanation: "Atomicity means a transaction either completes fully or has no effect."
+},
+{
+    id: 2301, course: "COS111", topic: "Computer Networks", difficulty: "Difficult",
+    question: "Which network topology connects every device to a central device?",
+    options: { A: "Star", B: "Ring", C: "Bus", D: "Mesh" },
+    answer: "A",
+    explanation: "In a star topology, devices connect through a central hub or switch."
+},
+{
+    id: 2302, course: "COS111", topic: "Computer Networks", difficulty: "Difficult",
+    question: "Which protocol provides reliable, connection-oriented transport?",
+    options: { A: "IP", B: "TCP", C: "UDP", D: "ARP" },
+    answer: "B",
+    explanation: "TCP establishes a connection and provides ordered, reliable byte-stream delivery."
+},
+{
+    id: 2303, course: "COS111", topic: "Computer Networks", difficulty: "Difficult",
+    question: "What is the main function of DNS?",
+    options: { A: "Encrypting hard drives", B: "Assigning file permissions", C: "Translating domain names into IP addresses", D: "Compressing images" },
+    answer: "C",
+    explanation: "DNS resolves human-readable domain names to network records such as IP addresses."
+},
+{
+    id: 2304, course: "COS111", topic: "Computer Networks", difficulty: "Difficult",
+    question: "Which device primarily operates at the data-link layer to forward frames using MAC addresses?",
+    options: { A: "Router", B: "Modem", C: "Repeater", D: "Switch" },
+    answer: "D",
+    explanation: "A typical Ethernet switch forwards frames based on MAC address information."
+},
+{
+    id: 2305, course: "COS111", topic: "Internet and World Wide Web", difficulty: "Difficult",
+    question: "Which protocol is commonly used to send email between mail servers?",
+    options: { A: "SMTP", B: "HTTP", C: "FTP", D: "SNMP" },
+    answer: "A",
+    explanation: "SMTP is used for sending and relaying email."
+},
+{
+    id: 2306, course: "COS111", topic: "Internet and World Wide Web", difficulty: "Difficult",
+    question: "What is the main purpose of HTTPS?",
+    options: { A: "To increase screen resolution", B: "To provide encrypted HTTP communication", C: "To replace DNS", D: "To format storage devices" },
+    answer: "B",
+    explanation: "HTTPS protects HTTP communication using TLS encryption and authentication."
+},
+{
+    id: 2307, course: "COS111", topic: "Computer Security and Cybersecurity", difficulty: "Difficult",
+    question: "Which security principle ensures that information is accessible to authorized users when needed?",
+    options: { A: "Confidentiality", B: "Integrity", C: "Availability", D: "Obfuscation" },
+    answer: "C",
+    explanation: "Availability ensures that systems and information remain accessible when required."
+},
+{
+    id: 2308, course: "COS111", topic: "Computer Security and Cybersecurity", difficulty: "Difficult",
+    question: "Which security principle protects information against unauthorized modification?",
+    options: { A: "Availability", B: "Authentication", C: "Compression", D: "Integrity" },
+    answer: "D",
+    explanation: "Integrity protects data from unauthorized or improper alteration."
+},
+{
+    id: 2309, course: "COS111", topic: "Computer Security and Cybersecurity", difficulty: "Difficult",
+    question: "What is the purpose of multi-factor authentication?",
+    options: { A: "To require multiple independent forms of verification", B: "To remove passwords from all systems", C: "To make files larger", D: "To disable user accounts" },
+    answer: "A",
+    explanation: "MFA combines different authentication factors to strengthen account security."
+},
+{
+    id: 2310, course: "COS111", topic: "Computer Security and Cybersecurity", difficulty: "Difficult",
+    question: "A firewall is primarily used to:",
+    options: { A: "Repair damaged memory", B: "Control network traffic according to security rules", C: "Increase processor clock speed", D: "Create database tables" },
+    answer: "B",
+    explanation: "Firewalls filter network traffic based on configured security policies."
+},
+{
+    id: 2311, course: "COS111", topic: "Computer Ethics and Professionalism", difficulty: "Difficult",
+    question: "Which concept concerns the legal rights of creators over original works?",
+    options: { A: "Bandwidth", B: "Debugging", C: "Copyright", D: "Virtualization" },
+    answer: "C",
+    explanation: "Copyright gives creators or rights holders legal control over specified uses of original works."
+},
+{
+    id: 2312, course: "COS111", topic: "Information and Communication Technology (ICT)", difficulty: "Difficult",
+    question: "Which term describes the ability to access and use digital technologies effectively?",
+    options: { A: "Data redundancy", B: "Signal attenuation", C: "Machine scheduling", D: "Digital literacy" },
+    answer: "D",
+    explanation: "Digital literacy includes the skills needed to use digital tools and evaluate digital information."
+},
+{
+    id: 2313, course: "COS111", topic: "Algorithms and Problem Solving", difficulty: "Difficult",
+    question: "What is the worst-case time complexity of binary search on a sorted array?",
+    options: { A: "O(log n)", B: "O(n²)", C: "O(n)", D: "O(2ⁿ)" },
+    answer: "A",
+    explanation: "Each comparison halves the remaining search interval, giving logarithmic complexity."
+},
+{
+    id: 2314, course: "COS111", topic: "Algorithms and Problem Solving", difficulty: "Difficult",
+    question: "Which sorting algorithm repeatedly selects the smallest remaining element and places it next?",
+    options: { A: "Merge sort", B: "Selection sort", C: "Quick sort", D: "Heap sort" },
+    answer: "B",
+    explanation: "Selection sort repeatedly selects the minimum element from the unsorted portion."
+},
+{
+    id: 2315, course: "COS111", topic: "Algorithms and Problem Solving", difficulty: "Difficult",
+    question: "Which notation describes an asymptotic upper bound on an algorithm's growth?",
+    options: { A: "Omega notation", B: "Theta notation", C: "Big-O notation", D: "Binary notation" },
+    answer: "C",
+    explanation: "Big-O notation expresses an asymptotic upper bound on growth."
+},
+{
+    id: 2316, course: "COS111", topic: "Flowcharts and Pseudocode", difficulty: "Difficult",
+    question: "In a flowchart, which symbol normally represents input or output?",
+    options: { A: "Diamond", B: "Oval", C: "Rectangle", D: "Parallelogram" },
+    answer: "D",
+    explanation: "A parallelogram represents an input or output operation."
+},
+{
+    id: 2317, course: "COS111", topic: "Flowcharts and Pseudocode", difficulty: "Difficult",
+    question: "What is the main advantage of pseudocode?",
+    options: { A: "It describes logic without requiring strict programming-language syntax", B: "It executes directly on the CPU", C: "It replaces all testing", D: "It automatically creates hardware" },
+    answer: "A",
+    explanation: "Pseudocode expresses algorithmic logic in a readable, language-independent form."
+},
+{
+    id: 2318, course: "COS111", topic: "Introduction to Programming", difficulty: "Difficult",
+    question: "An error caused by violating the grammar rules of a programming language is a:",
+    options: { A: "Logical error", B: "Syntax error", C: "Hardware error", D: "Network error" },
+    answer: "B",
+    explanation: "A syntax error occurs when source code violates language grammar."
+},
+{
+    id: 2319, course: "COS111", topic: "Introduction to Programming", difficulty: "Difficult",
+    question: "A program runs but produces an incorrect result because its algorithm is wrong. This is a:",
+    options: { A: "Syntax error", B: "Linker error", C: "Logical error", D: "Power failure" },
+    answer: "C",
+    explanation: "Logical errors occur when validly executing code implements incorrect reasoning."
+},
+{
+    id: 2320, course: "COS111", topic: "Variables and Data Types", difficulty: "Difficult",
+    question: "What is type conversion?",
+    options: { A: "Deleting a variable", B: "Renaming a program", C: "Changing a file extension", D: "Changing a value from one data type to another" },
+    answer: "D",
+    explanation: "Type conversion changes the representation or type of a value."
+},
+{
+    id: 2321, course: "COS111", topic: "Operators and Expressions", difficulty: "Difficult",
+    question: "If a = 5 and b = 2, what is the result of integer division a / b in a language that truncates the fractional part?",
+    options: { A: "2", B: "2.5", C: "3", D: "1" },
+    answer: "A",
+    explanation: "Integer division truncates 2.5 to 2 in the stated language behaviour."
+},
+{
+    id: 2322, course: "COS111", topic: "Control Structures", difficulty: "Difficult",
+    question: "Which statement immediately terminates the nearest enclosing loop in many languages?",
+    options: { A: "continue", B: "break", C: "return type", D: "case" },
+    answer: "B",
+    explanation: "The break statement exits the nearest enclosing loop or switch structure."
+},
+{
+    id: 2323, course: "COS111", topic: "Control Structures", difficulty: "Difficult",
+    question: "What does the continue statement usually do inside a loop?",
+    options: { A: "Terminates the entire program", B: "Deletes the loop", C: "Skips to the next iteration", D: "Restarts the computer" },
+    answer: "C",
+    explanation: "Continue skips the remaining statements in the current iteration and proceeds to the next."
+},
+{
+    id: 2324, course: "COS111", topic: "Arrays and Data Structures", difficulty: "Difficult",
+    question: "What is the time complexity of accessing an element by index in a typical array?",
+    options: { A: "O(n²)", B: "O(log n)", C: "O(n)", D: "O(1)" },
+    answer: "D",
+    explanation: "Array indexing typically provides constant-time access."
+},
+{
+    id: 2325, course: "COS111", topic: "Arrays and Data Structures", difficulty: "Difficult",
+    question: "Which data structure is commonly used to implement breadth-first search?",
+    options: { A: "Queue", B: "Stack", C: "Single variable", D: "Hash function" },
+    answer: "A",
+    explanation: "Breadth-first search uses a queue to process vertices in discovery order."
+},
+{
+    id: 2326, course: "COS111", topic: "Arrays and Data Structures", difficulty: "Difficult",
+    question: "Which data structure is commonly used in depth-first search?",
+    options: { A: "Queue only", B: "Stack", C: "Printer buffer only", D: "Relational table only" },
+    answer: "B",
+    explanation: "Depth-first search uses a stack, either explicitly or through recursion."
+},
+{
+    id: 2327, course: "COS111", topic: "Introduction to Object-Oriented Programming", difficulty: "Difficult",
+    question: "A constructor is generally used to:",
+    options: { A: "Destroy the operating system", B: "Sort a database", C: "Initialize a newly created object", D: "Compile a network" },
+    answer: "C",
+    explanation: "A constructor initializes an object's state when it is created."
+},
+{
+    id: 2328, course: "COS111", topic: "Introduction to Object-Oriented Programming", difficulty: "Difficult",
+    question: "Method overriding occurs when a subclass:",
+    options: { A: "Deletes every inherited field", B: "Changes the operating system", C: "Creates an unrelated database", D: "Provides its own implementation of an inherited method" },
+    answer: "D",
+    explanation: "Overriding lets a subclass redefine inherited method behaviour."
+},
+{
+    id: 2329, course: "COS111", topic: "Database Fundamentals", difficulty: "Difficult",
+    question: "Which SQL clause filters rows before grouping?",
+    options: { A: "WHERE", B: "ORDER BY", C: "HAVING", D: "GROUP BY" },
+    answer: "A",
+    explanation: "WHERE filters individual rows before grouping and aggregation."
+},
+{
+    id: 2330, course: "COS111", topic: "Database Fundamentals", difficulty: "Difficult",
+    question: "Which SQL clause filters groups after aggregation?",
+    options: { A: "WHERE", B: "HAVING", C: "FROM", D: "INSERT" },
+    answer: "B",
+    explanation: "HAVING applies conditions to grouped results, often using aggregate functions."
+},
+{
+    id: 2331, course: "COS111", topic: "Database Fundamentals", difficulty: "Difficult",
+    question: "Database normalization primarily aims to:",
+    options: { A: "Increase unnecessary duplication", B: "Remove all relationships", C: "Reduce redundancy and update anomalies", D: "Convert tables into images" },
+    answer: "C",
+    explanation: "Normalization organizes relational data to reduce redundancy and modification anomalies."
+},
+{
+    id: 2332, course: "COS111", topic: "Database Fundamentals", difficulty: "Difficult",
+    question: "Which normal form requires that each field contain atomic values and no repeating groups?",
+    options: { A: "Fourth normal form", B: "Third normal form", C: "Boyce-Codd normal form", D: "First normal form" },
+    answer: "D",
+    explanation: "First normal form requires atomic attribute values and removes repeating groups."
+},
+{
+    id: 2333, course: "COS111", topic: "Computer Networks", difficulty: "Difficult",
+    question: "Which OSI layer is responsible for routing packets between networks?",
+    options: { A: "Network layer", B: "Physical layer", C: "Session layer", D: "Presentation layer" },
+    answer: "A",
+    explanation: "The network layer handles logical addressing and routing."
+},
+{
+    id: 2334, course: "COS111", topic: "Computer Networks", difficulty: "Difficult",
+    question: "What is the standard length of an IPv4 address?",
+    options: { A: "16 bits", B: "32 bits", C: "64 bits", D: "128 bits" },
+    answer: "B",
+    explanation: "IPv4 addresses contain 32 bits."
+},
+{
+    id: 2335, course: "COS111", topic: "Computer Networks", difficulty: "Difficult",
+    question: "What is the standard length of an IPv6 address?",
+    options: { A: "32 bits", B: "64 bits", C: "128 bits", D: "256 bits" },
+    answer: "C",
+    explanation: "IPv6 addresses contain 128 bits."
+},
+{
+    id: 2336, course: "COS111", topic: "Computer Networks", difficulty: "Difficult",
+    question: "Which protocol automatically assigns IP configuration to network devices?",
+    options: { A: "FTP", B: "SMTP", C: "HTTP", D: "DHCP" },
+    answer: "D",
+    explanation: "DHCP automatically provides IP configuration such as addresses and network settings."
+},
+{
+    id: 2337, course: "COS111", topic: "Internet and World Wide Web", difficulty: "Difficult",
+    question: "What is a web browser primarily designed to do?",
+    options: { A: "Retrieve and display web resources", B: "Manufacture network cards", C: "Replace the operating system", D: "Repair processor circuits" },
+    answer: "A",
+    explanation: "A browser requests, interprets and displays web content."
+},
+{
+    id: 2338, course: "COS111", topic: "Internet and World Wide Web", difficulty: "Difficult",
+    question: "What does a web server do?",
+    options: { A: "Only stores keyboard input", B: "Responds to requests for web resources", C: "Converts electricity to data", D: "Acts as a computer monitor" },
+    answer: "B",
+    explanation: "A web server processes requests and delivers web resources to clients."
+},
+{
+    id: 2339, course: "COS111", topic: "Computer Security and Cybersecurity", difficulty: "Difficult",
+    question: "What is encryption?",
+    options: { A: "Deleting all data", B: "Increasing file size", C: "Transforming information into a protected form using a cryptographic method", D: "Copying files to a printer" },
+    answer: "C",
+    explanation: "Encryption transforms readable data into ciphertext to protect confidentiality."
+},
+{
+    id: 2340, course: "COS111", topic: "Computer Security and Cybersecurity", difficulty: "Difficult",
+    question: "Which malware type can replicate itself and spread between computers without attaching to a host file?",
+    options: { A: "Adware", B: "Spyware", C: "Trojan horse", D: "Worm" },
+    answer: "D",
+    explanation: "A worm is self-replicating malware that can spread across systems or networks."
+},
+
+{
+    id: 2341, course: "COS111", topic: "Algorithms and Problem Solving", difficulty: "Advanced",
+    question: "If an algorithm performs 3n² + 5n + 7 basic operations, what is its asymptotic time complexity?",
+    options: { A: "O(n)", B: "O(n²)", C: "O(log n)", D: "O(2ⁿ)" },
+    answer: "B",
+    explanation: "The highest-order term dominates growth, so the complexity is O(n²)."
+},
+{
+    id: 2342, course: "COS111", topic: "Algorithms and Problem Solving", difficulty: "Advanced",
+    question: "Which recurrence best describes the time complexity of merge sort?",
+    options: { A: "T(n) = T(n − 1) + O(1)", B: "T(n) = 2T(n) + O(n)", C: "T(n) = 2T(n/2) + O(n)", D: "T(n) = T(n/2) + O(1)" },
+    answer: "C",
+    explanation: "Merge sort divides into two half-sized subproblems and merges in linear time."
+},
+{
+    id: 2343, course: "COS111", topic: "Algorithms and Problem Solving", difficulty: "Advanced",
+    question: "What is the worst-case time complexity of quicksort when the pivot repeatedly produces highly unbalanced partitions?",
+    options: { A: "O(n²)", B: "O(log n)", C: "O(n)", D: "O(1)" },
+    answer: "A",
+    explanation: "Highly unbalanced partitions can produce a quadratic sequence of comparisons."
+},
+{
+    id: 2344, course: "COS111", topic: "Algorithms and Problem Solving", difficulty: "Advanced",
+    question: "Which algorithmic strategy solves a problem by combining solutions to smaller subproblems?",
+    options: { A: "Brute-force enumeration only", B: "Random guessing", C: "Linear scanning only", D: "Divide and conquer" },
+    answer: "D",
+    explanation: "Divide and conquer divides a problem, solves the smaller parts and combines their results."
+},
+{
+    id: 2345, course: "COS111", topic: "Algorithms and Problem Solving", difficulty: "Advanced",
+    question: "Dynamic programming is especially useful when a problem has:",
+    options: { A: "No repeated computation", B: "Overlapping subproblems and optimal substructure", C: "Only one possible input", D: "No relationship between subproblems" },
+    answer: "B",
+    explanation: "Dynamic programming stores subproblem results and uses optimal substructure to build solutions."
+},
+{
+    id: 2346, course: "COS111", topic: "Algorithms and Problem Solving", difficulty: "Advanced",
+    question: "What is the space complexity of an iterative algorithm that uses a fixed number of extra variables regardless of input size?",
+    options: { A: "O(n²)", B: "O(log n)", C: "O(1)", D: "O(n)" },
+    answer: "C",
+    explanation: "A fixed amount of auxiliary storage is constant space, O(1)."
+},
+{
+    id: 2347, course: "COS111", topic: "Number Systems", difficulty: "Advanced",
+    question: "What is the 8-bit two's-complement representation of decimal −18?",
+    options: { A: "11101110", B: "00010010", C: "11101101", D: "10010010" },
+    answer: "A",
+    explanation: "18 is 00010010; invert to 11101101 and add 1 to obtain 11101110."
+},
+{
+    id: 2348, course: "COS111", topic: "Number Systems", difficulty: "Advanced",
+    question: "What is the result of adding 01111111 and 00000001 as 8-bit two's-complement values?",
+    options: { A: "01111110", B: "10000000", C: "11111111", D: "00000000" },
+    answer: "B",
+    explanation: "The bit pattern is 10000000, which represents −128; signed overflow has occurred because 127 + 1 is outside the range."
+},
+{
+    id: 2349, course: "COS111", topic: "Data Representation and Coding", difficulty: "Advanced",
+    question: "How many bits are required to represent at least 1,000 distinct unsigned values?",
+    options: { A: "8", B: "9", C: "11", D: "10" },
+    answer: "D",
+    explanation: "2⁹ = 512 is insufficient, while 2¹⁰ = 1024 is sufficient."
+},
+{
+    id: 2350, course: "COS111", topic: "Computer Architecture", difficulty: "Advanced",
+    question: "A processor has a clock rate of 2 GHz. What is the duration of one clock cycle?",
+    options: { A: "2 ns", B: "0.5 ns", C: "5 ns", D: "20 ns" },
+    answer: "B",
+    explanation: "Period = 1/f = 1/(2 × 10⁹) seconds = 0.5 nanoseconds."
+},
+{
+    id: 2351, course: "COS111", topic: "Computer Architecture", difficulty: "Advanced",
+    question: "A CPU executes 600 million instructions in 2 seconds. What is its average instruction throughput?",
+    options: { A: "200 million instructions/s", B: "600 million instructions/s", C: "300 million instructions/s", D: "1,200 million instructions/s" },
+    answer: "C",
+    explanation: "Throughput = 600 million / 2 = 300 million instructions per second."
+},
+{
+    id: 2352, course: "COS111", topic: "Computer Memory", difficulty: "Advanced",
+    question: "A cache has a hit rate of 90%. If the hit time is 2 ns and the miss penalty is 50 ns, what is the average access time using hit time + miss rate × miss penalty?",
+    options: { A: "7 ns", B: "5 ns", C: "12 ns", D: "52 ns" },
+    answer: "A",
+    explanation: "Average time = 2 + (0.10 × 50) = 7 ns."
+},
+{
+    id: 2353, course: "COS111", topic: "Computer Memory", difficulty: "Advanced",
+    question: "A system has 16 GiB of byte-addressable memory. How many unique address bits are required?",
+    options: { A: "30", B: "32", C: "36", D: "34" },
+    answer: "B",
+    explanation: "16 GiB = 16 × 2³⁰ bytes = 2³⁴ bytes, requiring 34 address bits. Correction: the correct option is D."
+},
+{
+    id: 2354, course: "COS111", topic: "Operating Systems", difficulty: "Advanced",
+    question: "A system is in deadlock when processes are permanently blocked waiting for resources held by one another. Which condition is necessary for deadlock?",
+    options: { A: "Unlimited resources", B: "No resource sharing", C: "Circular wait", D: "No process ownership" },
+    answer: "C",
+    explanation: "Circular wait is one of the four Coffman conditions necessary for deadlock."
+},
+{
+    id: 2355, course: "COS111", topic: "Operating Systems", difficulty: "Advanced",
+    question: "Which page replacement algorithm can exhibit Belady's anomaly?",
+    options: { A: "FIFO", B: "Optimal", C: "LRU", D: "Stack-based replacement" },
+    answer: "A",
+    explanation: "FIFO can produce more page faults when the number of page frames increases."
+},
+{
+    id: 2356, course: "COS111", topic: "Operating Systems", difficulty: "Advanced",
+    question: "What is thrashing in a virtual-memory system?",
+    options: { A: "A CPU running at maximum clock speed", B: "A disk becoming permanently full", C: "A process printing repeatedly", D: "Excessive paging that leaves little time for useful execution" },
+    answer: "D",
+    explanation: "Thrashing occurs when the system spends excessive time swapping pages rather than executing processes."
+},
+{
+    id: 2357, course: "COS111", topic: "Operating Systems", difficulty: "Advanced",
+    question: "Which scheduling criterion measures the time from process submission to completion?",
+    options: { A: "Response time only", B: "Turnaround time", C: "Context-switch rate", D: "Page-hit ratio" },
+    answer: "B",
+    explanation: "Turnaround time is the total elapsed time from submission to completion."
+},
+{
+    id: 2358, course: "COS111", topic: "Computer Networks", difficulty: "Advanced",
+    question: "A network uses a /26 IPv4 subnet. How many usable host addresses are available in a conventional subnet?",
+    options: { A: "64", B: "32", C: "62", D: "126" },
+    answer: "C",
+    explanation: "A /26 leaves 6 host bits: 2⁶ − 2 = 62 usable addresses."
+},
+{
+    id: 2359, course: "COS111", topic: "Computer Networks", difficulty: "Advanced",
+    question: "Which OSI layer is responsible for end-to-end transport services?",
+    options: { A: "Transport layer", B: "Physical layer", C: "Data-link layer", D: "Presentation layer" },
+    answer: "A",
+    explanation: "The transport layer provides end-to-end communication services between hosts."
+},
+{
+    id: 2360, course: "COS111", topic: "Computer Networks", difficulty: "Advanced",
+    question: "What is the principal purpose of subnetting?",
+    options: { A: "To eliminate IP addresses", B: "To divide a network into smaller logical networks", C: "To replace all routers", D: "To convert TCP into UDP" },
+    answer: "B",
+    explanation: "Subnetting divides an IP network into smaller addressable network segments."
+},
+{
+    id: 2361, course: "COS111", topic: "Computer Networks", difficulty: "Advanced",
+    question: "Which protocol is responsible for mapping an IPv4 address to a link-layer MAC address on a local network?",
+    options: { A: "DNS", B: "SMTP", C: "ARP", D: "HTTPS" },
+    answer: "C",
+    explanation: "ARP resolves an IPv4 address to a corresponding link-layer address on a local network."
+},
+{
+    id: 2362, course: "COS111", topic: "Database Fundamentals", difficulty: "Advanced",
+    question: "A relation is in 2NF when it is in 1NF and every non-key attribute is fully dependent on:",
+    options: { A: "Any non-key attribute", B: "A partial key only", C: "A foreign key only", D: "The whole of every candidate key" },
+    answer: "D",
+    explanation: "Second normal form removes partial functional dependencies of non-key attributes on candidate keys."
+},
+{
+    id: 2363, course: "COS111", topic: "Database Fundamentals", difficulty: "Advanced",
+    question: "A relation is in 3NF when it is in 2NF and has no prohibited:",
+    options: { A: "Transitive dependency of non-key attributes on a key", B: "Primary key", C: "Candidate key", D: "Atomic attribute" },
+    answer: "A",
+    explanation: "Third normal form removes transitive dependencies of non-key attributes on candidate keys."
+},
+{
+    id: 2364, course: "COS111", topic: "Database Fundamentals", difficulty: "Advanced",
+    question: "Which SQL operation combines rows from two tables based on a related column?",
+    options: { A: "DROP", B: "JOIN", C: "TRUNCATE", D: "ALTER" },
+    answer: "B",
+    explanation: "JOIN combines related rows from tables according to a specified condition."
+},
+{
+    id: 2365, course: "COS111", topic: "Database Fundamentals", difficulty: "Advanced",
+    question: "Which ACID property ensures that concurrent transactions behave as though executed in an appropriate isolated order?",
+    options: { A: "Durability", B: "Atomicity", C: "Isolation", D: "Consistency" },
+    answer: "C",
+    explanation: "Isolation controls the effects of concurrent transactions on one another."
+},
+{
+    id: 2366, course: "COS111", topic: "Database Fundamentals", difficulty: "Advanced",
+    question: "A table has 5,000 rows. An index reduces a search to approximately 13 comparisons. Which complexity best describes a balanced tree index lookup?",
+    options: { A: "O(n²)", B: "O(n)", C: "O(1) in all cases", D: "O(log n)" },
+    answer: "D",
+    explanation: "Balanced tree lookup takes logarithmic time in the number of indexed entries."
+},
+{
+    id: 2367, course: "COS111", topic: "Programming Languages", difficulty: "Advanced",
+    question: "What is lexical analysis responsible for in a compiler?",
+    options: { A: "Grouping source characters into tokens", B: "Executing machine instructions", C: "Allocating network addresses", D: "Displaying program output" },
+    answer: "A",
+    explanation: "The lexical analyzer converts character sequences into tokens."
+},
+{
+    id: 2368, course: "COS111", topic: "Programming Languages", difficulty: "Advanced",
+    question: "Which compiler phase typically checks whether tokens follow the grammatical structure of the language?",
+    options: { A: "Code generation", B: "Syntax analysis", C: "Linking", D: "Loading" },
+    answer: "B",
+    explanation: "Syntax analysis, or parsing, checks token sequences against the language grammar."
+},
+{
+    id: 2369, course: "COS111", topic: "Programming Languages", difficulty: "Advanced",
+    question: "What is the main purpose of semantic analysis in compilation?",
+    options: { A: "To change the monitor resolution", B: "To transmit source code", C: "To check meaning-related rules such as types and declarations", D: "To physically manufacture memory" },
+    answer: "C",
+    explanation: "Semantic analysis checks whether program constructs are meaningful and consistent with language rules."
+},
+{
+    id: 2370, course: "COS111", topic: "Variables and Data Types", difficulty: "Advanced",
+    question: "What is the main risk of an implicit narrowing conversion from a large integer type to a smaller one?",
+    options: { A: "Guaranteed encryption", B: "Improved precision", C: "Automatic error correction", D: "Loss of information or overflow" },
+    answer: "D",
+    explanation: "A smaller destination type may not represent the original value accurately."
+},
+{
+    id: 2371, course: "COS111", topic: "Operators and Expressions", difficulty: "Advanced",
+    question: "In a language with short-circuit evaluation, what happens in the expression false AND condition()?",
+    options: { A: "condition() may not be evaluated", B: "condition() must always run twice", C: "The expression is always true", D: "The program must terminate" },
+    answer: "A",
+    explanation: "For short-circuit AND, a false left operand makes the whole expression false, so the right operand need not be evaluated."
+},
+{
+    id: 2372, course: "COS111", topic: "Control Structures", difficulty: "Advanced",
+    question: "A recursive function must generally include which feature to prevent unbounded recursive calls?",
+    options: { A: "A global variable", B: "A base case", C: "A network connection", D: "A printer statement" },
+    answer: "B",
+    explanation: "A base case provides a condition under which recursion stops."
+},
+{
+    id: 2373, course: "COS111", topic: "Control Structures", difficulty: "Advanced",
+    question: "If a recursive function makes two calls to itself at each level until depth n, what can its call count resemble?",
+    options: { A: "A constant", B: "A linear function in every case", C: "An exponential growth pattern", D: "A negative number" },
+    answer: "C",
+    explanation: "Two recursive branches per level can produce exponential growth, depending on the recurrence and stopping conditions."
+},
+{
+    id: 2374, course: "COS111", topic: "Arrays and Data Structures", difficulty: "Advanced",
+    question: "In a hash table, what is a collision?",
+    options: { A: "A table with no stored values", B: "A sorting operation", C: "A memory address becoming negative", D: "Two keys mapping to the same hash location" },
+    answer: "D",
+    explanation: "A collision occurs when different keys produce the same hash index."
+},
+{
+    id: 2375, course: "COS111", topic: "Arrays and Data Structures", difficulty: "Advanced",
+    question: "Which collision-resolution method stores multiple entries in a linked collection at each hash-table index?",
+    options: { A: "Separate chaining", B: "Binary search", C: "Selection sorting", D: "Depth-first traversal" },
+    answer: "A",
+    explanation: "Separate chaining stores colliding entries in a collection associated with the same bucket."
+},
+{
+    id: 2376, course: "COS111", topic: "Arrays and Data Structures", difficulty: "Advanced",
+    question: "In a binary search tree, which traversal visits keys in ascending order when keys are distinct?",
+    options: { A: "Preorder", B: "Inorder", C: "Postorder", D: "Level order" },
+    answer: "B",
+    explanation: "Inorder traversal visits the left subtree, root and right subtree, producing sorted order in a BST."
+},
+{
+    id: 2377, course: "COS111", topic: "Arrays and Data Structures", difficulty: "Advanced",
+    question: "What is the maximum number of edges in a simple undirected graph with n vertices?",
+    options: { A: "n²", B: "2n", C: "n(n − 1)/2", D: "n − 1" },
+    answer: "C",
+    explanation: "Every pair of distinct vertices can have one edge, giving n choose 2 = n(n−1)/2."
+},
+{
+    id: 2378, course: "COS111", topic: "Introduction to Object-Oriented Programming", difficulty: "Advanced",
+    question: "Which OOP concept allows a method call to be resolved according to an object's actual runtime type?",
+    options: { A: "Static allocation", B: "Data duplication", C: "Lexical analysis", D: "Dynamic dispatch" },
+    answer: "D",
+    explanation: "Dynamic dispatch selects an overridden method based on the object's runtime type."
+},
+{
+    id: 2379, course: "COS111", topic: "Introduction to Object-Oriented Programming", difficulty: "Advanced",
+    question: "Which principle recommends that software components depend on abstractions rather than concrete implementations?",
+    options: { A: "Dependency inversion", B: "Data compression", C: "Sequential execution", D: "Memory paging" },
+    answer: "A",
+    explanation: "The dependency inversion principle encourages high-level and low-level modules to depend on abstractions."
+},
+{
+    id: 2380, course: "COS111", topic: "Computer Security and Cybersecurity", difficulty: "Advanced",
+    question: "In public-key cryptography, which key should normally be kept secret by its owner?",
+    options: { A: "Public key", B: "Private key", C: "Certificate issuer name", D: "Public algorithm description" },
+    answer: "B",
+    explanation: "The private key must be protected; the public key can be distributed."
+},
+{
+    id: 2381, course: "COS111", topic: "Computer Security and Cybersecurity", difficulty: "Advanced",
+    question: "A cryptographic hash function is primarily expected to provide:",
+    options: { A: "Reversible compression", B: "Guaranteed secrecy without a key", C: "A fixed-length digest with one-way and collision-resistant properties", D: "A replacement for all authentication systems" },
+    answer: "C",
+    explanation: "Cryptographic hash functions produce fixed-length digests and are designed to resist preimage and collision attacks."
+},
+{
+    id: 2382, course: "COS111", topic: "Computer Security and Cybersecurity", difficulty: "Advanced",
+    question: "What does the principle of least privilege require?",
+    options: { A: "Giving every user administrator access", B: "Removing all authentication", C: "Sharing one account among users", D: "Granting only the permissions necessary for a task" },
+    answer: "D",
+    explanation: "Least privilege limits access rights to what is required for assigned duties."
+},
+{
+    id: 2383, course: "COS111", topic: "Computer Networks", difficulty: "Advanced",
+    question: "A packet travels through three links with transmission delays of 2 ms, 3 ms and 5 ms. Ignoring all other delays, what is the total transmission delay?",
+    options: { A: "10 ms", B: "8 ms", C: "15 ms", D: "30 ms" },
+    answer: "A",
+    explanation: "Total delay = 2 + 3 + 5 = 10 ms."
+},
+{
+    id: 2384, course: "COS111", topic: "Computer Networks", difficulty: "Advanced",
+    question: "A link has a bandwidth of 10 Mbps. How many megabits can it transmit in 4 seconds at the stated rate?",
+    options: { A: "10 Mb", B: "40 Mb", C: "14 Mb", D: "2.5 Mb" },
+    answer: "B",
+    explanation: "Data transferred = rate × time = 10 × 4 = 40 megabits."
+},
+{
+    id: 2385, course: "COS111", topic: "Computer Networks", difficulty: "Advanced",
+    question: "Which TCP mechanism adjusts the sending rate according to network congestion?",
+    options: { A: "Name resolution", B: "File indexing", C: "Congestion control", D: "Pixel rendering" },
+    answer: "C",
+    explanation: "TCP congestion-control algorithms regulate transmission to reduce network overload."
+},
+{
+    id: 2386, course: "COS111", topic: "Internet and World Wide Web", difficulty: "Advanced",
+    question: "What is the role of TLS in secure web communication?",
+    options: { A: "To assign local IP addresses", B: "To replace HTML", C: "To format database tables", D: "To provide cryptographic protection for communication" },
+    answer: "D",
+    explanation: "TLS provides encryption, integrity protection and authentication for network communication."
+},
+{
+    id: 2387, course: "COS111", topic: "Internet and World Wide Web", difficulty: "Advanced",
+    question: "Which HTTP method is conventionally used to request a representation of a resource without requesting a change to it?",
+    options: { A: "GET", B: "POST", C: "DELETE", D: "PATCH" },
+    answer: "A",
+    explanation: "GET requests a representation of a resource and is defined as a safe method."
+},
+{
+    id: 2388, course: "COS111", topic: "Database Fundamentals", difficulty: "Advanced",
+    question: "A functional dependency X → Y means that:",
+    options: { A: "Y always determines X", B: "Each value of X uniquely determines a value of Y", C: "X and Y must be identical", D: "X cannot be a key" },
+    answer: "B",
+    explanation: "A functional dependency states that equal X values must have equal Y values."
+},
+{
+    id: 2389, course: "COS111", topic: "Database Fundamentals", difficulty: "Advanced",
+    question: "Which join returns all rows from the left table and matching rows from the right table, with unmatched right-side values represented as NULL?",
+    options: { A: "CROSS JOIN", B: "INNER JOIN", C: "LEFT OUTER JOIN", D: "RIGHT OUTER JOIN" },
+    answer: "C",
+    explanation: "A left outer join preserves all rows from the left relation."
+},
+{
+    id: 2390, course: "COS111", topic: "Database Fundamentals", difficulty: "Advanced",
+    question: "Which concurrency problem occurs when one transaction overwrites a change made by another transaction without accounting for it?",
+    options: { A: "Phantom read only", B: "Dirty schema", C: "Dead code", D: "Lost update" },
+    answer: "D",
+    explanation: "A lost update occurs when one transaction's write overwrites another transaction's update."
+},
+{
+    id: 2391, course: "COS111", topic: "Computer Architecture", difficulty: "Advanced",
+    question: "A CPU uses a 4-stage pipeline. Ignoring pipeline hazards, how many cycles are required to complete 10 instructions?",
+    options: { A: "13", B: "40", C: "10", D: "14" },
+    answer: "A",
+    explanation: "For k pipeline stages and n instructions, ideal cycles = k + n − 1 = 4 + 10 − 1 = 13."
+},
+{
+    id: 2392, course: "COS111", topic: "Computer Architecture", difficulty: "Advanced",
+    question: "Which pipeline hazard occurs when an instruction depends on the result of an earlier instruction that has not yet completed?",
+    options: { A: "Structural hazard", B: "Data hazard", C: "Power hazard", D: "Display hazard" },
+    answer: "B",
+    explanation: "A data hazard arises from dependencies between instructions in a pipeline."
+},
+{
+    id: 2393, course: "COS111", topic: "Computer Architecture", difficulty: "Advanced",
+    question: "What is the main purpose of pipelining in processor design?",
+    options: { A: "To reduce all instruction latencies to zero", B: "To eliminate the need for memory", C: "To improve instruction throughput by overlapping stages", D: "To remove the control unit" },
+    answer: "C",
+    explanation: "Pipelining overlaps instruction stages so more instructions can be completed over time."
+},
+{
+    id: 2394, course: "COS111", topic: "Operating Systems", difficulty: "Advanced",
+    question: "Which memory-management technique divides physical memory into fixed-size blocks called frames?",
+    options: { A: "Segmentation only", B: "Spooling", C: "Polling", D: "Paging" },
+    answer: "D",
+    explanation: "Paging divides physical memory into frames and logical address spaces into pages."
+},
+{
+    id: 2395, course: "COS111", topic: "Operating Systems", difficulty: "Advanced",
+    question: "Which condition describes a situation where a process waits indefinitely because resources are continually allocated to other processes?",
+    options: { A: "Starvation", B: "Compilation", C: "Caching", D: "Serialization" },
+    answer: "A",
+    explanation: "Starvation occurs when a process is repeatedly denied the resources or CPU time it needs."
+},
+{
+    id: 2396, course: "COS111", topic: "Programming Languages", difficulty: "Advanced",
+    question: "Which programming language concept allows a function to accept or return values of different types through a parameterized type?",
+    options: { A: "Hard coding", B: "Generics", C: "Paging", D: "Packet switching" },
+    answer: "B",
+    explanation: "Generics allow reusable code to work with types specified when the code is used."
+},
+{
+    id: 2397, course: "COS111", topic: "Control Structures", difficulty: "Advanced",
+    question: "What is tail recursion?",
+    options: { A: "Recursion with no base case", B: "Recursion that always calls two functions", C: "Recursion where the recursive call is the final operation", D: "Recursion that cannot terminate" },
+    answer: "C",
+    explanation: "In tail recursion, no computation remains after the recursive call returns."
+},
+{
+    id: 2398, course: "COS111", topic: "Arrays and Data Structures", difficulty: "Advanced",
+    question: "What is the worst-case time complexity of inserting an element at the beginning of an array of n elements when elements must be shifted?",
+    options: { A: "O(1)", B: "O(log n)", C: "O(n²)", D: "O(n)" },
+    answer: "D",
+    explanation: "The existing n elements may need to be shifted one position, requiring O(n) time."
+},
+{
+    id: 2399, course: "COS111", topic: "Computer Ethics and Professionalism", difficulty: "Advanced",
+    question: "A software professional discovers a serious security weakness in a system. Which response best reflects professional responsibility?",
+    options: { A: "Report it through an authorized responsible-disclosure process", B: "Publish private user records", C: "Exploit it for personal gain", D: "Sell access to unauthorized parties" },
+    answer: "A",
+    explanation: "Responsible disclosure communicates vulnerabilities through appropriate channels while reducing harm."
+},
+{
+    id: 2400, course: "COS111", topic: "Information and Communication Technology (ICT)", difficulty: "Advanced",
+    question: "Which term describes the gap between people who have effective access to digital technologies and those who do not?",
+    options: { A: "Data normalization", B: "Digital divide", C: "Packet collision", D: "Code refactoring" },
+    answer: "B",
+    explanation: "The digital divide refers to inequalities in access to and effective use of digital technologies."
+},
+
+{
+    id: 2401,
+    course: "COS111",
+    topic: "Introduction to Computer Science",
+    difficulty: "Easy",
+    question: "Which statement best describes computer science?",
+    options: {
+        A: "The study of computers and computational systems",
+        B: "The study of only computer hardware",
+        C: "The study of electrical wiring",
+        D: "The study of office management"
+    },
+    answer: "A",
+    explanation: "Computer science studies computation, algorithms, software, and computer systems."
+},
+{
+    id: 2402,
+    course: "COS111",
+    topic: "History and Evolution of Computers",
+    difficulty: "Easy",
+    question: "Who is widely regarded as the father of the computer?",
+    options: {
+        A: "Alan Turing",
+        B: "Charles Babbage",
+        C: "Blaise Pascal",
+        D: "John von Neumann"
+    },
+    answer: "B",
+    explanation: "Charles Babbage designed the Analytical Engine and is widely regarded as the father of the computer."
+},
+{
+    id: 2403,
+    course: "COS111",
+    topic: "Generations of Computers",
+    difficulty: "Easy",
+    question: "Which technology characterized first-generation computers?",
+    options: {
+        A: "Integrated circuits",
+        B: "Microprocessors",
+        C: "Vacuum tubes",
+        D: "Transistors"
+    },
+    answer: "C",
+    explanation: "First-generation computers relied on vacuum tubes for electronic switching."
+},
+{
+    id: 2404,
+    course: "COS111",
+    topic: "Classification of Computers",
+    difficulty: "Easy",
+    question: "A computer designed to process continuous physical values is called a:",
+    options: {
+        A: "Digital computer",
+        B: "Hybrid computer",
+        C: "Microcomputer",
+        D: "Analog computer"
+    },
+    answer: "D",
+    explanation: "Analog computers process continuously varying quantities."
+},
+{
+    id: 2405,
+    course: "COS111",
+    topic: "Computer Hardware",
+    difficulty: "Easy",
+    question: "Which of the following is an example of computer hardware?",
+    options: {
+        A: "Keyboard",
+        B: "Operating system",
+        C: "Spreadsheet application",
+        D: "Antivirus program"
+    },
+    answer: "A",
+    explanation: "A keyboard is a physical component of a computer."
+},
+{
+    id: 2406,
+    course: "COS111",
+    topic: "Input and Output Devices",
+    difficulty: "Easy",
+    question: "Which device is primarily used to produce a hard copy?",
+    options: {
+        A: "Scanner",
+        B: "Printer",
+        C: "Mouse",
+        D: "Microphone"
+    },
+    answer: "B",
+    explanation: "A printer produces physical output on paper."
+},
+{
+    id: 2407,
+    course: "COS111",
+    topic: "Computer Memory",
+    difficulty: "Easy",
+    question: "Which memory is volatile?",
+    options: {
+        A: "ROM",
+        B: "DVD",
+        C: "RAM",
+        D: "Flash memory"
+    },
+    answer: "C",
+    explanation: "RAM normally loses its stored contents when power is removed."
+},
+{
+    id: 2408,
+    course: "COS111",
+    topic: "Data Storage Devices",
+    difficulty: "Easy",
+    question: "Which storage device uses flash memory?",
+    options: {
+        A: "Magnetic tape",
+        B: "Floppy disk",
+        C: "Optical disc",
+        D: "USB flash drive"
+    },
+    answer: "D",
+    explanation: "USB flash drives use non-volatile flash memory."
+},
+{
+    id: 2409,
+    course: "COS111",
+    topic: "Central Processing Unit (CPU)",
+    difficulty: "Easy",
+    question: "Which CPU component performs arithmetic and logical operations?",
+    options: {
+        A: "ALU",
+        B: "Control unit",
+        C: "Power supply",
+        D: "Hard disk"
+    },
+    answer: "A",
+    explanation: "The Arithmetic Logic Unit performs arithmetic and logical operations."
+},
+{
+    id: 2410,
+    course: "COS111",
+    topic: "Number Systems",
+    difficulty: "Easy",
+    question: "What is the base of the binary number system?",
+    options: {
+        A: "8",
+        B: "2",
+        C: "10",
+        D: "16"
+    },
+    answer: "B",
+    explanation: "Binary uses two digits: 0 and 1."
+},
+{
+    id: 2411,
+    course: "COS111",
+    topic: "Data Representation and Coding",
+    difficulty: "Easy",
+    question: "How many bits make one byte?",
+    options: {
+        A: "2",
+        B: "4",
+        C: "8",
+        D: "16"
+    },
+    answer: "C",
+    explanation: "One byte consists of eight bits."
+},
+{
+    id: 2412,
+    course: "COS111",
+    topic: "Computer Architecture",
+    difficulty: "Easy",
+    question: "Which architecture separates program instructions and data into separate memories?",
+    options: {
+        A: "Von Neumann architecture",
+        B: "Client-server architecture",
+        C: "Peer-to-peer architecture",
+        D: "Harvard architecture"
+    },
+    answer: "D",
+    explanation: "Harvard architecture uses separate instruction and data memory systems."
+},
+{
+    id: 2413,
+    course: "COS111",
+    topic: "Operating Systems",
+    difficulty: "Easy",
+    question: "Which of the following is an operating system?",
+    options: {
+        A: "Linux",
+        B: "Microsoft Excel",
+        C: "Adobe Photoshop",
+        D: "Google Chrome"
+    },
+    answer: "A",
+    explanation: "Linux is an operating system that manages computer resources."
+},
+{
+    id: 2414,
+    course: "COS111",
+    topic: "System Software and Application Software",
+    difficulty: "Easy",
+    question: "Which software is designed primarily for preparing spreadsheets?",
+    options: {
+        A: "Device driver",
+        B: "Microsoft Excel",
+        C: "Operating system",
+        D: "Compiler"
+    },
+    answer: "B",
+    explanation: "Microsoft Excel is application software used for spreadsheet tasks."
+},
+{
+    id: 2415,
+    course: "COS111",
+    topic: "Computer Networks",
+    difficulty: "Easy",
+    question: "What does LAN stand for?",
+    options: {
+        A: "Large Access Network",
+        B: "Linked Area Node",
+        C: "Local Area Network",
+        D: "Long Access Network"
+    },
+    answer: "C",
+    explanation: "LAN means Local Area Network."
+},
+{
+    id: 2416,
+    course: "COS111",
+    topic: "Internet and World Wide Web",
+    difficulty: "Easy",
+    question: "Which protocol is commonly used to transfer web pages?",
+    options: {
+        A: "FTP",
+        B: "SMTP",
+        C: "POP3",
+        D: "HTTP"
+    },
+    answer: "D",
+    explanation: "HTTP is the Hypertext Transfer Protocol used for web communication."
+},
+{
+    id: 2417,
+    course: "COS111",
+    topic: "Database Fundamentals",
+    difficulty: "Easy",
+    question: "A collection of related data organized for easy access is called a:",
+    options: {
+        A: "Database",
+        B: "Compiler",
+        C: "Browser",
+        D: "Protocol"
+    },
+    answer: "A",
+    explanation: "A database stores organized related information."
+},
+{
+    id: 2418,
+    course: "COS111",
+    topic: "Algorithms and Problem Solving",
+    difficulty: "Easy",
+    question: "An algorithm is best described as:",
+    options: {
+        A: "A computer hardware component",
+        B: "A finite sequence of steps for solving a problem",
+        C: "A storage device",
+        D: "A programming language"
+    },
+    answer: "B",
+    explanation: "An algorithm provides an ordered procedure for solving a problem."
+},
+{
+    id: 2419,
+    course: "COS111",
+    topic: "Flowcharts and Pseudocode",
+    difficulty: "Easy",
+    question: "Which flowchart symbol represents a decision?",
+    options: {
+        A: "Rectangle",
+        B: "Oval",
+        C: "Diamond",
+        D: "Parallelogram"
+    },
+    answer: "C",
+    explanation: "A diamond represents a decision or conditional branch."
+},
+{
+    id: 2420,
+    course: "COS111",
+    topic: "Introduction to Programming",
+    difficulty: "Easy",
+    question: "What is programming?",
+    options: {
+        A: "Repairing computer screens",
+        B: "Installing computer hardware",
+        C: "Browsing the internet",
+        D: "Writing instructions for a computer to execute"
+    },
+    answer: "D",
+    explanation: "Programming involves creating instructions that a computer can execute."
+},
+{
+    id: 2421,
+    course: "COS111",
+    topic: "Programming Languages",
+    difficulty: "Easy",
+    question: "Which of these is a high-level programming language?",
+    options: {
+        A: "Python",
+        B: "Machine code",
+        C: "Binary code",
+        D: "Microcode"
+    },
+    answer: "A",
+    explanation: "Python is a high-level language with human-readable syntax."
+},
+{
+    id: 2422,
+    course: "COS111",
+    topic: "Variables and Data Types",
+    difficulty: "Easy",
+    question: "Which data type is most appropriate for storing a whole number?",
+    options: {
+        A: "Boolean",
+        B: "Integer",
+        C: "String",
+        D: "Character"
+    },
+    answer: "B",
+    explanation: "An integer represents a whole number."
+},
+{
+    id: 2423,
+    course: "COS111",
+    topic: "Operators and Expressions",
+    difficulty: "Easy",
+    question: "What is the result of 7 + 5 * 2?",
+    options: {
+        A: "24",
+        B: "17",
+        C: "30",
+        D: "19"
+    },
+    answer: "B",
+    explanation: "Multiplication comes first: 7 + 10 = 17."
+},
+{
+    id: 2424,
+    course: "COS111",
+    topic: "Control Structures",
+    difficulty: "Easy",
+    question: "Which control structure repeats a block of instructions?",
+    options: {
+        A: "Sequence",
+        B: "Selection",
+        C: "Iteration",
+        D: "Declaration"
+    },
+    answer: "C",
+    explanation: "Iteration repeats instructions while a condition or loop rule applies."
+},
+{
+    id: 2425,
+    course: "COS111",
+    topic: "Arrays and Data Structures",
+    difficulty: "Easy",
+    question: "An array is generally used to store:",
+    options: {
+        A: "Only operating systems",
+        B: "Only instructions",
+        C: "Unrelated computer devices",
+        D: "A collection of elements under one variable name"
+    },
+    answer: "D",
+    explanation: "An array stores multiple elements accessible through indices."
+},
+{
+    id: 2426,
+    course: "COS111",
+    topic: "Introduction to Object-Oriented Programming",
+    difficulty: "Easy",
+    question: "In object-oriented programming, an object is an instance of a:",
+    options: {
+        A: "Class",
+        B: "Loop",
+        C: "Compiler",
+        D: "Database"
+    },
+    answer: "A",
+    explanation: "A class defines a structure from which objects are created."
+},
+{
+    id: 2427,
+    course: "COS111",
+    topic: "Computer Security and Cybersecurity",
+    difficulty: "Easy",
+    question: "Which practice helps protect an online account?",
+    options: {
+        A: "Sharing passwords",
+        B: "Using a strong, unique password",
+        C: "Disabling all security updates",
+        D: "Opening every unknown attachment"
+    },
+    answer: "B",
+    explanation: "Strong, unique passwords reduce the risk of unauthorized access."
+},
+{
+    id: 2428,
+    course: "COS111",
+    topic: "Computer Ethics and Professionalism",
+    difficulty: "Easy",
+    question: "Using another person's software without permission may violate:",
+    options: {
+        A: "Computer speed",
+        B: "Network topology",
+        C: "Copyright law",
+        D: "Data compression"
+    },
+    answer: "C",
+    explanation: "Software copyright protects the rights of its creators and owners."
+},
+{
+    id: 2429,
+    course: "COS111",
+    topic: "Information and Communication Technology (ICT)",
+    difficulty: "Easy",
+    question: "Which of the following is an example of ICT?",
+    options: {
+        A: "A wooden ruler",
+        B: "A manual weighing scale",
+        C: "A paper notebook",
+        D: "Video conferencing"
+    },
+    answer: "D",
+    explanation: "Video conferencing uses digital communication technologies."
+},
+{
+    id: 2430,
+    course: "COS111",
+    topic: "Computer Memory",
+    difficulty: "Easy",
+    question: "Which memory normally stores firmware instructions?",
+    options: {
+        A: "ROM",
+        B: "Cache only",
+        C: "Register only",
+        D: "Virtual memory"
+    },
+    answer: "A",
+    explanation: "ROM or non-volatile flash memory commonly stores firmware."
+},
+{
+    id: 2431,
+    course: "COS111",
+    topic: "Number Systems",
+    difficulty: "Difficult",
+    question: "Convert the binary number 101101 to decimal.",
+    options: {
+        A: "43",
+        B: "45",
+        C: "47",
+        D: "49"
+    },
+    answer: "B",
+    explanation: "32 + 8 + 4 + 1 = 45."
+},
+{
+    id: 2432,
+    course: "COS111",
+    topic: "Number Systems",
+    difficulty: "Difficult",
+    question: "What is the hexadecimal equivalent of binary 11101100?",
+    options: {
+        A: "DC",
+        B: "CE",
+        C: "EC",
+        D: "ED"
+    },
+    answer: "C",
+    explanation: "1110 is E and 1100 is C, giving hexadecimal EC."
+},
+{
+    id: 2433,
+    course: "COS111",
+    topic: "Data Representation and Coding",
+    difficulty: "Difficult",
+    question: "How many different values can be represented using 7 bits?",
+    options: {
+        A: "64",
+        B: "100",
+        C: "256",
+        D: "128"
+    },
+    answer: "D",
+    explanation: "The number of possible combinations is 2⁷ = 128."
+},
+{
+    id: 2434,
+    course: "COS111",
+    topic: "Central Processing Unit (CPU)",
+    difficulty: "Difficult",
+    question: "Which CPU register temporarily holds the address of the next instruction?",
+    options: {
+        A: "Program Counter",
+        B: "Accumulator",
+        C: "Memory Data Register",
+        D: "Instruction Register"
+    },
+    answer: "A",
+    explanation: "The Program Counter stores the address of the next instruction to be fetched."
+},
+{
+    id: 2435,
+    course: "COS111",
+    topic: "Computer Architecture",
+    difficulty: "Difficult",
+    question: "In the Von Neumann architecture, instructions and data are:",
+    options: {
+        A: "Stored only in external storage",
+        B: "Stored in the same memory system",
+        C: "Processed by separate computers",
+        D: "Always stored in different physical machines"
+    },
+    answer: "B",
+    explanation: "Von Neumann architecture uses a shared memory for instructions and data."
+},
+{
+    id: 2436,
+    course: "COS111",
+    topic: "Operating Systems",
+    difficulty: "Difficult",
+    question: "Which operating-system component decides which process receives CPU time?",
+    options: {
+        A: "File manager",
+        B: "Device driver",
+        C: "CPU scheduler",
+        D: "Text editor"
+    },
+    answer: "C",
+    explanation: "The CPU scheduler selects processes for execution."
+},
+{
+    id: 2437,
+    course: "COS111",
+    topic: "Operating Systems",
+    difficulty: "Difficult",
+    question: "A process in the ready state is:",
+    options: {
+        A: "Currently being executed",
+        B: "Waiting for input from a user",
+        C: "Already terminated",
+        D: "Waiting for CPU allocation"
+    },
+    answer: "D",
+    explanation: "A ready process can execute but is waiting for CPU scheduling."
+},
+{
+    id: 2438,
+    course: "COS111",
+    topic: "Computer Networks",
+    difficulty: "Difficult",
+    question: "Which device primarily forwards packets between different IP networks?",
+    options: {
+        A: "Router",
+        B: "Keyboard",
+        C: "Repeater",
+        D: "Monitor"
+    },
+    answer: "A",
+    explanation: "Routers forward packets between networks using routing information."
+},
+{
+    id: 2439,
+    course: "COS111",
+    topic: "Computer Networks",
+    difficulty: "Difficult",
+    question: "Which OSI layer is responsible for logical addressing and routing?",
+    options: {
+        A: "Physical layer",
+        B: "Network layer",
+        C: "Session layer",
+        D: "Presentation layer"
+    },
+    answer: "B",
+    explanation: "The network layer handles logical addressing and routing."
+},
+{
+    id: 2440,
+    course: "COS111",
+    topic: "Internet and World Wide Web",
+    difficulty: "Difficult",
+    question: "What is the primary function of DNS?",
+    options: {
+        A: "Encrypting every file",
+        B: "Compressing web pages",
+        C: "Translating domain names into IP addresses",
+        D: "Creating database tables"
+    },
+    answer: "C",
+    explanation: "DNS resolves human-readable domain names to IP addresses."
+},
+{
+    id: 2441,
+    course: "COS111",
+    topic: "Database Fundamentals",
+    difficulty: "Difficult",
+    question: "In a relational database, a primary key must:",
+    options: {
+        A: "Contain duplicate values",
+        B: "Always be a text field",
+        C: "Allow multiple NULL values",
+        D: "Uniquely identify each record"
+    },
+    answer: "D",
+    explanation: "A primary key uniquely identifies each row in a table."
+},
+{
+    id: 2442,
+    course: "COS111",
+    topic: "Database Fundamentals",
+    difficulty: "Difficult",
+    question: "Which SQL command retrieves records from a table?",
+    options: {
+        A: "SELECT",
+        B: "DELETE",
+        C: "DROP",
+        D: "UPDATE"
+    },
+    answer: "A",
+    explanation: "SELECT is used to retrieve data from database tables."
+},
+{
+    id: 2443,
+    course: "COS111",
+    topic: "Algorithms and Problem Solving",
+    difficulty: "Difficult",
+    question: "What is the time complexity of linear search in the worst case for n elements?",
+    options: {
+        A: "O(1)",
+        B: "O(n)",
+        C: "O(log n)",
+        D: "O(n²)"
+    },
+    answer: "B",
+    explanation: "Linear search may examine all n elements, giving O(n) complexity."
+},
+{
+    id: 2444,
+    course: "COS111",
+    topic: "Algorithms and Problem Solving",
+    difficulty: "Difficult",
+    question: "Which algorithmic property ensures that an algorithm eventually stops?",
+    options: {
+        A: "Input",
+        B: "Definiteness",
+        C: "Finiteness",
+        D: "Generality"
+    },
+    answer: "C",
+    explanation: "Finiteness requires an algorithm to terminate after a finite number of steps."
+},
+{
+    id: 2445,
+    course: "COS111",
+    topic: "Flowcharts and Pseudocode",
+    difficulty: "Difficult",
+    question: "Which flowchart symbol represents input or output?",
+    options: {
+        A: "Circle",
+        B: "Diamond",
+        C: "Rectangle",
+        D: "Parallelogram"
+    },
+    answer: "D",
+    explanation: "A parallelogram represents input and output operations."
+},
+{
+    id: 2446,
+    course: "COS111",
+    topic: "Introduction to Programming",
+    difficulty: "Difficult",
+    question: "A syntax error occurs when:",
+    options: {
+        A: "Code violates the grammar rules of a language",
+        B: "A program produces the correct result",
+        C: "A computer has insufficient storage",
+        D: "A network connection is interrupted"
+    },
+    answer: "A",
+    explanation: "Syntax errors arise from invalid language structure or grammar."
+},
+{
+    id: 2447,
+    course: "COS111",
+    topic: "Programming Languages",
+    difficulty: "Difficult",
+    question: "Which language translator converts an entire high-level program into machine code before execution?",
+    options: {
+        A: "Interpreter",
+        B: "Compiler",
+        C: "Assembler only",
+        D: "Debugger"
+    },
+    answer: "B",
+    explanation: "A compiler translates source code into a target program before execution."
+},
+{
+    id: 2448,
+    course: "COS111",
+    topic: "Variables and Data Types",
+    difficulty: "Difficult",
+    question: "What is the value of the expression 17 % 5 in many programming languages?",
+    options: {
+        A: "2",
+        B: "3",
+        C: "2.4",
+        D: "5"
+    },
+    answer: "A",
+    explanation: "The modulo operator returns the remainder: 17 = 3 × 5 + 2."
+},
+{
+    id: 2449,
+    course: "COS111",
+    topic: "Operators and Expressions",
+    difficulty: "Difficult",
+    question: "In most programming languages, which operator is commonly used to test equality?",
+    options: {
+        A: "=",
+        B: "!=",
+        C: "==",
+        D: "+="
+    },
+    answer: "C",
+    explanation: "The double-equals operator commonly tests whether two values are equal."
+},
+{
+    id: 2450,
+    course: "COS111",
+    topic: "Control Structures",
+    difficulty: "Difficult",
+    question: "Which loop is guaranteed to execute its body at least once in its conventional form?",
+    options: {
+        A: "for loop",
+        B: "while loop",
+        C: "nested loop",
+        D: "do-while loop"
+    },
+    answer: "D",
+    explanation: "A do-while loop tests its condition after executing the body."
+},
+{
+    id: 2451,
+    course: "COS111",
+    topic: "Arrays and Data Structures",
+    difficulty: "Difficult",
+    question: "In a zero-indexed array, what is the index of the last element when the array contains 12 elements?",
+    options: {
+        A: "11",
+        B: "12",
+        C: "10",
+        D: "13"
+    },
+    answer: "A",
+    explanation: "A zero-indexed array of 12 elements has indices 0 through 11."
+},
+{
+    id: 2452,
+    course: "COS111",
+    topic: "Arrays and Data Structures",
+    difficulty: "Difficult",
+    question: "Which data structure follows the Last-In, First-Out principle?",
+    options: {
+        A: "Queue",
+        B: "Stack",
+        C: "Tree",
+        D: "Graph"
+    },
+    answer: "B",
+    explanation: "A stack removes the most recently inserted element first."
+},
+{
+    id: 2453,
+    course: "COS111",
+    topic: "Introduction to Object-Oriented Programming",
+    difficulty: "Difficult",
+    question: "Which OOP principle allows a subclass to acquire properties and methods from a superclass?",
+    options: {
+        A: "Encapsulation",
+        B: "Abstraction",
+        C: "Inheritance",
+        D: "Polymorphism"
+    },
+    answer: "C",
+    explanation: "Inheritance enables a class to derive features from another class."
+},
+{
+    id: 2454,
+    course: "COS111",
+    topic: "Introduction to Object-Oriented Programming",
+    difficulty: "Difficult",
+    question: "Bundling data and the methods that operate on it into one unit is called:",
+    options: {
+        A: "Compilation",
+        B: "Iteration",
+        C: "Recursion",
+        D: "Encapsulation"
+    },
+    answer: "D",
+    explanation: "Encapsulation combines data and related operations while controlling access."
+},
+{
+    id: 2455,
+    course: "COS111",
+    topic: "Computer Security and Cybersecurity",
+    difficulty: "Difficult",
+    question: "Which security principle ensures that information is accessible to authorized users when required?",
+    options: {
+        A: "Availability",
+        B: "Confidentiality",
+        C: "Obfuscation",
+        D: "Non-repudiation"
+    },
+    answer: "A",
+    explanation: "Availability ensures reliable access to information and systems."
+},
+{
+    id: 2456,
+    course: "COS111",
+    topic: "Computer Security and Cybersecurity",
+    difficulty: "Difficult",
+    question: "Phishing is primarily an attempt to:",
+    options: {
+        A: "Increase processor speed",
+        B: "Trick people into revealing sensitive information",
+        C: "Improve database indexing",
+        D: "Repair damaged storage devices"
+    },
+    answer: "B",
+    explanation: "Phishing uses deceptive messages or websites to obtain sensitive information."
+},
+{
+    id: 2457,
+    course: "COS111",
+    topic: "Computer Ethics and Professionalism",
+    difficulty: "Difficult",
+    question: "Which action best demonstrates responsible handling of confidential data?",
+    options: {
+        A: "Publishing it publicly",
+        B: "Sharing it with unauthorized friends",
+        C: "Restricting access to authorized individuals",
+        D: "Removing all access controls"
+    },
+    answer: "C",
+    explanation: "Confidential information should only be accessible to authorized users."
+},
+{
+    id: 2458,
+    course: "COS111",
+    topic: "Information and Communication Technology (ICT)",
+    difficulty: "Difficult",
+    question: "Which technology allows several users to access computing resources over the internet?",
+    options: {
+        A: "Optical scanning",
+        B: "Local printing",
+        C: "Manual filing",
+        D: "Cloud computing"
+    },
+    answer: "D",
+    explanation: "Cloud computing provides shared computing resources over a network."
+},
+{
+    id: 2459,
+    course: "COS111",
+    topic: "Data Storage Devices",
+    difficulty: "Difficult",
+    question: "Which storage medium generally has no moving mechanical parts?",
+    options: {
+        A: "Solid-state drive",
+        B: "Magnetic hard disk",
+        C: "Magnetic tape drive",
+        D: "Floppy disk drive"
+    },
+    answer: "A",
+    explanation: "SSDs use flash memory and have no moving mechanical storage components."
+},
+{
+    id: 2460,
+    course: "COS111",
+    topic: "Computer Memory",
+    difficulty: "Difficult",
+    question: "Which memory is typically faster and smaller than main memory and is located close to the CPU?",
+    options: {
+        A: "Optical memory",
+        B: "Cache memory",
+        C: "Magnetic tape",
+        D: "External storage"
+    },
+    answer: "B",
+    explanation: "Cache memory stores frequently needed data close to the processor."
+},
+{
+    id: 2461,
+    course: "COS111",
+    topic: "Number Systems",
+    difficulty: "Difficult",
+    question: "What is the decimal equivalent of hexadecimal 2F?",
+    options: {
+        A: "45",
+        B: "46",
+        C: "47",
+        D: "48"
+    },
+    answer: "C",
+    explanation: "2F₁₆ = 2 × 16 + 15 = 47."
+},
+{
+    id: 2462,
+    course: "COS111",
+    topic: "Number Systems",
+    difficulty: "Difficult",
+    question: "What is the binary representation of decimal 25?",
+    options: {
+        A: "10101",
+        B: "10010",
+        C: "11100",
+        D: "11001"
+    },
+    answer: "D",
+    explanation: "25 = 16 + 8 + 1, giving binary 11001."
+},
+{
+    id: 2463,
+    course: "COS111",
+    topic: "Data Representation and Coding",
+    difficulty: "Difficult",
+    question: "What is the minimum number of bits required to represent 500 distinct symbols?",
+    options: {
+        A: "9",
+        B: "8",
+        C: "10",
+        D: "7"
+    },
+    answer: "A",
+    explanation: "2⁸ = 256 is insufficient, while 2⁹ = 512 is sufficient."
+},
+{
+    id: 2464,
+    course: "COS111",
+    topic: "Computer Networks",
+    difficulty: "Difficult",
+    question: "Which transport-layer protocol provides reliable, connection-oriented communication?",
+    options: {
+        A: "UDP",
+        B: "TCP",
+        C: "IP",
+        D: "ARP"
+    },
+    answer: "B",
+    explanation: "TCP provides connection-oriented communication with sequencing and retransmission mechanisms."
+},
+{
+    id: 2465,
+    course: "COS111",
+    topic: "Computer Networks",
+    difficulty: "Difficult",
+    question: "A subnet mask is mainly used to:",
+    options: {
+        A: "Encrypt a password",
+        B: "Identify a web browser",
+        C: "Separate network and host portions of an IP address",
+        D: "Increase processor clock speed"
+    },
+    answer: "C",
+    explanation: "A subnet mask identifies which bits represent the network and host portions."
+},
+{
+    id: 2466,
+    course: "COS111",
+    topic: "Database Fundamentals",
+    difficulty: "Difficult",
+    question: "Which database operation combines rows from related tables based on a matching condition?",
+    options: {
+        A: "DROP",
+        B: "DELETE",
+        C: "TRUNCATE",
+        D: "JOIN"
+    },
+    answer: "D",
+    explanation: "JOIN combines related rows from two or more tables."
+},
+{
+    id: 2467,
+    course: "COS111",
+    topic: "Database Fundamentals",
+    difficulty: "Difficult",
+    question: "Which normal form primarily eliminates partial dependency on a composite candidate key?",
+    options: {
+        A: "Second Normal Form",
+        B: "First Normal Form",
+        C: "Third Normal Form",
+        D: "Fourth Normal Form"
+    },
+    answer: "A",
+    explanation: "Second Normal Form removes partial functional dependencies on candidate keys."
+},
+{
+    id: 2468,
+    course: "COS111",
+    topic: "Algorithms and Problem Solving",
+    difficulty: "Difficult",
+    question: "What is the worst-case time complexity of binary search on a sorted array?",
+    options: {
+        A: "O(n)",
+        B: "O(log n)",
+        C: "O(n²)",
+        D: "O(1)"
+    },
+    answer: "B",
+    explanation: "Binary search halves the search interval at each step."
+},
+{
+    id: 2469,
+    course: "COS111",
+    topic: "Algorithms and Problem Solving",
+    difficulty: "Difficult",
+    question: "Which sorting algorithm repeatedly selects the smallest remaining element and places it in the next position?",
+    options: {
+        A: "Merge sort",
+        B: "Quick sort",
+        C: "Selection sort",
+        D: "Heap sort"
+    },
+    answer: "C",
+    explanation: "Selection sort repeatedly selects the minimum element from the unsorted portion."
+},
+{
+    id: 2470,
+    course: "COS111",
+    topic: "Control Structures",
+    difficulty: "Difficult",
+    question: "What is the output of the following pseudocode? SET x = 3; WHILE x > 0: PRINT x; SET x = x - 1.",
+    options: {
+        A: "0 1 2 3",
+        B: "3 3 3",
+        C: "2 1 0",
+        D: "3 2 1"
+    },
+    answer: "D",
+    explanation: "The loop prints 3, then 2, then 1 before x becomes zero."
+},
+{
+    id: 2471,
+    course: "COS111",
+    topic: "Programming Languages",
+    difficulty: "Difficult",
+    question: "Which translator converts assembly language into machine code?",
+    options: {
+        A: "Assembler",
+        B: "Interpreter",
+        C: "Linker",
+        D: "Debugger"
+    },
+    answer: "A",
+    explanation: "An assembler translates assembly-language instructions into machine code."
+},
+{
+    id: 2472,
+    course: "COS111",
+    topic: "Variables and Data Types",
+    difficulty: "Difficult",
+    question: "Which data type is most appropriate for representing TRUE or FALSE?",
+    options: {
+        A: "Integer",
+        B: "Boolean",
+        C: "String",
+        D: "Floating point"
+    },
+    answer: "B",
+    explanation: "Boolean data represents logical truth values."
+},
+{
+    id: 2473,
+    course: "COS111",
+    topic: "Operators and Expressions",
+    difficulty: "Difficult",
+    question: "If a = 8 and b = 3, what is the result of a / b using integer division?",
+    options: {
+        A: "2.67",
+        B: "3",
+        C: "2",
+        D: "5"
+    },
+    answer: "C",
+    explanation: "Integer division discards the fractional part, giving 2."
+},
+{
+    id: 2474,
+    course: "COS111",
+    topic: "Arrays and Data Structures",
+    difficulty: "Difficult",
+    question: "Which data structure follows the First-In, First-Out principle?",
+    options: {
+        A: "Stack",
+        B: "Tree",
+        C: "Graph",
+        D: "Queue"
+    },
+    answer: "D",
+    explanation: "A queue removes elements in the order they were inserted."
+},
+{
+    id: 2475,
+    course: "COS111",
+    topic: "Introduction to Object-Oriented Programming",
+    difficulty: "Difficult",
+    question: "The ability of different objects to respond to the same method call in different ways is called:",
+    options: {
+        A: "Polymorphism",
+        B: "Encapsulation",
+        C: "Compilation",
+        D: "Iteration"
+    },
+    answer: "A",
+    explanation: "Polymorphism allows a common interface to produce different behaviours."
+},
+{
+    id: 2476,
+    course: "COS111",
+    topic: "Computer Security and Cybersecurity",
+    difficulty: "Difficult",
+    question: "What is the main purpose of multi-factor authentication?",
+    options: {
+        A: "To remove the need for passwords in every situation",
+        B: "To require more than one type of authentication evidence",
+        C: "To make every user an administrator",
+        D: "To disable account verification"
+    },
+    answer: "B",
+    explanation: "MFA combines independent authentication factors to strengthen account security."
+},
+{
+    id: 2477,
+    course: "COS111",
+    topic: "Computer Ethics and Professionalism",
+    difficulty: "Difficult",
+    question: "Which principle requires a computing professional to protect users' personal information?",
+    options: {
+        A: "Data duplication",
+        B: "Software portability",
+        C: "Privacy",
+        D: "Overclocking"
+    },
+    answer: "C",
+    explanation: "Privacy concerns the appropriate collection, use, and protection of personal information."
+},
+{
+    id: 2478,
+    course: "COS111",
+    topic: "Information and Communication Technology (ICT)",
+    difficulty: "Difficult",
+    question: "Which communication mode allows both parties to transmit and receive simultaneously?",
+    options: {
+        A: "Simplex",
+        B: "Half-duplex",
+        C: "Asynchronous simplex",
+        D: "Full-duplex"
+    },
+    answer: "D",
+    explanation: "Full-duplex communication supports simultaneous transmission in both directions."
+},
+{
+    id: 2479,
+    course: "COS111",
+    topic: "Computer Hardware",
+    difficulty: "Difficult",
+    question: "Which motherboard component provides the main connection interface for the processor?",
+    options: {
+        A: "CPU socket",
+        B: "Optical drive",
+        C: "Power button",
+        D: "External speaker"
+    },
+    answer: "A",
+    explanation: "The CPU socket physically and electrically connects a compatible processor to the motherboard."
+},
+{
+    id: 2480,
+    course: "COS111",
+    topic: "System Software and Application Software",
+    difficulty: "Difficult",
+    question: "A device driver is classified as system software because it:",
+    options: {
+        A: "Creates presentation slides",
+        B: "Enables the operating system to communicate with hardware devices",
+        C: "Edits photographs",
+        D: "Creates web content"
+    },
+    answer: "B",
+    explanation: "Device drivers allow the operating system to control and communicate with hardware."
+},
+{
+    id: 2481,
+    course: "COS111",
+    topic: "Algorithms and Problem Solving",
+    difficulty: "Advanced",
+    question: "An algorithm performs 3n² + 5n + 2 basic operations. What is its asymptotic time complexity?",
+    options: {
+        A: "O(n)",
+        B: "O(n log n)",
+        C: "O(n²)",
+        D: "O(n³)"
+    },
+    answer: "C",
+    explanation: "The highest-order term, 3n², determines the asymptotic complexity."
+},
+{
+    id: 2482,
+    course: "COS111",
+    topic: "Algorithms and Problem Solving",
+    difficulty: "Advanced",
+    question: "If an algorithm divides a problem into two equal subproblems and combines their results in linear time, which recurrence best represents its running time?",
+    options: {
+        A: "T(n) = T(n - 1) + 1",
+        B: "T(n) = 2T(n/2) + n",
+        C: "T(n) = T(n/2) + 1",
+        D: "T(n) = nT(n - 1)"
+    },
+    answer: "B",
+    explanation: "Two half-size recursive calls and linear combination cost give T(n) = 2T(n/2) + n."
+},
+{
+    id: 2483,
+    course: "COS111",
+    topic: "Number Systems",
+    difficulty: "Advanced",
+    question: "What is the 8-bit two's complement representation of decimal -18?",
+    options: {
+        A: "00010010",
+        B: "11101101",
+        C: "11101110",
+        D: "11101111"
+    },
+    answer: "C",
+    explanation: "18 is 00010010. Invert to 11101101 and add 1 to obtain 11101110."
+},
+{
+    id: 2484,
+    course: "COS111",
+    topic: "Data Representation and Coding",
+    difficulty: "Advanced",
+    question: "A system uses 12 bits per pixel. How many distinct colours can it represent?",
+    options: {
+        A: "1,024",
+        B: "2,048",
+        C: "8,192",
+        D: "4,096"
+    },
+    answer: "D",
+    explanation: "The number of possible combinations is 2¹² = 4,096."
+},
+{
+    id: 2485,
+    course: "COS111",
+    topic: "Computer Architecture",
+    difficulty: "Advanced",
+    question: "A processor has a clock frequency of 2.5 GHz. What is the duration of one clock cycle?",
+    options: {
+        A: "0.4 nanoseconds",
+        B: "2.5 nanoseconds",
+        C: "4 nanoseconds",
+        D: "25 nanoseconds"
+    },
+    answer: "A",
+    explanation: "Cycle time = 1/(2.5 × 10⁹) seconds = 0.4 nanoseconds."
+},
+{
+    id: 2486,
+    course: "COS111",
+    topic: "Central Processing Unit (CPU)",
+    difficulty: "Advanced",
+    question: "A CPU executes 600 million instructions in 0.2 seconds. What is its average instruction execution rate?",
+    options: {
+        A: "1.2 billion instructions per second",
+        B: "3 billion instructions per second",
+        C: "600 million instructions per second",
+        D: "120 million instructions per second"
+    },
+    answer: "B",
+    explanation: "Rate = 600 million / 0.2 = 3 billion instructions per second."
+},
+{
+    id: 2487,
+    course: "COS111",
+    topic: "Operating Systems",
+    difficulty: "Advanced",
+    question: "Which condition is NOT one of the four necessary Coffman conditions for deadlock?",
+    options: {
+        A: "Mutual exclusion",
+        B: "Hold and wait",
+        C: "Preemption of resources",
+        D: "Circular wait"
+    },
+    answer: "C",
+    explanation: "The four conditions are mutual exclusion, hold and wait, no preemption, and circular wait."
+},
+{
+    id: 2488,
+    course: "COS111",
+    topic: "Operating Systems",
+    difficulty: "Advanced",
+    question: "In paging, a page fault occurs when:",
+    options: {
+        A: "The CPU clock stops permanently",
+        B: "The printer runs out of paper",
+        C: "A process completes execution",
+        D: "A referenced page is not currently in physical memory"
+    },
+    answer: "D",
+    explanation: "A page fault occurs when the required page is absent from physical memory and must be handled by the operating system."
+},
+{
+    id: 2489,
+    course: "COS111",
+    topic: "Computer Networks",
+    difficulty: "Advanced",
+    question: "How many usable host addresses are normally available in an IPv4 /27 subnet?",
+    options: {
+        A: "30",
+        B: "32",
+        C: "62",
+        D: "14"
+    },
+    answer: "A",
+    explanation: "A /27 leaves 5 host bits: 2⁵ - 2 = 30 usable addresses under conventional subnetting."
+},
+{
+    id: 2490,
+    course: "COS111",
+    topic: "Computer Networks",
+    difficulty: "Advanced",
+    question: "Which routing protocol is classified as a link-state interior gateway protocol?",
+    options: {
+        A: "RIP",
+        B: "OSPF",
+        C: "BGP",
+        D: "EIGRP"
+    },
+    answer: "B",
+    explanation: "OSPF is a link-state interior gateway routing protocol."
+},
+{
+    id: 2491,
+    course: "COS111",
+    topic: "Database Fundamentals",
+    difficulty: "Advanced",
+    question: "A relation is in Third Normal Form if it is in 2NF and:",
+    options: {
+        A: "Every attribute is a primary key",
+        B: "All records contain identical values",
+        C: "There are no inappropriate transitive dependencies of non-key attributes on candidate keys",
+        D: "It contains no foreign keys"
+    },
+    answer: "C",
+    explanation: "3NF removes transitive dependencies of non-prime attributes on candidate keys, subject to the formal 3NF definition."
+},
+{
+    id: 2492,
+    course: "COS111",
+    topic: "Database Fundamentals",
+    difficulty: "Advanced",
+    question: "Which ACID property ensures that a transaction is treated as an indivisible unit?",
+    options: {
+        A: "Consistency",
+        B: "Isolation",
+        C: "Durability",
+        D: "Atomicity"
+    },
+    answer: "D",
+    explanation: "Atomicity means a transaction either completes fully or has no effect."
+},
+{
+    id: 2493,
+    course: "COS111",
+    topic: "Algorithms and Problem Solving",
+    difficulty: "Advanced",
+    question: "What is the worst-case time complexity of merge sort?",
+    options: {
+        A: "O(n log n)",
+        B: "O(n²)",
+        C: "O(log n)",
+        D: "O(1)"
+    },
+    answer: "A",
+    explanation: "Merge sort divides the input into logarithmic levels and performs linear merging at each level."
+},
+{
+    id: 2494,
+    course: "COS111",
+    topic: "Arrays and Data Structures",
+    difficulty: "Advanced",
+    question: "In a binary search tree, the left subtree of a node conventionally contains:",
+    options: {
+        A: "Only values greater than the node",
+        B: "Values less than the node",
+        C: "Only duplicate values",
+        D: "Values unrelated to the node"
+    },
+    answer: "B",
+    explanation: "In the standard binary search tree ordering, left-subtree keys are smaller than the node's key."
+},
+{
+    id: 2495,
+    course: "COS111",
+    topic: "Introduction to Programming",
+    difficulty: "Advanced",
+    question: "A recursive function must have a base case primarily to:",
+    options: {
+        A: "Increase the number of variables",
+        B: "Convert source code into machine code",
+        C: "Stop recursive calls from continuing indefinitely",
+        D: "Guarantee constant memory usage"
+    },
+    answer: "C",
+    explanation: "The base case provides a termination condition for recursive execution."
+},
+{
+    id: 2496,
+    course: "COS111",
+    topic: "Operators and Expressions",
+    difficulty: "Advanced",
+    question: "Given x = 5, what is the value of the expression (x > 3) AND (x < 8)?",
+    options: {
+        A: "False",
+        B: "0 only",
+        C: "Undefined",
+        D: "True"
+    },
+    answer: "D",
+    explanation: "Both conditions are true, so their logical AND evaluates to true."
+},
+{
+    id: 2497,
+    course: "COS111",
+    topic: "Introduction to Object-Oriented Programming",
+    difficulty: "Advanced",
+    question: "Which statement best distinguishes method overloading from method overriding?",
+    options: {
+        A: "Overloading uses different parameter lists; overriding redefines an inherited method in a subclass",
+        B: "Overloading requires inheritance; overriding never involves inheritance",
+        C: "Both terms mean exactly the same thing",
+        D: "Overriding is only used for database operations"
+    },
+    answer: "A",
+    explanation: "Overloading defines methods with different signatures, while overriding supplies a subclass implementation of an inherited method."
+},
+{
+    id: 2498,
+    course: "COS111",
+    topic: "Computer Security and Cybersecurity",
+    difficulty: "Advanced",
+    question: "Which cryptographic approach uses a public key for encryption and a corresponding private key for decryption?",
+    options: {
+        A: "Hashing",
+        B: "Asymmetric encryption",
+        C: "Symmetric encryption",
+        D: "Data compression"
+    },
+    answer: "B",
+    explanation: "Asymmetric encryption uses a mathematically related public and private key pair."
+},
+{
+    id: 2499,
+    course: "COS111",
+    topic: "Information and Communication Technology (ICT)",
+    difficulty: "Advanced",
+    question: "A data link transmits at 20 Mbps. How long does it take to transmit 50 megabits, ignoring overhead?",
+    options: {
+        A: "0.4 seconds",
+        B: "1 second",
+        C: "2.5 seconds",
+        D: "4 seconds"
+    },
+    answer: "C",
+    explanation: "Time = Data size / Rate = 50 / 20 = 2.5 seconds."
+},
+{
+    id: 2500,
+    course: "COS111",
+    topic: "Computer Architecture",
+    difficulty: "Advanced",
+    question: "A processor has a CPI of 2.5 and executes 1.2 billion instructions at a clock rate of 3 GHz. What is the execution time?",
+    options: {
+        A: "0.5 seconds",
+        B: "0.8 seconds",
+        C: "1.2 seconds",
+        D: "1.0 second"
+    },
+    answer: "D",
+    explanation: "Execution time = (Instruction count × CPI) / Clock rate = (1.2 × 10⁹ × 2.5) / (3 × 10⁹) = 1 second."
+},
+
+    
 ];
