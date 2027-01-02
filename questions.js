@@ -9046,7 +9046,7 @@ const questionBank = [
     },
     answer: "D",
     explanation: "KE = p²/(2m) = 12²/(2 × 2) = 144/4 = 36 J."
-    }
+    },
 {
     id: 597,
     course: "PHY111",
