@@ -24786,7 +24786,7 @@ answer: "A",
     question: "If a and b are real numbers, which property is represented by a(b + c) = ab + ac?",
     options: { A: "Commutative", B: "Associative", C: "Distributive", D: "Identity" },
     answer: "C",
-    explanation: "Multiplication is distributed over addition.
+    explanation: "Multiplication is distributed over addition."
 },
     {
     id: 1712,
