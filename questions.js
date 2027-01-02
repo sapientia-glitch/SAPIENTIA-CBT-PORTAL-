@@ -15860,7 +15860,6754 @@ answer: "A",
     answer: "C",
     explanation: "Ex-situ conservation protects species outside their natural habitats, for example in zoos and botanical gardens."
 },
-
-
-    
+{
+    id: 1051,
+    course: "BIO111",
+    topic: "Introduction to Biology",
+    difficulty: "Easy",
+    question: "Which branch of biology focuses on the study of microorganisms?",
+    options: {
+        A: "Ecology",
+        B: "Microbiology",
+        C: "Anatomy",
+        D: "Taxonomy"
+    },
+    answer: "B",
+    explanation: "Microbiology is the branch of biology concerned with microorganisms such as bacteria, fungi and microscopic protists."
+},
+{
+    id: 1052,
+    course: "BIO111",
+    topic: "Characteristics of Living Things",
+    difficulty: "Easy",
+    question: "The maintenance of a relatively stable internal environment is known as:",
+    options: {
+        A: "Evolution",
+        B: "Adaptation",
+        C: "Homeostasis",
+        D: "Reproduction"
+    },
+    answer: "C",
+    explanation: "Homeostasis maintains relatively stable internal conditions despite changes in the external environment."
+},
+{
+    id: 1053,
+    course: "BIO111",
+    topic: "Scientific Method",
+    difficulty: "Easy",
+    question: "In a controlled experiment, the factor deliberately changed by the investigator is the:",
+    options: {
+        A: "Independent variable",
+        B: "Dependent variable",
+        C: "Control result",
+        D: "Constant"
+    },
+    answer: "A",
+    explanation: "The independent variable is deliberately manipulated to determine its effect on the dependent variable."
+},
+{
+    id: 1054,
+    course: "BIO111",
+    topic: "Cell Theory",
+    difficulty: "Easy",
+    question: "Which scientist is associated with the conclusion that new cells arise from pre-existing cells?",
+    options: {
+        A: "Robert Hooke",
+        B: "Matthias Schleiden",
+        C: "Theodor Schwann",
+        D: "Rudolf Virchow"
+    },
+    answer: "D",
+    explanation: "Rudolf Virchow popularized the principle that every cell arises from a pre-existing cell."
+},
+{
+    id: 1055,
+    course: "BIO111",
+    topic: "Cell Structure and Function",
+    difficulty: "Easy",
+    question: "Which organelle contains most of the genetic material in a typical eukaryotic cell?",
+    options: {
+        A: "Lysosome",
+        B: "Nucleus",
+        C: "Golgi apparatus",
+        D: "Ribosome"
+    },
+    answer: "B",
+    explanation: "The nucleus houses most of the cell's DNA and regulates gene expression."
+},
+{
+    id: 1056,
+    course: "BIO111",
+    topic: "Biological Molecules",
+    difficulty: "Easy",
+    question: "Which element is present in all carbohydrates?",
+    options: {
+        A: "Nitrogen",
+        B: "Sulphur",
+        C: "Carbon",
+        D: "Phosphorus"
+    },
+    answer: "C",
+    explanation: "Carbohydrates are organic compounds containing carbon, hydrogen and oxygen."
+},
+{
+    id: 1057,
+    course: "BIO111",
+    topic: "Enzymes",
+    difficulty: "Easy",
+    question: "The region of an enzyme where its substrate binds is called the:",
+    options: {
+        A: "Active site",
+        B: "Peptide bond",
+        C: "Allosteric product",
+        D: "Denaturation zone"
+    },
+    answer: "A",
+    explanation: "The active site has structural and chemical properties that allow substrate binding and catalysis."
+},
+{
+    id: 1058,
+    course: "BIO111",
+    topic: "Cell Membrane and Transport",
+    difficulty: "Easy",
+    question: "Which process allows oxygen to move across the cell membrane down its concentration gradient?",
+    options: {
+        A: "Active transport",
+        B: "Endocytosis",
+        C: "Osmosis",
+        D: "Simple diffusion"
+    },
+    answer: "D",
+    explanation: "Oxygen is small and non-polar, so it can cross the lipid bilayer by simple diffusion."
+},
+{
+    id: 1059,
+    course: "BIO111",
+    topic: "Cell Division",
+    difficulty: "Easy",
+    question: "During which stage of mitosis do chromosomes line up at the cell equator?",
+    options: {
+        A: "Prophase",
+        B: "Metaphase",
+        C: "Anaphase",
+        D: "Telophase"
+    },
+    answer: "B",
+    explanation: "During metaphase, chromosomes align along the metaphase plate."
+},
+{
+    id: 1060,
+    course: "BIO111",
+    topic: "Genetics",
+    difficulty: "Easy",
+    question: "The physical expression of an organism's genetic constitution is called its:",
+    options: {
+        A: "Genotype",
+        B: "Allele",
+        C: "Phenotype",
+        D: "Genome"
+    },
+    answer: "C",
+    explanation: "Phenotype refers to observable characteristics produced by genetic and environmental influences."
+},
+{
+    id: 1061,
+    course: "BIO111",
+    topic: "Mendelian Inheritance",
+    difficulty: "Easy",
+    question: "An allele that is expressed in a heterozygote under complete dominance is described as:",
+    options: {
+        A: "Dominant",
+        B: "Recessive",
+        C: "Lethal",
+        D: "Linked"
+    },
+    answer: "A",
+    explanation: "A dominant allele determines the phenotype in a heterozygote under complete dominance."
+},
+{
+    id: 1062,
+    course: "BIO111",
+    topic: "Evolution",
+    difficulty: "Easy",
+    question: "The preservation of inherited traits that improve reproductive success in a particular environment is associated with:",
+    options: {
+        A: "Artificial respiration",
+        B: "Genetic drift only",
+        C: "Mutation alone",
+        D: "Natural selection"
+    },
+    answer: "D",
+    explanation: "Natural selection increases the frequency of heritable traits that improve reproductive success in a given environment."
+},
+{
+    id: 1063,
+    course: "BIO111",
+    topic: "Classification of Living Things",
+    difficulty: "Easy",
+    question: "Which taxonomic rank is immediately above genus?",
+    options: {
+        A: "Order",
+        B: "Family",
+        C: "Class",
+        D: "Kingdom"
+    },
+    answer: "B",
+    explanation: "The traditional taxonomic hierarchy proceeds from species to genus to family."
+},
+{
+    id: 1064,
+    course: "BIO111",
+    topic: "Diversity of Life",
+    difficulty: "Easy",
+    question: "The presence of many different species in an ecosystem contributes to:",
+    options: {
+        A: "Reduced genetic variation in every species",
+        B: "Complete ecological uniformity",
+        C: "Species diversity",
+        D: "The absence of competition"
+    },
+    answer: "C",
+    explanation: "Species diversity describes the variety of species and their relative abundance in a community."
+},
+{
+    id: 1065,
+    course: "BIO111",
+    topic: "Viruses",
+    difficulty: "Easy",
+    question: "The protein coat surrounding the genetic material of a virus is called the:",
+    options: {
+        A: "Capsid",
+        B: "Cell wall",
+        C: "Nucleolus",
+        D: "Plasma membrane"
+    },
+    answer: "A",
+    explanation: "The capsid is the protein shell that encloses and protects viral genetic material."
+},
+{
+    id: 1066,
+    course: "BIO111",
+    topic: "Bacteria and Archaea",
+    difficulty: "Easy",
+    question: "Bacteria are classified as prokaryotes because they:",
+    options: {
+        A: "Contain mitochondria",
+        B: "Have a membrane-bound nucleus",
+        C: "Always contain chloroplasts",
+        D: "Lack a membrane-bound nucleus"
+    },
+    answer: "D",
+    explanation: "Prokaryotic cells lack a membrane-bound nucleus and other membrane-bound organelles."
+},
+{
+    id: 1067,
+    course: "BIO111",
+    topic: "Protists",
+    difficulty: "Easy",
+    question: "Paramecium moves mainly with the aid of:",
+    options: {
+        A: "Pseudopodia",
+        B: "Cilia",
+        C: "Hyphae",
+        D: "Root hairs"
+    },
+    answer: "B",
+    explanation: "Paramecium uses coordinated beating of cilia for locomotion and movement of food."
+},
+{
+    id: 1068,
+    course: "BIO111",
+    topic: "Fungi",
+    difficulty: "Easy",
+    question: "The thread-like filaments that make up the body of many fungi are called:",
+    options: {
+        A: "Stomata",
+        B: "Rhizoids",
+        C: "Hyphae",
+        D: "Flagella"
+    },
+    answer: "C",
+    explanation: "Hyphae are branching filaments that collectively form the mycelium of many fungi."
+},
+{
+    id: 1069,
+    course: "BIO111",
+    topic: "Plant Biology",
+    difficulty: "Easy",
+    question: "The green pigment that absorbs light energy during photosynthesis is:",
+    options: {
+        A: "Chlorophyll",
+        B: "Haemoglobin",
+        C: "Melanin",
+        D: "Keratin"
+    },
+    answer: "A",
+    explanation: "Chlorophyll absorbs light energy used to drive photosynthesis."
+},
+{
+    id: 1070,
+    course: "BIO111",
+    topic: "Animal Biology",
+    difficulty: "Easy",
+    question: "Animals obtain nutrients mainly by:",
+    options: {
+        A: "Photosynthesis",
+        B: "Absorbing sunlight directly",
+        C: "Chemosynthesis",
+        D: "Ingesting organic material"
+    },
+    answer: "D",
+    explanation: "Animals are heterotrophs that obtain nutrients by ingesting other organisms or organic material."
+},
+{
+    id: 1071,
+    course: "BIO111",
+    topic: "Nutrition",
+    difficulty: "Difficult",
+    question: "Which digestive enzyme begins the chemical digestion of starch in the human mouth?",
+    options: {
+        A: "Pepsin",
+        B: "Salivary amylase",
+        C: "Trypsin",
+        D: "Lipase"
+    },
+    answer: "B",
+    explanation: "Salivary amylase hydrolyses starch into smaller carbohydrates, including maltose and dextrins."
+},
+{
+    id: 1072,
+    course: "BIO111",
+    topic: "Cellular Respiration",
+    difficulty: "Difficult",
+    question: "The net yield of glycolysis per molecule of glucose is:",
+    options: {
+        A: "Four ATP and no NADH",
+        B: "Two ATP and two NADH",
+        C: "Thirty ATP and six NADH",
+        D: "One ATP and four NADH"
+    },
+    answer: "B",
+    explanation: "Glycolysis produces four ATP but uses two, giving a net gain of two ATP, along with two NADH."
+},
+{
+    id: 1073,
+    course: "BIO111",
+    topic: "Transport in Living Organisms",
+    difficulty: "Difficult",
+    question: "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+    options: {
+        A: "Pulmonary artery",
+        B: "Aorta",
+        C: "Pulmonary vein",
+        D: "Vena cava"
+    },
+    answer: "C",
+    explanation: "Pulmonary veins carry oxygenated blood from the lungs to the left atrium."
+},
+{
+    id: 1074,
+    course: "BIO111",
+    topic: "Excretion",
+    difficulty: "Difficult",
+    question: "The initial filtration of blood in a nephron occurs at the:",
+    options: {
+        A: "Glomerulus",
+        B: "Collecting duct",
+        C: "Loop of Henle",
+        D: "Distal convoluted tubule"
+    },
+    answer: "A",
+    explanation: "Blood pressure drives ultrafiltration from glomerular capillaries into Bowman's capsule."
+},
+{
+    id: 1075,
+    course: "BIO111",
+    topic: "Coordination and Control",
+    difficulty: "Difficult",
+    question: "The junction between two neurons, or between a neuron and an effector cell, is called a:",
+    options: {
+        A: "Sarcomere",
+        B: "Glomerulus",
+        C: "Synapse",
+        D: "Nephron"
+    },
+    answer: "C",
+    explanation: "A synapse is the functional junction through which signals pass between neurons or to effector cells."
+},
+{
+    id: 1076,
+    course: "BIO111",
+    topic: "Reproduction",
+    difficulty: "Difficult",
+    question: "The structure in the human ovary that develops from the ruptured mature follicle after ovulation is the:",
+    options: {
+        A: "Blastocyst",
+        B: "Corpus luteum",
+        C: "Endometrium",
+        D: "Placenta"
+    },
+    answer: "B",
+    explanation: "After ovulation, the ruptured follicle develops into the corpus luteum, which secretes progesterone."
+},
+{
+    id: 1077,
+    course: "BIO111",
+    topic: "Ecology",
+    difficulty: "Difficult",
+    question: "Organisms that obtain energy by breaking down dead organic matter are generally called:",
+    options: {
+        A: "Producers",
+        B: "Primary consumers",
+        C: "Top predators",
+        D: "Decomposers"
+    },
+    answer: "D",
+    explanation: "Decomposers such as many bacteria and fungi break down dead organic matter and recycle nutrients."
+},
+{
+    id: 1078,
+    course: "BIO111",
+    topic: "Ecosystems",
+    difficulty: "Difficult",
+    question: "The gradual replacement of one biological community by another over time is called:",
+    options: {
+        A: "Ecological succession",
+        B: "Biomagnification",
+        C: "Transpiration",
+        D: "Mutation"
+    },
+    answer: "A",
+    explanation: "Ecological succession is the progressive change in community composition over time."
+},
+{
+    id: 1079,
+    course: "BIO111",
+    topic: "Population Ecology",
+    difficulty: "Difficult",
+    question: "A population with a stable age distribution and constant birth and death rates is most likely to show:",
+    options: {
+        A: "Unlimited exponential growth",
+        B: "No reproduction",
+        C: "A relatively stable population size",
+        D: "Immediate extinction"
+    },
+    answer: "C",
+    explanation: "When births and immigration balance deaths and emigration, population size remains relatively stable."
+},
+{
+    id: 1080,
+    course: "BIO111",
+    topic: "Conservation Biology",
+    difficulty: "Difficult",
+    question: "Which practice is most directly associated with sustainable forest management?",
+    options: {
+        A: "Unregulated clear-cutting",
+        B: "Selective harvesting with regeneration",
+        C: "Burning all mature trees",
+        D: "Removing every seedling"
+    },
+    answer: "B",
+    explanation: "Selective harvesting combined with regeneration can maintain forest structure and productivity over time."
+},
+{
+    id: 1081,
+    course: "BIO111",
+    topic: "Cell Structure and Function",
+    difficulty: "Difficult",
+    question: "Which organelle modifies, sorts and packages many proteins for transport?",
+    options: {
+        A: "Nucleolus",
+        B: "Peroxisome",
+        C: "Golgi apparatus",
+        D: "Centrosome"
+    },
+    answer: "C",
+    explanation: "The Golgi apparatus modifies and sorts proteins and lipids before packaging them into vesicles."
+},
+{
+    id: 1082,
+    course: "BIO111",
+    topic: "Biological Molecules",
+    difficulty: "Difficult",
+    question: "Which type of bond links nucleotides together along a DNA strand?",
+    options: {
+        A: "Peptide bond",
+        B: "Glycosidic bond",
+        C: "Hydrogen bond",
+        D: "Phosphodiester bond"
+    },
+    answer: "D",
+    explanation: "Phosphodiester bonds connect the sugar of one nucleotide to the phosphate of the next in the DNA backbone."
+},
+{
+    id: 1083,
+    course: "BIO111",
+    topic: "Enzymes",
+    difficulty: "Difficult",
+    question: "When an enzyme is exposed to a temperature far above its optimum, its activity often decreases because:",
+    options: {
+        A: "Its active-site structure may be disrupted",
+        B: "Its substrate becomes an enzyme",
+        C: "Its amino acids become carbohydrates",
+        D: "The reaction becomes permanently reversible"
+    },
+    answer: "A",
+    explanation: "High temperatures can disrupt the interactions maintaining enzyme structure, altering the active site."
+},
+{
+    id: 1084,
+    course: "BIO111",
+    topic: "Cell Membrane and Transport",
+    difficulty: "Difficult",
+    question: "Facilitated diffusion differs from simple diffusion because facilitated diffusion:",
+    options: {
+        A: "Always requires ATP",
+        B: "Uses membrane proteins",
+        C: "Moves substances against their gradient",
+        D: "Occurs only in dead cells"
+    },
+    answer: "B",
+    explanation: "Facilitated diffusion uses channel or carrier proteins but still moves substances down their electrochemical gradient without direct ATP use."
+},
+{
+    id: 1085,
+    course: "BIO111",
+    topic: "Cell Division",
+    difficulty: "Difficult",
+    question: "During meiosis I, homologous chromosomes separate during:",
+    options: {
+        A: "Metaphase I",
+        B: "Prophase II",
+        C: "Anaphase I",
+        D: "Telophase II"
+    },
+    answer: "C",
+    explanation: "Homologous chromosome pairs separate during anaphase I, reducing the chromosome number."
+},
+{
+    id: 1086,
+    course: "BIO111",
+    topic: "Genetics",
+    difficulty: "Difficult",
+    question: "A mutation that changes a codon into a stop codon is known as a:",
+    options: {
+        A: "Silent mutation",
+        B: "Missense mutation",
+        C: "Frameshift mutation",
+        D: "Nonsense mutation"
+    },
+    answer: "D",
+    explanation: "A nonsense mutation introduces a premature stop codon into a coding sequence."
+},
+{
+    id: 1087,
+    course: "BIO111",
+    topic: "Mendelian Inheritance",
+    difficulty: "Difficult",
+    question: "In a test cross, an individual showing a dominant phenotype is crossed with a:",
+    options: {
+        A: "Homozygous recessive individual",
+        B: "Homozygous dominant individual",
+        C: "Second dominant phenotype only",
+        D: "Random unrelated species"
+    },
+    answer: "A",
+    explanation: "A test cross uses a homozygous recessive individual to determine the unknown genotype of a dominant-phenotype individual."
+},
+{
+    id: 1088,
+    course: "BIO111",
+    topic: "Evolution",
+    difficulty: "Difficult",
+    question: "The random change in allele frequencies, particularly in small populations, is called:",
+    options: {
+        A: "Gene expression",
+        B: "Genetic drift",
+        C: "Translation",
+        D: "Artificial selection"
+    },
+    answer: "B",
+    explanation: "Genetic drift is random fluctuation in allele frequencies and can have strong effects in small populations."
+},
+{
+    id: 1089,
+    course: "BIO111",
+    topic: "Classification of Living Things",
+    difficulty: "Difficult",
+    question: "The scientific naming system that assigns each species a two-part name is called:",
+    options: {
+        A: "Trinomial nomenclature",
+        B: "Cladistics",
+        C: "Binomial nomenclature",
+        D: "Ecological classification"
+    },
+    answer: "C",
+    explanation: "Binomial nomenclature gives each species a genus name followed by a specific epithet."
+},
+{
+    id: 1090,
+    course: "BIO111",
+    topic: "Diversity of Life",
+    difficulty: "Difficult",
+    question: "A group consisting of an ancestor and all its descendants is described as:",
+    options: {
+        A: "Polyphyletic",
+        B: "Paraphyletic",
+        C: "Artificial",
+        D: "Monophyletic"
+    },
+    answer: "D",
+    explanation: "A monophyletic group includes a common ancestor and all of its descendants."
+},
+{
+    id: 1091,
+    course: "BIO111",
+    topic: "Viruses",
+    difficulty: "Difficult",
+    question: "Retroviruses use which enzyme to synthesize DNA from an RNA template?",
+    options: {
+        A: "Reverse transcriptase",
+        B: "DNA ligase",
+        C: "Amylase",
+        D: "RNA polymerase I"
+    },
+    answer: "A",
+    explanation: "Reverse transcriptase synthesizes DNA using viral RNA as the template."
+},
+{
+    id: 1092,
+    course: "BIO111",
+    topic: "Bacteria and Archaea",
+    difficulty: "Difficult",
+    question: "The transfer of genetic material between bacteria through direct cell-to-cell contact is called:",
+    options: {
+        A: "Transformation",
+        B: "Conjugation",
+        C: "Transduction",
+        D: "Binary fission"
+    },
+    answer: "B",
+    explanation: "Conjugation involves DNA transfer between bacterial cells through direct contact, often involving a pilus."
+},
+{
+    id: 1093,
+    course: "BIO111",
+    topic: "Protists",
+    difficulty: "Difficult",
+    question: "Which protist is commonly associated with malaria transmission through female Anopheles mosquitoes?",
+    options: {
+        A: "Amoeba proteus",
+        B: "Paramecium caudatum",
+        C: "Plasmodium",
+        D: "Euglena gracilis"
+    },
+    answer: "C",
+    explanation: "Plasmodium species cause malaria and are transmitted to humans by infected female Anopheles mosquitoes."
+},
+{
+    id: 1094,
+    course: "BIO111",
+    topic: "Fungi",
+    difficulty: "Difficult",
+    question: "A major ecological role of many fungi is:",
+    options: {
+        A: "Nitrogen fixation in all ecosystems",
+        B: "Producing oxygen through photosynthesis",
+        C: "Consuming sunlight directly",
+        D: "Decomposing organic matter"
+    },
+    answer: "D",
+    explanation: "Many fungi are decomposers that break down complex organic materials and recycle nutrients."
+},
+{
+    id: 1095,
+    course: "BIO111",
+    topic: "Plant Biology",
+    difficulty: "Difficult",
+    question: "The opening and closing of stomata are controlled mainly by changes in the turgor of:",
+    options: {
+        A: "Guard cells",
+        B: "Root cap cells",
+        C: "Xylem vessels",
+        D: "Palisade cells"
+    },
+    answer: "A",
+    explanation: "Changes in guard-cell turgor alter the stomatal pore, regulating gas exchange and water loss."
+},
+{
+    id: 1096,
+    course: "BIO111",
+    topic: "Animal Biology",
+    difficulty: "Difficult",
+    question: "Which structure increases the absorptive surface area of the small intestine?",
+    options: {
+        A: "Alveoli",
+        B: "Villi",
+        C: "Nephrons",
+        D: "Bronchioles"
+    },
+    answer: "B",
+    explanation: "Villi and microvilli greatly increase the surface area available for nutrient absorption."
+},
+{
+    id: 1097,
+    course: "BIO111",
+    topic: "Nutrition",
+    difficulty: "Difficult",
+    question: "Bile aids lipid digestion primarily by:",
+    options: {
+        A: "Hydrolysing proteins",
+        B: "Converting glucose into glycogen",
+        C: "Emulsifying large fat droplets",
+        D: "Breaking peptide bonds"
+    },
+    answer: "C",
+    explanation: "Bile salts emulsify large fat droplets into smaller droplets, increasing the surface area for lipase."
+},
+{
+    id: 1098,
+    course: "BIO111",
+    topic: "Cellular Respiration",
+    difficulty: "Difficult",
+    question: "The Krebs cycle in eukaryotic cells takes place mainly in the:",
+    options: {
+        A: "Cytosol",
+        B: "Outer mitochondrial membrane",
+        C: "Nucleus",
+        D: "Mitochondrial matrix"
+    },
+    answer: "D",
+    explanation: "Most enzymes of the Krebs cycle are located in the mitochondrial matrix."
+},
+{
+    id: 1099,
+    course: "BIO111",
+    topic: "Transport in Living Organisms",
+    difficulty: "Difficult",
+    question: "Which component of blood is mainly responsible for initiating clot formation?",
+    options: {
+        A: "Platelets",
+        B: "Red blood cells",
+        C: "Albumin",
+        D: "Lymphocytes"
+    },
+    answer: "A",
+    explanation: "Platelets adhere to damaged vessel walls and help initiate the clotting process."
+},
+{
+    id: 1100,
+    course: "BIO111",
+    topic: "Excretion",
+    difficulty: "Difficult",
+    question: "The loop of Henle contributes to concentrated urine formation by establishing:",
+    options: {
+        A: "A low-pressure environment in the lungs",
+        B: "An osmotic gradient in the renal medulla",
+        C: "A glucose gradient in the liver",
+        D: "A carbon dioxide gradient in the bladder"
+    },
+    answer: "B",
+    explanation: "The countercurrent multiplier mechanism helps establish a high osmolarity in the renal medulla, supporting water reabsorption."
+},
+{
+    id: 1101,
+    course: "BIO111",
+    topic: "Coordination and Control",
+    difficulty: "Difficult",
+    question: "The hormone that generally lowers blood glucose concentration by promoting cellular uptake and storage is:",
+    options: {
+        A: "Glucagon",
+        B: "Adrenaline",
+        C: "Insulin",
+        D: "Cortisol"
+    },
+    answer: "C",
+    explanation: "Insulin promotes glucose uptake in responsive tissues and stimulates glycogen synthesis."
+},
+{
+    id: 1102,
+    course: "BIO111",
+    topic: "Reproduction",
+    difficulty: "Difficult",
+    question: "In humans, the hormone that stimulates ovulation is primarily:",
+    options: {
+        A: "Progesterone",
+        B: "Prolactin",
+        C: "Thyroxine",
+        D: "Luteinizing hormone"
+    },
+    answer: "D",
+    explanation: "A surge in luteinizing hormone triggers ovulation and supports corpus luteum formation."
+},
+{
+    id: 1103,
+    course: "BIO111",
+    topic: "Ecology",
+    difficulty: "Difficult",
+    question: "A relationship in which both participating species benefit is called:",
+    options: {
+        A: "Mutualism",
+        B: "Parasitism",
+        C: "Competition",
+        D: "Predation"
+    },
+    answer: "A",
+    explanation: "Mutualism is an interaction in which both species gain a benefit."
+},
+{
+    id: 1104,
+    course: "BIO111",
+    topic: "Ecosystems",
+    difficulty: "Difficult",
+    question: "The movement of nitrogen from the atmosphere into biologically usable compounds is known as:",
+    options: {
+        A: "Denitrification",
+        B: "Nitrogen fixation",
+        C: "Transpiration",
+        D: "Ammonification"
+    },
+    answer: "B",
+    explanation: "Nitrogen fixation converts atmospheric nitrogen gas into ammonia or related biologically usable forms."
+},
+{
+    id: 1105,
+    course: "BIO111",
+    topic: "Population Ecology",
+    difficulty: "Difficult",
+    question: "A population that grows rapidly when resources are unlimited typically exhibits:",
+    options: {
+        A: "Logistic growth",
+        B: "Zero population growth",
+        C: "Exponential growth",
+        D: "Negative growth"
+    },
+    answer: "C",
+    explanation: "Under ideal unlimited-resource conditions, population growth can be exponential."
+},
+{
+    id: 1106,
+    course: "BIO111",
+    topic: "Conservation Biology",
+    difficulty: "Difficult",
+    question: "A major consequence of habitat fragmentation is:",
+    options: {
+        A: "Automatic increase in gene flow",
+        B: "Elimination of all edge effects",
+        C: "Guaranteed population expansion",
+        D: "Isolation of populations and reduced gene flow"
+    },
+    answer: "D",
+    explanation: "Fragmentation can isolate populations, restrict dispersal and reduce gene flow."
+},
+{
+    id: 1107,
+    course: "BIO111",
+    topic: "Biological Molecules",
+    difficulty: "Advanced",
+    question: "A double-stranded DNA molecule contains 30% adenine. What percentage of the bases are guanine?",
+    options: {
+        A: "20%",
+        B: "30%",
+        C: "40%",
+        D: "70%"
+    },
+    answer: "A",
+    explanation: "Adenine pairs with thymine, so A = T = 30%. The remaining 40% is shared equally by G and C, giving G = 20%."
+},
+{
+    id: 1108,
+    course: "BIO111",
+    topic: "Enzymes",
+    difficulty: "Advanced",
+    question: "For a Michaelis-Menten enzyme, the reaction velocity is Vmax/2 when substrate concentration equals:",
+    options: {
+        A: "Vmax",
+        B: "2Vmax",
+        C: "Km",
+        D: "Zero"
+    },
+    answer: "C",
+    explanation: "By the Michaelis-Menten equation, when [S] = Km, velocity equals Vmax/2."
+},
+{
+    id: 1109,
+    course: "BIO111",
+    topic: "Cell Membrane and Transport",
+    difficulty: "Advanced",
+    question: "A red blood cell placed in a strongly hypotonic solution will most likely:",
+    options: {
+        A: "Lose water and shrink",
+        B: "Remain unchanged",
+        C: "Become plasmolysed",
+        D: "Gain water and may undergo haemolysis"
+    },
+    answer: "D",
+    explanation: "Water enters the cell by osmosis in a hypotonic solution. Because red blood cells lack a cell wall, excessive swelling can cause haemolysis."
+},
+{
+    id: 1110,
+    course: "BIO111",
+    topic: "Cell Division",
+    difficulty: "Advanced",
+    question: "A diploid cell has 2n = 12 chromosomes. How many chromosomes should each normal haploid gamete contain?",
+    options: {
+        A: "12",
+        B: "6",
+        C: "24",
+        D: "3"
+    },
+    answer: "B",
+    explanation: "Haploid cells contain half the diploid chromosome number. Thus n = 12/2 = 6."
+},
+{
+    id: 1111,
+    course: "BIO111",
+    topic: "Genetics",
+    difficulty: "Advanced",
+    question: "A coding DNA triplet is changed from GAA to GAG. If both codons specify glutamic acid, this mutation is:",
+    options: {
+        A: "A nonsense mutation",
+        B: "A frameshift mutation",
+        C: "A silent mutation",
+        D: "A chromosomal inversion"
+    },
+    answer: "C",
+    explanation: "A silent mutation changes the nucleotide sequence without changing the encoded amino acid."
+},
+{
+    id: 1112,
+    course: "BIO111",
+    topic: "Mendelian Inheritance",
+    difficulty: "Advanced",
+    question: "In a cross Aa × Aa under complete dominance, what is the probability that an offspring showing the dominant phenotype is heterozygous?",
+    options: {
+        A: "2/3",
+        B: "1/4",
+        C: "1/2",
+        D: "3/4"
+    },
+    answer: "A",
+    explanation: "Dominant-phenotype offspring are AA or Aa. Of the three equally likely genotypes AA, Aa and Aa, two are heterozygous. Probability = 2/3."
+},
+{
+    id: 1113,
+    course: "BIO111",
+    topic: "Evolution",
+    difficulty: "Advanced",
+    question: "A population has allele frequencies p = 0.6 and q = 0.4. Under Hardy-Weinberg equilibrium, what is the expected frequency of the homozygous recessive genotype?",
+    options: {
+        A: "0.48",
+        B: "0.36",
+        C: "0.24",
+        D: "0.16"
+    },
+    answer: "D",
+    explanation: "The homozygous recessive frequency is q² = 0.4² = 0.16."
+},
+{
+    id: 1114,
+    course: "BIO111",
+    topic: "Classification of Living Things",
+    difficulty: "Advanced",
+    question: "In cladistics, a shared derived character that helps identify a clade is called a:",
+    options: {
+        A: "Plesiomorphy",
+        B: "Synapomorphy",
+        C: "Homoplasy",
+        D: "Vestigial organ"
+    },
+    answer: "B",
+    explanation: "A synapomorphy is a shared derived character inherited from the common ancestor of a clade."
+},
+{
+    id: 1115,
+    course: "BIO111",
+    topic: "Viruses",
+    difficulty: "Advanced",
+    question: "A virus with a segmented RNA genome may undergo reassortment when:",
+    options: {
+        A: "Its capsid is converted into peptidoglycan",
+        B: "It loses all genetic material",
+        C: "Genome segments from different viral strains are packaged together in a host cell",
+        D: "It reproduces by ordinary binary fission"
+    },
+    answer: "C",
+    explanation: "Reassortment occurs when segmented viruses exchange genome segments during coinfection of a host cell."
+},
+{
+    id: 1116,
+    course: "BIO111",
+    topic: "Bacteria and Archaea",
+    difficulty: "Advanced",
+    question: "Which statement correctly distinguishes many archaea from bacteria?",
+    options: {
+        A: "Archaea have membrane lipids with ether linkages, unlike the typical ester-linked bacterial lipids",
+        B: "All archaea contain chloroplasts",
+        C: "All bacteria lack DNA",
+        D: "Archaea are always multicellular"
+    },
+    answer: "A",
+    explanation: "Archaeal membranes commonly contain ether-linked isoprenoid lipids, a notable biochemical distinction from bacterial membranes."
+},
+{
+    id: 1117,
+    course: "BIO111",
+    topic: "Plant Biology",
+    difficulty: "Advanced",
+    question: "In C4 plants, the initial fixation of carbon dioxide into a four-carbon compound occurs mainly in the:",
+    options: {
+        A: "Bundle sheath chloroplast only",
+        B: "Guard cells",
+        C: "Root epidermis",
+        D: "Mesophyll cells"
+    },
+    answer: "D",
+    explanation: "PEP carboxylase in mesophyll cells initially fixes CO2 into a four-carbon compound in C4 plants."
+},
+{
+    id: 1118,
+    course: "BIO111",
+    topic: "Animal Biology",
+    difficulty: "Advanced",
+    question: "In vertebrate embryos, the notochord plays an important role in:",
+    options: {
+        A: "Producing digestive enzymes",
+        B: "Inducing development of the neural tube",
+        C: "Forming mature red blood cells directly",
+        D: "Producing bile"
+    },
+    answer: "B",
+    explanation: "The notochord provides developmental signals that help induce the overlying ectoderm to form the neural plate and neural tube."
+},
+{
+    id: 1119,
+    course: "BIO111",
+    topic: "Nutrition",
+    difficulty: "Advanced",
+    question: "A deficiency of vitamin B12 can impair DNA synthesis particularly in rapidly dividing cells because the vitamin is required for:",
+    options: {
+        A: "Collagen cross-linking only",
+        B: "Bile emulsification",
+        C: "Normal folate metabolism",
+        D: "Formation of the lipid bilayer"
+    },
+    answer: "C",
+    explanation: "Vitamin B12 is needed for normal folate recycling and one-carbon metabolism, which supports nucleotide synthesis."
+},
+{
+    id: 1120,
+    course: "BIO111",
+    topic: "Cellular Respiration",
+    difficulty: "Advanced",
+    question: "If the inner mitochondrial membrane becomes freely permeable to protons, ATP production by oxidative phosphorylation will decrease because:",
+    options: {
+        A: "The proton gradient will dissipate",
+        B: "Glycolysis will immediately stop",
+        C: "DNA will be converted into ATP",
+        D: "Oxygen will become a carbohydrate"
+    },
+    answer: "A",
+    explanation: "ATP synthase depends on the proton-motive force. Uncontrolled proton leakage dissipates the gradient and reduces ATP synthesis."
+},
+{
+    id: 1121,
+    course: "BIO111",
+    topic: "Transport in Living Organisms",
+    difficulty: "Advanced",
+    question: "The Bohr effect describes how increased carbon dioxide and decreased pH influence haemoglobin by:",
+    options: {
+        A: "Increasing its oxygen affinity in all tissues",
+        B: "Preventing carbon dioxide transport",
+        C: "Converting haemoglobin into plasma",
+        D: "Reducing its oxygen affinity and promoting oxygen release"
+    },
+    answer: "D",
+    explanation: "Increased CO2 and H+ reduce haemoglobin's affinity for oxygen, facilitating oxygen unloading in metabolically active tissues."
+},
+{
+    id: 1122,
+    course: "BIO111",
+    topic: "Excretion",
+    difficulty: "Advanced",
+    question: "A reduction in the filtration pressure at the glomerulus would most directly reduce the:",
+    options: {
+        A: "Rate of bile production",
+        B: "Glomerular filtration rate",
+        C: "Rate of oxygen diffusion in lungs",
+        D: "Production of digestive enzymes"
+    },
+    answer: "B",
+    explanation: "Glomerular filtration rate depends on net filtration pressure and the filtration properties of the glomerulus."
+},
+{
+    id: 1123,
+    course: "BIO111",
+    topic: "Coordination and Control",
+    difficulty: "Advanced",
+    question: "The resting membrane potential of a typical neuron depends substantially on:",
+    options: {
+        A: "Equal permeability to every ion",
+        B: "The absence of membrane proteins",
+        C: "Selective ion permeability and ion concentration gradients",
+        D: "Continuous DNA replication"
+    },
+    answer: "C",
+    explanation: "The resting potential results from unequal ion distributions and selective membrane permeability, especially to potassium."
+},
+{
+    id: 1124,
+    course: "BIO111",
+    topic: "Reproduction",
+    difficulty: "Advanced",
+    question: "The acrosome of a mammalian sperm contains enzymes that help the sperm:",
+    options: {
+        A: "Penetrate the egg's surrounding protective layers",
+        B: "Produce milk",
+        C: "Form the placenta",
+        D: "Replicate its chromosomes before fertilization"
+    },
+    answer: "A",
+    explanation: "Acrosomal enzymes assist sperm penetration through the egg's protective coverings."
+},
+{
+    id: 1125,
+    course: "BIO111",
+    topic: "Ecology",
+    difficulty: "Advanced",
+    question: "In a mark-recapture study, 40 animals are captured and marked. Later, 50 are captured, of which 10 are marked. Using the Lincoln-Petersen estimator, what is the estimated population size?",
+    options: {
+        A: "100",
+        B: "150",
+        C: "200",
+        D: "250"
+    },
+    answer: "C",
+    explanation: "N ≈ (M × C)/R = (40 × 50)/10 = 200 animals."
+},
+{
+    id: 1126,
+    course: "BIO111",
+    topic: "Ecosystems",
+    difficulty: "Advanced",
+    question: "A lake receives excessive nutrient input, leading to algal blooms and oxygen depletion. This process is called:",
+    options: {
+        A: "Desertification",
+        B: "Eutrophication",
+        C: "Biomagnification",
+        D: "Primary succession"
+    },
+    answer: "B",
+    explanation: "Eutrophication is nutrient enrichment that can cause algal blooms; decomposition of the resulting biomass may deplete dissolved oxygen."
+},
+{
+    id: 1127,
+    course: "BIO111",
+    topic: "Population Ecology",
+    difficulty: "Advanced",
+    question: "In the logistic growth equation, population growth rate is greatest when population size is approximately:",
+    options: {
+        A: "Zero",
+        B: "Equal to carrying capacity",
+        C: "Twice carrying capacity",
+        D: "Half the carrying capacity"
+    },
+    answer: "D",
+    explanation: "In the logistic model, absolute population growth is greatest at K/2, where K is carrying capacity."
+},
+{
+    id: 1128,
+    course: "BIO111",
+    topic: "Conservation Biology",
+    difficulty: "Advanced",
+    question: "A small population is at increased risk of extinction partly because of inbreeding depression, which can result from:",
+    options: {
+        A: "Increased homozygosity exposing harmful recessive alleles",
+        B: "Unlimited gene flow",
+        C: "Guaranteed new mutations being beneficial",
+        D: "Complete elimination of genetic drift"
+    },
+    answer: "A",
+    explanation: "Inbreeding increases homozygosity and can expose deleterious recessive alleles, reducing fitness."
+},
+{
+    id: 1129,
+    course: "BIO111",
+    topic: "Genetics",
+    difficulty: "Advanced",
+    question: "A gene is located on the X chromosome. A male inherits his X-linked alleles from his:",
+    options: {
+        A: "Father only",
+        B: "Both parents equally",
+        C: "Mother",
+        D: "Paternal grandfather directly"
+    },
+    answer: "C",
+    explanation: "A typical XY male receives his X chromosome from his mother and his Y chromosome from his father."
+},
+{
+    id: 1130,
+    course: "BIO111",
+    topic: "Mendelian Inheritance",
+    difficulty: "Advanced",
+    question: "In incomplete dominance, crossing two heterozygotes typically produces which phenotypic ratio?",
+    options: {
+        A: "3:1",
+        B: "1:2:1",
+        C: "9:3:3:1",
+        D: "1:1"
+    },
+    answer: "B",
+    explanation: "In incomplete dominance, the heterozygote has an intermediate phenotype, producing a 1:2:1 phenotypic ratio."
+},
+{
+    id: 1131,
+    course: "BIO111",
+    topic: "Evolution",
+    difficulty: "Advanced",
+    question: "The founder effect occurs when:",
+    options: {
+        A: "A large population becomes genetically identical",
+        B: "All mutations disappear",
+        C: "Natural selection stops permanently",
+        D: "A new population is established by a small number of individuals"
+    },
+    answer: "D",
+    explanation: "The founder effect is genetic drift caused when a small group establishes a new population with a non-representative sample of the original gene pool."
+},
+{
+    id: 1132,
+    course: "BIO111",
+    topic: "Classification of Living Things",
+    difficulty: "Advanced",
+    question: "The three-domain system recognizes which major groups?",
+    options: {
+        A: "Bacteria, Archaea and Eukarya",
+        B: "Plants, Animals and Fungi",
+        C: "Producers, Consumers and Decomposers",
+        D: "Monera, Protista and Plantae"
+    },
+    answer: "A",
+    explanation: "The three-domain system recognizes Bacteria, Archaea and Eukarya."
+},
+{
+    id: 1133,
+    course: "BIO111",
+    topic: "Diversity of Life",
+    difficulty: "Advanced",
+    question: "Analogous structures are features that:",
+    options: {
+        A: "Always share the same embryonic origin",
+        B: "Are inherited from the same recent common ancestor in identical form",
+        C: "Have similar functions but evolved independently",
+        D: "Cannot be affected by natural selection"
+    },
+    answer: "C",
+    explanation: "Analogous structures perform similar functions but evolved independently, often through convergent evolution."
+},
+{
+    id: 1134,
+    course: "BIO111",
+    topic: "Bacteria and Archaea",
+    difficulty: "Advanced",
+    question: "A bacterium that obtains energy from inorganic chemical reactions and carbon from carbon dioxide is classified as a:",
+    options: {
+        A: "Photoheterotroph",
+        B: "Chemoautotroph",
+        C: "Photoautotroph",
+        D: "Chemoheterotroph"
+    },
+    answer: "B",
+    explanation: "Chemoautotrophs obtain energy from chemical oxidation of inorganic substances and use CO2 as their carbon source."
+},
+{
+    id: 1135,
+    course: "BIO111",
+    topic: "Plant Biology",
+    difficulty: "Advanced",
+    question: "The cohesion-tension mechanism explains the upward movement of water in xylem mainly through:",
+    options: {
+        A: "Active pumping by every xylem vessel",
+        B: "Sugar movement from leaves to roots",
+        C: "Root pressure alone",
+        D: "Transpiration pull combined with cohesion between water molecules"
+    },
+    answer: "D",
+    explanation: "Evaporation from leaves creates tension that pulls a continuous cohesive column of water upward through xylem."
+},
+{
+    id: 1136,
+    course: "BIO111",
+    topic: "Cellular Respiration",
+    difficulty: "Advanced",
+    question: "In aerobic respiration, oxygen serves directly as the:",
+    options: {
+        A: "Final electron acceptor in the electron transport chain",
+        B: "Substrate for glycolysis",
+        C: "Enzyme for ATP synthase",
+        D: "Source of carbon atoms in glucose"
+    },
+    answer: "A",
+    explanation: "Oxygen accepts electrons and protons at the end of the electron transport chain, forming water."
+},
+{
+    id: 1137,
+    course: "BIO111",
+    topic: "Animal Biology",
+    difficulty: "Advanced",
+    question: "In mammals, the countercurrent exchange system in the loop of Henle helps:",
+    options: {
+        A: "Increase blood glucose",
+        B: "Produce digestive enzymes",
+        C: "Establish a medullary osmotic gradient",
+        D: "Generate nerve impulses"
+    },
+    answer: "C",
+    explanation: "The countercurrent arrangement helps establish the osmotic gradient needed for concentrating urine."
+},
+{
+    id: 1138,
+    course: "BIO111",
+    topic: "Nutrition",
+    difficulty: "Advanced",
+    question: "A lack of intrinsic factor most directly impairs absorption of:",
+    options: {
+        A: "Vitamin C",
+        B: "Vitamin B12",
+        C: "Vitamin K",
+        D: "Vitamin A"
+    },
+    answer: "B",
+    explanation: "Intrinsic factor produced by gastric parietal cells is required for efficient vitamin B12 absorption in the terminal ileum."
+},
+{
+    id: 1139,
+    course: "BIO111",
+    topic: "Coordination and Control",
+    difficulty: "Advanced",
+    question: "The all-or-none principle of a neuronal action potential means that:",
+    options: {
+        A: "Every stimulus produces a smaller action potential",
+        B: "Action potential amplitude increases continuously with stimulus strength",
+        C: "Only inhibitory stimuli can trigger action potentials",
+        D: "Once threshold is reached, an action potential of fairly fixed amplitude is generated"
+    },
+    answer: "D",
+    explanation: "A stimulus reaching threshold initiates a stereotyped action potential; stronger stimuli are generally encoded by firing frequency rather than larger amplitude."
+},
+{
+    id: 1140,
+    course: "BIO111",
+    topic: "Reproduction",
+    difficulty: "Advanced",
+    question: "During human pregnancy, the placenta functions primarily as an interface for:",
+    options: {
+        A: "Exchange of gases, nutrients and waste between maternal and fetal circulations",
+        B: "Mixing maternal and fetal blood freely",
+        C: "Producing all fetal red blood cells throughout life",
+        D: "Replacing the fetal lungs permanently"
+    },
+    answer: "A",
+    explanation: "The placenta enables exchange between maternal and fetal blood while normally keeping the two blood supplies separate."
+},
+{
+    id: 1141,
+    course: "BIO111",
+    topic: "Ecology",
+    difficulty: "Advanced",
+    question: "A species whose ecological impact is disproportionately large relative to its abundance is called a:",
+    options: {
+        A: "Rare transient species",
+        B: "Keystone species",
+        C: "Primary producer only",
+        D: "Decomposer"
+    },
+    answer: "B",
+    explanation: "A keystone species has an unusually strong influence on community structure relative to its abundance."
+},
+{
+    id: 1142,
+    course: "BIO111",
+    topic: "Ecosystems",
+    difficulty: "Advanced",
+    question: "Biological magnification refers to the:",
+    options: {
+        A: "Increase in organism size over time",
+        B: "Increase in primary productivity",
+        C: "Increase in concentration of persistent pollutants at higher trophic levels",
+        D: "Reduction of energy transfer between trophic levels"
+    },
+    answer: "C",
+    explanation: "Persistent substances can accumulate in organisms and reach higher concentrations in consumers at higher trophic levels."
+},
+{
+    id: 1143,
+    course: "BIO111",
+    topic: "Population Ecology",
+    difficulty: "Advanced",
+    question: "A population has 120 births and 80 deaths in one year, with no migration. What is its net numerical change?",
+    options: {
+        A: "40 individuals added",
+        B: "40 individuals lost",
+        C: "200 individuals added",
+        D: "Zero change"
+    },
+    answer: "A",
+    explanation: "Net change = births − deaths = 120 − 80 = 40 additional individuals."
+},
+{
+    id: 1144,
+    course: "BIO111",
+    topic: "Conservation Biology",
+    difficulty: "Advanced",
+    question: "A wildlife corridor between two fragmented habitats is intended mainly to:",
+    options: {
+        A: "Prevent all animal movement",
+        B: "Increase habitat isolation",
+        C: "Eliminate genetic variation",
+        D: "Facilitate movement and gene flow between populations"
+    },
+    answer: "D",
+    explanation: "Wildlife corridors connect habitat patches and can promote dispersal, recolonization and gene flow."
+},
+{
+    id: 1145,
+    course: "BIO111",
+    topic: "Biological Molecules",
+    difficulty: "Advanced",
+    question: "A phospholipid forms a bilayer in water because it has:",
+    options: {
+        A: "Only hydrophobic regions",
+        B: "Hydrophilic heads and hydrophobic tails",
+        C: "Only hydrophilic regions",
+        D: "A cellulose backbone"
+    },
+    answer: "B",
+    explanation: "Amphipathic phospholipids arrange with hydrophilic heads facing water and hydrophobic tails directed inward."
+},
+{
+    id: 1146,
+    course: "BIO111",
+    topic: "Enzymes",
+    difficulty: "Advanced",
+    question: "An enzyme's Vmax increases when more enzyme is added, assuming sufficient substrate. This is because:",
+    options: {
+        A: "Each enzyme molecule changes its amino acid sequence",
+        B: "The equilibrium constant must increase",
+        C: "More active sites are available for catalysis",
+        D: "The substrate becomes an inhibitor"
+    },
+    answer: "C",
+    explanation: "Increasing enzyme concentration increases the total number of available active sites and therefore increases Vmax."
+},
+{
+    id: 1147,
+    course: "BIO111",
+    topic: "Cell Membrane and Transport",
+    difficulty: "Advanced",
+    question: "A membrane transporter moves glucose into a cell down its concentration gradient without ATP hydrolysis. This is an example of:",
+    options: {
+        A: "Facilitated diffusion",
+        B: "Primary active transport",
+        C: "Phagocytosis",
+        D: "Exocytosis"
+    },
+    answer: "A",
+    explanation: "Carrier-mediated movement down a concentration gradient without direct ATP use is facilitated diffusion."
+},
+{
+    id: 1148,
+    course: "BIO111",
+    topic: "Genetics",
+    difficulty: "Advanced",
+    question: "If a DNA template strand has the sequence 3'-TAC GGA CTT-5', what is the corresponding mRNA sequence?",
+    options: {
+        A: "3'-AUG CCU GAA-5'",
+        B: "5'-TAC GGA CTT-3'",
+        C: "5'-ATG CCT GAA-3'",
+        D: "5'-AUG CCU GAA-3'"
+    },
+    answer: "D",
+    explanation: "RNA is synthesized antiparallel and complementary to the DNA template: 5'-AUG CCU GAA-3'."
+},
+{
+    id: 1149,
+    course: "BIO111",
+    topic: "Cell Division",
+    difficulty: "Advanced",
+    question: "A cell has 2n = 8 chromosomes. At metaphase of mitosis, how many chromatids are present?",
+    options: {
+        A: "8",
+        B: "16",
+        C: "4",
+        D: "32"
+    },
+    answer: "B",
+    explanation: "Each of the eight replicated chromosomes consists of two sister chromatids, giving 8 × 2 = 16 chromatids."
+},
+{
+    id: 1150,
+    course: "BIO111",
+    topic: "Evolution",
+    difficulty: "Advanced",
+    question: "Two populations become reproductively isolated and accumulate genetic differences over many generations. This process can lead to:",
+    options: {
+        A: "Immediate identical genotypes",
+        B: "The elimination of mutation",
+        C: "Speciation",
+        D: "Guaranteed hybrid fertility"
+    },
+    answer: "C",
+    explanation: "Reproductive isolation and genetic divergence can lead to the formation of distinct species."
+},
+{
+    id: 1151,
+    course: "BIO111",
+    topic: "Cell Structure and Function",
+    difficulty: "Easy",
+    question: "Which organelle is primarily responsible for modifying, sorting, and packaging proteins?",
+    options: {
+        A: "Lysosome",
+        B: "Golgi apparatus",
+        C: "Ribosome",
+        D: "Nucleolus"
+    },
+    answer: "B",
+    explanation: "The Golgi apparatus modifies, sorts, and packages proteins for transport."
+},
+{
+    id: 1152,
+    course: "BIO111",
+    topic: "Biological Molecules",
+    difficulty: "Easy",
+    question: "Which element is present in all organic compounds?",
+    options: {
+        A: "Nitrogen",
+        B: "Sulfur",
+        C: "Carbon",
+        D: "Phosphorus"
+    },
+    answer: "C",
+    explanation: "Organic compounds are carbon-based compounds."
+},
+{
+    id: 1153,
+    course: "BIO111",
+    topic: "Enzymes",
+    difficulty: "Easy",
+    question: "What is the substance on which an enzyme acts called?",
+    options: {
+        A: "Substrate",
+        B: "Product",
+        C: "Inhibitor",
+        D: "Cofactor"
+    },
+    answer: "A",
+    explanation: "A substrate binds to an enzyme's active site and undergoes a reaction."
+},
+{
+    id: 1154,
+    course: "BIO111",
+    topic: "Cell Membrane and Transport",
+    difficulty: "Easy",
+    question: "The movement of water across a selectively permeable membrane is called:",
+    options: {
+        A: "Active transport",
+        B: "Endocytosis",
+        C: "Exocytosis",
+        D: "Osmosis"
+    },
+    answer: "D",
+    explanation: "Osmosis is the net movement of water across a selectively permeable membrane."
+},
+{
+    id: 1155,
+    course: "BIO111",
+    topic: "Cell Division",
+    difficulty: "Easy",
+    question: "During which stage of mitosis do chromosomes align at the cell equator?",
+    options: {
+        A: "Prophase",
+        B: "Metaphase",
+        C: "Anaphase",
+        D: "Telophase"
+    },
+    answer: "B",
+    explanation: "Chromosomes align at the metaphase plate during metaphase."
+},
+{
+    id: 1156,
+    course: "BIO111",
+    topic: "Genetics",
+    difficulty: "Easy",
+    question: "What is the alternative form of a gene called?",
+    options: {
+        A: "Chromatid",
+        B: "Locus",
+        C: "Allele",
+        D: "Genome"
+    },
+    answer: "C",
+    explanation: "An allele is one of the alternative forms of a gene."
+},
+{
+    id: 1157,
+    course: "BIO111",
+    topic: "Mendelian Inheritance",
+    difficulty: "Easy",
+    question: "An organism with two identical alleles for a particular gene is described as:",
+    options: {
+        A: "Homozygous",
+        B: "Heterozygous",
+        C: "Hemizygous",
+        D: "Polygenic"
+    },
+    answer: "A",
+    explanation: "Homozygous individuals possess two identical alleles at a gene locus."
+},
+{
+    id: 1158,
+    course: "BIO111",
+    topic: "Evolution",
+    difficulty: "Easy",
+    question: "The scientist most closely associated with the theory of evolution by natural selection is:",
+    options: {
+        A: "Gregor Mendel",
+        B: "Louis Pasteur",
+        C: "Robert Hooke",
+        D: "Charles Darwin"
+    },
+    answer: "D",
+    explanation: "Charles Darwin developed the theory of evolution by natural selection."
+},
+{
+    id: 1159,
+    course: "BIO111",
+    topic: "Classification of Living Things",
+    difficulty: "Easy",
+    question: "Which taxonomic rank is directly below kingdom?",
+    options: {
+        A: "Class",
+        B: "Phylum",
+        C: "Order",
+        D: "Family"
+    },
+    answer: "B",
+    explanation: "The traditional hierarchy places phylum directly below kingdom."
+},
+{
+    id: 1160,
+    course: "BIO111",
+    topic: "Viruses",
+    difficulty: "Easy",
+    question: "The protein coat surrounding a viral genome is called the:",
+    options: {
+        A: "Capsule",
+        B: "Cell wall",
+        C: "Capsid",
+        D: "Envelope"
+    },
+    answer: "C",
+    explanation: "The capsid is the protein covering that encloses the viral genetic material."
+},
+{
+    id: 1161,
+    course: "BIO111",
+    topic: "Bacteria and Archaea",
+    difficulty: "Easy",
+    question: "Most bacteria reproduce asexually through:",
+    options: {
+        A: "Binary fission",
+        B: "Budding",
+        C: "Meiosis",
+        D: "Fragmentation"
+    },
+    answer: "A",
+    explanation: "Binary fission produces two daughter cells from one bacterial cell."
+},
+{
+    id: 1162,
+    course: "BIO111",
+    topic: "Protists",
+    difficulty: "Easy",
+    question: "Which structure does Amoeba commonly use for movement?",
+    options: {
+        A: "Cilia",
+        B: "Flagella",
+        C: "Setae",
+        D: "Pseudopodia"
+    },
+    answer: "D",
+    explanation: "Amoeba moves using temporary cytoplasmic extensions called pseudopodia."
+},
+{
+    id: 1163,
+    course: "BIO111",
+    topic: "Fungi",
+    difficulty: "Easy",
+    question: "The thread-like structures that make up the body of most fungi are called:",
+    options: {
+        A: "Rhizoids",
+        B: "Hyphae",
+        C: "Stolons",
+        D: "Sporangia"
+    },
+    answer: "B",
+    explanation: "Hyphae are branching filaments that collectively form a fungal mycelium."
+},
+{
+    id: 1164,
+    course: "BIO111",
+    topic: "Plant Biology",
+    difficulty: "Easy",
+    question: "Which organelle contains chlorophyll in plant cells?",
+    options: {
+        A: "Mitochondrion",
+        B: "Vacuole",
+        C: "Chloroplast",
+        D: "Golgi apparatus"
+    },
+    answer: "C",
+    explanation: "Chlorophyll is located in the thylakoid membranes of chloroplasts."
+},
+{
+    id: 1165,
+    course: "BIO111",
+    topic: "Animal Biology",
+    difficulty: "Easy",
+    question: "Which type of tissue covers body surfaces and lines internal organs?",
+    options: {
+        A: "Epithelial tissue",
+        B: "Muscular tissue",
+        C: "Nervous tissue",
+        D: "Connective tissue"
+    },
+    answer: "A",
+    explanation: "Epithelial tissue covers surfaces, lines cavities, and forms glands."
+},
+{
+    id: 1166,
+    course: "BIO111",
+    topic: "Nutrition",
+    difficulty: "Easy",
+    question: "Which vitamin is essential for normal blood clotting?",
+    options: {
+        A: "Vitamin A",
+        B: "Vitamin C",
+        C: "Vitamin D",
+        D: "Vitamin K"
+    },
+    answer: "D",
+    explanation: "Vitamin K is required for the synthesis of several blood-clotting factors."
+},
+{
+    id: 1167,
+    course: "BIO111",
+    topic: "Cellular Respiration",
+    difficulty: "Easy",
+    question: "In eukaryotic cells, most ATP during aerobic respiration is produced by:",
+    options: {
+        A: "Glycolysis",
+        B: "Oxidative phosphorylation",
+        C: "Fermentation",
+        D: "The Calvin cycle"
+    },
+    answer: "B",
+    explanation: "Oxidative phosphorylation produces most ATP through the electron transport chain and chemiosmosis."
+},
+{
+    id: 1168,
+    course: "BIO111",
+    topic: "Transport in Living Organisms",
+    difficulty: "Easy",
+    question: "Which blood component is primarily responsible for transporting oxygen?",
+    options: {
+        A: "Platelets",
+        B: "Plasma proteins",
+        C: "Red blood cells",
+        D: "White blood cells"
+    },
+    answer: "C",
+    explanation: "Haemoglobin in red blood cells binds and transports most oxygen in blood."
+},
+{
+    id: 1169,
+    course: "BIO111",
+    topic: "Excretion",
+    difficulty: "Easy",
+    question: "The functional unit of the mammalian kidney is the:",
+    options: {
+        A: "Nephron",
+        B: "Alveolus",
+        C: "Neuron",
+        D: "Villus"
+    },
+    answer: "A",
+    explanation: "The nephron filters blood and contributes to urine formation."
+},
+{
+    id: 1170,
+    course: "BIO111",
+    topic: "Coordination and Control",
+    difficulty: "Easy",
+    question: "Which part of the brain is primarily responsible for balance and coordination?",
+    options: {
+        A: "Cerebrum",
+        B: "Medulla oblongata",
+        C: "Hypothalamus",
+        D: "Cerebellum"
+    },
+    answer: "D",
+    explanation: "The cerebellum coordinates voluntary movement, posture, and balance."
+},
+{
+    id: 1171,
+    course: "BIO111",
+    topic: "Reproduction",
+    difficulty: "Easy",
+    question: "Which organ produces sperm cells in human males?",
+    options: {
+        A: "Prostate gland",
+        B: "Testis",
+        C: "Seminal vesicle",
+        D: "Epididymis"
+    },
+    answer: "B",
+    explanation: "Sperm cells are produced in the seminiferous tubules of the testes."
+},
+{
+    id: 1172,
+    course: "BIO111",
+    topic: "Ecology",
+    difficulty: "Easy",
+    question: "An organism's specific role in its ecosystem is called its:",
+    options: {
+        A: "Habitat",
+        B: "Biome",
+        C: "Ecological niche",
+        D: "Population"
+    },
+    answer: "C",
+    explanation: "An ecological niche describes an organism's role, resource use, and interactions."
+},
+{
+    id: 1173,
+    course: "BIO111",
+    topic: "Ecosystems",
+    difficulty: "Easy",
+    question: "Which organisms form the first trophic level in most ecosystems?",
+    options: {
+        A: "Producers",
+        B: "Primary consumers",
+        C: "Secondary consumers",
+        D: "Decomposers"
+    },
+    answer: "A",
+    explanation: "Producers convert external energy, commonly sunlight, into chemical energy."
+},
+{
+    id: 1174,
+    course: "BIO111",
+    topic: "Population Ecology",
+    difficulty: "Easy",
+    question: "The number of individuals of a species per unit area is its:",
+    options: {
+        A: "Natality",
+        B: "Mortality",
+        C: "Dispersion",
+        D: "Population density"
+    },
+    answer: "D",
+    explanation: "Population density measures individuals per unit area or volume."
+},
+{
+    id: 1175,
+    course: "BIO111",
+    topic: "Conservation Biology",
+    difficulty: "Easy",
+    question: "The conservation of species within their natural habitats is called:",
+    options: {
+        A: "Ex situ conservation",
+        B: "In situ conservation",
+        C: "Artificial selection",
+        D: "Domestication"
+    },
+    answer: "B",
+    explanation: "In situ conservation protects organisms in their natural environments."
+},
+{
+    id: 1176,
+    course: "BIO111",
+    topic: "Cell Structure and Function",
+    difficulty: "Difficult",
+    question: "A cell contains abundant rough endoplasmic reticulum. Which function is it most likely specialized for?",
+    options: {
+        A: "Lipid storage",
+        B: "ATP production",
+        C: "Protein synthesis for secretion or membranes",
+        D: "DNA replication"
+    },
+    answer: "C",
+    explanation: "Ribosomes on rough endoplasmic reticulum synthesize proteins destined for secretion, membranes, or certain organelles."
+},
+{
+    id: 1177,
+    course: "BIO111",
+    topic: "Biological Molecules",
+    difficulty: "Difficult",
+    question: "Which bond joins two amino acids together in a polypeptide?",
+    options: {
+        A: "Peptide bond",
+        B: "Glycosidic bond",
+        C: "Hydrogen bond",
+        D: "Phosphodiester bond"
+    },
+    answer: "A",
+    explanation: "A peptide bond forms between the carboxyl group of one amino acid and the amino group of another."
+},
+{
+    id: 1178,
+    course: "BIO111",
+    topic: "Enzymes",
+    difficulty: "Difficult",
+    question: "A competitive inhibitor reduces enzyme activity mainly by:",
+    options: {
+        A: "Destroying the enzyme permanently",
+        B: "Increasing substrate concentration",
+        C: "Changing the enzyme's amino acid sequence",
+        D: "Competing with the substrate for the active site"
+    },
+    answer: "D",
+    explanation: "A competitive inhibitor binds at the active site and competes with the substrate; increasing substrate concentration can overcome its effect."
+},
+{
+    id: 1179,
+    course: "BIO111",
+    topic: "Cell Membrane and Transport",
+    difficulty: "Difficult",
+    question: "Which statement best describes facilitated diffusion?",
+    options: {
+        A: "It requires ATP directly.",
+        B: "It moves substances down their concentration gradient through membrane proteins.",
+        C: "It always moves substances against their gradient.",
+        D: "It occurs only in dead cells."
+    },
+    answer: "B",
+    explanation: "Facilitated diffusion uses channel or carrier proteins to move substances down an electrochemical gradient without direct ATP input."
+},
+{
+    id: 1180,
+    course: "BIO111",
+    topic: "Cell Division",
+    difficulty: "Difficult",
+    question: "Crossing over between homologous chromosomes normally occurs during which stage?",
+    options: {
+        A: "Metaphase II",
+        B: "Anaphase I",
+        C: "Prophase I",
+        D: "Telophase II"
+    },
+    answer: "C",
+    explanation: "Crossing over occurs during prophase I of meiosis, especially the pachytene stage."
+},
+{
+    id: 1181,
+    course: "BIO111",
+    topic: "Genetics",
+    difficulty: "Difficult",
+    question: "A DNA molecule has 18% adenine. What percentage of the molecule is guanine?",
+    options: {
+        A: "32%",
+        B: "18%",
+        C: "64%",
+        D: "41%"
+    },
+    answer: "A",
+    explanation: "Thymine is also 18%, leaving 64% for guanine and cytosine. Therefore guanine = 32%."
+},
+{
+    id: 1182,
+    course: "BIO111",
+    topic: "Mendelian Inheritance",
+    difficulty: "Difficult",
+    question: "In a cross between Aa and aa, assuming complete dominance, what proportion of offspring is expected to show the dominant phenotype?",
+    options: {
+        A: "0",
+        B: "1/4",
+        C: "1",
+        D: "1/2"
+    },
+    answer: "D",
+    explanation: "The cross produces 50% Aa and 50% aa. Only Aa expresses the dominant phenotype."
+},
+{
+    id: 1183,
+    course: "BIO111",
+    topic: "Evolution",
+    difficulty: "Difficult",
+    question: "Which condition is required for natural selection to cause evolutionary change?",
+    options: {
+        A: "All individuals must have identical traits.",
+        B: "Heritable variation must exist and affect reproductive success.",
+        C: "Every organism must mutate during its lifetime.",
+        D: "Acquired traits must always be inherited."
+    },
+    answer: "B",
+    explanation: "Natural selection acts on heritable variation when different variants contribute unequally to reproductive success."
+},
+{
+    id: 1184,
+    course: "BIO111",
+    topic: "Classification of Living Things",
+    difficulty: "Difficult",
+    question: "Two organisms belonging to the same genus must also belong to the same:",
+    options: {
+        A: "Species",
+        B: "Family only",
+        C: "Family and higher taxonomic groups",
+        D: "Order but not necessarily family"
+    },
+    answer: "C",
+    explanation: "Organisms in the same genus share the same family and all higher taxonomic groupings, but may be different species."
+},
+{
+    id: 1185,
+    course: "BIO111",
+    topic: "Viruses",
+    difficulty: "Difficult",
+    question: "Which enzyme allows retroviruses to synthesize DNA from an RNA template?",
+    options: {
+        A: "Reverse transcriptase",
+        B: "DNA ligase",
+        C: "RNA polymerase",
+        D: "Helicase"
+    },
+    answer: "A",
+    explanation: "Reverse transcriptase synthesizes complementary DNA using viral RNA as its template."
+},
+{
+    id: 1186,
+    course: "BIO111",
+    topic: "Bacteria and Archaea",
+    difficulty: "Difficult",
+    question: "The bacterial cell wall commonly contains:",
+    options: {
+        A: "Cellulose",
+        B: "Chitin",
+        C: "Pectin",
+        D: "Peptidoglycan"
+    },
+    answer: "D",
+    explanation: "Peptidoglycan is the characteristic structural polymer of most bacterial cell walls."
+},
+{
+    id: 1187,
+    course: "BIO111",
+    topic: "Protists",
+    difficulty: "Difficult",
+    question: "Which organelle helps many freshwater protozoans regulate excess water entering their cells?",
+    options: {
+        A: "Food vacuole",
+        B: "Contractile vacuole",
+        C: "Nucleus",
+        D: "Chloroplast"
+    },
+    answer: "B",
+    explanation: "The contractile vacuole collects and expels excess water that enters by osmosis."
+},
+{
+    id: 1188,
+    course: "BIO111",
+    topic: "Fungi",
+    difficulty: "Difficult",
+    question: "The principal structural component of most fungal cell walls is:",
+    options: {
+        A: "Cellulose",
+        B: "Peptidoglycan",
+        C: "Chitin",
+        D: "Lignin"
+    },
+    answer: "C",
+    explanation: "Chitin is a major structural polysaccharide in fungal cell walls."
+},
+{
+    id: 1189,
+    course: "BIO111",
+    topic: "Plant Biology",
+    difficulty: "Difficult",
+    question: "The main function of xylem tissue is to transport:",
+    options: {
+        A: "Water and mineral ions",
+        B: "Sugars from leaves",
+        C: "Plant hormones only",
+        D: "Amino acids only"
+    },
+    answer: "A",
+    explanation: "Xylem conducts water and dissolved mineral ions, mainly from roots toward aerial parts."
+},
+{
+    id: 1190,
+    course: "BIO111",
+    topic: "Animal Biology",
+    difficulty: "Difficult",
+    question: "Which type of muscle is under voluntary control and is attached mainly to the skeleton?",
+    options: {
+        A: "Smooth muscle",
+        B: "Cardiac muscle",
+        C: "Visceral muscle",
+        D: "Skeletal muscle"
+    },
+    answer: "D",
+    explanation: "Skeletal muscle is striated and is generally under voluntary control."
+},
+{
+    id: 1191,
+    course: "BIO111",
+    topic: "Nutrition",
+    difficulty: "Difficult",
+    question: "Which enzyme begins the digestion of proteins in the human stomach?",
+    options: {
+        A: "Amylase",
+        B: "Pepsin",
+        C: "Lipase",
+        D: "Maltase"
+    },
+    answer: "B",
+    explanation: "Pepsin is a stomach protease that breaks proteins into smaller peptides."
+},
+{
+    id: 1192,
+    course: "BIO111",
+    topic: "Cellular Respiration",
+    difficulty: "Difficult",
+    question: "Where does the citric acid cycle occur in a typical eukaryotic cell?",
+    options: {
+        A: "Cytosol",
+        B: "Outer mitochondrial membrane",
+        C: "Mitochondrial matrix",
+        D: "Nucleus"
+    },
+    answer: "C",
+    explanation: "The enzymes of the citric acid cycle are located mainly in the mitochondrial matrix."
+},
+{
+    id: 1193,
+    course: "BIO111",
+    topic: "Transport in Living Organisms",
+    difficulty: "Difficult",
+    question: "Which blood vessel carries oxygenated blood from the lungs to the heart?",
+    options: {
+        A: "Pulmonary vein",
+        B: "Pulmonary artery",
+        C: "Aorta",
+        D: "Vena cava"
+    },
+    answer: "A",
+    explanation: "Pulmonary veins return oxygenated blood from the lungs to the left atrium."
+},
+{
+    id: 1194,
+    course: "BIO111",
+    topic: "Excretion",
+    difficulty: "Difficult",
+    question: "Which process occurs when small molecules and water are forced from glomerular blood into Bowman's capsule?",
+    options: {
+        A: "Tubular secretion",
+        B: "Selective reabsorption",
+        C: "Osmoregulation",
+        D: "Glomerular filtration"
+    },
+    answer: "D",
+    explanation: "Glomerular filtration is driven by blood pressure and forms the initial filtrate."
+},
+{
+    id: 1195,
+    course: "BIO111",
+    topic: "Coordination and Control",
+    difficulty: "Difficult",
+    question: "Which neurotransmitter is released at most vertebrate neuromuscular junctions?",
+    options: {
+        A: "Dopamine",
+        B: "Acetylcholine",
+        C: "Serotonin",
+        D: "GABA"
+    },
+    answer: "B",
+    explanation: "Motor neurons release acetylcholine at skeletal muscle neuromuscular junctions."
+},
+{
+    id: 1196,
+    course: "BIO111",
+    topic: "Reproduction",
+    difficulty: "Difficult",
+    question: "In humans, fertilization normally occurs in the:",
+    options: {
+        A: "Uterus",
+        B: "Cervix",
+        C: "Ampulla of the uterine tube",
+        D: "Vagina"
+    },
+    answer: "C",
+    explanation: "Fertilization most commonly occurs in the ampullary region of the uterine tube."
+},
+{
+    id: 1197,
+    course: "BIO111",
+    topic: "Ecology",
+    difficulty: "Difficult",
+    question: "A relationship in which one species benefits while the other is neither significantly helped nor harmed is:",
+    options: {
+        A: "Commensalism",
+        B: "Mutualism",
+        C: "Parasitism",
+        D: "Competition"
+    },
+    answer: "A",
+    explanation: "Commensalism benefits one species without a measurable effect on the other."
+},
+{
+    id: 1198,
+    course: "BIO111",
+    topic: "Ecosystems",
+    difficulty: "Difficult",
+    question: "Why is energy transfer between trophic levels generally inefficient?",
+    options: {
+        A: "Energy is created at each level.",
+        B: "All energy is recycled completely.",
+        C: "Producers do not use energy.",
+        D: "Energy is lost through respiration, heat, and waste."
+    },
+    answer: "D",
+    explanation: "Organisms use much of the energy they assimilate for metabolism, and energy is dissipated as heat or lost in waste."
+},
+{
+    id: 1199,
+    course: "BIO111",
+    topic: "Population Ecology",
+    difficulty: "Difficult",
+    question: "A population increases from 200 to 260 individuals over one year, with no immigration or emigration. What is the net increase?",
+    options: {
+        A: "20 individuals",
+        B: "60 individuals",
+        C: "130 individuals",
+        D: "460 individuals"
+    },
+    answer: "B",
+    explanation: "Net increase = 260 − 200 = 60 individuals."
+},
+{
+    id: 1200,
+    course: "BIO111",
+    topic: "Conservation Biology",
+    difficulty: "Difficult",
+    question: "A major consequence of habitat fragmentation is:",
+    options: {
+        A: "Guaranteed increase in genetic diversity",
+        B: "Elimination of all competition",
+        C: "Isolation of populations and reduced gene flow",
+        D: "Automatic recovery of endangered species"
+    },
+    answer: "C",
+    explanation: "Fragmentation can isolate populations, restrict dispersal, and reduce gene flow."
+},
+{
+    id: 1201,
+    course: "BIO111",
+    topic: "Cell Structure and Function",
+    difficulty: "Difficult",
+    question: "A cell lacking functional lysosomal enzymes would most directly have difficulty with:",
+    options: {
+        A: "Intracellular digestion and recycling",
+        B: "DNA transcription",
+        C: "Oxygen binding",
+        D: "Light absorption"
+    },
+    answer: "A",
+    explanation: "Lysosomal enzymes digest macromolecules and recycle cellular components."
+},
+{
+    id: 1202,
+    course: "BIO111",
+    topic: "Biological Molecules",
+    difficulty: "Difficult",
+    question: "Which level of protein structure is determined by the amino acid sequence?",
+    options: {
+        A: "Secondary",
+        B: "Tertiary",
+        C: "Quaternary",
+        D: "Primary"
+    },
+    answer: "D",
+    explanation: "Primary structure is the linear sequence of amino acids in a polypeptide."
+},
+{
+    id: 1203,
+    course: "BIO111",
+    topic: "Enzymes",
+    difficulty: "Difficult",
+    question: "For a Michaelis-Menten enzyme, the Michaelis constant Km is the substrate concentration at which:",
+    options: {
+        A: "The enzyme is denatured.",
+        B: "The reaction velocity is half of Vmax.",
+        C: "The reaction stops completely.",
+        D: "All enzyme molecules are permanently inhibited."
+    },
+    answer: "B",
+    explanation: "Km is the substrate concentration at which the initial velocity equals one-half of Vmax under Michaelis-Menten conditions."
+},
+{
+    id: 1204,
+    course: "BIO111",
+    topic: "Cell Membrane and Transport",
+    difficulty: "Difficult",
+    question: "The sodium-potassium pump typically transports, per ATP hydrolysed:",
+    options: {
+        A: "Two Na+ out and three K+ in",
+        B: "Three Na+ in and two K+ out",
+        C: "Three Na+ out and two K+ in",
+        D: "Equal numbers of Na+ and K+ in the same direction"
+    },
+    answer: "C",
+    explanation: "The Na+/K+-ATPase moves three sodium ions out and two potassium ions into the cell per ATP."
+},
+{
+    id: 1205,
+    course: "BIO111",
+    topic: "Cell Division",
+    difficulty: "Difficult",
+    question: "If a diploid organism has 2n = 12, how many chromosomes are present in each cell at the end of meiosis I?",
+    options: {
+        A: "6",
+        B: "12",
+        C: "24",
+        D: "3"
+    },
+    answer: "A",
+    explanation: "Meiosis I separates homologous chromosomes, producing haploid cells with n = 6 chromosomes, each still consisting of two sister chromatids."
+},
+{
+    id: 1206,
+    course: "BIO111",
+    topic: "Genetics",
+    difficulty: "Difficult",
+    question: "A mutation that changes a codon but does not change the encoded amino acid is called:",
+    options: {
+        A: "Frameshift mutation",
+        B: "Nonsense mutation",
+        C: "Missense mutation",
+        D: "Silent mutation"
+    },
+    answer: "D",
+    explanation: "A silent mutation changes a nucleotide without changing the amino acid specified by the codon."
+},
+{
+    id: 1207,
+    course: "BIO111",
+    topic: "Mendelian Inheritance",
+    difficulty: "Difficult",
+    question: "In a monohybrid cross Aa × Aa, what is the probability of obtaining genotype aa?",
+    options: {
+        A: "1/2",
+        B: "1/4",
+        C: "3/4",
+        D: "1"
+    },
+    answer: "B",
+    explanation: "The genotypic ratio is 1 AA : 2 Aa : 1 aa, so the probability of aa is 1/4."
+},
+{
+    id: 1208,
+    course: "BIO111",
+    topic: "Evolution",
+    difficulty: "Difficult",
+    question: "The independent evolution of similar features in unrelated lineages due to similar environmental pressures is called:",
+    options: {
+        A: "Divergent evolution",
+        B: "Genetic drift",
+        C: "Convergent evolution",
+        D: "Artificial selection"
+    },
+    answer: "C",
+    explanation: "Convergent evolution produces similar adaptations in different lineages that face similar selective pressures."
+},
+{
+    id: 1209,
+    course: "BIO111",
+    topic: "Classification of Living Things",
+    difficulty: "Difficult",
+    question: "A group consisting of an ancestor and all of its descendants is called:",
+    options: {
+        A: "Monophyletic group",
+        B: "Paraphyletic group",
+        C: "Polyphyletic group",
+        D: "Artificial group"
+    },
+    answer: "A",
+    explanation: "A monophyletic group includes a common ancestor and every descendant of that ancestor."
+},
+{
+    id: 1210,
+    course: "BIO111",
+    topic: "Viruses",
+    difficulty: "Difficult",
+    question: "A bacteriophage is a virus that infects:",
+    options: {
+        A: "Fungi",
+        B: "Plants",
+        C: "Animals",
+        D: "Bacteria"
+    },
+    answer: "D",
+    explanation: "Bacteriophages are viruses that infect bacterial cells."
+},
+{
+    id: 1211,
+    course: "BIO111",
+    topic: "Bacteria and Archaea",
+    difficulty: "Difficult",
+    question: "The transfer of genetic material between bacteria through direct cell-to-cell contact is called:",
+    options: {
+        A: "Transformation",
+        B: "Conjugation",
+        C: "Transduction",
+        D: "Binary fission"
+    },
+    answer: "B",
+    explanation: "Conjugation involves DNA transfer between bacterial cells through direct contact, often involving a pilus."
+},
+{
+    id: 1212,
+    course: "BIO111",
+    topic: "Protists",
+    difficulty: "Difficult",
+    question: "Which protist is the causative agent of malaria?",
+    options: {
+        A: "Trypanosoma",
+        B: "Entamoeba",
+        C: "Plasmodium",
+        D: "Paramecium"
+    },
+    answer: "C",
+    explanation: "Malaria is caused by protozoan parasites belonging to the genus Plasmodium."
+},
+{
+    id: 1213,
+    course: "BIO111",
+    topic: "Fungi",
+    difficulty: "Difficult",
+    question: "A mutualistic association between a fungus and the roots of a plant is called:",
+    options: {
+        A: "Mycorrhiza",
+        B: "Lichen",
+        C: "Sporangium",
+        D: "Rhizopus"
+    },
+    answer: "A",
+    explanation: "Mycorrhizae are associations between fungal hyphae and plant roots that often improve mineral uptake."
+},
+{
+    id: 1214,
+    course: "BIO111",
+    topic: "Plant Biology",
+    difficulty: "Difficult",
+    question: "Which plant hormone is most directly associated with stomatal closure during water stress?",
+    options: {
+        A: "Auxin",
+        B: "Gibberellin",
+        C: "Cytokinin",
+        D: "Abscisic acid"
+    },
+    answer: "D",
+    explanation: "Abscisic acid promotes stomatal closure during water stress, helping reduce water loss."
+},
+{
+    id: 1215,
+    course: "BIO111",
+    topic: "Animal Biology",
+    difficulty: "Difficult",
+    question: "Which structure prevents food from entering the trachea during swallowing?",
+    options: {
+        A: "Larynx",
+        B: "Epiglottis",
+        C: "Diaphragm",
+        D: "Bronchiole"
+    },
+    answer: "B",
+    explanation: "The epiglottis helps cover the entrance to the larynx during swallowing."
+},
+{
+    id: 1216,
+    course: "BIO111",
+    topic: "Nutrition",
+    difficulty: "Difficult",
+    question: "Which substance emulsifies dietary fats in the small intestine?",
+    options: {
+        A: "Pepsin",
+        B: "Hydrochloric acid",
+        C: "Bile salts",
+        D: "Trypsin"
+    },
+    answer: "C",
+    explanation: "Bile salts break large fat globules into smaller droplets, increasing the surface area for lipase action."
+},
+{
+    id: 1217,
+    course: "BIO111",
+    topic: "Cellular Respiration",
+    difficulty: "Difficult",
+    question: "In aerobic respiration, oxygen serves as the final electron acceptor in the:",
+    options: {
+        A: "Electron transport chain",
+        B: "Glycolytic pathway",
+        C: "Calvin cycle",
+        D: "Fermentation pathway"
+    },
+    answer: "A",
+    explanation: "Oxygen accepts electrons and protons at the end of the mitochondrial electron transport chain, forming water."
+},
+{
+    id: 1218,
+    course: "BIO111",
+    topic: "Transport in Living Organisms",
+    difficulty: "Difficult",
+    question: "Which heart chamber pumps oxygenated blood into the systemic circulation?",
+    options: {
+        A: "Right atrium",
+        B: "Right ventricle",
+        C: "Left atrium",
+        D: "Left ventricle"
+    },
+    answer: "D",
+    explanation: "The left ventricle pumps oxygenated blood into the aorta and systemic circulation."
+},
+{
+    id: 1219,
+    course: "BIO111",
+    topic: "Excretion",
+    difficulty: "Difficult",
+    question: "Which hormone increases water reabsorption in the collecting ducts of the kidney?",
+    options: {
+        A: "Insulin",
+        B: "Antidiuretic hormone",
+        C: "Thyroxine",
+        D: "Glucagon"
+    },
+    answer: "B",
+    explanation: "ADH increases collecting-duct water permeability by promoting aquaporin insertion."
+},
+{
+    id: 1220,
+    course: "BIO111",
+    topic: "Coordination and Control",
+    difficulty: "Difficult",
+    question: "Which part of a neuron usually receives signals from other neurons?",
+    options: {
+        A: "Axon terminal",
+        B: "Myelin sheath",
+        C: "Dendrites",
+        D: "Node of Ranvier"
+    },
+    answer: "C",
+    explanation: "Dendrites receive many incoming signals and conduct them toward the cell body."
+},
+{
+    id: 1221,
+    course: "BIO111",
+    topic: "Reproduction",
+    difficulty: "Difficult",
+    question: "Which hormone surge directly triggers ovulation in humans?",
+    options: {
+        A: "Luteinizing hormone",
+        B: "Progesterone",
+        C: "Prolactin",
+        D: "Oxytocin"
+    },
+    answer: "A",
+    explanation: "A surge in luteinizing hormone triggers ovulation and contributes to formation of the corpus luteum."
+},
+{
+    id: 1222,
+    course: "BIO111",
+    topic: "Ecology",
+    difficulty: "Difficult",
+    question: "The gradual change in species composition in an ecological community over time is called:",
+    options: {
+        A: "Biomagnification",
+        B: "Eutrophication",
+        C: "Migration",
+        D: "Ecological succession"
+    },
+    answer: "D",
+    explanation: "Ecological succession is the process through which community composition changes over time."
+},
+{
+    id: 1223,
+    course: "BIO111",
+    topic: "Ecosystems",
+    difficulty: "Difficult",
+    question: "The progressive increase in concentration of a persistent pollutant at higher trophic levels is called:",
+    options: {
+        A: "Nitrogen fixation",
+        B: "Biomagnification",
+        C: "Primary production",
+        D: "Decomposition"
+    },
+    answer: "B",
+    explanation: "Biomagnification occurs when persistent substances become more concentrated at successive trophic levels."
+},
+{
+    id: 1224,
+    course: "BIO111",
+    topic: "Population Ecology",
+    difficulty: "Difficult",
+    question: "In logistic population growth, population growth rate is generally highest when population size is approximately:",
+    options: {
+        A: "Zero",
+        B: "Equal to carrying capacity",
+        C: "Half the carrying capacity",
+        D: "Twice the carrying capacity"
+    },
+    answer: "C",
+    explanation: "For the logistic model, dN/dt = rN(1 − N/K), and absolute growth is maximized at N = K/2."
+},
+{
+    id: 1225,
+    course: "BIO111",
+    topic: "Conservation Biology",
+    difficulty: "Difficult",
+    question: "A wildlife corridor is primarily designed to:",
+    options: {
+        A: "Connect separated habitats and facilitate movement",
+        B: "Prevent all animal migration",
+        C: "Replace natural ecosystems with farms",
+        D: "Increase habitat isolation"
+    },
+    answer: "A",
+    explanation: "Wildlife corridors connect habitat patches and can support dispersal and gene flow."
+},
+{
+    id: 1226,
+    course: "BIO111",
+    topic: "Cell Structure and Function",
+    difficulty: "Advanced",
+    question: "A cell is treated with a chemical that blocks microtubule polymerization. Which process would be most directly disrupted?",
+    options: {
+        A: "Peptide bond formation",
+        B: "DNA base pairing",
+        C: "Glycolysis",
+        D: "Mitotic spindle formation"
+    },
+    answer: "D",
+    explanation: "Microtubules form the mitotic spindle, which is required for chromosome movement during cell division."
+},
+{
+    id: 1227,
+    course: "BIO111",
+    topic: "Biological Molecules",
+    difficulty: "Advanced",
+    question: "A phospholipid is described as amphipathic because it contains:",
+    options: {
+        A: "Two hydrophobic heads",
+        B: "A hydrophilic head and hydrophobic tails",
+        C: "Only hydrophilic regions",
+        D: "Only hydrophobic regions"
+    },
+    answer: "B",
+    explanation: "The phosphate-containing head is hydrophilic, while the fatty acid tails are hydrophobic."
+},
+{
+    id: 1228,
+    course: "BIO111",
+    topic: "Enzymes",
+    difficulty: "Advanced",
+    question: "In a simple Michaelis-Menten system, what happens to Vmax when a purely competitive inhibitor is added?",
+    options: {
+        A: "It becomes zero.",
+        B: "It is permanently doubled.",
+        C: "It remains unchanged.",
+        D: "It is always halved."
+    },
+    answer: "C",
+    explanation: "A competitive inhibitor increases the apparent Km but does not change Vmax because sufficiently high substrate concentration can outcompete the inhibitor."
+},
+{
+    id: 1229,
+    course: "BIO111",
+    topic: "Cell Membrane and Transport",
+    difficulty: "Advanced",
+    question: "A red blood cell placed in a strongly hypotonic solution will most likely:",
+    options: {
+        A: "Gain water and undergo haemolysis",
+        B: "Lose water and shrink",
+        C: "Remain unchanged",
+        D: "Become impermeable to water"
+    },
+    answer: "A",
+    explanation: "Water enters the cell by osmosis in a hypotonic solution, potentially causing the cell to burst."
+},
+{
+    id: 1230,
+    course: "BIO111",
+    topic: "Cell Division",
+    difficulty: "Advanced",
+    question: "A species has 2n = 10. How many chromosomes are present in a normal gamete?",
+    options: {
+        A: "10",
+        B: "20",
+        C: "5 pairs",
+        D: "5"
+    },
+    answer: "D",
+    explanation: "Gametes are haploid, so n = 10/2 = 5 chromosomes."
+},
+{
+    id: 1231,
+    course: "BIO111",
+    topic: "Genetics",
+    difficulty: "Advanced",
+    question: "A DNA coding strand has the sequence 5'-ATG GAA TTT-3'. What is the corresponding mRNA sequence?",
+    options: {
+        A: "3'-UAC CUU AAA-5'",
+        B: "5'-AUG GAA UUU-3'",
+        C: "5'-TAC CTT AAA-3'",
+        D: "5'-UAC CUU AAA-3'"
+    },
+    answer: "B",
+    explanation: "The mRNA sequence matches the coding strand in the 5' to 3' direction, with uracil replacing thymine."
+},
+{
+    id: 1232,
+    course: "BIO111",
+    topic: "Mendelian Inheritance",
+    difficulty: "Advanced",
+    question: "In a cross AaBb × AaBb with independent assortment and complete dominance, what is the probability of an offspring being homozygous recessive for both genes?",
+    options: {
+        A: "1/4",
+        B: "1/8",
+        C: "1/16",
+        D: "9/16"
+    },
+    answer: "C",
+    explanation: "The probability of aa is 1/4 and bb is 1/4. By independent assortment, the joint probability is 1/4 × 1/4 = 1/16."
+},
+{
+    id: 1233,
+    course: "BIO111",
+    topic: "Evolution",
+    difficulty: "Advanced",
+    question: "In a small population, an allele becomes common purely because of random changes in allele frequency. This is an example of:",
+    options: {
+        A: "Genetic drift",
+        B: "Directional selection",
+        C: "Gene expression",
+        D: "Artificial selection"
+    },
+    answer: "A",
+    explanation: "Genetic drift is random change in allele frequencies, with stronger effects in small populations."
+},
+{
+    id: 1234,
+    course: "BIO111",
+    topic: "Classification of Living Things",
+    difficulty: "Advanced",
+    question: "Which evidence is generally most useful for reconstructing evolutionary relationships among organisms?",
+    options: {
+        A: "Similar habitats alone",
+        B: "Body size alone",
+        C: "Geographical distance alone",
+        D: "Comparative DNA sequence data"
+    },
+    answer: "D",
+    explanation: "Comparative DNA sequences provide molecular evidence for estimating evolutionary relationships."
+},
+{
+    id: 1235,
+    course: "BIO111",
+    topic: "Viruses",
+    difficulty: "Advanced",
+    question: "A virus with a segmented genome infects a cell together with a related virus. Exchange of genome segments can produce new combinations through:",
+    options: {
+        A: "Binary fission",
+        B: "Reassortment",
+        C: "Conjugation",
+        D: "Meiosis"
+    },
+    answer: "B",
+    explanation: "Reassortment occurs when segmented viruses exchange genome segments during coinfection."
+},
+{
+    id: 1236,
+    course: "BIO111",
+    topic: "Bacteria and Archaea",
+    difficulty: "Advanced",
+    question: "Which feature is characteristic of many archaeal membrane lipids?",
+    options: {
+        A: "Peptide-linked fatty acids",
+        B: "Cellulose-linked fatty acids",
+        C: "Ether-linked isoprenoid chains",
+        D: "Chitin-linked hydrocarbons"
+    },
+    answer: "C",
+    explanation: "Many archaeal membranes contain ether-linked isoprenoid chains, unlike the ester-linked fatty acids common in bacteria and eukaryotes."
+},
+{
+    id: 1237,
+    course: "BIO111",
+    topic: "Protists",
+    difficulty: "Advanced",
+    question: "In Plasmodium infection, which stage is introduced into humans by an infected female Anopheles mosquito?",
+    options: {
+        A: "Sporozoite",
+        B: "Merozoite",
+        C: "Gametocyte",
+        D: "Ookinete"
+    },
+    answer: "A",
+    explanation: "The mosquito injects sporozoites, which travel to the liver and begin the human stage of infection."
+},
+{
+    id: 1238,
+    course: "BIO111",
+    topic: "Fungi",
+    difficulty: "Advanced",
+    question: "Which statement best explains why fungi are classified separately from plants?",
+    options: {
+        A: "All fungi are unicellular.",
+        B: "Fungi lack nuclei.",
+        C: "Fungi are photosynthetic prokaryotes.",
+        D: "Fungi are heterotrophic absorbers and have chitin-rich cell walls."
+    },
+    answer: "D",
+    explanation: "Fungi obtain nutrients by absorption and typically possess cell walls containing chitin; plants are primarily photosynthetic and have cellulose-rich walls."
+},
+{
+    id: 1239,
+    course: "BIO111",
+    topic: "Plant Biology",
+    difficulty: "Advanced",
+    question: "According to the cohesion-tension theory, the upward movement of water through xylem is driven mainly by:",
+    options: {
+        A: "Active pumping by root cells",
+        B: "Transpiration pull and cohesion between water molecules",
+        C: "Sugar transport through phloem",
+        D: "Gravity acting downward"
+    },
+    answer: "B",
+    explanation: "Evaporation from leaves creates tension, while cohesion maintains a continuous water column in xylem."
+},
+{
+    id: 1240,
+    course: "BIO111",
+    topic: "Animal Biology",
+    difficulty: "Advanced",
+    question: "Which embryonic germ layer gives rise to the nervous system in vertebrates?",
+    options: {
+        A: "Endoderm",
+        B: "Mesoderm",
+        C: "Ectoderm",
+        D: "Trophoblast"
+    },
+    answer: "C",
+    explanation: "The ectoderm forms the neural plate, which develops into the nervous system."
+},
+{
+    id: 1241,
+    course: "BIO111",
+    topic: "Nutrition",
+    difficulty: "Advanced",
+    question: "A deficiency of intrinsic factor most directly impairs absorption of:",
+    options: {
+        A: "Vitamin B12",
+        B: "Vitamin C",
+        C: "Vitamin K",
+        D: "Vitamin A"
+    },
+    answer: "A",
+    explanation: "Intrinsic factor binds vitamin B12 and is necessary for its efficient absorption in the terminal ileum."
+},
+{
+    id: 1242,
+    course: "BIO111",
+    topic: "Cellular Respiration",
+    difficulty: "Advanced",
+    question: "The proton gradient used to drive ATP synthesis in mitochondria is established primarily across the:",
+    options: {
+        A: "Outer mitochondrial membrane",
+        B: "Nuclear membrane",
+        C: "Plasma membrane",
+        D: "Inner mitochondrial membrane"
+    },
+    answer: "D",
+    explanation: "The electron transport chain pumps protons across the inner mitochondrial membrane, establishing the gradient used by ATP synthase."
+},
+{
+    id: 1243,
+    course: "BIO111",
+    topic: "Transport in Living Organisms",
+    difficulty: "Advanced",
+    question: "The Bohr effect describes the tendency of haemoglobin to:",
+    options: {
+        A: "Bind oxygen more strongly at low pH",
+        B: "Release oxygen more readily at lower pH",
+        C: "Stop binding carbon dioxide",
+        D: "Convert oxygen into carbon dioxide"
+    },
+    answer: "B",
+    explanation: "Lower pH reduces haemoglobin's oxygen affinity, promoting oxygen release in metabolically active tissues."
+},
+{
+    id: 1244,
+    course: "BIO111",
+    topic: "Excretion",
+    difficulty: "Advanced",
+    question: "The countercurrent multiplier mechanism in the loop of Henle helps to:",
+    options: {
+        A: "Produce glucose",
+        B: "Filter blood cells",
+        C: "Establish an osmotic gradient in the renal medulla",
+        D: "Prevent all water reabsorption"
+    },
+    answer: "C",
+    explanation: "The loop of Henle establishes a medullary osmotic gradient that enables water conservation by the kidney."
+},
+{
+    id: 1245,
+    course: "BIO111",
+    topic: "Coordination and Control",
+    difficulty: "Advanced",
+    question: "The resting membrane potential of a typical neuron is maintained mainly by ion gradients and selective membrane permeability, especially to:",
+    options: {
+        A: "Potassium ions",
+        B: "Calcium ions only",
+        C: "Large proteins",
+        D: "Glucose"
+    },
+    answer: "A",
+    explanation: "At rest, neuronal membranes are more permeable to potassium than sodium, and ion gradients are maintained by transport mechanisms including the sodium-potassium pump."
+},
+{
+    id: 1246,
+    course: "BIO111",
+    topic: "Reproduction",
+    difficulty: "Advanced",
+    question: "During human fertilization, the acrosome reaction helps sperm cells to:",
+    options: {
+        A: "Produce additional chromosomes",
+        B: "Form the placenta",
+        C: "Complete meiosis in the ovary",
+        D: "Penetrate the egg's surrounding coverings"
+    },
+    answer: "D",
+    explanation: "The acrosome releases enzymes and facilitates sperm penetration through the egg's surrounding layers."
+},
+{
+    id: 1247,
+    course: "BIO111",
+    topic: "Ecology",
+    difficulty: "Advanced",
+    question: "A species whose ecological impact is disproportionately large relative to its abundance is known as a:",
+    options: {
+        A: "Pioneer species",
+        B: "Keystone species",
+        C: "Dominant producer",
+        D: "Decomposer"
+    },
+    answer: "B",
+    explanation: "Keystone species exert unusually strong effects on community structure relative to their abundance."
+},
+{
+    id: 1248,
+    course: "BIO111",
+    topic: "Ecosystems",
+    difficulty: "Advanced",
+    question: "In the nitrogen cycle, the conversion of atmospheric nitrogen gas into ammonia or related biologically available forms is called:",
+    options: {
+        A: "Nitrification",
+        B: "Denitrification",
+        C: "Nitrogen fixation",
+        D: "Ammonification"
+    },
+    answer: "C",
+    explanation: "Nitrogen fixation converts atmospheric N2 into ammonia or other reduced nitrogen compounds."
+},
+{
+    id: 1249,
+    course: "BIO111",
+    topic: "Population Ecology",
+    difficulty: "Advanced",
+    question: "A population has 500 births, 300 deaths, 80 immigrants, and 30 emigrants in a year. What is its net numerical increase?",
+    options: {
+        A: "250",
+        B: "200",
+        C: "150",
+        D: "880"
+    },
+    answer: "A",
+    explanation: "Net change = births + immigration − deaths − emigration = 500 + 80 − 300 − 30 = 250."
+},
+{
+    id: 1250,
+    course: "BIO111",
+    topic: "Conservation Biology",
+    difficulty: "Advanced",
+    question: "A conservation programme aims to preserve genetic variation in a small endangered population. Which strategy is most likely to help?",
+    options: {
+        A: "Allowing uncontrolled habitat destruction",
+        B: "Keeping the population permanently isolated",
+        C: "Reducing the number of breeding individuals",
+        D: "Maintaining habitat connectivity and carefully managed gene flow"
+    },
+    answer: "D",
+    explanation: "Habitat connectivity and managed gene flow can reduce inbreeding and help maintain genetic diversity."
+},
+ {
+    id: 1251,
+    course: "BIO111",
+    topic: "Introduction to Biology",
+    difficulty: "Easy",
+    question: "Which statement best describes biology?",
+    options: {
+        A: "The study of non-living matter only",
+        B: "The study of living organisms and their interactions",
+        C: "The study of planets and stars",
+        D: "The study of chemical elements only"
+    },
+    answer: "B",
+    explanation: "Biology is the scientific study of life, living organisms, and their interactions."
+},
+{
+    id: 1252,
+    course: "BIO111",
+    topic: "Characteristics of Living Things",
+    difficulty: "Easy",
+    question: "Which characteristic enables organisms to maintain relatively stable internal conditions?",
+    options: {
+        A: "Reproduction",
+        B: "Movement",
+        C: "Homeostasis",
+        D: "Evolution"
+    },
+    answer: "C",
+    explanation: "Homeostasis maintains a relatively stable internal environment despite external changes."
+},
+{
+    id: 1253,
+    course: "BIO111",
+    topic: "Scientific Method",
+    difficulty: "Easy",
+    question: "A testable proposed explanation for an observation is called a:",
+    options: {
+        A: "Hypothesis",
+        B: "Conclusion",
+        C: "Theory",
+        D: "Law"
+    },
+    answer: "A",
+    explanation: "A hypothesis is a testable proposed explanation that can be investigated experimentally."
+},
+{
+    id: 1254,
+    course: "BIO111",
+    topic: "Cell Theory",
+    difficulty: "Easy",
+    question: "Which scientist is associated with the conclusion that new cells arise from pre-existing cells?",
+    options: {
+        A: "Robert Hooke",
+        B: "Theodor Schwann",
+        C: "Matthias Schleiden",
+        D: "Rudolf Virchow"
+    },
+    answer: "D",
+    explanation: "Virchow popularized the principle that cells arise from pre-existing cells."
+},
+{
+    id: 1255,
+    course: "BIO111",
+    topic: "Cell Structure and Function",
+    difficulty: "Easy",
+    question: "Which organelle is the principal site of aerobic ATP production in eukaryotic cells?",
+    options: {
+        A: "Lysosome",
+        B: "Mitochondrion",
+        C: "Ribosome",
+        D: "Nucleolus"
+    },
+    answer: "B",
+    explanation: "Mitochondria carry out the citric acid cycle and oxidative phosphorylation, producing most ATP during aerobic respiration."
+},
+{
+    id: 1256,
+    course: "BIO111",
+    topic: "Biological Molecules",
+    difficulty: "Easy",
+    question: "Which biological molecule is the principal long-term energy-storage material in animals?",
+    options: {
+        A: "DNA",
+        B: "Glycogen",
+        C: "Triglyceride",
+        D: "RNA"
+    },
+    answer: "C",
+    explanation: "Triglycerides store substantial amounts of energy in adipose tissue."
+},
+{
+    id: 1257,
+    course: "BIO111",
+    topic: "Enzymes",
+    difficulty: "Easy",
+    question: "What is the main effect of an enzyme on a chemical reaction?",
+    options: {
+        A: "It lowers the activation energy.",
+        B: "It increases the reaction's overall energy change.",
+        C: "It is permanently consumed.",
+        D: "It changes the reaction's equilibrium constant."
+    },
+    answer: "A",
+    explanation: "Enzymes lower activation energy, increasing reaction rate without changing the equilibrium position."
+},
+{
+    id: 1258,
+    course: "BIO111",
+    topic: "Cell Membrane and Transport",
+    difficulty: "Easy",
+    question: "Which component forms the basic structural framework of the plasma membrane?",
+    options: {
+        A: "Cellulose layer",
+        B: "Peptidoglycan layer",
+        C: "DNA double helix",
+        D: "Phospholipid bilayer"
+    },
+    answer: "D",
+    explanation: "The plasma membrane is fundamentally a phospholipid bilayer containing proteins and other molecules."
+},
+{
+    id: 1259,
+    course: "BIO111",
+    topic: "Cell Division",
+    difficulty: "Easy",
+    question: "Which type of cell division normally produces two genetically similar daughter cells?",
+    options: {
+        A: "Meiosis",
+        B: "Mitosis",
+        C: "Fertilization",
+        D: "Crossing over"
+    },
+    answer: "B",
+    explanation: "Mitosis normally produces two daughter cells with the same chromosome number and nearly identical genetic information as the parent cell."
+},
+{
+    id: 1260,
+    course: "BIO111",
+    topic: "Genetics",
+    difficulty: "Easy",
+    question: "The physical position of a gene on a chromosome is called its:",
+    options: {
+        A: "Allele",
+        B: "Phenotype",
+        C: "Locus",
+        D: "Codon"
+    },
+    answer: "C",
+    explanation: "A locus is the specific location occupied by a gene or genetic marker on a chromosome."
+},
+{
+    id: 1261,
+    course: "BIO111",
+    topic: "Mendelian Inheritance",
+    difficulty: "Easy",
+    question: "An individual with genotype Aa is described as:",
+    options: {
+        A: "Heterozygous",
+        B: "Homozygous dominant",
+        C: "Homozygous recessive",
+        D: "Hemizygous"
+    },
+    answer: "A",
+    explanation: "An individual with two different alleles at a gene locus is heterozygous."
+},
+{
+    id: 1262,
+    course: "BIO111",
+    topic: "Evolution",
+    difficulty: "Easy",
+    question: "The preserved remains or traces of ancient organisms are called:",
+    options: {
+        A: "Alleles",
+        B: "Embryos",
+        C: "Mutagens",
+        D: "Fossils"
+    },
+    answer: "D",
+    explanation: "Fossils provide evidence of organisms that lived in the geological past."
+},
+{
+    id: 1263,
+    course: "BIO111",
+    topic: "Classification of Living Things",
+    difficulty: "Easy",
+    question: "In binomial nomenclature, the first part of a scientific name identifies the:",
+    options: {
+        A: "Species",
+        B: "Genus",
+        C: "Family",
+        D: "Order"
+    },
+    answer: "B",
+    explanation: "The first word in a binomial scientific name identifies the genus."
+},
+{
+    id: 1264,
+    course: "BIO111",
+    topic: "Diversity of Life",
+    difficulty: "Easy",
+    question: "The variety of genes, species, and ecosystems in a region is collectively called:",
+    options: {
+        A: "Succession",
+        B: "Biomass",
+        C: "Biodiversity",
+        D: "Productivity"
+    },
+    answer: "C",
+    explanation: "Biodiversity includes genetic diversity, species diversity, and ecosystem diversity."
+},
+{
+    id: 1265,
+    course: "BIO111",
+    topic: "Viruses",
+    difficulty: "Easy",
+    question: "Which statement about viruses is correct?",
+    options: {
+        A: "They require host cells to replicate.",
+        B: "They contain both a nucleus and cytoplasm.",
+        C: "They reproduce by ordinary binary fission.",
+        D: "They are all independent cellular organisms."
+    },
+    answer: "A",
+    explanation: "Viruses depend on host-cell machinery to produce new viral particles."
+},
+{
+    id: 1266,
+    course: "BIO111",
+    topic: "Bacteria and Archaea",
+    difficulty: "Easy",
+    question: "Which feature is typical of prokaryotic cells?",
+    options: {
+        A: "A membrane-bound nucleus",
+        B: "Mitochondria",
+        C: "A membrane-bound Golgi apparatus",
+        D: "DNA located in a nucleoid region"
+    },
+    answer: "D",
+    explanation: "Prokaryotes lack a membrane-bound nucleus; their DNA is located in a nucleoid region."
+},
+{
+    id: 1267,
+    course: "BIO111",
+    topic: "Protists",
+    difficulty: "Easy",
+    question: "Paramecium moves mainly by means of:",
+    options: {
+        A: "Pseudopodia",
+        B: "Cilia",
+        C: "Roots",
+        D: "Hyphae"
+    },
+    answer: "B",
+    explanation: "Paramecium uses numerous short cilia for movement and feeding."
+},
+{
+    id: 1268,
+    course: "BIO111",
+    topic: "Fungi",
+    difficulty: "Easy",
+    question: "Which method is commonly used by fungi for dispersal?",
+    options: {
+        A: "Production of seeds",
+        B: "Formation of flowers",
+        C: "Production of spores",
+        D: "Formation of fruits"
+    },
+    answer: "C",
+    explanation: "Many fungi reproduce and disperse through spores."
+},
+{
+    id: 1269,
+    course: "BIO111",
+    topic: "Plant Biology",
+    difficulty: "Easy",
+    question: "Which tissue transports manufactured food from leaves to other plant parts?",
+    options: {
+        A: "Phloem",
+        B: "Xylem",
+        C: "Epidermis",
+        D: "Cork"
+    },
+    answer: "A",
+    explanation: "Phloem transports sugars and other organic substances from source regions to sink regions."
+},
+{
+    id: 1270,
+    course: "BIO111",
+    topic: "Animal Biology",
+    difficulty: "Easy",
+    question: "Which body system transports oxygen, nutrients, and other substances around the human body?",
+    options: {
+        A: "Digestive system",
+        B: "Nervous system",
+        C: "Skeletal system",
+        D: "Circulatory system"
+    },
+    answer: "D",
+    explanation: "The circulatory system transports blood and its dissolved substances throughout the body."
+},
+{
+    id: 1271,
+    course: "BIO111",
+    topic: "Nutrition",
+    difficulty: "Easy",
+    question: "Which nutrient is the body's main immediate source of energy?",
+    options: {
+        A: "Minerals",
+        B: "Carbohydrates",
+        C: "Vitamins",
+        D: "Water"
+    },
+    answer: "B",
+    explanation: "Carbohydrates are a major readily available energy source for human cells."
+},
+{
+    id: 1272,
+    course: "BIO111",
+    topic: "Cellular Respiration",
+    difficulty: "Easy",
+    question: "Which process breaks down glucose into pyruvate?",
+    options: {
+        A: "Photosynthesis",
+        B: "Fermentation only",
+        C: "Glycolysis",
+        D: "The Calvin cycle"
+    },
+    answer: "C",
+    explanation: "Glycolysis is the pathway that converts glucose into two molecules of pyruvate."
+},
+{
+    id: 1273,
+    course: "BIO111",
+    topic: "Transport in Living Organisms",
+    difficulty: "Easy",
+    question: "Which component of blood is mainly responsible for defending the body against infection?",
+    options: {
+        A: "White blood cells",
+        B: "Red blood cells",
+        C: "Platelets",
+        D: "Haemoglobin"
+    },
+    answer: "A",
+    explanation: "White blood cells are central components of the immune defence system."
+},
+{
+    id: 1274,
+    course: "BIO111",
+    topic: "Excretion",
+    difficulty: "Easy",
+    question: "Which nitrogenous waste is the main excretory product in humans?",
+    options: {
+        A: "Ammonia",
+        B: "Uric acid",
+        C: "Creatine",
+        D: "Urea"
+    },
+    answer: "D",
+    explanation: "Humans convert toxic ammonia into urea in the liver, and the kidneys remove it from the blood."
+},
+{
+    id: 1275,
+    course: "BIO111",
+    topic: "Coordination and Control",
+    difficulty: "Easy",
+    question: "Which endocrine gland produces thyroxine?",
+    options: {
+        A: "Adrenal gland",
+        B: "Thyroid gland",
+        C: "Pituitary gland",
+        D: "Pancreas"
+    },
+    answer: "B",
+    explanation: "The thyroid gland produces thyroxine, which helps regulate metabolic activity."
+},
+{
+    id: 1276,
+    course: "BIO111",
+    topic: "Reproduction",
+    difficulty: "Easy",
+    question: "The fusion of male and female gametes is known as:",
+    options: {
+        A: "Pollination",
+        B: "Germination",
+        C: "Fertilization",
+        D: "Fragmentation"
+    },
+    answer: "C",
+    explanation: "Fertilization is the fusion of gametes to form a zygote."
+},
+{
+    id: 1277,
+    course: "BIO111",
+    topic: "Ecology",
+    difficulty: "Easy",
+    question: "The natural place where an organism lives is its:",
+    options: {
+        A: "Habitat",
+        B: "Niche",
+        C: "Population",
+        D: "Community"
+    },
+    answer: "A",
+    explanation: "A habitat is the natural environment in which an organism lives."
+},
+{
+    id: 1278,
+    course: "BIO111",
+    topic: "Ecosystems",
+    difficulty: "Easy",
+    question: "Which organisms break down dead organic matter and release nutrients?",
+    options: {
+        A: "Primary consumers",
+        B: "Producers",
+        C: "Predators",
+        D: "Decomposers"
+    },
+    answer: "D",
+    explanation: "Decomposers, including many bacteria and fungi, break down dead material and recycle nutrients."
+},
+{
+    id: 1279,
+    course: "BIO111",
+    topic: "Population Ecology",
+    difficulty: "Easy",
+    question: "The number of individuals added to a population through reproduction is measured by:",
+    options: {
+        A: "Mortality",
+        B: "Natality",
+        C: "Emigration",
+        D: "Immigration"
+    },
+    answer: "B",
+    explanation: "Natality refers to births within a population over a given period."
+},
+{
+    id: 1280,
+    course: "BIO111",
+    topic: "Conservation Biology",
+    difficulty: "Easy",
+    question: "A national park established to protect wildlife and natural habitats is an example of:",
+    options: {
+        A: "Industrial development",
+        B: "Habitat destruction",
+        C: "Protected-area conservation",
+        D: "Overexploitation"
+    },
+    answer: "C",
+    explanation: "Protected areas conserve habitats, species, and ecological processes."
+},
+{
+    id: 1281,
+    course: "BIO111",
+    topic: "Cell Structure and Function",
+    difficulty: "Difficult",
+    question: "A cell producing large quantities of steroid hormones would be expected to have abundant:",
+    options: {
+        A: "Rough endoplasmic reticulum",
+        B: "Smooth endoplasmic reticulum",
+        C: "Nucleoli only",
+        D: "Lysosomes only"
+    },
+    answer: "B",
+    explanation: "Smooth endoplasmic reticulum contains enzymes involved in lipid and steroid synthesis."
+},
+{
+    id: 1282,
+    course: "BIO111",
+    topic: "Biological Molecules",
+    difficulty: "Difficult",
+    question: "Which type of bond stabilizes complementary base pairing between the two DNA strands?",
+    options: {
+        A: "Peptide bonds",
+        B: "Glycosidic bonds",
+        C: "Ionic bonds",
+        D: "Hydrogen bonds"
+    },
+    answer: "D",
+    explanation: "Hydrogen bonds form between complementary nitrogenous bases across the DNA double helix."
+},
+{
+    id: 1283,
+    course: "BIO111",
+    topic: "Enzymes",
+    difficulty: "Difficult",
+    question: "An enzyme is heated well above its optimum temperature. Its activity decreases mainly because:",
+    options: {
+        A: "Its three-dimensional structure may be disrupted.",
+        B: "Its substrate becomes an enzyme.",
+        C: "Its activation energy becomes negative.",
+        D: "The enzyme is converted into DNA."
+    },
+    answer: "A",
+    explanation: "Excessive heat can disrupt the interactions maintaining enzyme structure, altering the active site."
+},
+{
+    id: 1284,
+    course: "BIO111",
+    topic: "Cell Membrane and Transport",
+    difficulty: "Difficult",
+    question: "Which process moves a substance against its concentration gradient using energy?",
+    options: {
+        A: "Simple diffusion",
+        B: "Osmosis",
+        C: "Active transport",
+        D: "Facilitated diffusion"
+    },
+    answer: "C",
+    explanation: "Active transport uses energy directly or indirectly to move substances against an electrochemical gradient."
+},
+{
+    id: 1285,
+    course: "BIO111",
+    topic: "Cell Division",
+    difficulty: "Difficult",
+    question: "A cell has 2n = 8 chromosomes. How many chromosomes will each daughter cell normally have after mitosis?",
+    options: {
+        A: "4",
+        B: "8",
+        C: "16",
+        D: "2"
+    },
+    answer: "B",
+    explanation: "Mitosis preserves chromosome number, so each daughter cell receives eight chromosomes."
+},
+{
+    id: 1286,
+    course: "BIO111",
+    topic: "Genetics",
+    difficulty: "Difficult",
+    question: "A mutation involving the insertion or deletion of nucleotides not in multiples of three is likely to cause a:",
+    options: {
+        A: "Silent mutation",
+        B: "Chromosome duplication only",
+        C: "Synonymous substitution",
+        D: "Frameshift mutation"
+    },
+    answer: "D",
+    explanation: "An insertion or deletion not divisible by three changes the reading frame of the coding sequence."
+},
+{
+    id: 1287,
+    course: "BIO111",
+    topic: "Mendelian Inheritance",
+    difficulty: "Difficult",
+    question: "In incomplete dominance, crossing two heterozygotes commonly produces which phenotypic ratio?",
+    options: {
+        A: "1:2:1",
+        B: "3:1",
+        C: "9:3:3:1",
+        D: "1:1"
+    },
+    answer: "A",
+    explanation: "In incomplete dominance, the heterozygote has an intermediate phenotype, producing a 1:2:1 phenotypic ratio."
+},
+{
+    id: 1288,
+    course: "BIO111",
+    topic: "Evolution",
+    difficulty: "Difficult",
+    question: "The movement of alleles between populations through migration and reproduction is called:",
+    options: {
+        A: "Mutation",
+        B: "Genetic drift",
+        C: "Gene flow",
+        D: "Artificial selection"
+    },
+    answer: "C",
+    explanation: "Gene flow transfers alleles between populations when individuals or their gametes move and reproduce."
+},
+{
+    id: 1289,
+    course: "BIO111",
+    topic: "Classification of Living Things",
+    difficulty: "Difficult",
+    question: "In cladistics, a shared derived character used to identify a group is called a:",
+    options: {
+        A: "Plesiomorphy",
+        B: "Synapomorphy",
+        C: "Analogy",
+        D: "Homoplasy"
+    },
+    answer: "B",
+    explanation: "A synapomorphy is a shared derived character that supports a clade."
+},
+{
+    id: 1290,
+    course: "BIO111",
+    topic: "Diversity of Life",
+    difficulty: "Difficult",
+    question: "Which of the following best describes species richness?",
+    options: {
+        A: "The total biomass in an ecosystem",
+        B: "The number of individuals in one species",
+        C: "The rate of energy transfer",
+        D: "The number of different species present"
+    },
+    answer: "D",
+    explanation: "Species richness is the count of distinct species in a defined area or community."
+},
+{
+    id: 1291,
+    course: "BIO111",
+    topic: "Viruses",
+    difficulty: "Difficult",
+    question: "A virus that remains integrated into a bacterial chromosome during a dormant phase is described as:",
+    options: {
+        A: "A prophage",
+        B: "A plasmid",
+        C: "A ribosome",
+        D: "A viroid"
+    },
+    answer: "A",
+    explanation: "A prophage is bacteriophage DNA integrated into the bacterial genome during the lysogenic cycle."
+},
+{
+    id: 1292,
+    course: "BIO111",
+    topic: "Bacteria and Archaea",
+    difficulty: "Difficult",
+    question: "Which process allows bacteria to take up free DNA from their environment?",
+    options: {
+        A: "Conjugation",
+        B: "Transduction",
+        C: "Transformation",
+        D: "Translation"
+    },
+    answer: "C",
+    explanation: "Transformation is the uptake and incorporation of free DNA from the environment by a bacterial cell."
+},
+{
+    id: 1293,
+    course: "BIO111",
+    topic: "Protists",
+    difficulty: "Difficult",
+    question: "Euglena is often described as mixotrophic because it can:",
+    options: {
+        A: "Only absorb nutrients from dead organisms",
+        B: "Photosynthesize and obtain nutrients heterotrophically",
+        C: "Only consume bacteria",
+        D: "Produce seeds and flowers"
+    },
+    answer: "B",
+    explanation: "Euglena can photosynthesize in suitable light and can also obtain organic nutrients heterotrophically."
+},
+{
+    id: 1294,
+    course: "BIO111",
+    topic: "Fungi",
+    difficulty: "Difficult",
+    question: "The visible reproductive structure of many mushrooms is primarily involved in:",
+    options: {
+        A: "Photosynthesis",
+        B: "Nitrogen fixation",
+        C: "Water absorption",
+        D: "Spore production and dispersal"
+    },
+    answer: "D",
+    explanation: "The mushroom fruiting body produces spores that aid fungal reproduction and dispersal."
+},
+{
+    id: 1295,
+    course: "BIO111",
+    topic: "Plant Biology",
+    difficulty: "Difficult",
+    question: "Which cells regulate the opening and closing of stomata?",
+    options: {
+        A: "Guard cells",
+        B: "Companion cells",
+        C: "Sieve tube elements",
+        D: "Root cap cells"
+    },
+    answer: "A",
+    explanation: "Guard cells change their turgor pressure to regulate stomatal aperture."
+},
+{
+    id: 1296,
+    course: "BIO111",
+    topic: "Animal Biology",
+    difficulty: "Difficult",
+    question: "Which structure increases the surface area for gas exchange in human lungs?",
+    options: {
+        A: "Tracheal rings",
+        B: "Pleural membranes",
+        C: "Alveoli",
+        D: "Diaphragm"
+    },
+    answer: "C",
+    explanation: "The numerous alveoli provide a large surface area for diffusion of oxygen and carbon dioxide."
+},
+{
+    id: 1297,
+    course: "BIO111",
+    topic: "Nutrition",
+    difficulty: "Difficult",
+    question: "Which enzyme converts starch into smaller carbohydrate molecules in the human digestive system?",
+    options: {
+        A: "Pepsin",
+        B: "Amylase",
+        C: "Trypsin",
+        D: "Peptidase"
+    },
+    answer: "B",
+    explanation: "Amylase hydrolyses starch into smaller carbohydrates, including maltose and shorter oligosaccharides."
+},
+{
+    id: 1298,
+    course: "BIO111",
+    topic: "Cellular Respiration",
+    difficulty: "Difficult",
+    question: "What is the net ATP yield from glycolysis per molecule of glucose?",
+    options: {
+        A: "4 ATP",
+        B: "1 ATP",
+        C: "36 ATP",
+        D: "2 ATP"
+    },
+    answer: "D",
+    explanation: "Glycolysis produces four ATP but consumes two ATP, giving a net yield of two ATP per glucose."
+},
+{
+    id: 1299,
+    course: "BIO111",
+    topic: "Transport in Living Organisms",
+    difficulty: "Difficult",
+    question: "Which blood vessel normally carries deoxygenated blood from the heart to the lungs?",
+    options: {
+        A: "Pulmonary artery",
+        B: "Pulmonary vein",
+        C: "Aorta",
+        D: "Renal artery"
+    },
+    answer: "A",
+    explanation: "The pulmonary arteries carry deoxygenated blood from the right ventricle to the lungs."
+},
+{
+    id: 1300,
+    course: "BIO111",
+    topic: "Excretion",
+    difficulty: "Difficult",
+    question: "Which nephron region is especially important for reabsorbing glucose under normal conditions?",
+    options: {
+        A: "Collecting duct",
+        B: "Loop of Henle",
+        C: "Proximal convoluted tubule",
+        D: "Renal pelvis"
+    },
+    answer: "C",
+    explanation: "Filtered glucose is normally reabsorbed in the proximal convoluted tubule by sodium-glucose cotransport."
+},
+{
+    id: 1301,
+    course: "BIO111",
+    topic: "Coordination and Control",
+    difficulty: "Difficult",
+    question: "Which division of the autonomic nervous system is generally associated with the fight-or-flight response?",
+    options: {
+        A: "Somatic",
+        B: "Sympathetic",
+        C: "Parasympathetic",
+        D: "Enteric only"
+    },
+    answer: "B",
+    explanation: "The sympathetic division prepares the body for increased activity during stress."
+},
+{
+    id: 1302,
+    course: "BIO111",
+    topic: "Reproduction",
+    difficulty: "Difficult",
+    question: "Which structure produces progesterone after ovulation in the human menstrual cycle?",
+    options: {
+        A: "Graafian follicle before ovulation",
+        B: "Endometrium",
+        C: "Fallopian tube",
+        D: "Corpus luteum"
+    },
+    answer: "D",
+    explanation: "The corpus luteum forms from the ruptured follicle and secretes progesterone."
+},
+{
+    id: 1303,
+    course: "BIO111",
+    topic: "Ecology",
+    difficulty: "Difficult",
+    question: "Two species competing for exactly the same limiting resources may experience:",
+    options: {
+        A: "Competitive exclusion",
+        B: "Obligate mutualism",
+        C: "Commensalism",
+        D: "Facilitation"
+    },
+    answer: "A",
+    explanation: "The competitive exclusion principle predicts that species with identical niches cannot coexist indefinitely under stable conditions when a limiting resource is involved."
+},
+{
+    id: 1304,
+    course: "BIO111",
+    topic: "Ecosystems",
+    difficulty: "Difficult",
+    question: "Gross primary productivity is the:",
+    options: {
+        A: "Energy consumed by herbivores",
+        B: "Energy lost through decomposition",
+        C: "Total rate at which producers capture energy",
+        D: "Energy remaining after all consumers feed"
+    },
+    answer: "C",
+    explanation: "Gross primary productivity is the total rate at which primary producers capture energy, usually through photosynthesis."
+},
+{
+    id: 1305,
+    course: "BIO111",
+    topic: "Population Ecology",
+    difficulty: "Difficult",
+    question: "A population with many young individuals and relatively few older individuals often has:",
+    options: {
+        A: "A declining age structure in every case",
+        B: "Potential for future population growth",
+        C: "No reproductive capacity",
+        D: "A population size of zero"
+    },
+    answer: "B",
+    explanation: "A large proportion of young individuals may indicate substantial numbers entering reproductive ages in the future."
+},
+{
+    id: 1306,
+    course: "BIO111",
+    topic: "Conservation Biology",
+    difficulty: "Difficult",
+    question: "The extinction risk of a small population can increase because of:",
+    options: {
+        A: "Unlimited gene flow",
+        B: "High genetic variation in every case",
+        C: "Large connected habitats",
+        D: "Inbreeding and random demographic fluctuations"
+    },
+    answer: "D",
+    explanation: "Small populations are more vulnerable to inbreeding, genetic drift, and chance changes in births and deaths."
+},
+{
+    id: 1307,
+    course: "BIO111",
+    topic: "Cell Structure and Function",
+    difficulty: "Difficult",
+    question: "Which structure is responsible for organizing microtubules during animal-cell division?",
+    options: {
+        A: "Centrosome",
+        B: "Nucleolus",
+        C: "Lysosome",
+        D: "Peroxisome"
+    },
+    answer: "A",
+    explanation: "The centrosome is the main microtubule-organizing centre in many animal cells and helps form the mitotic spindle."
+},
+{
+    id: 1308,
+    course: "BIO111",
+    topic: "Biological Molecules",
+    difficulty: "Difficult",
+    question: "Which component of a nucleotide differs among the four DNA nucleotides?",
+    options: {
+        A: "Phosphate group",
+        B: "Deoxyribose sugar",
+        C: "Nitrogenous base",
+        D: "Sugar-phosphate backbone"
+    },
+    answer: "C",
+    explanation: "DNA nucleotides share deoxyribose and phosphate, but differ in their nitrogenous bases: adenine, thymine, cytosine, and guanine."
+},
+{
+    id: 1309,
+    course: "BIO111",
+    topic: "Enzymes",
+    difficulty: "Difficult",
+    question: "An enzyme has a Vmax of 100 units. At a substrate concentration equal to Km, what is the expected initial velocity?",
+    options: {
+        A: "100 units",
+        B: "50 units",
+        C: "25 units",
+        D: "200 units"
+    },
+    answer: "B",
+    explanation: "At substrate concentration equal to Km, the Michaelis-Menten equation gives v = Vmax/2 = 50 units."
+},
+{
+    id: 1310,
+    course: "BIO111",
+    topic: "Cell Membrane and Transport",
+    difficulty: "Difficult",
+    question: "A molecule that is small and non-polar is most likely to cross the phospholipid bilayer by:",
+    options: {
+        A: "Phagocytosis",
+        B: "Active transport",
+        C: "Vesicular transport",
+        D: "Simple diffusion"
+    },
+    answer: "D",
+    explanation: "Small non-polar molecules can dissolve in the hydrophobic membrane interior and diffuse across it."
+},
+{
+    id: 1311,
+    course: "BIO111",
+    topic: "Cell Division",
+    difficulty: "Difficult",
+    question: "In meiosis, homologous chromosomes separate during:",
+    options: {
+        A: "Anaphase I",
+        B: "Anaphase II",
+        C: "Metaphase II",
+        D: "Telophase II"
+    },
+    answer: "A",
+    explanation: "Homologous chromosomes move to opposite poles during anaphase I; sister chromatids separate in anaphase II."
+},
+{
+    id: 1312,
+    course: "BIO111",
+    topic: "Genetics",
+    difficulty: "Difficult",
+    question: "A change from a codon specifying an amino acid to a stop codon is called a:",
+    options: {
+        A: "Silent mutation",
+        B: "Missense mutation",
+        C: "Nonsense mutation",
+        D: "Neutral insertion"
+    },
+    answer: "C",
+    explanation: "A nonsense mutation creates a premature stop codon, potentially producing a shortened protein."
+},
+{
+    id: 1313,
+    course: "BIO111",
+    topic: "Mendelian Inheritance",
+    difficulty: "Difficult",
+    question: "A test cross is performed by crossing an individual showing a dominant phenotype with:",
+    options: {
+        A: "A homozygous dominant individual",
+        B: "A homozygous recessive individual",
+        C: "Another individual with unknown genotype",
+        D: "A completely unrelated species"
+    },
+    answer: "B",
+    explanation: "A homozygous recessive tester reveals whether the dominant-phenotype individual carries a recessive allele."
+},
+{
+    id: 1314,
+    course: "BIO111",
+    topic: "Evolution",
+    difficulty: "Difficult",
+    question: "A sudden reduction in population size that causes loss of genetic variation is called:",
+    options: {
+        A: "Adaptive radiation",
+        B: "Gene duplication",
+        C: "Convergent evolution",
+        D: "Population bottleneck"
+    },
+    answer: "D",
+    explanation: "A population bottleneck sharply reduces population size and can remove alleles by chance."
+},
+{
+    id: 1315,
+    course: "BIO111",
+    topic: "Classification of Living Things",
+    difficulty: "Difficult",
+    question: "A phylogenetic tree represents:",
+    options: {
+        A: "Hypothesized evolutionary relationships",
+        B: "Only the geographical distribution of species",
+        C: "The body size of organisms",
+        D: "The number of organisms in a habitat"
+    },
+    answer: "A",
+    explanation: "Phylogenetic trees represent hypotheses about evolutionary relationships and common ancestry."
+},
+{
+    id: 1316,
+    course: "BIO111",
+    topic: "Diversity of Life",
+    difficulty: "Difficult",
+    question: "Which measure takes into account both species richness and the relative abundance of species?",
+    options: {
+        A: "Population density",
+        B: "Biomass",
+        C: "Species diversity",
+        D: "Primary productivity"
+    },
+    answer: "C",
+    explanation: "Species diversity measures both the number of species and how evenly individuals are distributed among them."
+},
+{
+    id: 1317,
+    course: "BIO111",
+    topic: "Viruses",
+    difficulty: "Difficult",
+    question: "An enveloped virus obtains its lipid envelope primarily from:",
+    options: {
+        A: "Its own mitochondria",
+        B: "Host-cell membranes",
+        C: "Bacterial peptidoglycan",
+        D: "The viral capsid alone"
+    },
+    answer: "B",
+    explanation: "Viral envelopes are generally derived from host-cell membranes as new viral particles bud from cells."
+},
+{
+    id: 1318,
+    course: "BIO111",
+    topic: "Bacteria and Archaea",
+    difficulty: "Difficult",
+    question: "Which structure is commonly involved in bacterial attachment to surfaces?",
+    options: {
+        A: "Chloroplast",
+        B: "Mitochondrion",
+        C: "Nuclear envelope",
+        D: "Fimbriae"
+    },
+    answer: "D",
+    explanation: "Fimbriae are short surface appendages that help many bacteria attach to surfaces and host tissues."
+},
+{
+    id: 1319,
+    course: "BIO111",
+    topic: "Protists",
+    difficulty: "Difficult",
+    question: "Which characteristic is typical of diatoms?",
+    options: {
+        A: "Silica-containing cell walls",
+        B: "Chitinous roots",
+        C: "Peptidoglycan cell walls",
+        D: "Absence of a nucleus"
+    },
+    answer: "A",
+    explanation: "Diatoms have distinctive silica-containing cell walls called frustules."
+},
+{
+    id: 1320,
+    course: "BIO111",
+    topic: "Fungi",
+    difficulty: "Difficult",
+    question: "In lichens, the fungal partner mainly provides:",
+    options: {
+        A: "Chlorophyll for photosynthesis",
+        B: "Nitrogen gas for the atmosphere",
+        C: "Structure, protection, and water retention",
+        D: "Seeds for reproduction"
+    },
+    answer: "C",
+    explanation: "The fungal partner provides much of the lichen's structure and helps retain water and minerals, while the photosynthetic partner supplies organic nutrients."
+},
+{
+    id: 1321,
+    course: "BIO111",
+    topic: "Plant Biology",
+    difficulty: "Difficult",
+    question: "Which plant tissue contains sieve tube elements and companion cells?",
+    options: {
+        A: "Xylem",
+        B: "Phloem",
+        C: "Cortex",
+        D: "Epidermis"
+    },
+    answer: "B",
+    explanation: "Sieve tube elements and companion cells are specialized components of phloem."
+},
+{
+    id: 1322,
+    course: "BIO111",
+    topic: "Animal Biology",
+    difficulty: "Difficult",
+    question: "Which type of joint allows movement in many directions, as seen at the shoulder?",
+    options: {
+        A: "Hinge joint",
+        B: "Pivot joint",
+        C: "Gliding joint",
+        D: "Ball-and-socket joint"
+    },
+    answer: "D",
+    explanation: "Ball-and-socket joints permit movement through several planes and rotation."
+},
+{
+    id: 1323,
+    course: "BIO111",
+    topic: "Nutrition",
+    difficulty: "Difficult",
+    question: "Which cells in the stomach secrete hydrochloric acid?",
+    options: {
+        A: "Parietal cells",
+        B: "Chief cells",
+        C: "Goblet cells",
+        D: "Pancreatic beta cells"
+    },
+    answer: "A",
+    explanation: "Parietal cells secrete hydrochloric acid, creating the acidic environment of the stomach."
+},
+{
+    id: 1324,
+    course: "BIO111",
+    topic: "Cellular Respiration",
+    difficulty: "Difficult",
+    question: "During fermentation, the regeneration of NAD+ is important because it allows:",
+    options: {
+        A: "The citric acid cycle to occur without oxygen",
+        B: "Oxidative phosphorylation to produce oxygen",
+        C: "Glycolysis to continue",
+        D: "The Calvin cycle to begin"
+    },
+    answer: "C",
+    explanation: "Fermentation regenerates NAD+ from NADH, allowing glycolysis to continue when the electron transport chain cannot oxidize NADH sufficiently."
+},
+{
+    id: 1325,
+    course: "BIO111",
+    topic: "Transport in Living Organisms",
+    difficulty: "Difficult",
+    question: "Which blood component is essential for forming the initial platelet plug during haemostasis?",
+    options: {
+        A: "Red blood cells",
+        B: "Platelets",
+        C: "Albumin",
+        D: "Lymphocytes"
+    },
+    answer: "B",
+    explanation: "Platelets adhere to damaged vessel walls and aggregate to form an initial plug."
+},
+{
+    id: 1326,
+    course: "BIO111",
+    topic: "Excretion",
+    difficulty: "Difficult",
+    question: "The hormone aldosterone increases the reabsorption of which ion in the distal nephron?",
+    options: {
+        A: "Calcium only",
+        B: "Phosphate only",
+        C: "Chloride only",
+        D: "Sodium"
+    },
+    answer: "D",
+    explanation: "Aldosterone increases sodium reabsorption and promotes potassium secretion in parts of the distal nephron."
+},
+{
+    id: 1327,
+    course: "BIO111",
+    topic: "Coordination and Control",
+    difficulty: "Difficult",
+    question: "The rapid depolarization phase of a typical neuronal action potential is mainly caused by:",
+    options: {
+        A: "Opening of voltage-gated sodium channels",
+        B: "Closing of all potassium channels permanently",
+        C: "Movement of proteins out of the cell",
+        D: "Opening of chloride pumps"
+    },
+    answer: "A",
+    explanation: "Opening of voltage-gated sodium channels allows Na+ to enter the neuron, causing rapid depolarization."
+},
+{
+    id: 1328,
+    course: "BIO111",
+    topic: "Reproduction",
+    difficulty: "Difficult",
+    question: "Which hormone stimulates the development of ovarian follicles during the menstrual cycle?",
+    options: {
+        A: "Oxytocin",
+        B: "Progesterone",
+        C: "Follicle-stimulating hormone",
+        D: "Testosterone"
+    },
+    answer: "C",
+    explanation: "Follicle-stimulating hormone stimulates the growth and development of ovarian follicles."
+},
+{
+    id: 1329,
+    course: "BIO111",
+    topic: "Ecology",
+    difficulty: "Difficult",
+    question: "A species that has a disproportionately large influence on community structure is often called a:",
+    options: {
+        A: "Transient species",
+        B: "Keystone species",
+        C: "Rare migrant",
+        D: "Secondary producer"
+    },
+    answer: "B",
+    explanation: "Keystone species have effects on community structure that are unusually large relative to their abundance."
+},
+{
+    id: 1330,
+    course: "BIO111",
+    topic: "Ecosystems",
+    difficulty: "Difficult",
+    question: "Which process converts nitrate into gaseous nitrogen compounds, returning nitrogen to the atmosphere?",
+    options: {
+        A: "Nitrogen fixation",
+        B: "Assimilation",
+        C: "Ammonification",
+        D: "Denitrification"
+    },
+    answer: "D",
+    explanation: "Denitrifying microorganisms reduce nitrate to gaseous nitrogen compounds, including N2."
+},
+{
+    id: 1331,
+    course: "BIO111",
+    topic: "Population Ecology",
+    difficulty: "Difficult",
+    question: "A population increases from 800 to 920 individuals. What is its percentage increase?",
+    options: {
+        A: "15%",
+        B: "12%",
+        C: "20%",
+        D: "25%"
+    },
+    answer: "A",
+    explanation: "Percentage increase = ((920 − 800) / 800) × 100 = 15%."
+},
+{
+    id: 1332,
+    course: "BIO111",
+    topic: "Conservation Biology",
+    difficulty: "Difficult",
+    question: "Which practice is most consistent with sustainable harvesting of a renewable biological resource?",
+    options: {
+        A: "Harvesting all individuals each season",
+        B: "Ignoring reproductive rates",
+        C: "Keeping harvest below the resource's capacity for renewal",
+        D: "Removing all breeding adults"
+    },
+    answer: "C",
+    explanation: "Sustainable harvesting keeps extraction within the population's ability to replace harvested individuals."
+},
+{
+    id: 1333,
+    course: "BIO111",
+    topic: "Cell Structure and Function",
+    difficulty: "Advanced",
+    question: "A protein destined for secretion is synthesized by ribosomes attached to the rough endoplasmic reticulum. Which route does it normally follow?",
+    options: {
+        A: "Nucleus → lysosome → mitochondrion",
+        B: "Rough ER → Golgi apparatus → secretory vesicle",
+        C: "Smooth ER → chloroplast → nucleus",
+        D: "Ribosome → peroxisome → nucleolus"
+    },
+    answer: "B",
+    explanation: "Secreted proteins enter the rough ER, are processed in the Golgi apparatus, and are transported in vesicles to the plasma membrane."
+},
+{
+    id: 1334,
+    course: "BIO111",
+    topic: "Biological Molecules",
+    difficulty: "Advanced",
+    question: "A double-stranded DNA sample contains 24% guanine. What percentage of the sample is adenine?",
+    options: {
+        A: "24%",
+        B: "52%",
+        C: "48%",
+        D: "26%"
+    },
+    answer: "D",
+    explanation: "Guanine equals cytosine, so G + C = 48%. The remaining 52% is A + T, and adenine = 26%."
+},
+{
+    id: 1335,
+    course: "BIO111",
+    topic: "Enzymes",
+    difficulty: "Advanced",
+    question: "An enzyme has Vmax = 120 μmol/min and Km = 4 mmol/L. What is the reaction velocity when substrate concentration is 4 mmol/L?",
+    options: {
+        A: "60 μmol/min",
+        B: "30 μmol/min",
+        C: "120 μmol/min",
+        D: "240 μmol/min"
+    },
+    answer: "A",
+    explanation: "When [S] = Km, v = Vmax/2 = 120/2 = 60 μmol/min."
+},
+{
+    id: 1336,
+    course: "BIO111",
+    topic: "Cell Membrane and Transport",
+    difficulty: "Advanced",
+    question: "A cell has an internal solute concentration of 0.30 mol/L. It is placed in a solution with an effective non-penetrating solute concentration of 0.10 mol/L. Assuming ideal conditions, the cell will initially:",
+    options: {
+        A: "Lose water",
+        B: "Remain unchanged",
+        C: "Gain water",
+        D: "Stop all membrane transport"
+    },
+    answer: "C",
+    explanation: "The external solution is hypotonic relative to the cell, so water moves into the cell by osmosis."
+},
+{
+    id: 1337,
+    course: "BIO111",
+    topic: "Cell Division",
+    difficulty: "Advanced",
+    question: "A diploid cell has 2n = 14 chromosomes. How many chromatids are present in the cell at metaphase of mitosis?",
+    options: {
+        A: "14",
+        B: "28",
+        C: "7",
+        D: "56"
+    },
+    answer: "B",
+    explanation: "There are 14 chromosomes, each consisting of two sister chromatids, giving 14 × 2 = 28 chromatids."
+},
+{
+    id: 1338,
+    course: "BIO111",
+    topic: "Genetics",
+    difficulty: "Advanced",
+    question: "The DNA template strand is 3'-TAC GGA CTT-5'. What is the corresponding mRNA sequence?",
+    options: {
+        A: "3'-AUG CCU GAA-5'",
+        B: "5'-TAC GGA CTT-3'",
+        C: "5'-UAC GGA CUU-3'",
+        D: "5'-AUG CCU GAA-3'"
+    },
+    answer: "D",
+    explanation: "RNA polymerase reads the template strand 3' to 5' and synthesizes complementary mRNA 5'-AUG CCU GAA-3'."
+},
+{
+    id: 1339,
+    course: "BIO111",
+    topic: "Mendelian Inheritance",
+    difficulty: "Advanced",
+    question: "In a cross AaBb × AaBb, assuming independent assortment and complete dominance, what is the probability of an offspring showing both dominant phenotypes?",
+    options: {
+        A: "9/16",
+        B: "3/16",
+        C: "1/16",
+        D: "1/4"
+    },
+    answer: "A",
+    explanation: "The probability of A_ is 3/4 and of B_ is 3/4. Their joint probability is 3/4 × 3/4 = 9/16."
+},
+{
+    id: 1340,
+    course: "BIO111",
+    topic: "Evolution",
+    difficulty: "Advanced",
+    question: "Under Hardy-Weinberg equilibrium, if the frequency of a recessive phenotype is 0.09, what is the frequency of the recessive allele?",
+    options: {
+        A: "0.09",
+        B: "0.70",
+        C: "0.30",
+        D: "0.91"
+    },
+    answer: "C",
+    explanation: "The recessive phenotype frequency is q² = 0.09, so q = √0.09 = 0.30."
+},
+{
+    id: 1341,
+    course: "BIO111",
+    topic: "Classification of Living Things",
+    difficulty: "Advanced",
+    question: "A group that includes a common ancestor but excludes some of its descendants is described as:",
+    options: {
+        A: "Monophyletic",
+        B: "Paraphyletic",
+        C: "Polyphyletic",
+        D: "A population"
+    },
+    answer: "B",
+    explanation: "A paraphyletic group contains a common ancestor but not all of its descendants."
+},
+{
+    id: 1342,
+    course: "BIO111",
+    topic: "Diversity of Life",
+    difficulty: "Advanced",
+    question: "A community has four species with relative abundances of 0.25 each. Which statement is correct?",
+    options: {
+        A: "It has zero species richness.",
+        B: "One species dominates the community.",
+        C: "Its species evenness is zero.",
+        D: "Its species abundances are perfectly even."
+    },
+    answer: "D",
+    explanation: "All four species have equal relative abundance, indicating maximum evenness for that number of species."
+},
+{
+    id: 1343,
+    course: "BIO111",
+    topic: "Viruses",
+    difficulty: "Advanced",
+    question: "A virus that carries its own RNA-dependent RNA polymerase generally requires this enzyme to:",
+    options: {
+        A: "Copy its RNA genome",
+        B: "Synthesize bacterial peptidoglycan",
+        C: "Produce host-cell mitochondria",
+        D: "Translate proteins directly"
+    },
+    answer: "A",
+    explanation: "RNA-dependent RNA polymerase synthesizes RNA using an RNA template and is essential for replication of many RNA viruses."
+},
+{
+    id: 1344,
+    course: "BIO111",
+    topic: "Bacteria and Archaea",
+    difficulty: "Advanced",
+    question: "A bacterial strain is resistant to an antibiotic because it produces an enzyme that chemically inactivates the drug. This is an example of:",
+    options: {
+        A: "Osmosis",
+        B: "Binary fission",
+        C: "Enzymatic antibiotic inactivation",
+        D: "Photosynthesis"
+    },
+    answer: "C",
+    explanation: "Some bacteria produce enzymes, such as beta-lactamases, that modify or break down antibiotics."
+},
+{
+    id: 1345,
+    course: "BIO111",
+    topic: "Protists",
+    difficulty: "Advanced",
+    question: "In the life cycle of Plasmodium, sexual reproduction occurs primarily in:",
+    options: {
+        A: "Human red blood cells",
+        B: "The mosquito vector",
+        C: "Human liver cells",
+        D: "Human bone marrow"
+    },
+    answer: "B",
+    explanation: "The sexual phase of the Plasmodium life cycle occurs in the mosquito, while asexual multiplication occurs in humans."
+},
+{
+    id: 1346,
+    course: "BIO111",
+    topic: "Fungi",
+    difficulty: "Advanced",
+    question: "A fungus obtains nutrients by secreting digestive enzymes into its surroundings and absorbing the resulting small molecules. This is called:",
+    options: {
+        A: "Ingestion",
+        B: "Photosynthesis",
+        C: "Phagocytosis",
+        D: "Absorptive nutrition"
+    },
+    answer: "D",
+    explanation: "Fungi use extracellular digestion and absorb soluble products through their cell surfaces."
+},
+{
+    id: 1347,
+    course: "BIO111",
+    topic: "Plant Biology",
+    difficulty: "Advanced",
+    question: "According to the pressure-flow hypothesis, phloem translocation is driven mainly by:",
+    options: {
+        A: "A pressure gradient between source and sink",
+        B: "Gravity alone",
+        C: "Water evaporation from xylem only",
+        D: "Diffusion of oxygen through stomata"
+    },
+    answer: "A",
+    explanation: "Sugar loading at sources draws in water and raises pressure; unloading at sinks lowers pressure, driving bulk flow through phloem."
+},
+{
+    id: 1348,
+    course: "BIO111",
+    topic: "Animal Biology",
+    difficulty: "Advanced",
+    question: "In vertebrate embryos, the notochord plays an important role in:",
+    options: {
+        A: "Producing mature red blood cells",
+        B: "Forming the adult kidney directly",
+        C: "Inducing development of the neural tube",
+        D: "Secreting digestive enzymes"
+    },
+    answer: "C",
+    explanation: "The notochord releases signals that help induce the overlying ectoderm to form the neural plate and neural tube."
+},
+{
+    id: 1349,
+    course: "BIO111",
+    topic: "Nutrition",
+    difficulty: "Advanced",
+    question: "A deficiency of vitamin B12 can impair DNA synthesis particularly in rapidly dividing cells because the vitamin is required for:",
+    options: {
+        A: "Bile production",
+        B: "Normal folate metabolism",
+        C: "Calcium absorption",
+        D: "Formation of vitamin D"
+    },
+    answer: "B",
+    explanation: "Vitamin B12 is required for normal folate recycling and one-carbon metabolism, which support DNA synthesis."
+},
+{
+    id: 1350,
+    course: "BIO111",
+    topic: "Cellular Respiration",
+    difficulty: "Advanced",
+    question: "If the mitochondrial inner membrane becomes freely permeable to protons, ATP production by oxidative phosphorylation will decrease because:",
+    options: {
+        A: "Glycolysis will immediately stop.",
+        B: "Oxygen will become a carbohydrate.",
+        C: "The citric acid cycle will produce no carbon dioxide.",
+        D: "The proton gradient needed by ATP synthase will dissipate."
+    },
+    answer: "D",
+    explanation: "ATP synthase uses the proton-motive force across the inner mitochondrial membrane. Proton leakage dissipates this gradient and reduces ATP synthesis."
+},   
+{
+    id: 1351,
+    course: "BIO111",
+    topic: "Cell Structure and Function",
+    difficulty: "Easy",
+    question: "Which structure controls the movement of substances into and out of a cell?",
+    options: {
+        A: "Nucleolus",
+        B: "Cell membrane",
+        C: "Ribosome",
+        D: "Chromosome"
+    },
+    answer: "B",
+    explanation: "The selectively permeable cell membrane regulates the movement of substances into and out of the cell."
+},
+{
+    id: 1352,
+    course: "BIO111",
+    topic: "Biological Molecules",
+    difficulty: "Easy",
+    question: "Which carbohydrate is the main storage polysaccharide in animals?",
+    options: {
+        A: "Cellulose",
+        B: "Starch",
+        C: "Glycogen",
+        D: "Chitin"
+    },
+    answer: "C",
+    explanation: "Glycogen is the principal storage polysaccharide in animals, especially in the liver and muscles."
+},
+{
+    id: 1353,
+    course: "BIO111",
+    topic: "Enzymes",
+    difficulty: "Easy",
+    question: "Which factor can directly affect enzyme activity?",
+    options: {
+        A: "Temperature",
+        B: "The colour of the reaction vessel",
+        C: "The shape of the laboratory table",
+        D: "The room's geographical name"
+    },
+    answer: "A",
+    explanation: "Temperature affects molecular movement and enzyme structure, influencing reaction rate."
+},
+{
+    id: 1354,
+    course: "BIO111",
+    topic: "Cell Membrane and Transport",
+    difficulty: "Easy",
+    question: "Which process involves the engulfment of large solid particles by a cell?",
+    options: {
+        A: "Osmosis",
+        B: "Simple diffusion",
+        C: "Exocytosis",
+        D: "Phagocytosis"
+    },
+    answer: "D",
+    explanation: "Phagocytosis is a type of endocytosis in which a cell engulfs large particles."
+},
+{
+    id: 1355,
+    course: "BIO111",
+    topic: "Cell Division",
+    difficulty: "Easy",
+    question: "Which stage of mitosis follows metaphase?",
+    options: {
+        A: "Prophase",
+        B: "Anaphase",
+        C: "Interphase",
+        D: "Cytokinesis"
+    },
+    answer: "B",
+    explanation: "Anaphase follows metaphase, and sister chromatids separate toward opposite poles."
+},
+{
+    id: 1356,
+    course: "BIO111",
+    topic: "Genetics",
+    difficulty: "Easy",
+    question: "What is the complete genetic material of an organism called?",
+    options: {
+        A: "Phenotype",
+        B: "Allele",
+        C: "Genome",
+        D: "Locus"
+    },
+    answer: "C",
+    explanation: "The genome is the complete set of genetic material in an organism."
+},
+{
+    id: 1357,
+    course: "BIO111",
+    topic: "Mendelian Inheritance",
+    difficulty: "Easy",
+    question: "Which genotype represents a homozygous recessive individual?",
+    options: {
+        A: "aa",
+        B: "AA",
+        C: "Aa",
+        D: "AB"
+    },
+    answer: "A",
+    explanation: "The genotype aa contains two identical recessive alleles."
+},
+{
+    id: 1358,
+    course: "BIO111",
+    topic: "Evolution",
+    difficulty: "Easy",
+    question: "The process by which organisms with favourable heritable traits leave more offspring is called:",
+    options: {
+        A: "Random mating",
+        B: "Mutation",
+        C: "Genetic drift",
+        D: "Natural selection"
+    },
+    answer: "D",
+    explanation: "Natural selection increases the frequency of heritable traits that improve reproductive success in a particular environment."
+},
+{
+    id: 1359,
+    course: "BIO111",
+    topic: "Classification of Living Things",
+    difficulty: "Easy",
+    question: "Which taxonomic rank is immediately above genus?",
+    options: {
+        A: "Order",
+        B: "Family",
+        C: "Class",
+        D: "Kingdom"
+    },
+    answer: "B",
+    explanation: "The standard taxonomic hierarchy places family immediately above genus."
+},
+{
+    id: 1360,
+    course: "BIO111",
+    topic: "Diversity of Life",
+    difficulty: "Easy",
+    question: "Which term describes the variety of different ecosystems in a region?",
+    options: {
+        A: "Genetic drift",
+        B: "Species richness",
+        C: "Ecosystem diversity",
+        D: "Population density"
+    },
+    answer: "C",
+    explanation: "Ecosystem diversity refers to the variety of habitats, biological communities, and ecological processes in a region."
+},
+{
+    id: 1361,
+    course: "BIO111",
+    topic: "Viruses",
+    difficulty: "Easy",
+    question: "The genetic material of a virus may consist of:",
+    options: {
+        A: "DNA or RNA",
+        B: "Both a nucleus and a mitochondrion",
+        C: "Only proteins",
+        D: "Only carbohydrates"
+    },
+    answer: "A",
+    explanation: "Viral genomes may be composed of DNA or RNA, depending on the virus."
+},
+{
+    id: 1362,
+    course: "BIO111",
+    topic: "Bacteria and Archaea",
+    difficulty: "Easy",
+    question: "Which structure helps many bacteria move through liquid environments?",
+    options: {
+        A: "Capsid",
+        B: "Nucleolus",
+        C: "Chloroplast",
+        D: "Flagellum"
+    },
+    answer: "D",
+    explanation: "A bacterial flagellum is a motility structure that can propel the cell through liquid."
+},
+{
+    id: 1363,
+    course: "BIO111",
+    topic: "Protists",
+    difficulty: "Easy",
+    question: "Which protist is commonly used as an example of a photosynthetic unicellular organism?",
+    options: {
+        A: "Entamoeba",
+        B: "Chlamydomonas",
+        C: "Plasmodium",
+        D: "Trypanosoma"
+    },
+    answer: "B",
+    explanation: "Chlamydomonas is a unicellular green alga that carries out photosynthesis."
+},
+{
+    id: 1364,
+    course: "BIO111",
+    topic: "Fungi",
+    difficulty: "Easy",
+    question: "Which fungus is commonly used in bread-making?",
+    options: {
+        A: "Rhizopus",
+        B: "Agaricus",
+        C: "Saccharomyces cerevisiae",
+        D: "Penicillium"
+    },
+    answer: "C",
+    explanation: "Saccharomyces cerevisiae is baker's yeast, which produces carbon dioxide during fermentation."
+},
+{
+    id: 1365,
+    course: "BIO111",
+    topic: "Plant Biology",
+    difficulty: "Easy",
+    question: "Which plant organ primarily absorbs water and mineral ions from the soil?",
+    options: {
+        A: "Root",
+        B: "Flower",
+        C: "Fruit",
+        D: "Leaf"
+    },
+    answer: "A",
+    explanation: "Roots absorb water and mineral ions, particularly through their root-hair regions."
+},
+{
+    id: 1366,
+    course: "BIO111",
+    topic: "Animal Biology",
+    difficulty: "Easy",
+    question: "Which body system provides structural support and protects many internal organs?",
+    options: {
+        A: "Digestive system",
+        B: "Endocrine system",
+        C: "Respiratory system",
+        D: "Skeletal system"
+    },
+    answer: "D",
+    explanation: "The skeletal system supports the body and protects organs such as the brain and heart."
+},
+{
+    id: 1367,
+    course: "BIO111",
+    topic: "Nutrition",
+    difficulty: "Easy",
+    question: "Which mineral is an essential component of haemoglobin?",
+    options: {
+        A: "Calcium",
+        B: "Iron",
+        C: "Iodine",
+        D: "Sodium"
+    },
+    answer: "B",
+    explanation: "Iron is present in the haem group of haemoglobin and enables oxygen binding."
+},
+{
+    id: 1368,
+    course: "BIO111",
+    topic: "Cellular Respiration",
+    difficulty: "Easy",
+    question: "Which gas is released during the complete aerobic oxidation of glucose?",
+    options: {
+        A: "Nitrogen",
+        B: "Hydrogen",
+        C: "Carbon dioxide",
+        D: "Oxygen"
+    },
+    answer: "C",
+    explanation: "Carbon dioxide is released during the oxidative decarboxylation reactions of aerobic respiration."
+},
+{
+    id: 1369,
+    course: "BIO111",
+    topic: "Transport in Living Organisms",
+    difficulty: "Easy",
+    question: "Which protein in red blood cells binds oxygen?",
+    options: {
+        A: "Haemoglobin",
+        B: "Insulin",
+        C: "Fibrinogen",
+        D: "Keratin"
+    },
+    answer: "A",
+    explanation: "Haemoglobin is the oxygen-binding protein found in red blood cells."
+},
+{
+    id: 1370,
+    course: "BIO111",
+    topic: "Excretion",
+    difficulty: "Easy",
+    question: "Which organ removes urea and excess water from the blood to form urine?",
+    options: {
+        A: "Lung",
+        B: "Heart",
+        C: "Pancreas",
+        D: "Kidney"
+    },
+    answer: "D",
+    explanation: "The kidneys filter blood and regulate the excretion of urea, water, and ions."
+},
+{
+    id: 1371,
+    course: "BIO111",
+    topic: "Coordination and Control",
+    difficulty: "Easy",
+    question: "Which hormone lowers blood glucose concentration?",
+    options: {
+        A: "Adrenaline",
+        B: "Insulin",
+        C: "Glucagon",
+        D: "Cortisol"
+    },
+    answer: "B",
+    explanation: "Insulin promotes glucose uptake and storage, thereby lowering blood glucose concentration."
+},
+{
+    id: 1372,
+    course: "BIO111",
+    topic: "Reproduction",
+    difficulty: "Easy",
+    question: "Which reproductive structure in flowering plants produces pollen grains?",
+    options: {
+        A: "Stigma",
+        B: "Ovary",
+        C: "Anther",
+        D: "Style"
+    },
+    answer: "C",
+    explanation: "The anther contains pollen sacs in which pollen grains develop."
+},
+{
+    id: 1373,
+    course: "BIO111",
+    topic: "Ecology",
+    difficulty: "Easy",
+    question: "A group of individuals of the same species living in the same area is called a:",
+    options: {
+        A: "Population",
+        B: "Community",
+        C: "Biome",
+        D: "Ecosystem"
+    },
+    answer: "A",
+    explanation: "A population consists of individuals of the same species occupying a particular area at a given time."
+},
+{
+    id: 1374,
+    course: "BIO111",
+    topic: "Ecosystems",
+    difficulty: "Easy",
+    question: "Which organisms obtain energy by consuming producers or other organisms?",
+    options: {
+        A: "Autotrophs only",
+        B: "Producers",
+        C: "Photosynthetic organisms",
+        D: "Consumers"
+    },
+    answer: "D",
+    explanation: "Consumers obtain organic matter and energy by feeding on other organisms."
+},
+{
+    id: 1375,
+    course: "BIO111",
+    topic: "Population Ecology",
+    difficulty: "Easy",
+    question: "The movement of individuals into a population from another area is called:",
+    options: {
+        A: "Emigration",
+        B: "Immigration",
+        C: "Mortality",
+        D: "Extinction"
+    },
+    answer: "B",
+    explanation: "Immigration is the movement of individuals into a population."
+},
+{
+    id: 1376,
+    course: "BIO111",
+    topic: "Conservation Biology",
+    difficulty: "Easy",
+    question: "Which term describes the disappearance of all members of a species?",
+    options: {
+        A: "Adaptation",
+        B: "Migration",
+        C: "Extinction",
+        D: "Succession"
+    },
+    answer: "C",
+    explanation: "Extinction occurs when no living individuals of a species remain."
+},
+{
+    id: 1377,
+    course: "BIO111",
+    topic: "Cell Structure and Function",
+    difficulty: "Difficult",
+    question: "Which organelle contains enzymes that break down hydrogen peroxide?",
+    options: {
+        A: "Peroxisome",
+        B: "Ribosome",
+        C: "Nucleolus",
+        D: "Golgi apparatus"
+    },
+    answer: "A",
+    explanation: "Peroxisomes contain catalase and other enzymes involved in peroxide breakdown and oxidative metabolism."
+},
+{
+    id: 1378,
+    course: "BIO111",
+    topic: "Biological Molecules",
+    difficulty: "Difficult",
+    question: "Which bond links adjacent nucleotides in the sugar-phosphate backbone of DNA?",
+    options: {
+        A: "Hydrogen bond",
+        B: "Peptide bond",
+        C: "Ionic bond",
+        D: "Phosphodiester bond"
+    },
+    answer: "D",
+    explanation: "Phosphodiester bonds connect the 3' hydroxyl group of one sugar to the 5' phosphate group of the next nucleotide."
+},
+{
+    id: 1379,
+    course: "BIO111",
+    topic: "Enzymes",
+    difficulty: "Difficult",
+    question: "An enzyme reaction has a Vmax of 80 units. What is its expected velocity when substrate concentration equals Km?",
+    options: {
+        A: "80 units",
+        B: "40 units",
+        C: "20 units",
+        D: "160 units"
+    },
+    answer: "B",
+    explanation: "At [S] = Km, the Michaelis-Menten velocity is Vmax/2 = 80/2 = 40 units."
+},
+{
+    id: 1380,
+    course: "BIO111",
+    topic: "Cell Membrane and Transport",
+    difficulty: "Difficult",
+    question: "Which type of membrane protein provides a hydrophilic pathway for ions to cross a membrane?",
+    options: {
+        A: "Structural collagen",
+        B: "Histone",
+        C: "Ion channel",
+        D: "DNA polymerase"
+    },
+    answer: "C",
+    explanation: "Ion channels form selective hydrophilic pathways that allow particular ions to cross membranes."
+},
+{
+    id: 1381,
+    course: "BIO111",
+    topic: "Cell Division",
+    difficulty: "Difficult",
+    question: "A diploid cell has 2n = 16 chromosomes. How many chromosomes are present in each cell after meiosis II?",
+    options: {
+        A: "8",
+        B: "16",
+        C: "32",
+        D: "4"
+    },
+    answer: "A",
+    explanation: "Meiosis reduces the chromosome number by half. Each resulting haploid cell contains 8 chromosomes."
+},
+{
+    id: 1382,
+    course: "BIO111",
+    topic: "Genetics",
+    difficulty: "Difficult",
+    question: "Which enzyme joins Okazaki fragments during DNA replication?",
+    options: {
+        A: "Helicase",
+        B: "Primase",
+        C: "DNA polymerase",
+        D: "DNA ligase"
+    },
+    answer: "D",
+    explanation: "DNA ligase seals breaks in the sugar-phosphate backbone, joining Okazaki fragments on the lagging strand."
+},
+{
+    id: 1383,
+    course: "BIO111",
+    topic: "Mendelian Inheritance",
+    difficulty: "Difficult",
+    question: "In a cross Aa × Aa, assuming complete dominance, what is the probability of an offspring being heterozygous?",
+    options: {
+        A: "1/4",
+        B: "1/2",
+        C: "3/4",
+        D: "1"
+    },
+    answer: "B",
+    explanation: "The genotypic ratio is 1 AA : 2 Aa : 1 aa, so the probability of Aa is 2/4 = 1/2."
+},
+{
+    id: 1384,
+    course: "BIO111",
+    topic: "Evolution",
+    difficulty: "Difficult",
+    question: "Which evolutionary process is most likely to introduce a completely new allele into a population?",
+    options: {
+        A: "Natural selection",
+        B: "Genetic drift",
+        C: "Mutation",
+        D: "Non-random mating"
+    },
+    answer: "C",
+    explanation: "Mutation creates new genetic variants and is the ultimate source of new alleles."
+},
+{
+    id: 1385,
+    course: "BIO111",
+    topic: "Classification of Living Things",
+    difficulty: "Difficult",
+    question: "Which feature is most useful for distinguishing homologous structures from analogous structures?",
+    options: {
+        A: "Similar evolutionary origin",
+        B: "Identical function",
+        C: "Equal body size",
+        D: "Identical habitat"
+    },
+    answer: "A",
+    explanation: "Homologous structures share an evolutionary origin, even when their functions differ."
+},
+{
+    id: 1386,
+    course: "BIO111",
+    topic: "Diversity of Life",
+    difficulty: "Difficult",
+    question: "Which level of biodiversity refers to variation among individuals of the same species?",
+    options: {
+        A: "Ecosystem diversity",
+        B: "Community diversity",
+        C: "Species richness",
+        D: "Genetic diversity"
+    },
+    answer: "D",
+    explanation: "Genetic diversity describes variation in genetic information among individuals and populations of a species."
+},
+{
+    id: 1387,
+    course: "BIO111",
+    topic: "Viruses",
+    difficulty: "Difficult",
+    question: "What is the main role of the viral capsid?",
+    options: {
+        A: "To carry out cellular respiration",
+        B: "To protect the viral genome and assist in delivery",
+        C: "To synthesize ATP independently",
+        D: "To produce ribosomes"
+    },
+    answer: "B",
+    explanation: "The capsid protects the viral nucleic acid and contributes to attachment or entry in many viruses."
+},
+{
+    id: 1388,
+    course: "BIO111",
+    topic: "Bacteria and Archaea",
+    difficulty: "Difficult",
+    question: "Which process transfers bacterial DNA from one cell to another through a bacteriophage?",
+    options: {
+        A: "Transformation",
+        B: "Conjugation",
+        C: "Transduction",
+        D: "Translation"
+    },
+    answer: "C",
+    explanation: "Transduction is the transfer of bacterial genetic material by bacteriophages."
+},
+{
+    id: 1389,
+    course: "BIO111",
+    topic: "Protists",
+    difficulty: "Difficult",
+    question: "Which structure is responsible for photosynthesis in photosynthetic protists?",
+    options: {
+        A: "Chloroplast",
+        B: "Lysosome",
+        C: "Contractile vacuole",
+        D: "Centrosome"
+    },
+    answer: "A",
+    explanation: "Chloroplasts contain photosynthetic pigments and the machinery for photosynthesis in photosynthetic protists."
+},
+{
+    id: 1390,
+    course: "BIO111",
+    topic: "Fungi",
+    difficulty: "Difficult",
+    question: "Which statement best describes the mycelium of a typical fungus?",
+    options: {
+        A: "A collection of animal cells",
+        B: "A single reproductive spore",
+        C: "A photosynthetic tissue",
+        D: "A network of branching hyphae"
+    },
+    answer: "D",
+    explanation: "A mycelium is the network of branching hyphae that forms the vegetative body of many fungi."
+},
+{
+    id: 1391,
+    course: "BIO111",
+    topic: "Plant Biology",
+    difficulty: "Difficult",
+    question: "Which tissue is responsible for secondary growth in many woody plants?",
+    options: {
+        A: "Apical meristem",
+        B: "Vascular cambium",
+        C: "Root cap",
+        D: "Epidermis"
+    },
+    answer: "B",
+    explanation: "The vascular cambium produces secondary xylem and secondary phloem, increasing stem and root thickness."
+},
+{
+    id: 1392,
+    course: "BIO111",
+    topic: "Animal Biology",
+    difficulty: "Difficult",
+    question: "Which type of epithelial tissue is specialized for rapid diffusion in the alveoli?",
+    options: {
+        A: "Stratified squamous",
+        B: "Transitional",
+        C: "Simple squamous",
+        D: "Stratified cuboidal"
+    },
+    answer: "C",
+    explanation: "Simple squamous epithelium is thin and permits rapid diffusion of respiratory gases."
+},
+{
+    id: 1393,
+    course: "BIO111",
+    topic: "Nutrition",
+    difficulty: "Difficult",
+    question: "Which enzyme is responsible for breaking down triglycerides into fatty acids and monoglycerides?",
+    options: {
+        A: "Pancreatic lipase",
+        B: "Pepsin",
+        C: "Amylase",
+        D: "Trypsin"
+    },
+    answer: "A",
+    explanation: "Pancreatic lipase hydrolyses dietary triglycerides, producing fatty acids and monoglycerides."
+},
+{
+    id: 1394,
+    course: "BIO111",
+    topic: "Cellular Respiration",
+    difficulty: "Difficult",
+    question: "Which molecule carries high-energy electrons from glycolysis toward the electron transport chain?",
+    options: {
+        A: "ATP only",
+        B: "Carbon dioxide",
+        C: "Glucose",
+        D: "NADH"
+    },
+    answer: "D",
+    explanation: "NADH carries high-energy electrons generated during glycolysis and other stages of respiration."
+},
+{
+    id: 1395,
+    course: "BIO111",
+    topic: "Transport in Living Organisms",
+    difficulty: "Difficult",
+    question: "Which blood vessel carries blood from the digestive organs to the liver?",
+    options: {
+        A: "Pulmonary vein",
+        B: "Hepatic portal vein",
+        C: "Renal artery",
+        D: "Aorta"
+    },
+    answer: "B",
+    explanation: "The hepatic portal vein transports nutrient-rich blood from the digestive organs to the liver."
+},
+{
+    id: 1396,
+    course: "BIO111",
+    topic: "Excretion",
+    difficulty: "Difficult",
+    question: "Which substance is normally almost completely reabsorbed from the filtrate in a healthy kidney when blood glucose is within the normal range?",
+    options: {
+        A: "Creatinine",
+        B: "Urea",
+        C: "Glucose",
+        D: "Inulin"
+    },
+    answer: "C",
+    explanation: "Filtered glucose is normally reabsorbed in the proximal tubule, provided its filtered load does not exceed the renal transport capacity."
+},
+{
+    id: 1397,
+    course: "BIO111",
+    topic: "Coordination and Control",
+    difficulty: "Difficult",
+    question: "Which part of the brain regulates body temperature and helps control hunger and thirst?",
+    options: {
+        A: "Hypothalamus",
+        B: "Cerebellum",
+        C: "Occipital lobe",
+        D: "Medulla oblongata"
+    },
+    answer: "A",
+    explanation: "The hypothalamus plays a central role in temperature regulation, hunger, thirst, and endocrine control."
+},
+{
+    id: 1398,
+    course: "BIO111",
+    topic: "Reproduction",
+    difficulty: "Difficult",
+    question: "Which structure in the human male stores sperm and allows them to mature?",
+    options: {
+        A: "Prostate gland",
+        B: "Seminal vesicle",
+        C: "Urethra",
+        D: "Epididymis"
+    },
+    answer: "D",
+    explanation: "Sperm mature and are stored in the epididymis after production in the testes."
+},
+{
+    id: 1399,
+    course: "BIO111",
+    topic: "Ecology",
+    difficulty: "Difficult",
+    question: "The relationship between a tapeworm and its human host is an example of:",
+    options: {
+        A: "Mutualism",
+        B: "Parasitism",
+        C: "Commensalism",
+        D: "Competition"
+    },
+    answer: "B",
+    explanation: "The tapeworm benefits while the host is harmed, which characterizes parasitism."
+},
+{
+    id: 1400,
+    course: "BIO111",
+    topic: "Ecosystems",
+    difficulty: "Difficult",
+    question: "Which ecological pyramid is always upright when representing energy flow?",
+    options: {
+        A: "Pyramid of numbers",
+        B: "Pyramid of biomass",
+        C: "Pyramid of energy",
+        D: "Pyramid of organism size"
+    },
+    answer: "C",
+    explanation: "Energy decreases at successive trophic levels because energy is lost during transfer and metabolism."
+},
+{
+    id: 1401,
+    course: "BIO111",
+    topic: "Population Ecology",
+    difficulty: "Difficult",
+    question: "A population contains 1,200 individuals. If 120 individuals die during one year, what is the annual mortality rate as a percentage of the initial population?",
+    options: {
+        A: "10%",
+        B: "12%",
+        C: "15%",
+        D: "20%"
+    },
+    answer: "A",
+    explanation: "Mortality rate = (120 / 1,200) × 100 = 10%."
+},
+{
+    id: 1402,
+    course: "BIO111",
+    topic: "Conservation Biology",
+    difficulty: "Difficult",
+    question: "Which practice directly helps reduce the loss of biodiversity caused by overfishing?",
+    options: {
+        A: "Increasing fishing effort without limits",
+        B: "Removing all breeding fish",
+        C: "Destroying nursery habitats",
+        D: "Establishing catch limits and protected marine areas"
+    },
+    answer: "D",
+    explanation: "Catch limits and marine protected areas help maintain breeding populations and allow fish stocks to recover."
+},
+{
+    id: 1403,
+    course: "BIO111",
+    topic: "Cell Structure and Function",
+    difficulty: "Advanced",
+    question: "A protein synthesized on free cytosolic ribosomes is most likely to remain in the cytosol if it:",
+    options: {
+        A: "Contains a mitochondrial targeting sequence",
+        B: "Lacks a specific organelle-targeting signal",
+        C: "Contains a signal peptide for secretion",
+        D: "Contains a nuclear localization signal"
+    },
+    answer: "B",
+    explanation: "Proteins without targeting signals generally remain in the cytosol after synthesis on free ribosomes."
+},
+{
+    id: 1404,
+    course: "BIO111",
+    topic: "Biological Molecules",
+    difficulty: "Advanced",
+    question: "A DNA sample contains 30% thymine. Assuming double-stranded DNA, what percentage is guanine?",
+    options: {
+        A: "30%",
+        B: "40%",
+        C: "20%",
+        D: "10%"
+    },
+    answer: "C",
+    explanation: "Adenine is also 30%. Therefore G + C = 40%, and guanine = 20%."
+},
+{
+    id: 1405,
+    course: "BIO111",
+    topic: "Enzymes",
+    difficulty: "Advanced",
+    question: "A reaction follows Michaelis-Menten kinetics. If Vmax = 150 μmol/min, Km = 5 mmol/L, and substrate concentration is 5 mmol/L, what is the initial velocity?",
+    options: {
+        A: "75 μmol/min",
+        B: "150 μmol/min",
+        C: "50 μmol/min",
+        D: "300 μmol/min"
+    },
+    answer: "A",
+    explanation: "When [S] = Km, v = Vmax/2 = 150/2 = 75 μmol/min."
+},
+{
+    id: 1406,
+    course: "BIO111",
+    topic: "Cell Membrane and Transport",
+    difficulty: "Advanced",
+    question: "A membrane transporter moves two substances in the same direction across a membrane. This mechanism is called:",
+    options: {
+        A: "Antiport",
+        B: "Uniport",
+        C: "Simple diffusion",
+        D: "Symport"
+    },
+    answer: "D",
+    explanation: "A symporter transports two or more different substances in the same direction across a membrane."
+},
+{
+    id: 1407,
+    course: "BIO111",
+    topic: "Cell Division",
+    difficulty: "Advanced",
+    question: "A species has 2n = 20. How many chromosomes and chromatids are present in each cell at metaphase II of meiosis?",
+    options: {
+        A: "20 chromosomes and 20 chromatids",
+        B: "10 chromosomes and 20 chromatids",
+        C: "20 chromosomes and 40 chromatids",
+        D: "10 chromosomes and 10 chromatids"
+    },
+    answer: "B",
+    explanation: "After meiosis I, each cell has 10 chromosomes, each consisting of two sister chromatids, giving 20 chromatids."
+},
+{
+    id: 1408,
+    course: "BIO111",
+    topic: "Genetics",
+    difficulty: "Advanced",
+    question: "During DNA replication, which enzyme separates the two parental DNA strands?",
+    options: {
+        A: "DNA ligase",
+        B: "RNA polymerase",
+        C: "Helicase",
+        D: "Peptidase"
+    },
+    answer: "C",
+    explanation: "Helicase unwinds the DNA double helix and separates the two strands by disrupting hydrogen bonds between bases."
+},
+{
+    id: 1409,
+    course: "BIO111",
+    topic: "Mendelian Inheritance",
+    difficulty: "Advanced",
+    question: "In a cross AaBb × aabb, assuming independent assortment, what proportion of offspring is expected to have genotype AaBb?",
+    options: {
+        A: "1/2",
+        B: "1/8",
+        C: "1/16",
+        D: "1/4"
+    },
+    answer: "D",
+    explanation: "The AaBb parent produces four equally likely gametes. Only AB combines with ab to produce AaBb, giving a probability of 1/4."
+},
+{
+    id: 1410,
+    course: "BIO111",
+    topic: "Evolution",
+    difficulty: "Advanced",
+    question: "In a population, an allele has a frequency of 0.7. Assuming two alleles at the locus, what is the frequency of the alternative allele?",
+    options: {
+        A: "0.7",
+        B: "0.3",
+        C: "1.7",
+        D: "0.49"
+    },
+    answer: "B",
+    explanation: "For two alleles, p + q = 1. Therefore q = 1 − 0.7 = 0.3."
+},
+{
+    id: 1411,
+    course: "BIO111",
+    topic: "Classification of Living Things",
+    difficulty: "Advanced",
+    question: "In a phylogenetic tree, two taxa that share an immediate common ancestor are described as:",
+    options: {
+        A: "Sister taxa",
+        B: "Unrelated taxa",
+        C: "Analogous taxa",
+        D: "Extinct taxa"
+    },
+    answer: "A",
+    explanation: "Sister taxa are two lineages that share an immediate common ancestor on a phylogenetic tree."
+},
+{
+    id: 1412,
+    course: "BIO111",
+    topic: "Diversity of Life",
+    difficulty: "Advanced",
+    question: "A community has 10 species, but one species accounts for 90% of all individuals. Which statement is most appropriate?",
+    options: {
+        A: "Species richness is zero.",
+        B: "All species have equal abundance.",
+        C: "Species evenness is relatively low.",
+        D: "There is no species diversity."
+    },
+    answer: "C",
+    explanation: "The community has 10 species, but the strong dominance of one species indicates low evenness."
+},
+{
+    id: 1413,
+    course: "BIO111",
+    topic: "Viruses",
+    difficulty: "Advanced",
+    question: "A positive-sense single-stranded RNA virus can generally use its genome directly as:",
+    options: {
+        A: "A DNA template",
+        B: "A bacterial chromosome",
+        C: "A ribosomal subunit",
+        D: "Messenger RNA for translation"
+    },
+    answer: "D",
+    explanation: "Positive-sense viral RNA has the same coding orientation as mRNA and can generally be translated by host ribosomes."
+},
+{
+    id: 1414,
+    course: "BIO111",
+    topic: "Bacteria and Archaea",
+    difficulty: "Advanced",
+    question: "A bacterium acquires an antibiotic-resistance gene carried on a plasmid from another bacterium through direct contact. Which process is involved?",
+    options: {
+        A: "Transduction",
+        B: "Conjugation",
+        C: "Transformation",
+        D: "Transcription"
+    },
+    answer: "B",
+    explanation: "Conjugation transfers genetic material between bacterial cells through direct contact, often involving plasmids."
+},
+{
+    id: 1415,
+    course: "BIO111",
+    topic: "Protists",
+    difficulty: "Advanced",
+    question: "Which statement correctly describes the role of the macronucleus in Paramecium?",
+    options: {
+        A: "It controls many routine metabolic and cellular activities.",
+        B: "It produces all the organism's cilia directly.",
+        C: "It functions only during sexual reproduction.",
+        D: "It carries out photosynthesis."
+    },
+    answer: "A",
+    explanation: "The macronucleus controls routine gene expression and metabolic activities, while the micronucleus is mainly involved in genetic exchange and reproduction."
+},
+{
+    id: 1416,
+    course: "BIO111",
+    topic: "Fungi",
+    difficulty: "Advanced",
+    question: "In fungal reproduction, plasmogamy refers to the:",
+    options: {
+        A: "Fusion of two nuclei",
+        B: "Production of haploid spores",
+        C: "Fusion of cytoplasm from compatible cells",
+        D: "Separation of chromosomes"
+    },
+    answer: "C",
+    explanation: "Plasmogamy is the fusion of cytoplasm between compatible fungal cells. Nuclear fusion, or karyogamy, occurs separately."
+},
+{
+    id: 1417,
+    course: "BIO111",
+    topic: "Plant Biology",
+    difficulty: "Advanced",
+    question: "A plant is placed in dry soil. Which response helps reduce excessive water loss?",
+    options: {
+        A: "Permanent opening of all stomata",
+        B: "Increased stomatal closure",
+        C: "Immediate loss of the cuticle",
+        D: "Increased leaf surface exposure"
+    },
+    answer: "B",
+    explanation: "Water stress promotes abscisic acid signalling and stomatal closure, reducing transpiration."
+},
+{
+    id: 1418,
+    course: "BIO111",
+    topic: "Animal Biology",
+    difficulty: "Advanced",
+    question: "Which mechanism allows oxygen to move from the alveoli into pulmonary capillary blood?",
+    options: {
+        A: "Active transport",
+        B: "Endocytosis",
+        C: "Osmosis",
+        D: "Diffusion down a partial-pressure gradient"
+    },
+    answer: "D",
+    explanation: "Oxygen diffuses from the alveoli, where its partial pressure is higher, into blood, where its partial pressure is lower."
+},
+{
+    id: 1419,
+    course: "BIO111",
+    topic: "Nutrition",
+    difficulty: "Advanced",
+    question: "Which statement best describes the role of bile salts in fat digestion?",
+    options: {
+        A: "They emulsify fats and increase the surface area available to lipase.",
+        B: "They hydrolyse peptide bonds.",
+        C: "They convert glucose into glycogen.",
+        D: "They directly produce pancreatic enzymes."
+    },
+    answer: "A",
+    explanation: "Bile salts emulsify large fat droplets into smaller droplets, increasing the surface area for pancreatic lipase."
+},
+{
+    id: 1420,
+    course: "BIO111",
+    topic: "Cellular Respiration",
+    difficulty: "Advanced",
+    question: "A mitochondrial poison inhibits cytochrome c oxidase. Which immediate effect is expected?",
+    options: {
+        A: "Increased oxygen consumption",
+        B: "Direct acceleration of glycolysis",
+        C: "Inhibition of electron transfer to oxygen",
+        D: "Increased ATP production by oxidative phosphorylation"
+    },
+    answer: "C",
+    explanation: "Cytochrome c oxidase transfers electrons to oxygen. Inhibiting it blocks the terminal step of the electron transport chain."
+},
+{
+    id: 1421,
+    course: "BIO111",
+    topic: "Transport in Living Organisms",
+    difficulty: "Advanced",
+    question: "A person has a cardiac output of 5 L/min and a heart rate of 100 beats/min. What is the stroke volume?",
+    options: {
+        A: "20 mL/beat",
+        B: "50 mL/beat",
+        C: "100 mL/beat",
+        D: "500 mL/beat"
+    },
+    answer: "B",
+    explanation: "Stroke volume = cardiac output / heart rate = 5 L/min ÷ 100 beats/min = 0.05 L/beat = 50 mL/beat."
+},
+{
+    id: 1422,
+    course: "BIO111",
+    topic: "Excretion",
+    difficulty: "Advanced",
+    question: "A person produces 1.5 mL of urine per minute. What is the urine volume produced in 24 hours?",
+    options: {
+        A: "720 mL",
+        B: "1,500 mL",
+        C: "1,800 mL",
+        D: "2,160 mL"
+    },
+    answer: "D",
+    explanation: "Volume = 1.5 mL/min × 60 min/hour × 24 hours = 2,160 mL."
+},
+{
+    id: 1423,
+    course: "BIO111",
+    topic: "Coordination and Control",
+    difficulty: "Advanced",
+    question: "The absolute refractory period of a neuron is mainly caused by:",
+    options: {
+        A: "Inactivation of voltage-gated sodium channels",
+        B: "Permanent opening of calcium channels",
+        C: "Complete loss of potassium ions",
+        D: "The disappearance of the cell membrane"
+    },
+    answer: "A",
+    explanation: "After opening, voltage-gated sodium channels become inactivated and cannot reopen until the membrane repolarizes sufficiently."
+},
+{
+    id: 1424,
+    course: "BIO111",
+    topic: "Reproduction",
+    difficulty: "Advanced",
+    question: "In flowering plants, the fusion of one sperm nucleus with the two polar nuclei produces the:",
+    options: {
+        A: "Zygote",
+        B: "Seed coat",
+        C: "Triploid endosperm nucleus",
+        D: "Pollen tube"
+    },
+    answer: "C",
+    explanation: "During double fertilization, one sperm nucleus fuses with the two polar nuclei to form the usually triploid primary endosperm nucleus."
+},
+{
+    id: 1425,
+    course: "BIO111",
+    topic: "Ecology",
+    difficulty: "Advanced",
+    question: "A species with a narrow range of environmental tolerance is most accurately described as:",
+    options: {
+        A: "A generalist",
+        B: "A specialist",
+        C: "A decomposer",
+        D: "A producer"
+    },
+    answer: "B",
+    explanation: "Specialist species have relatively narrow ecological requirements and often tolerate a limited range of conditions."
+},
+{
+    id: 1426,
+    course: "BIO111",
+    topic: "Ecosystems",
+    difficulty: "Advanced",
+    question: "If producers store 20,000 kJ of energy and approximately 10% is transferred to primary consumers, how much energy reaches the primary consumers?",
+    options: {
+        A: "200 kJ",
+        B: "20,000 kJ",
+        C: "200,000 kJ",
+        D: "2,000 kJ"
+    },
+    answer: "D",
+    explanation: "Energy transferred = 10% × 20,000 kJ = 2,000 kJ."
+},
+{
+    id: 1427,
+    course: "BIO111",
+    topic: "Population Ecology",
+    difficulty: "Advanced",
+    question: "A population grows from 400 to 484 individuals over a period. What is the percentage increase relative to its initial size?",
+    options: {
+        A: "21%",
+        B: "18%",
+        C: "24%",
+        D: "84%"
+    },
+    answer: "A",
+    explanation: "Percentage increase = ((484 − 400) / 400) × 100 = 21%."
+},
+{
+    id: 1428,
+    course: "BIO111",
+    topic: "Conservation Biology",
+    difficulty: "Advanced",
+    question: "The minimum viable population concept is concerned with:",
+    options: {
+        A: "The largest possible population size",
+        B: "The number of species in a habitat",
+        C: "The smallest population size likely to persist over a specified period under stated conditions",
+        D: "The number of predators in an ecosystem"
+    },
+    answer: "C",
+    explanation: "Minimum viable population estimates the smallest population size with a specified probability of persistence over a defined period."
+},
+{
+    id: 1429,
+    course: "BIO111",
+    topic: "Cell Structure and Function",
+    difficulty: "Advanced",
+    question: "A drug prevents vesicles from fusing with the plasma membrane. Which process would be most directly affected?",
+    options: {
+        A: "DNA replication",
+        B: "Exocytosis",
+        C: "Glycolysis",
+        D: "Chromosome condensation"
+    },
+    answer: "B",
+    explanation: "Exocytosis requires secretory vesicles to fuse with the plasma membrane and release their contents."
+},
+{
+    id: 1430,
+    course: "BIO111",
+    topic: "Biological Molecules",
+    difficulty: "Advanced",
+    question: "Which statement about a competitive enzyme inhibitor is correct?",
+    options: {
+        A: "It permanently destroys the substrate.",
+        B: "It always lowers Vmax.",
+        C: "It binds only to the enzyme-substrate complex.",
+        D: "It competes with the substrate for the active site."
+    },
+    answer: "D",
+    explanation: "A competitive inhibitor competes with the substrate for binding at the enzyme's active site."
+},
+{
+    id: 1431,
+    course: "BIO111",
+    topic: "Enzymes",
+    difficulty: "Advanced",
+    question: "An enzyme has a Km of 2 mmol/L. What substrate concentration is required to achieve 75% of Vmax under Michaelis-Menten conditions?",
+    options: {
+        A: "2 mmol/L",
+        B: "4 mmol/L",
+        C: "6 mmol/L",
+        D: "8 mmol/L"
+    },
+    answer: "B",
+    explanation: "Using v/Vmax = [S]/(Km + [S]), 0.75 = [S]/(2 + [S]). Solving gives [S] = 6 mmol/L."
+},
+{
+    id: 1432,
+    course: "BIO111",
+    topic: "Cell Membrane and Transport",
+    difficulty: "Advanced",
+    question: "A cell uses the sodium gradient established by the sodium-potassium pump to transport glucose into the cell. This is an example of:",
+    options: {
+        A: "Simple diffusion",
+        B: "Primary active transport of glucose",
+        C: "Secondary active transport",
+        D: "Osmosis"
+    },
+    answer: "C",
+    explanation: "The sodium-glucose cotransporter uses energy stored in the sodium electrochemical gradient, making it secondary active transport."
+},
+{
+    id: 1433,
+    course: "BIO111",
+    topic: "Cell Division",
+    difficulty: "Advanced",
+    question: "A cell with 2n = 12 has completed DNA replication but has not yet entered meiosis I. How many DNA molecules does it contain if each chromatid contains one DNA molecule?",
+    options: {
+        A: "24",
+        B: "12",
+        C: "6",
+        D: "48"
+    },
+    answer: "A",
+    explanation: "After DNA replication, each of the 12 chromosomes consists of two sister chromatids, giving 24 DNA molecules."
+},
+{
+    id: 1434,
+    course: "BIO111",
+    topic: "Genetics",
+    difficulty: "Advanced",
+    question: "A mutation changes a codon from GAA to GUA. If GAA codes for glutamic acid and GUA codes for valine, the mutation is:",
+    options: {
+        A: "Silent",
+        B: "Nonsense",
+        C: "Frameshift",
+        D: "Missense"
+    },
+    answer: "D",
+    explanation: "A missense mutation changes a codon so that a different amino acid is incorporated into the protein."
+},
+{
+    id: 1435,
+    course: "BIO111",
+    topic: "Mendelian Inheritance",
+    difficulty: "Advanced",
+    question: "In a cross AaBb × AaBb with independent assortment, what is the probability of an offspring being aaB_?",
+    options: {
+        A: "1/16",
+        B: "3/16",
+        C: "4/16",
+        D: "9/16"
+    },
+    answer: "B",
+    explanation: "The probability of aa is 1/4, while the probability of B_ is 3/4. Therefore, 1/4 × 3/4 = 3/16."
+},
+{
+    id: 1436,
+    course: "BIO111",
+    topic: "Evolution",
+    difficulty: "Advanced",
+    question: "Under Hardy-Weinberg equilibrium, p = 0.6 and q = 0.4. What proportion of the population is expected to be heterozygous?",
+    options: {
+        A: "0.16",
+        B: "0.36",
+        C: "0.48",
+        D: "0.64"
+    },
+    answer: "C",
+    explanation: "The heterozygote frequency is 2pq = 2 × 0.6 × 0.4 = 0.48."
+},
+{
+    id: 1437,
+    course: "BIO111",
+    topic: "Classification of Living Things",
+    difficulty: "Advanced",
+    question: "A taxon that groups organisms based on similar features but not necessarily common ancestry is best described as:",
+    options: {
+        A: "An artificial classification group",
+        B: "A monophyletic clade",
+        C: "A sister group",
+        D: "A natural evolutionary lineage"
+    },
+    answer: "A",
+    explanation: "Artificial classification may group organisms using selected similarities without accurately reflecting their evolutionary relationships."
+},
+{
+    id: 1438,
+    course: "BIO111",
+    topic: "Diversity of Life",
+    difficulty: "Advanced",
+    question: "Which index is commonly used to measure species diversity by considering the relative abundance of species?",
+    options: {
+        A: "Mitotic index",
+        B: "Refractive index",
+        C: "Body mass index",
+        D: "Simpson's diversity index"
+    },
+    answer: "D",
+    explanation: "Simpson's diversity index uses species proportions to describe diversity and dominance within a community."
+},
+{
+    id: 1439,
+    course: "BIO111",
+    topic: "Viruses",
+    difficulty: "Advanced",
+    question: "Which statement best describes antigenic drift in influenza viruses?",
+    options: {
+        A: "Exchange of complete chromosomes between bacteria",
+        B: "Gradual accumulation of mutations in viral antigen genes",
+        C: "Fusion of two different fungal cells",
+        D: "Complete loss of the viral genome"
+    },
+    answer: "B",
+    explanation: "Antigenic drift results from gradual mutations in genes encoding viral surface antigens, allowing changes in immune recognition."
+},
+{
+    id: 1440,
+    course: "BIO111",
+    topic: "Bacteria and Archaea",
+    difficulty: "Advanced",
+    question: "Which feature distinguishes many archaea from bacteria?",
+    options: {
+        A: "Presence of ribosomes",
+        B: "Presence of DNA",
+        C: "Ether-linked membrane lipids",
+        D: "Ability to reproduce"
+    },
+    answer: "C",
+    explanation: "Many archaea possess ether-linked isoprenoid membrane lipids, unlike the ester-linked fatty acid lipids typical of bacteria."
+},
+{
+    id: 1441,
+    course: "BIO111",
+    topic: "Protists",
+    difficulty: "Advanced",
+    question: "In the life cycle of Plasmodium, merozoites primarily infect:",
+    options: {
+        A: "Red blood cells",
+        B: "Mosquito eggs",
+        C: "Human neurons",
+        D: "Plant cells"
+    },
+    answer: "A",
+    explanation: "Merozoites released from the liver stage invade red blood cells, where further asexual multiplication occurs."
+},
+{
+    id: 1442,
+    course: "BIO111",
+    topic: "Fungi",
+    difficulty: "Advanced",
+    question: "A fungus reproduces sexually and forms a dikaryotic stage. What does dikaryotic mean?",
+    options: {
+        A: "A cell without genetic material",
+        B: "A cell with no cytoplasm",
+        C: "A cell containing one diploid nucleus",
+        D: "A cell containing two genetically distinct haploid nuclei"
+    },
+    answer: "D",
+    explanation: "A dikaryotic cell contains two separate haploid nuclei, commonly represented as n + n."
+},
+{
+    id: 1443,
+    course: "BIO111",
+    topic: "Plant Biology",
+    difficulty: "Advanced",
+    question: "A plant's water potential is lower in the root hair cell than in the surrounding soil. What is the expected movement of water?",
+    options: {
+        A: "From the root hair into the soil",
+        B: "From the soil into the root hair",
+        C: "No movement is possible",
+        D: "Water moves only through active transport"
+    },
+    answer: "B",
+    explanation: "Water moves by osmosis from the higher water potential in the soil to the lower water potential in the root hair cell."
+},
+{
+    id: 1444,
+    course: "BIO111",
+    topic: "Animal Biology",
+    difficulty: "Advanced",
+    question: "Which structure in the human kidney is primarily responsible for filtering blood plasma?",
+    options: {
+        A: "Collecting duct",
+        B: "Distal convoluted tubule",
+        C: "Glomerulus",
+        D: "Ureter"
+    },
+    answer: "C",
+    explanation: "The glomerular capillaries filter water and small solutes from blood into Bowman's capsule."
+},
+{
+    id: 1445,
+    course: "BIO111",
+    topic: "Nutrition",
+    difficulty: "Advanced",
+    question: "Which vitamin deficiency is most directly associated with impaired blood clotting?",
+    options: {
+        A: "Vitamin K",
+        B: "Vitamin C",
+        C: "Vitamin B1",
+        D: "Vitamin E"
+    },
+    answer: "A",
+    explanation: "Vitamin K is needed for normal activation of several clotting factors."
+},
+{
+    id: 1446,
+    course: "BIO111",
+    topic: "Cellular Respiration",
+    difficulty: "Advanced",
+    question: "If oxidative phosphorylation produces 26 ATP and substrate-level phosphorylation produces 4 ATP, what is the total ATP yield?",
+    options: {
+        A: "22 ATP",
+        B: "26 ATP",
+        C: "28 ATP",
+        D: "30 ATP"
+    },
+    answer: "D",
+    explanation: "Total ATP = 26 + 4 = 30 ATP. This question uses the stated yields rather than assuming a universal ATP yield for glucose."
+},
+{
+    id: 1447,
+    course: "BIO111",
+    topic: "Transport in Living Organisms",
+    difficulty: "Advanced",
+    question: "A blood vessel has a radius that decreases substantially. According to Poiseuille's law, resistance to flow is proportional to:",
+    options: {
+        A: "The fourth power of radius",
+        B: "The inverse fourth power of radius",
+        C: "The square of radius",
+        D: "The inverse of blood density only"
+    },
+    answer: "B",
+    explanation: "For laminar flow in a cylindrical vessel, resistance is proportional to 1/r⁴. A small reduction in radius can greatly increase resistance."
+},
+{
+    id: 1448,
+    course: "BIO111",
+    topic: "Excretion",
+    difficulty: "Advanced",
+    question: "A substance has a glomerular filtration rate of 120 mL/min and a plasma concentration of 2 mg/mL. What is its filtered load per minute?",
+    options: {
+        A: "60 mg/min",
+        B: "120 mg/min",
+        C: "240 mg/min",
+        D: "480 mg/min"
+    },
+    answer: "C",
+    explanation: "Filtered load = GFR × plasma concentration = 120 mL/min × 2 mg/mL = 240 mg/min."
+},
+{
+    id: 1449,
+    course: "BIO111",
+    topic: "Coordination and Control",
+    difficulty: "Advanced",
+    question: "Which brain region is particularly important for regulating breathing and heart rate?",
+    options: {
+        A: "Medulla oblongata",
+        B: "Occipital lobe",
+        C: "Cerebellar cortex",
+        D: "Corpus callosum"
+    },
+    answer: "A",
+    explanation: "The medulla oblongata contains important autonomic centres involved in regulating respiration and cardiovascular activity."
+},
+{
+    id: 1450,
+    course: "BIO111",
+    topic: "Reproduction",
+    difficulty: "Advanced",
+    question: "In humans, the placenta facilitates exchange between maternal and fetal circulations. Which statement is correct?",
+    options: {
+        A: "Maternal and fetal blood normally mix freely.",
+        B: "The placenta produces all fetal blood cells.",
+        C: "The umbilical arteries carry oxygenated blood from the placenta to the fetus.",
+        D: "Maternal and fetal blood are normally separated by a placental barrier."
+    },
+    answer: "D",
+    explanation: "The placental barrier separates maternal and fetal blood while allowing exchange of gases, nutrients, and waste products. The umbilical vein carries oxygenated blood toward the fetus."
+},
+{
+    id: 1451,
+    course: "BIO111",
+    topic: "Introduction to Biology",
+    difficulty: "Easy",
+    question: "Which branch of biology focuses on the study of microorganisms?",
+    options: {
+        A: "Ecology",
+        B: "Microbiology",
+        C: "Anatomy",
+        D: "Taxonomy"
+    },
+    answer: "B",
+    explanation: "Microbiology is the branch of biology concerned with microorganisms such as bacteria, fungi, and microscopic protists."
+},
+{
+    id: 1452,
+    course: "BIO111",
+    topic: "Characteristics of Living Things",
+    difficulty: "Easy",
+    question: "Which characteristic enables organisms to maintain relatively stable internal conditions?",
+    options: {
+        A: "Reproduction",
+        B: "Evolution",
+        C: "Locomotion",
+        D: "Homeostasis"
+    },
+    answer: "D",
+    explanation: "Homeostasis is the regulation of internal conditions within limits that support normal cellular functioning."
+},
+{
+    id: 1453,
+    course: "BIO111",
+    topic: "Scientific Method",
+    difficulty: "Easy",
+    question: "A testable proposed explanation for an observation is called a:",
+    options: {
+        A: "Hypothesis",
+        B: "Conclusion",
+        C: "Theory",
+        D: "Law"
+    },
+    answer: "A",
+    explanation: "A hypothesis is a proposed explanation that can be tested through investigation."
+},
+{
+    id: 1454,
+    course: "BIO111",
+    topic: "Cell Theory",
+    difficulty: "Easy",
+    question: "According to modern cell theory, new cells arise from:",
+    options: {
+        A: "Non-living matter spontaneously",
+        B: "Atmospheric gases",
+        C: "Pre-existing cells",
+        D: "Mineral crystals"
+    },
+    answer: "C",
+    explanation: "Modern cell theory states that all cells arise from pre-existing cells through cell division."
+},
+{
+    id: 1455,
+    course: "BIO111",
+    topic: "Biological Molecules",
+    difficulty: "Easy",
+    question: "Which class of biological molecules includes enzymes?",
+    options: {
+        A: "Carbohydrates",
+        B: "Proteins",
+        C: "Lipids",
+        D: "Nucleic acids"
+    },
+    answer: "B",
+    explanation: "Most enzymes are proteins that act as biological catalysts."
+},
+{
+    id: 1456,
+    course: "BIO111",
+    topic: "Cell Membrane and Transport",
+    difficulty: "Easy",
+    question: "The movement of water across a selectively permeable membrane is called:",
+    options: {
+        A: "Osmosis",
+        B: "Active transport",
+        C: "Exocytosis",
+        D: "Phagocytosis"
+    },
+    answer: "A",
+    explanation: "Osmosis is the net movement of water across a selectively permeable membrane down its water-potential gradient."
+},
+{
+    id: 1457,
+    course: "BIO111",
+    topic: "Cell Division",
+    difficulty: "Easy",
+    question: "Which type of cell division produces genetically similar daughter cells for growth and repair?",
+    options: {
+        A: "Meiosis",
+        B: "Fertilization",
+        C: "Mitosis",
+        D: "Conjugation"
+    },
+    answer: "C",
+    explanation: "Mitosis generally produces two daughter cells with the same chromosome number as the parent cell."
+},
+{
+    id: 1458,
+    course: "BIO111",
+    topic: "Genetics",
+    difficulty: "Easy",
+    question: "An alternative form of a gene is known as a(n):",
+    options: {
+        A: "Chromatid",
+        B: "Centromere",
+        C: "Codon",
+        D: "Allele"
+    },
+    answer: "D",
+    explanation: "Alleles are alternative forms of a gene that occupy the same locus on homologous chromosomes."
+},
+{
+    id: 1459,
+    course: "BIO111",
+    topic: "Mendelian Inheritance",
+    difficulty: "Easy",
+    question: "If T represents a dominant allele and t a recessive allele, which genotype is heterozygous?",
+    options: {
+        A: "TT",
+        B: "Tt",
+        C: "tt",
+        D: "T"
+    },
+    answer: "B",
+    explanation: "A heterozygous individual possesses two different alleles at a gene locus, such as Tt."
+},
+{
+    id: 1460,
+    course: "BIO111",
+    topic: "Evolution",
+    difficulty: "Easy",
+    question: "The preserved remains or traces of ancient organisms are called:",
+    options: {
+        A: "Fossils",
+        B: "Alleles",
+        C: "Gametes",
+        D: "Enzymes"
+    },
+    answer: "A",
+    explanation: "Fossils provide evidence of organisms that lived in the past."
+},
+{
+    id: 1461,
+    course: "BIO111",
+    topic: "Classification of Living Things",
+    difficulty: "Easy",
+    question: "Which of the following is the correct scientific name format for humans?",
+    options: {
+        A: "homo Sapiens",
+        B: "Homo Sapiens",
+        C: "Homo sapiens",
+        D: "HOMO SAPIENS"
+    },
+    answer: "C",
+    explanation: "In binomial nomenclature, the genus begins with a capital letter and the specific epithet is lowercase; both are italicized when typed."
+},
+{
+    id: 1462,
+    course: "BIO111",
+    topic: "Bacteria and Archaea",
+    difficulty: "Easy",
+    question: "Bacteria are classified as prokaryotes because they:",
+    options: {
+        A: "Lack genetic material",
+        B: "Have no cell membrane",
+        C: "Always live as parasites",
+        D: "Lack a membrane-bound nucleus"
+    },
+    answer: "D",
+    explanation: "Prokaryotic cells do not possess a membrane-bound nucleus; their DNA is located in a nucleoid region."
+},
+{
+    id: 1463,
+    course: "BIO111",
+    topic: "Fungi",
+    difficulty: "Easy",
+    question: "Fungi obtain nutrients mainly by:",
+    options: {
+        A: "Ingesting solid food",
+        B: "External digestion followed by absorption",
+        C: "Photosynthesis",
+        D: "Absorbing sunlight directly"
+    },
+    answer: "B",
+    explanation: "Fungi secrete digestive enzymes into their surroundings and absorb the resulting soluble nutrients."
+},
+{
+    id: 1464,
+    course: "BIO111",
+    topic: "Plant Biology",
+    difficulty: "Easy",
+    question: "Which pigment gives most green plants their characteristic colour?",
+    options: {
+        A: "Chlorophyll",
+        B: "Haemoglobin",
+        C: "Melanin",
+        D: "Keratin"
+    },
+    answer: "A",
+    explanation: "Chlorophyll is the green photosynthetic pigment found in chloroplasts."
+},
+{
+    id: 1465,
+    course: "BIO111",
+    topic: "Cellular Respiration",
+    difficulty: "Easy",
+    question: "Which molecule is the immediate energy currency of most cells?",
+    options: {
+        A: "DNA",
+        B: "Glucose",
+        C: "ATP",
+        D: "Carbon dioxide"
+    },
+    answer: "C",
+    explanation: "ATP stores and transfers usable chemical energy for many cellular processes."
+},
+{
+    id: 1466,
+    course: "BIO111",
+    topic: "Ecology",
+    difficulty: "Easy",
+    question: "An organism that makes organic food from inorganic substances is called a:",
+    options: {
+        A: "Consumer",
+        B: "Parasite",
+        C: "Scavenger",
+        D: "Producer"
+    },
+    answer: "D",
+    explanation: "Producers are autotrophs that synthesize organic compounds using light or chemical energy."
+},
+{
+    id: 1467,
+    course: "BIO111",
+    topic: "Ecosystems",
+    difficulty: "Easy",
+    question: "Organisms that break down dead organic matter are called:",
+    options: {
+        A: "Decomposers",
+        B: "Primary consumers",
+        C: "Predators",
+        D: "Producers"
+    },
+    answer: "A",
+    explanation: "Decomposers, including many bacteria and fungi, break down dead organic material and recycle nutrients."
+},
+{
+    id: 1468,
+    course: "BIO111",
+    topic: "Population Ecology",
+    difficulty: "Easy",
+    question: "The number of individuals of a species per unit area is called:",
+    options: {
+        A: "Birth rate",
+        B: "Population density",
+        C: "Growth rate",
+        D: "Mortality rate"
+    },
+    answer: "B",
+    explanation: "Population density measures the number of individuals per unit area or volume."
+},
+{
+    id: 1469,
+    course: "BIO111",
+    topic: "Conservation Biology",
+    difficulty: "Easy",
+    question: "The protection and management of natural resources to prevent their depletion is known as:",
+    options: {
+        A: "Pollution",
+        B: "Urbanization",
+        C: "Conservation",
+        D: "Deforestation"
+    },
+    answer: "C",
+    explanation: "Conservation involves protecting biodiversity and managing natural resources sustainably."
+},
+{
+    id: 1470,
+    course: "BIO111",
+    topic: "Animal Biology",
+    difficulty: "Easy",
+    question: "Which tissue is specialized for transmitting electrical impulses in animals?",
+    options: {
+        A: "Epithelial tissue",
+        B: "Connective tissue",
+        C: "Muscle tissue",
+        D: "Nervous tissue"
+    },
+    answer: "D",
+    explanation: "Nervous tissue contains neurons that receive and transmit electrical signals."
+},
+{
+    id: 1471,
+    course: "BIO111",
+    topic: "Biological Molecules",
+    difficulty: "Difficult",
+    question: "A polypeptide contains 120 amino acids. How many peptide bonds does it contain?",
+    options: {
+        A: "120",
+        B: "119",
+        C: "121",
+        D: "60"
+    },
+    answer: "B",
+    explanation: "A linear chain of n amino acids contains n − 1 peptide bonds. Therefore, 120 − 1 = 119."
+},
+{
+    id: 1472,
+    course: "BIO111",
+    topic: "Enzymes",
+    difficulty: "Difficult",
+    question: "An enzyme-catalysed reaction proceeds faster than an uncatalysed reaction because the enzyme:",
+    options: {
+        A: "Increases the overall free-energy change",
+        B: "Changes the equilibrium constant",
+        C: "Provides an alternative pathway with lower activation energy",
+        D: "Is permanently consumed"
+    },
+    answer: "C",
+    explanation: "Enzymes lower the activation energy of a reaction without changing its overall free-energy change or equilibrium position."
+},
+{
+    id: 1473,
+    course: "BIO111",
+    topic: "Cell Division",
+    difficulty: "Difficult",
+    question: "Crossing over between homologous chromosomes normally occurs during which stage of meiosis?",
+    options: {
+        A: "Prophase I",
+        B: "Metaphase II",
+        C: "Anaphase II",
+        D: "Telophase I"
+    },
+    answer: "A",
+    explanation: "Crossing over occurs during prophase I, particularly the pachytene stage, when homologous chromosomes exchange corresponding DNA segments."
+},
+{
+    id: 1474,
+    course: "BIO111",
+    topic: "Genetics",
+    difficulty: "Difficult",
+    question: "Which RNA molecule carries amino acids to the ribosome during translation?",
+    options: {
+        A: "mRNA",
+        B: "rRNA",
+        C: "snRNA",
+        D: "tRNA"
+    },
+    answer: "D",
+    explanation: "Transfer RNA carries specific amino acids to the ribosome and pairs its anticodon with an mRNA codon."
+},
+{
+    id: 1475,
+    course: "BIO111",
+    topic: "Mendelian Inheritance",
+    difficulty: "Difficult",
+    question: "In a monohybrid cross Aa × Aa, what is the probability of obtaining a homozygous offspring?",
+    options: {
+        A: "1/4",
+        B: "1/2",
+        C: "3/4",
+        D: "1"
+    },
+    answer: "B",
+    explanation: "The offspring genotypes are AA, Aa, Aa, and aa. Two of the four are homozygous, giving 2/4 = 1/2."
+},
+{
+    id: 1476,
+    course: "BIO111",
+    topic: "Evolution",
+    difficulty: "Difficult",
+    question: "The independent evolution of similar features in unrelated lineages due to similar environmental pressures is called:",
+    options: {
+        A: "Divergent evolution",
+        B: "Artificial selection",
+        C: "Convergent evolution",
+        D: "Genetic recombination"
+    },
+    answer: "C",
+    explanation: "Convergent evolution occurs when unrelated organisms independently develop similar adaptations under similar selective pressures."
+},
+{
+    id: 1477,
+    course: "BIO111",
+    topic: "Classification of Living Things",
+    difficulty: "Difficult",
+    question: "Which taxonomic category contains the greatest number of species among the following?",
+    options: {
+        A: "Order",
+        B: "Family",
+        C: "Genus",
+        D: "Class"
+    },
+    answer: "D",
+    explanation: "Class is a broader taxonomic category than order, family, or genus."
+},
+{
+    id: 1478,
+    course: "BIO111",
+    topic: "Viruses",
+    difficulty: "Difficult",
+    question: "Why are viruses described as obligate intracellular parasites?",
+    options: {
+        A: "They require host-cell machinery to replicate.",
+        B: "They independently produce ATP.",
+        C: "They possess complete cellular organelles.",
+        D: "They reproduce by ordinary binary fission."
+    },
+    answer: "A",
+    explanation: "Viruses depend on living host cells for the machinery and resources needed to produce new viral particles."
+},
+{
+    id: 1479,
+    course: "BIO111",
+    topic: "Plant Biology",
+    difficulty: "Difficult",
+    question: "Which plant hormone is strongly associated with fruit ripening?",
+    options: {
+        A: "Auxin",
+        B: "Ethylene",
+        C: "Gibberellin",
+        D: "Cytokinin"
+    },
+    answer: "B",
+    explanation: "Ethylene is a gaseous plant hormone that promotes fruit ripening in many plant species."
+},
+{
+    id: 1480,
+    course: "BIO111",
+    topic: "Cellular Respiration",
+    difficulty: "Difficult",
+    question: "Where does the Krebs cycle occur in eukaryotic cells?",
+    options: {
+        A: "Cytoplasm",
+        B: "Outer mitochondrial membrane",
+        C: "Mitochondrial matrix",
+        D: "Nucleus"
+    },
+    answer: "C",
+    explanation: "The enzymes of the Krebs cycle are located mainly in the mitochondrial matrix."
+},
+{
+    id: 1481,
+    course: "BIO111",
+    topic: "Transport in Living Organisms",
+    difficulty: "Difficult",
+    question: "Which blood component is mainly responsible for initiating clot formation at an injury site?",
+    options: {
+        A: "Platelets",
+        B: "Red blood cells",
+        C: "Albumin",
+        D: "Lymphocytes"
+    },
+    answer: "A",
+    explanation: "Platelets adhere to damaged blood vessels and help initiate the formation of a haemostatic plug."
+},
+{
+    id: 1482,
+    course: "BIO111",
+    topic: "Excretion",
+    difficulty: "Difficult",
+    question: "Which hormone increases water reabsorption in the kidney collecting ducts?",
+    options: {
+        A: "Insulin",
+        B: "Thyroxine",
+        C: "Glucagon",
+        D: "Antidiuretic hormone"
+    },
+    answer: "D",
+    explanation: "Antidiuretic hormone increases water permeability in collecting ducts, promoting water reabsorption."
+},
+{
+    id: 1483,
+    course: "BIO111",
+    topic: "Coordination and Control",
+    difficulty: "Difficult",
+    question: "Which part of a neuron normally receives signals from other neurons?",
+    options: {
+        A: "Axon terminal",
+        B: "Dendrites",
+        C: "Myelin sheath",
+        D: "Node of Ranvier"
+    },
+    answer: "B",
+    explanation: "Dendrites receive incoming signals and convey them toward the cell body."
+},
+{
+    id: 1484,
+    course: "BIO111",
+    topic: "Reproduction",
+    difficulty: "Difficult",
+    question: "Which hormone surge directly triggers ovulation in the human menstrual cycle?",
+    options: {
+        A: "Progesterone",
+        B: "Prolactin",
+        C: "Luteinizing hormone",
+        D: "Melatonin"
+    },
+    answer: "C",
+    explanation: "A surge in luteinizing hormone triggers ovulation and subsequent changes in the ovarian follicle."
+},
+{
+    id: 1485,
+    course: "BIO111",
+    topic: "Ecology",
+    difficulty: "Advanced",
+    question: "In a population at Hardy-Weinberg equilibrium, the frequency of a recessive phenotype is 0.09. What is the expected frequency of heterozygotes?",
+    options: {
+        A: "0.42",
+        B: "0.21",
+        C: "0.49",
+        D: "0.09"
+    },
+    answer: "A",
+    explanation: "The recessive phenotype frequency is q² = 0.09, so q = 0.3 and p = 0.7. Heterozygote frequency = 2pq = 2 × 0.7 × 0.3 = 0.42."
+},
+{
+    id: 1486,
+    course: "BIO111",
+    topic: "Ecosystems",
+    difficulty: "Advanced",
+    question: "A food chain contains producers with 50,000 kJ of energy. If energy transfer efficiency is 10% at each trophic transfer, how much energy is available to secondary consumers?",
+    options: {
+        A: "5,000 kJ",
+        B: "500 kJ",
+        C: "50 kJ",
+        D: "50,000 kJ"
+    },
+    answer: "B",
+    explanation: "Primary consumers receive 5,000 kJ, and secondary consumers receive 10% of that: 500 kJ."
+},
+{
+    id: 1487,
+    course: "BIO111",
+    topic: "Population Ecology",
+    difficulty: "Advanced",
+    question: "A population increases from 500 to 650 individuals. What is its percentage growth relative to the initial population?",
+    options: {
+        A: "15%",
+        B: "20%",
+        C: "25%",
+        D: "30%"
+    },
+    answer: "D",
+    explanation: "Percentage growth = ((650 − 500) / 500) × 100 = 30%."
+},
+{
+    id: 1488,
+    course: "BIO111",
+    topic: "Conservation Biology",
+    difficulty: "Advanced",
+    question: "Which conservation approach protects endangered species in their natural habitats?",
+    options: {
+        A: "Captive breeding only",
+        B: "Seed banking only",
+        C: "In-situ conservation",
+        D: "Laboratory preservation only"
+    },
+    answer: "C",
+    explanation: "In-situ conservation protects species within their natural ecosystems, including through national parks and protected areas."
+},
+{
+    id: 1489,
+    course: "BIO111",
+    topic: "Cell Structure and Function",
+    difficulty: "Advanced",
+    question: "A cell has abundant rough endoplasmic reticulum and a well-developed Golgi apparatus. It is most likely specialized for:",
+    options: {
+        A: "Protein synthesis and secretion",
+        B: "Lipid storage only",
+        C: "Photosynthesis",
+        D: "DNA storage"
+    },
+    answer: "A",
+    explanation: "Rough endoplasmic reticulum synthesizes proteins destined for secretion or membranes, while the Golgi modifies and packages them."
+},
+{
+    id: 1490,
+    course: "BIO111",
+    topic: "Biological Molecules",
+    difficulty: "Advanced",
+    question: "A double-stranded DNA molecule contains 600 base pairs. How many nucleotides does it contain in total?",
+    options: {
+        A: "300",
+        B: "600",
+        C: "1,000",
+        D: "1,200"
+    },
+    answer: "D",
+    explanation: "Each base pair consists of two nucleotides. Therefore, 600 × 2 = 1,200 nucleotides."
+},
+{
+    id: 1491,
+    course: "BIO111",
+    topic: "Enzymes",
+    difficulty: "Advanced",
+    question: "An enzyme has a Vmax of 100 units and a Km of 4 mmol/L. What is the reaction velocity at a substrate concentration of 4 mmol/L?",
+    options: {
+        A: "100 units",
+        B: "50 units",
+        C: "25 units",
+        D: "200 units"
+    },
+    answer: "B",
+    explanation: "When substrate concentration equals Km, velocity is half of Vmax. Therefore, v = 100/2 = 50 units."
+},
+{
+    id: 1492,
+    course: "BIO111",
+    topic: "Cell Membrane and Transport",
+    difficulty: "Advanced",
+    question: "A red blood cell is placed in a strongly hypotonic solution. What is the expected outcome?",
+    options: {
+        A: "It loses water and shrinks.",
+        B: "It remains unchanged.",
+        C: "It gains water and may undergo haemolysis.",
+        D: "It immediately produces a cell wall."
+    },
+    answer: "C",
+    explanation: "Water enters the cell by osmosis in a hypotonic solution. Excessive water entry can cause the red blood cell to burst, a process called haemolysis."
+},
+{
+    id: 1493,
+    course: "BIO111",
+    topic: "Genetics",
+    difficulty: "Advanced",
+    question: "If the DNA template strand has the sequence 3'-TAC GGA CTT-5', what is the corresponding mRNA sequence?",
+    options: {
+        A: "5'-AUG CCU GAA-3'",
+        B: "5'-TAC GGA CTT-3'",
+        C: "5'-ATG CCT GAA-3'",
+        D: "5'-UAC GGA CUU-3'"
+    },
+    answer: "A",
+    explanation: "mRNA is synthesized complementary and antiparallel to the DNA template. The sequence is 5'-AUG CCU GAA-3'."
+},
+{
+    id: 1494,
+    course: "BIO111",
+    topic: "Mendelian Inheritance",
+    difficulty: "Advanced",
+    question: "In a test cross involving an individual with genotype Aa and a homozygous recessive individual aa, what proportion of offspring is expected to show the recessive phenotype under complete dominance?",
+    options: {
+        A: "0%",
+        B: "25%",
+        C: "75%",
+        D: "50%"
+    },
+    answer: "D",
+    explanation: "Aa × aa produces 50% Aa and 50% aa offspring. The aa offspring express the recessive phenotype."
+},
+{
+    id: 1495,
+    course: "BIO111",
+    topic: "Evolution",
+    difficulty: "Advanced",
+    question: "A small group becomes isolated from a large population and establishes a new population with different allele frequencies by chance. This is an example of:",
+    options: {
+        A: "Stabilizing selection",
+        B: "Founder effect",
+        C: "Gene flow",
+        D: "Artificial selection"
+    },
+    answer: "B",
+    explanation: "The founder effect occurs when a new population is established by a small number of individuals whose allele frequencies may differ from the original population."
+},
+{
+    id: 1496,
+    course: "BIO111",
+    topic: "Cellular Respiration",
+    difficulty: "Advanced",
+    question: "During aerobic respiration, oxygen acts as the final electron acceptor in which process?",
+    options: {
+        A: "Glycolysis",
+        B: "Krebs cycle",
+        C: "Electron transport chain",
+        D: "Fermentation"
+    },
+    answer: "C",
+    explanation: "Oxygen accepts electrons at the end of the mitochondrial electron transport chain and combines with protons to form water."
+},
+{
+    id: 1497,
+    course: "BIO111",
+    topic: "Transport in Living Organisms",
+    difficulty: "Advanced",
+    question: "A person's cardiac output is 6 L/min and heart rate is 75 beats/min. Calculate the stroke volume.",
+    options: {
+        A: "40 mL/beat",
+        B: "60 mL/beat",
+        C: "75 mL/beat",
+        D: "80 mL/beat"
+    },
+    answer: "D",
+    explanation: "Stroke volume = cardiac output / heart rate = 6,000 mL/min ÷ 75 beats/min = 80 mL/beat."
+},
+{
+    id: 1498,
+    course: "BIO111",
+    topic: "Excretion",
+    difficulty: "Advanced",
+    question: "If the glomerular filtration rate is 125 mL/min, what volume of filtrate is produced in 24 hours?",
+    options: {
+        A: "180 L",
+        B: "120 L",
+        C: "150 L",
+        D: "200 L"
+    },
+    answer: "A",
+    explanation: "Daily filtrate = 125 mL/min × 60 min/hour × 24 hours = 180,000 mL = 180 L."
+},
+{
+    id: 1499,
+    course: "BIO111",
+    topic: "Coordination and Control",
+    difficulty: "Advanced",
+    question: "Which type of feedback mechanism amplifies an initial physiological change until a specific endpoint is reached?",
+    options: {
+        A: "Negative feedback",
+        B: "Positive feedback",
+        C: "Homeostatic inhibition",
+        D: "Passive diffusion"
+    },
+    answer: "B",
+    explanation: "Positive feedback reinforces an initial change. A physiological example is the amplification of uterine contractions during childbirth."
+},
+{
+    id: 1500,
+    course: "BIO111",
+    topic: "Reproduction",
+    difficulty: "Advanced",
+    question: "A diploid organism has 2n = 24 chromosomes. How many chromosomes are present in each normal gamete?",
+    options: {
+        A: "24",
+        B: "48",
+        C: "12",
+        D: "6"
+    },
+    answer: "C",
+    explanation: "Gametes are haploid and contain half the diploid chromosome number. Therefore, n = 24/2 = 12."
+},
 ];
