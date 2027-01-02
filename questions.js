@@ -27096,7 +27096,7 @@ answer: "A",
     difficulty: "Difficult",
     question: "Find the remainder when x³ - 2x² + 4x - 1 is divided by x - 2.",
     options: { A: "3", B: "5", C: "7", D: "9" },
-    answer: "B",
+    answer: "C",
     explanation: "By the remainder theorem, P(2) = 8 - 8 + 8 - 1 = 7. Correction: the correct option is C."
 },
 {
@@ -27386,8 +27386,8 @@ answer: "A",
     difficulty: "Advanced",
     question: "Simplify (16x⁸)^(1/4), assuming x is real.",
     options: { A: "2x²", B: "2x⁴", C: "4x²", D: "4x⁴" },
-    answer: "B",
-    explanation: "The fourth root is 2x² in absolute-value form; since x⁸ has fourth root x², the result is 2x². Correction: the correct option is A."
+    answer: "A",
+explanation: "The fourth root of 16 is 2, and the fourth root of x⁸ is x². Therefore the result is 2x²."
 },
 {
     id: 1972,
@@ -27446,8 +27446,8 @@ answer: "A",
     difficulty: "Advanced",
     question: "The 5th term of an AP is 18 and the 12th term is 46. Find the first term.",
     options: { A: "2", B: "4", C: "6", D: "8" },
-    answer: "B",
-    explanation: "a + 4d = 18 and a + 11d = 46. Thus 7d = 28, d = 4 and a = 2. Correction: the correct option is A."
+    answer: "A",
+explanation: "a + 4d = 18 and a + 11d = 46. Thus 7d = 28, d = 4, and a = 2."
 },
 {
     id: 1978,
@@ -27466,8 +27466,8 @@ answer: "A",
     difficulty: "Advanced",
     question: "Find the constant term in (x² + 2/x)³.",
     options: { A: "6", B: "8", C: "12", D: "24" },
-    answer: "B",
-    explanation: "The general term has power x^(6 - 3r). Setting this to zero gives r = 2; the coefficient is ³C₂ × 2² = 12. Correction: the correct option is C."
+    answer: "C",
+explanation: "The constant term occurs when two factors contribute 2/x and one contributes x². Its coefficient is ³C₂ × 2² = 12."
 },
 {
     id: 1980,
@@ -27619,15 +27619,20 @@ answer: "A",
     answer: "B",
     explanation: "(1 + i)² = 1 + 2i + i² = 2i."
 },
-{
+    {
     id: 1995,
     course: "MTH111",
     topic: "Partial Fractions",
     difficulty: "Advanced",
     question: "Express (2x + 3)/[(x + 1)(x + 3)] in partial fractions.",
-    options: { A: "1/(x + 1) + 1/(x + 3)", B: "1/(x + 1) + 2/(x + 3)", C: "2/(x + 1) + 1/(x + 3)", D: "3/(x + 1) - 1/(x + 3)" },
+    options: {
+        A: "1/[2(x + 1)] + 3/[2(x + 3)]",
+        B: "3/[2(x + 1)] + 1/[2(x + 3)]",
+        C: "1/(x + 1) + 1/(x + 3)",
+        D: "2/(x + 1) + 1/(x + 3)"
+    },
     answer: "A",
-    explanation: "The numerator from the proposed fractions is (x + 3) + (x + 1) = 2x + 4. Correction: the correct decomposition is 1/[2(x + 1)] + 3/[2(x + 3)]."
+    explanation: "Combining the fractions gives [(x + 3) + 3(x + 1)]/[2(x + 1)(x + 3)] = (2x + 3)/[(x + 1)(x + 3)]."
 },
 {
     id: 1996,
