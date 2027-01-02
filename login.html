@@ -1,7 +1,6 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,13 +10,12 @@
 
 <body>
 
-    <header>
-        <h1>SAPIENTIA</h1>
-        <p>LEARN • PRACTISE • EXCEL</p>
-    </header>
+<header>
+    <h1>SAPIENTIA</h1>
+    <p>LEARN • PRACTISE • EXCEL</p>
+</header>
 
 <nav class="main-navigation">
-
     <a href="index.html">Home</a>
     <a href="dashboard.html">Dashboard</a>
     <a href="courses.html">Courses</a>
@@ -26,48 +24,139 @@
     <a href="results.html">Results</a>
     <a href="leaderboard.html">Leaderboard</a>
     <a href="profile.html">Profile</a>
-
 </nav>
 
-    <main>
+<main>
 
-        <h2>Student Login</h2>
+    <h2>Student Login</h2>
 
-        <p>Welcome back! Log in to continue learning.</p>
+    <p>Welcome back! Log in to continue learning.</p>
 
-        <form>
+    <form id="loginForm">
 
-            <input
-                type="email"
-                placeholder="Email address"
-                required
-            >
+        <input
+            type="email"
+            id="email"
+            placeholder="Email address"
+            autocomplete="email"
+            required
+        >
 
-            <br><br>
+        <br><br>
 
-            <input
-                type="password"
-                placeholder="Password"
-                required
-            >
+        <input
+            type="password"
+            id="password"
+            placeholder="Password"
+            autocomplete="current-password"
+            required
+        >
 
-            <br><br>
+        <br><br>
 
-            <button type="submit">LOGIN</button>
+        <button type="submit" id="loginButton">LOGIN</button>
 
-        </form>
+    </form>
 
-        <p>
-            <a href="#">Forgot password?</a>
-        </p>
+    <p id="message" role="status"></p>
 
-        <p>
-            Don't have an account?
-            <a href="signup.html">Create account</a>
-        </p>
+    <p>
+        <a href="#" id="forgotPassword">Forgot password?</a>
+    </p>
 
-    
-    </main>
+    <p>
+        Don't have an account?
+        <a href="signup.html">Create account</a>
+    </p>
+
+</main>
+
+<script type="module">
+
+import { auth } from "./firebase.js";
+
+import {
+    signInWithEmailAndPassword,
+    sendPasswordResetEmail
+} from "https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js";
+
+const form = document.getElementById("loginForm");
+const message = document.getElementById("message");
+const button = document.getElementById("loginButton");
+
+form.addEventListener("submit", async function(event) {
+
+    event.preventDefault();
+
+    const email = document.getElementById("email").value.trim();
+    const password = document.getElementById("password").value;
+
+    button.disabled = true;
+    button.textContent = "LOGGING IN...";
+    message.textContent = "";
+
+    try {
+
+        await signInWithEmailAndPassword(auth, email, password);
+
+        message.textContent = "Login successful!";
+
+        window.location.href = "dashboard.html";
+
+    } catch (error) {
+
+        console.error(error);
+
+        if (
+            error.code === "auth/invalid-credential" ||
+            error.code === "auth/wrong-password" ||
+            error.code === "auth/user-not-found"
+        ) {
+            message.textContent = "Incorrect email or password.";
+        } else if (error.code === "auth/invalid-email") {
+            message.textContent = "Please enter a valid email address.";
+        } else {
+            message.textContent = "Login failed. Please try again.";
+        }
+
+        button.disabled = false;
+        button.textContent = "LOGIN";
+    }
+
+});
+
+document.getElementById("forgotPassword").addEventListener(
+    "click",
+    async function(event) {
+
+        event.preventDefault();
+
+        const email = document.getElementById("email").value.trim();
+
+        if (!email) {
+            message.textContent = "Enter your email address first.";
+            return;
+        }
+
+        try {
+
+            await sendPasswordResetEmail(auth, email);
+
+            message.textContent =
+                "Password reset instructions have been sent to your email.";
+
+        } catch (error) {
+
+            console.error(error);
+
+            message.textContent =
+                "Unable to send reset email. Check the address and try again.";
+        }
+
+    }
+);
+
+</script>
 
 </body>
 </html>
