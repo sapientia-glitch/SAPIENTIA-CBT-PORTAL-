@@ -21572,7 +21572,7 @@ answer: "A",
         C: "6 mmol/L",
         D: "8 mmol/L"
     },
-    answer: "B",
+    answer: "C",
     explanation: "Using v/Vmax = [S]/(Km + [S]), 0.75 = [S]/(2 + [S]). Solving gives [S] = 6 mmol/L."
 },
 {
